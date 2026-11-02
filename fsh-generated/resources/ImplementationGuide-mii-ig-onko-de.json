@@ -1362,6 +1362,14 @@
       },
       {
         "reference": {
+          "reference": "CodeSystem/mii-cs-onko-tnm-in-situ-anteil"
+        },
+        "name": "MII CS Onkologie TNM In-situ-Anteil",
+        "description": "Code für die Angabe eines zusätzlichen In-situ-Anteils eines invasiven Primärtumors (UICC-Zusatz is, oBDS 8.10) als Component der TNM T-Kategorie.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "CodeSystem/mii-cs-onko-tnm-uicc"
         },
         "name": "MII CS Onkologie TNM UICC",
@@ -1875,6 +1883,13 @@
         },
         "name": "MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium)",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-onko-tnm-t-kategorie-pT2m-is"
+        },
+        "name": "MII EXA Onkologie TNM T-Kategorie pT2(m,is)",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
       },
       {
         "reference": {

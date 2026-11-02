@@ -678,7 +678,7 @@
       {
         "id": "Observation.component:multipleTumoren.value[x]",
         "path": "Observation.component.value[x]",
-        "comment": "(m) = multiple Tumoren ohne Angabe der Zahl; (2)/(3)/(4) = Anzahl der multiplen Tumoren; nicht angegeben = keine multiplen Tumoren. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|; fuer die Zaehlvarianten gibt es keine Entsprechung, daher hier kein Dual-Coding.",
+        "comment": "(m) = multiple Tumoren ohne Angabe der Zahl; (2)/(3)/(4) = Anzahl der multiplen Tumoren; nicht angegeben = keine multiplen Tumoren. Der oBDS-Zusatz is (zusaetzlicher In-situ-Anteil) gehoert nicht hierher, sondern in die Component inSituAnteil. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|; fuer die Zaehlvarianten gibt es keine Entsprechung, daher hier kein Dual-Coding.",
         "type": [
           {
             "code": "CodeableConcept"
@@ -688,6 +688,87 @@
           "strength": "required",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol"
         }
+      },
+      {
+        "id": "Observation.component:multipleTumoren.value[x].coding.code",
+        "path": "Observation.component.value[x].coding.code",
+        "mapping": [
+          {
+            "identity": "oBDS",
+            "map": "8.10",
+            "comment": "TNM m-Symbol (m bzw. Anzahl)"
+          }
+        ]
+      },
+      {
+        "id": "Observation.component:inSituAnteil",
+        "path": "Observation.component",
+        "sliceName": "inSituAnteil",
+        "short": "Zusaetzlicher In-situ-Anteil als is-Zusatz",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Zusaetzlicher In-situ-Anteil - is-Zusatz"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Zusaetzlicher In-situ-Anteil eines invasiven Primaertumors nach 8.10 oBDS 2021 - UICC-Zusatz is der T-Kategorie",
+        "min": 0,
+        "max": "1",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:inSituAnteil.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "in-situ-anteil",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-in-situ-anteil",
+              "display": "In-situ-Anteil"
+            }
+          ]
+        }
+      },
+      {
+        "id": "Observation.component:inSituAnteil.value[x]",
+        "path": "Observation.component.value[x]",
+        "comment": "Nicht angegeben = kein In-situ-Anteil dokumentiert; das Fehlen sagt nichts ueber die Invasivitaet des Tumors aus. oBDS-Mapping: m_Symbol 'is' -> nur diese Component; 'm,is' bzw. '3,is' -> multipleTumoren und diese Component.",
+        "min": 1,
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "is",
+              "system": "https://www.uicc.org/resources/tnm"
+            }
+          ]
+        }
+      },
+      {
+        "id": "Observation.component:inSituAnteil.value[x].coding.code",
+        "path": "Observation.component.value[x].coding.code",
+        "mapping": [
+          {
+            "identity": "oBDS",
+            "map": "8.10",
+            "comment": "TNM m-Symbol (Zusatz is)"
+          }
+        ]
       }
     ]
   }
