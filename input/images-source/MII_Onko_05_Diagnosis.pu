@@ -26,7 +26,7 @@ object Fruehere_Tumorerkrankung #FFFF66 {
     + extension[morphology-behavior-icdo3] [0..1]
     + extension[assertedDate] [0..1]
     + clinicalStatus [0..1]
-    + category[oncology] [1..1] = SCT#394593009
+    + category[onkologie] [1..1] = SCT#55342001
 }
 R4_Condition <|---- Fruehere_Tumorerkrankung
 05_Diagnose --> "0..*" Fruehere_Tumorerkrankung : extension[occurredFollowing]
@@ -38,13 +38,11 @@ object Ursache_dueTo #EEEEEE {
 }
 05_Diagnose ..> "0..*" Ursache_dueTo : extension[dueTo] (Ziel offen)
 
-object R4_List #EEEEEE
-object Evidenz_Primärdiagnose #EEEEEE {
-    + enthält Referenzen auf alle Beobachtungen, die zum Zeitpunkt der Diagnosestellung bekannt sind
-    + soll aus Diagnosemeldung befüllt werden
+object Evidenz_Erstdiagnose #EEEEEE {
+    + Observation | DiagnosticReport aus der Diagnosemeldung
+    + direkt referenziert (HDB-678); List-Profil retired
 }
-R4_List <|---- Evidenz_Primärdiagnose
-05_Diagnose --> "0..1" Evidenz_Primärdiagnose : evidence.detail
+05_Diagnose --> "0..*" Evidenz_Erstdiagnose : evidence.detail
 
 legend right 
 |Color|Type|

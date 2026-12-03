@@ -10,24 +10,26 @@ Usage: #definition
 * insert SNOMEDCopyrightForInstance
 * experimental = true
 * date = "2026-11-04"
-* description = "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+* description = "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+* sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc"
+* targetUri = "http://snomed.info/sct?fhir_vs=isa/1352503003"
 * group.source = "https://www.uicc.org/resources/tnm"
 * group.target = "http://snomed.info/sct"
 * group.targetVersion = "http://snomed.info/sct/900000000000207008/version/20261001"
 * group.element[+].code = #y
 * group.element[=].display = "y"
-* group.element[=].target.code = #421755005
-* group.element[=].target.display = "Tumor staging descriptor y (tumor staging)"
+* group.element[=].target.code = #1380184000
+* group.element[=].target.display = "y (UICC)"
 * group.element[=].target.equivalence = #equivalent
 * group.element[+].code = #r
 * group.element[=].display = "r"
-* group.element[=].target.code = #421188008
-* group.element[=].target.display = "Tumor staging descriptor r (tumor staging)"
+* group.element[=].target.code = #1380183006
+* group.element[=].target.display = "r (UICC)"
 * group.element[=].target.equivalence = #equivalent
 * group.element[+].code = #a
 * group.element[=].display = "a"
-* group.element[=].target.code = #421426001
-* group.element[=].target.display = "Tumor staging descriptor a (tumor staging)"
+* group.element[=].target.code = #1380182001
+* group.element[=].target.display = "a (UICC)"
 * group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #c
@@ -300,8 +302,9 @@ Usage: #definition
 
 * group.element[+].code = #m
 * group.element[=].display = "m"
-* group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
+* group.element[=].target.code = #1380157001
+* group.element[=].target.display = "m (UICC)"
+* group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #2
 * group.element[=].display = "2"
@@ -498,12 +501,13 @@ Usage: #definition
 * group.element[+].code = #mol-
 * group.element[=].display = "mol-"
 * group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+* group.element[=].target.comment = "Nur präkoordiniert verfügbar (z. B. pN0(mol-) 1380146006), kein Einzelwert für das Suffix."
 
 * group.element[+].code = #sn
 * group.element[=].display = "sn"
-* group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+* group.element[=].target.code = #1380160008
+* group.element[=].target.display = "sn (UICC)"
+* group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #L0
 * group.element[=].display = "L0"

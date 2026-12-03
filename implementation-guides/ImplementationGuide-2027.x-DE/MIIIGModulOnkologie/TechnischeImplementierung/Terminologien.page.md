@@ -4,7 +4,7 @@ parent:
 ## Terminologien
 
 ### **ICD-10 GM**
-Die International Statistical Classification of Diseases and Related Health Problems Version 10 German Modification (ICD-10-GM) wird für die Beschreibung der Primärdiagnose, für Vorerkrankungen und für die Kodierung der Todesursache verwendet. Das BfArM gibt die ICD-10-GM jährlich im Auftrag des Bundesministeriums für Gesundheit heraus.  Die aktuelle Version ist hier verfügbar: https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html
+Die International Statistical Classification of Diseases and Related Health Problems Version 10 German Modification (ICD-10-GM) wird für die Beschreibung der Diagnose Primärtumor, für Vorerkrankungen und für die Kodierung der Todesursache verwendet. Das BfArM gibt die ICD-10-GM jährlich im Auftrag des Bundesministeriums für Gesundheit heraus.  Die aktuelle Version ist hier verfügbar: https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html
 
 Hinweis: Im oBDS ist eine Todesursachenmeldung mittels ICD-10-GM vorgesehen. Laut BfArM soll eine Todesursache mit ICD-10-WHO kodiert werden (siehe hier).
 Das KDS-Modul Onkologie folgt hier den Vorgaben des oBDS und kodiert mit ICD-10-GM. 
@@ -20,7 +20,7 @@ https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-O-3/_node.html
 Zu den Revisionsständen (Erste Revision 2014 / Zweite Revision 2019), deren
 Auswirkungen auf die Validierung, der Überleitung von Bestandsdaten sowie zu
 der Struktur und den Änderungen der ICD-O-4 siehe die eigene Seite
-{{pagelink:ICD-O-Terminologie}}.
+{{pagelink:ICDOTerminologie}}.
 
 ---
 
@@ -46,7 +46,7 @@ Zur Unterstützung experimenteller und neuartiger Substanzen, die noch keine eta
 Das SystemischeTherapie-MedicationStatement-Profil unterstützt daher eine duale Kodierung mit sowohl ATC als auch UNII-Codes, um eine vollständige Abdeckung aller onkologischen Therapiesubstanzen zu gewährleisten.
 
 UNII-Datenbank: https://precision.fda.gov/uniisearch
-UNII-CodeSystem in FHIR: http://fdasis.nlm.nih.gov
+UNII-CodeSystem in FHIR (Canonical, kein Weblink): `http://fdasis.nlm.nih.gov`
 
 ---
 

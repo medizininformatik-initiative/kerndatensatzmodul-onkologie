@@ -603,7 +603,7 @@
         "reference": {
           "reference": "Condition/mii-exa-onko-colorectal-cancer-diagnosis"
         },
-        "name": "Kolonkarzinom Primärdiagnose",
+        "name": "Kolonkarzinom Diagnose Primärtumor",
         "description": "Stage III sigmoid colon adenocarcinoma, diagnosed January 2024",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
       },
@@ -611,7 +611,7 @@
         "reference": {
           "reference": "Condition/mii-exa-onko-ascending-colon-cancer-diagnosis"
         },
-        "name": "Kolonkarzinom Primärdiagnose - Colon ascendens",
+        "name": "Kolonkarzinom Diagnose Primärtumor - Colon ascendens",
         "description": "Stage III ascending colon adenocarcinoma, diagnosed January 2024",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
       },
@@ -788,7 +788,7 @@
           "reference": "ConceptMap/mii-cm-onko-tnm-uicc-sct-clinical"
         },
         "name": "MII CM Onko Clincal TNM UICC SNOMED",
-        "description": "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+        "description": "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
         "exampleBoolean": false
       },
       {
@@ -860,7 +860,7 @@
           "reference": "ConceptMap/mii-cm-onko-tnm-uicc-sct-pathological"
         },
         "name": "MII CM Onko Pathological TNM UICC SNOMED",
-        "description": "Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+        "description": "Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
         "exampleBoolean": false
       },
       {
@@ -1737,6 +1737,22 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog-verstorben"
+        },
+        "name": "MII EXA Onkologie Allgemeiner Leistungszustand ECOG 5 (verstorben)",
+        "description": "ECOG 5 (verstorben) aus einem Follow-up des Modellvorhabens Genomsequenzierung: nur als LOINC LA9627-6 kodierbar, oBDS-Slice entfällt",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog-nicht-anwendbar"
+        },
+        "name": "MII EXA Onkologie Allgemeiner Leistungszustand ECOG nicht anwendbar",
+        "description": "ECOG-Skala nicht anwendbar (KDK-Wert notApplicable im Modellvorhaben Genomsequenzierung): kein Wert, dataAbsentReason=not-applicable",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
+      },
+      {
+        "reference": {
           "reference": "Procedure/mii-exa-onko-strahlentherapie-bestrahlung-pci-sclc"
         },
         "name": "MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1)",
@@ -2024,7 +2040,7 @@
           "reference": "StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose"
         },
         "name": "MII PR Onkologie Evidenz Diagnose Primärtumor",
-        "description": "Dieses Profil beschreibt eine Liste, die alle Observationen und Berichte enthält, die für eine Erstdiagnostik relevant waren.  (synchrone Observationen im Sinne der Krebsregister)",
+        "description": "RETIRED seit v2027.0.0 (Ballot HDB-678): Die Beobachtungen und Befunde der Erstdiagnose werden direkt in Condition.evidence.detail der Diagnose Primärtumor referenziert; eine zusätzliche List-Ressource entfällt. Das Profil bleibt für Bestandsdaten lesbar. - Dieses Profil beschreibt eine Liste, die alle Observationen und Berichte enthält, die für eine Erstdiagnostik relevant waren.  (synchrone Observationen im Sinne der Krebsregister)",
         "exampleBoolean": false
       },
       {
@@ -2685,6 +2701,14 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/mii-vs-onko-intention"
+        },
+        "name": "MII VS Onkologie Intention (modulübergreifend)",
+        "description": "Alle Intentions-Codes des oBDS (OP 13.2, Strahlentherapie 14.2, Systemische Therapie 16.2). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-intention-sct; die Profile binden die therapiespezifischen Teilmengen.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/mii-vs-onko-kdl-dokumentklassen"
         },
         "name": "MII VS Onkologie KDL Dokumentklassen",
@@ -3229,6 +3253,30 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/mii-vs-onko-therapie-ende-grund"
+        },
+        "name": "MII VS Onkologie Therapie Ende Grund (modulübergreifend)",
+        "description": "Alle Codes für den Grund des Therapieendes des oBDS (Strahlentherapie 14.13, Systemische Therapie 16.9). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-ende-sct; die Profile binden die therapiespezifischen Teilmengen.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-onko-therapie-stellungzurop"
+        },
+        "name": "MII VS Onkologie Therapie Stellung zur OP (modulübergreifend)",
+        "description": "Alle Codes für die Stellung der Therapie zur Operation (oBDS 14.3, 16.3). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-stellung-sct.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-onko-therapie-typ"
+        },
+        "name": "MII VS Onkologie Therapie Typ (modulübergreifend)",
+        "description": "Alle Therapie-Typ-Codes des oBDS (Systemische Therapie 16.1, Tumorkonferenz-Empfehlung 18). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-typ-sct.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/mii-vs-onko-therapieabweichung"
         },
         "name": "MII VS Onkologie Therapieabweichung",
@@ -3385,6 +3433,14 @@
         },
         "name": "MII VS Onkologie TNM T Kategorie Werte SNOMED CT",
         "description": "SNOMED CT Codes für die TNM T-Kategorie (alle Präfix-Kombinationen: cT, pT, ycT, ypT, rcT, rpT).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-onko-tnm-uicc"
+        },
+        "name": "MII VS Onkologie TNM UICC (gesamt)",
+        "description": "Alle TNM-Werte des Moduls nach UICC (Kategorien T/N/M, Stadien, Präfixe c/p/u/y/r/a, Symbole m, sn, i+/i-, mol+/mol-, L, V, Pn, S) als Gesamt-ValueSet, u. a. als Quelle der ConceptMaps mii-cm-onko-tnm-uicc-sct-clinical und -pathological. Die Profile binden die kategoriespezifischen Teilmengen.",
         "exampleBoolean": false
       },
       {
@@ -4795,7 +4851,7 @@
           "reference": "Condition/PatientKimMusterperson-PrimaryDiagnosis-2"
         },
         "name": "PatientKimMusterperson-PrimaryDiagnosis-2",
-        "description": "bestätigte Primärdiagnose",
+        "description": "bestätigte Diagnose Primärtumor",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
       },
       {

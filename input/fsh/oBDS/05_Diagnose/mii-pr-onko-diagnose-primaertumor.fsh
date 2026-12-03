@@ -81,12 +81,16 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 * insert Translation(bodySite.coding[icd-o-3] ^short, de-DE, ICD-O-Topographie )
 * insert Translation(bodySite.coding[icd-o-3] ^definition, de-DE, Topographie des Primärtumors nach ICD-O-3 nach 5.4 oBDS 2021 )
 
-* evidence 0..1 MS
-* evidence.detail MS
-* evidence.detail only Reference(MII_PR_Onko_Liste_Evidenz_Erstdiagnose)
-* insert Label (evidence.detail, Evidenz für Erstdiagnose, Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen)
+// HDB-678 (Ballot 2027): Die für die Erstdiagnose ausschlaggebenden Beobachtungen
+// und Befunde werden direkt in evidence.detail referenziert. Die bisherige
+// Zwischen-Ressource List (Profil Evidenz Erstdiagnose) ist retired, als Ziel
+// für Bestandsdaten aber weiter zulässig.
+* evidence 0..* MS
+* evidence.detail 0..* MS
+* evidence.detail only Reference(Observation or DiagnosticReport or MII_PR_Onko_Liste_Evidenz_Erstdiagnose)
+* insert Label (evidence.detail, Evidenz für Erstdiagnose, Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig)
 * insert Translation(evidence.detail ^short, de-DE, Evidenz für Erstdiagnose  )
-* insert Translation(evidence.detail ^definition, de-DE, Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen)
+* insert Translation(evidence.detail ^definition, de-DE, Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig)
 
 * extension MS
 * extension ^slicing.discriminator.type = #value
@@ -127,7 +131,12 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 * extension[transformationVon] ^definition = "Kennzeichnet diese Diagnose als Transformation aus einem bereits registrierten Primärtumor derselben Tumor-Linie — für Konstellationen, in denen das Krebsregister-Regelwerk eine neue Tumor-Entität führt (z. B. MDS → sekundäre AML, ZNS-Tumor /0 → /3). Die CUP-Auflösung nach der Best-Of-Regel (Manual Kap. 6.2) ist davon abzugrenzen: Dort wird dieselbe Entität aktualisiert (Tumor-ID und Diagnosedatum bleiben erhalten), es entsteht keine zweite Diagnose-Ressource."
 * insert Translation(extension[transformationVon] ^short, de-DE, Transformation aus registriertem Primärtumor)
 
+// HDB-694: Definition gemäß Manual der Tumordokumentation (Plattform §65c,
+// Tumorzuordnung). Das Datum ist nicht an die Histologie gebunden.
 * extension[Feststellungsdatum] 1..1 MS
+* extension[Feststellungsdatum] ^short = "Diagnosedatum"
+* extension[Feststellungsdatum] ^definition = "Datum der Erstdiagnose gemäß oBDS 5.6: der Zeitpunkt, an dem der Tumor erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde. Nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs. Ab wann eine Diagnose hinreichend klinisch gesichert ist, liegt im Ermessen der Behandelnden; das Datum fällt daher nicht zwingend mit der histologischen Sicherung zusammen. Verdachtsdiagnosen werden nicht gemeldet. Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der ENCR-Empfehlung zum Inzidenzdatum von 2022 bestimmt (Manual der Tumordokumentation, Plattform §65c, Tumorzuordnung)."
+* insert Translation(extension[Feststellungsdatum] ^short, de-DE, Diagnosedatum)
 
 
 Mapping: FHIR-oBDS-Diagnose
