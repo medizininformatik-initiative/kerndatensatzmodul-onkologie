@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-primaertumor-diagnosesicherung-sct"
-* name = "MII CM Onko Primaertumor Diagnosesicherung SCT Mapping"
+* name = "MII_CM_Onko_Primaertumor_Diagnosesicherung_SCT"
 * title = "MII CM Onko Primaertumor Diagnosesicherung SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -94,7 +94,7 @@ Usage: #definition
 * group[=].element[=].target.equivalence = #equivalent
 
 * group[=].element[+].code = #7.3
-* group[=].element[=].display = "histologische Untersuchung des Gewebes bei Autopsie"
+* group[=].element[=].display = "Histologie der Autopsie"
 * group[=].element[=].target.equivalence = #unmatched
 * group[=].element[=].target.comment = "keine direktes Mapping möglich, ggfs. über Postkoordination mit Autopsie -Prozedur"
 

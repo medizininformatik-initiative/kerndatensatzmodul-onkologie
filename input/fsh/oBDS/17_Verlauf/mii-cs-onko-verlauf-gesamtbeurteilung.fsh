@@ -1,7 +1,7 @@
 CodeSystem: MII_CS_Onko_Verlauf_Gesamtbeurteilung
 Id: mii-cs-onko-verlauf-gesamtbeurteilung
 Title: "MII CS Onkologie Verlauf Gesamtbeurteilung"
-Description: "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf "
+Description: "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung"
 * ^status = #active

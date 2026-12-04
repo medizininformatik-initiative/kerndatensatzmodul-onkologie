@@ -2,7 +2,7 @@ Profile: MII_PR_Onko_KRK_Operation
 Id: mii-pr-onko-krk-operation
 Parent: MII_PR_Onko_Operation
 Title: "MII PR Onkologie Präoperative Drahtmarkierung Mamma"
-Description: "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die  "
+Description: "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die"
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK
@@ -19,7 +19,7 @@ Description: "Das vorliegende Profil beschreibt eine radiologisch durchgeführte
 * status MS
 * code MS
 * code 1..1 
-* code ^definition = "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors, "
+* code ^definition = "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors,"
 * code ^short = "Kolorektale Operation"
 * code.coding MS // OPS-2025 Code einfach, oder 
 //* code.coding[sct] from mii-vs-onko-mamma-operationen (extensible)

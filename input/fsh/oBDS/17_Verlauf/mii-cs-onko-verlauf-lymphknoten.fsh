@@ -1,7 +1,7 @@
 CodeSystem: MII_CS_Onko_Verlauf_Lymphknoten
 Id: mii-cs-onko-verlauf-lymphknoten
 Title: "MII CS Onkologie Verlauf Lymphknoten"
-Description: "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf "
+Description: "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten"
 * ^status = #active

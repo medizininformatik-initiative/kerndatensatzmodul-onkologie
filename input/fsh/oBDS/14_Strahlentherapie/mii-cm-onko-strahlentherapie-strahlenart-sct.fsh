@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-strahlentherapie-strahlenart-sct"
-* name = "MII CM Onko Strahlentherapie Strahlenart SCT Mapping"
+* name = "MII_CM_Onko_Strahlentherapie_Strahlenart_SCT"
 * title = "MII CM Onko Strahlentherapie Strahlenart SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

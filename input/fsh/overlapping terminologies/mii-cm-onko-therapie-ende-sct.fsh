@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-therapie-ende-sct"
-* name = "MII CM Onko Therapie Ende SNOMED Mapping"
+* name = "MII_CM_Onko_Therapie_Ende_SCT"
 * title = "MII CM Onko Therapie Ende SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -61,7 +61,7 @@ Usage: #definition
 * group[=].element[+].code = #V
 * group[=].element[=].display = "Patient verweigert weitere Therapie"
 * group[=].element[=].target.code = #183948000
-* group[=].element[=].target.display = " Procedure declined by parent (situation)"
+* group[=].element[=].target.display = "Procedure declined by parent (situation)"
 * group[=].element[=].target.equivalence = #equivalent
 
 * group[=].element[+].code = #T

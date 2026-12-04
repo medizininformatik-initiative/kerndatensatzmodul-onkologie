@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-grading-sct"
-* name = "MII CM Onko Grading SCT Mapping"
+* name = "MII_CM_Onko_Grading_SCT"
 * title = "MII CM Onko Grading SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -18,7 +18,7 @@ Usage: #definition
 * group[=].target = "http://snomed.info/sct/900000000000207008/version/20240401"
 
 * group[=].element[+].code = #0
-* group[=].element[=].display = "primär erworbene Melanose ohne zelluläre Atypien (nur beim malignen Melanom der Konjunktiva)"
+* group[=].element[=].display = "primär erworbene Melanose ohne zelluläre Atypien"
 * group[=].element[=].target.code = #415175000
 * group[=].element[=].target.display = "Primary acquired melanosis of conjunctiva without atypia (disorder)"
 * group[=].element[=].target.equivalence = #equivalent

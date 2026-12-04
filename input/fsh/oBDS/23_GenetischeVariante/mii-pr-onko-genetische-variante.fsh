@@ -70,6 +70,11 @@ Description: "Genetische Variante wie im oBDS beschrieben"
 * specimen ^short = "Tumor-Specimen aus dem die Variante bestimmt wurde"
 * specimen ^definition = "Referenz auf die Tumorprobe (Specimen), aus der die genetische Variante bestimmt wurde. Optional, da die Methodik auch über GenomicStudy abgebildet werden kann."
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* interpretation[oBDS] MS
+* category[labCategory] MS
+* category[geCategory] MS
+
 Mapping: FHIR-oBDSGenetischeVariante
 Id: oBDS
 Title: "Mapping FHIR zu oBDS"

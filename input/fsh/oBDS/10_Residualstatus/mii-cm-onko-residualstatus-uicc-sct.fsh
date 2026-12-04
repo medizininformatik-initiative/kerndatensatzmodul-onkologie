@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-residualstatus-uicc-sct"
-* name = "MII CM Onko Residualstatus UICC SCT Mapping"
+* name = "MII_CM_Onko_Residualstatus_UICC_SCT"
 * title = "MII CM Onko Residualstatus UICC SNOMED"
 * status = #active
 * insert SNOMEDCopyrightForInstance

@@ -368,7 +368,7 @@
           "reference": "MedicationStatement/mii-exa-onko-systemische-therapie-medikation1"
         },
         "name": "Example chemotherapy 1",
-        "description": "Example for the FHIR profile systemic therapy based on German ",
+        "description": "Example for the FHIR profile systemic therapy based on German",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation"
       },
       {
@@ -376,7 +376,7 @@
           "reference": "MedicationStatement/mii-exa-onko-systemische-therapie-medikation2"
         },
         "name": "Example chemotherapy 2",
-        "description": "Example for the FHIR profile systemic therapy based on German ",
+        "description": "Example for the FHIR profile systemic therapy based on German",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation"
       },
       {
@@ -788,7 +788,7 @@
         "reference": {
           "reference": "ConceptMap/mii-cm-onko-tnm-uicc-sct-clinical"
         },
-        "name": "MII CM Onko Clincal TNM UICC SNOMED",
+        "name": "MII CM Onko Clinical TNM UICC SNOMED",
         "description": "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
         "exampleBoolean": false
       },
@@ -1389,7 +1389,7 @@
           "reference": "CodeSystem/mii-cs-onko-verlauf-fernmetastasen"
         },
         "name": "MII CS Onkologie Verlauf Fernmetastasen",
-        "description": "oBDS-spezifisches Codesystem für die Beurteilung von Fernmetastasen im Behandlungsverlauf ",
+        "description": "oBDS-spezifisches Codesystem für die Beurteilung von Fernmetastasen im Behandlungsverlauf",
         "exampleBoolean": false
       },
       {
@@ -1397,7 +1397,7 @@
           "reference": "CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung"
         },
         "name": "MII CS Onkologie Verlauf Gesamtbeurteilung",
-        "description": "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf ",
+        "description": "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf",
         "exampleBoolean": false
       },
       {
@@ -1405,7 +1405,7 @@
           "reference": "CodeSystem/mii-cs-onko-verlauf-lymphknoten"
         },
         "name": "MII CS Onkologie Verlauf Lymphknoten",
-        "description": "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf ",
+        "description": "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf",
         "exampleBoolean": false
       },
       {
@@ -1413,7 +1413,7 @@
           "reference": "CodeSystem/mii-cs-onko-verlauf-primaertumor"
         },
         "name": "MII CS Onkologie Verlauf Primärtumor",
-        "description": "oBDS-spezifisches Codesystem für die Beurteilung des Primärtumors im Behandlungsverlauf ",
+        "description": "oBDS-spezifisches Codesystem für die Beurteilung des Primärtumors im Behandlungsverlauf",
         "exampleBoolean": false
       },
       {
@@ -2233,7 +2233,7 @@
           "reference": "StructureDefinition/mii-pr-onko-krk-operation"
         },
         "name": "MII PR Onkologie Präoperative Drahtmarkierung Mamma",
-        "description": "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die  ",
+        "description": "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die",
         "exampleBoolean": false
       },
       {
@@ -2241,7 +2241,7 @@
           "reference": "StructureDefinition/mii-pr-onko-mamma-sozialdienst"
         },
         "name": "MII PR Onkologie Präoperative Drahtmarkierung Mamma",
-        "description": "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die  ",
+        "description": "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die",
         "exampleBoolean": false
       },
       {
@@ -2345,7 +2345,7 @@
           "reference": "StructureDefinition/mii-pr-onko-systemische-therapie-medikation"
         },
         "name": "MII PR Onkologie Systemische Therapie Medikation",
-        "description": "Medikation der Systemische Therapie. Dieses Profil beschreibt die konkreten Medikationen, die im Rahmen der systemische Therapie für den oBDS dokumentiert werden.  Da im oBDS systemische und abwartende Therapie in einem Feld gruppiert sind, werden die Daten für die Systemische und abwartende Therapie sowohl über eine FHIR-Prozedur (systemisch und abwartend) als auch als FHIR-Medikation abgedeckt. ",
+        "description": "Medikation der Systemische Therapie. Dieses Profil beschreibt die konkreten Medikationen, die im Rahmen der systemische Therapie für den oBDS dokumentiert werden.  Da im oBDS systemische und abwartende Therapie in einem Feld gruppiert sind, werden die Daten für die Systemische und abwartende Therapie sowohl über eine FHIR-Prozedur (systemisch und abwartend) als auch als FHIR-Medikation abgedeckt.",
         "exampleBoolean": false
       },
       {
@@ -2489,7 +2489,7 @@
           "reference": "StructureDefinition/mii-pr-onko-tumorgroesse"
         },
         "name": "MII PR Onkologie Tumorgröße",
-        "description": "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma. ",
+        "description": "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma.",
         "exampleBoolean": false
       },
       {
@@ -5021,7 +5021,7 @@
           "reference": "Observation/PatientKimMusterperson-Verlauf-2022-01-22"
         },
         "name": "PatientKimMusterperson-Verlauf-2022-01-22",
-        "description": ". ",
+        "description": "KIM-Musterperson: Verlaufsbeurteilung vom 22.01.2022.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf"
       },
       {
@@ -5092,7 +5092,7 @@
         "reference": {
           "reference": "Procedure/mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1"
         },
-        "name": "Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52",
+        "name": "Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522",
         "description": "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie"
       },
@@ -5175,7 +5175,7 @@
           "reference": "Observation/TNM-Klassifikation-Observation-2"
         },
         "name": "TNM-Klassifikation-Observation-2",
-        "description": ". ",
+        "description": "KIM-Musterperson: pathologische TNM-Klassifikation vom 22.06.2021 (UICC, 8. Auflage).",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation"
       },
       {
@@ -5207,7 +5207,7 @@
           "reference": "Observation/TNM-T-Observation-2"
         },
         "name": "TNM-T-Observation-2",
-        "description": "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %. ",
+        "description": "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
       },
       {

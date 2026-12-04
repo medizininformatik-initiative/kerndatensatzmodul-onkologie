@@ -127,7 +127,7 @@ Description: "."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)
-* code.coding[ops] = $OPS#8-54 "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie" // bei Bedarf spezifischer?
+* code.coding[ops] = $OPS#8-542 "Nicht komplexe Chemotherapie"
 * code.coding[ops].version = "2021"
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K // impliziert 
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#N "neoadjuvant"
@@ -304,7 +304,7 @@ Description: "Tumorresektat Primärtumor"
 Instance: TNM-Klassifikation-Observation-2
 InstanceOf: MII_PR_Onko_TNM_Klassifikation
 Usage: #example  
-Description: ". "
+Description: "KIM-Musterperson: pathologische TNM-Klassifikation vom 22.06.2021 (UICC, 8. Auflage)."
 * status = #final
 * subject = Reference(PatientKimMusterperson)
 * code.coding = $SCT#399588009 "Pathologic TNM stage grouping"
@@ -315,7 +315,7 @@ Description: ". "
 Instance: TNM-T-Observation-2
 InstanceOf: MII_PR_Onko_TNM_T_Kategorie
 Usage: #example  
-Description: "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %. "
+Description: "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %."
 * status = #final
 * subject = Reference(PatientKimMusterperson)
 * code.extension[cpPraefix].valueCodeableConcept = $UICC#p
@@ -454,7 +454,7 @@ Description: "."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)
-* code.coding[ops] = $OPS#8-54 "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie" // bei Bedarf spezifischer?
+* code.coding[ops] = $OPS#8-542 "Nicht komplexe Chemotherapie"
 * code.coding[ops].version = "2021"
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K // impliziert 
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#A "adjuvant"
@@ -502,7 +502,7 @@ Description: "."
 Instance: PatientKimMusterperson-Verlauf-2022-01-22
 InstanceOf: MII_PR_Onko_Verlauf
 Usage: #example
-Description: ". "
+Description: "KIM-Musterperson: Verlaufsbeurteilung vom 22.01.2022."
 * subject = Reference(PatientKimMusterperson)
 * status = #final
 * effectiveDateTime = 2022-01-22
@@ -553,7 +553,7 @@ Description: "."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)
-* code.coding[ops] = $OPS#8-54 "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie" // bei Bedarf spezifischer?
+* code.coding[ops] = $OPS#8-542 "Nicht komplexe Chemotherapie"
 * code.coding[ops].version = "2022"
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K // impliziert 
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#A "adjuvant"

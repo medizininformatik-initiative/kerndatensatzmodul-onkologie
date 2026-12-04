@@ -57,6 +57,8 @@ Description: "Histologie: Anzahl der untersuchten Lymphknoten. Gibt an, wie viel
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Histologie-Anzahl-Untersuchte-Lymphknoten
 Id: oBDS

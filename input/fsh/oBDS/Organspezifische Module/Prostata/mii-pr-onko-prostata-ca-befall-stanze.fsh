@@ -18,7 +18,7 @@ Description: "Dieses Profil beschreibt den prozentualen Befall der am stärksten
 
 * code MS
 * code 1..1 
-* code ^definition = "Prozentualer Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates. "
+* code ^definition = "Prozentualer Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates."
 * code ^short = "Prozentualer Karzinombefall"
 * code.coding = $LNC#44654-2 "Tissue involved by tumor in Prostate tumor" 
 * specimen MS

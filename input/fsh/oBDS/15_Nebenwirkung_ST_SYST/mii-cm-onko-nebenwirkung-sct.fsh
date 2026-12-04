@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-nebenwirkung-sct"
-* name = "MII CM Onko Nebenwirkung SCT Mapping"
+* name = "MII_CM_Onko_Nebenwirkung_SCT"
 * title = "MII CM Onko Nebenwirkung SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

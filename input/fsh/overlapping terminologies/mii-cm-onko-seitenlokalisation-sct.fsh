@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-seitenlokalisation-sct"
-* name = "MII CM Onko Seitenlokalisation SNOMED Mapping"
+* name = "MII_CM_Onko_Seitenlokalisation_SCT"
 * title = "MII CM Onko Seitenlokalisation SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -27,7 +27,7 @@ Usage: #definition
 * group[=].element[+].code = #R
 * group[=].element[=].display = "rechts"
 * group[=].element[=].target.code = #24028007
-* group[=].element[=].target.display = "Right (qualifier value) "
+* group[=].element[=].target.display = "Right (qualifier value)"
 * group[=].element[=].target.equivalence = #equivalent
 
 * group[=].element[+].code = #B

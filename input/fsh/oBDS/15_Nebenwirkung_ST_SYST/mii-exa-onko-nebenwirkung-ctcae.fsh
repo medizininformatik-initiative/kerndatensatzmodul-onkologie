@@ -29,7 +29,7 @@ Description: "Cytokine-Release-Syndrom CTCAE Grad 4 (MedDRA 10052015) unter medi
 * event.coding[meddra].code = #10052015
 * extension[ctcaeVersion].valueCodeableConcept = $mii-cs-onko-nebenwirkung-ctcae-version#4.03 "CTCAE Version 4.03"
 * event.coding[meddra].display = "Zytokin-Freisetzungs-Syndrom"
-* event.coding[snomed] = $SCT#710027002 "Cytokine release syndrome"
+* event.coding[snomed] = $SCT#891589671000119104 "Cytokine release syndrome"
 * subject = Reference(PatientKimMusterperson)
 * date = "2021-09-02"
 * seriousness.coding = $mii-cs-onko-nebenwirkung-ctcae-grad#4 "lebensbedrohlich"
