@@ -266,6 +266,7 @@
         "id": "Observation.value[x]:valueCodeableConcept",
         "path": "Observation.value[x]",
         "sliceName": "valueCodeableConcept",
+        "comment": "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance.",
         "type": [
           {
             "code": "CodeableConcept"
@@ -464,6 +465,18 @@
           "strength": "extensible",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-marker-gene-hgnc"
         }
+      },
+      {
+        "id": "Observation.component:allelic-read-depth",
+        "path": "Observation.component",
+        "sliceName": "allelic-read-depth",
+        "comment": "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
+      },
+      {
+        "id": "Observation.component:variant-confidence-status",
+        "path": "Observation.component",
+        "sliceName": "variant-confidence-status",
+        "comment": "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
       }
     ]
   }

@@ -59,6 +59,13 @@ Description: "Genetische Variante wie im oBDS beschrieben"
 * valueCodeableConcept.coding.system MS
 * valueCodeableConcept.coding.code MS
 
+// Kommentar aus Genomics Reporting 3.0.0 verweist relativ auf
+// sequencing.html#variant-assessment (in diesem IG nicht auflösbar, Anker dort
+// heißt variantassessment) - durch absoluten, korrekten Link ersetzt.
+* valueCodeableConcept ^comment = "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
+* component[allelic-read-depth] ^comment = "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
+* component[variant-confidence-status] ^comment = "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
+
 
 // Referenz zu Primärtumor
 * focus MS
