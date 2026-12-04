@@ -4,6 +4,7 @@ Usage: #definition
 Title: "Mapping oBDS ECOG zu LOINC"
 Description: "Mapping der oBDS-Codes für ECOG Performance Status zu LOINC Answer List LL529-9"
 * insert OnkoCRMIConceptMap
+* name = "MII_CM_Onko_Allgemeiner_Leistungszustand_ECOG_LOINC"
 * date = "2026-09-15"
 * status = #active
 * experimental = false

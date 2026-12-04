@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-verlauf-fernmetastasen-sct"
-* name = "MII CM Onko Verlauf Fernmetastasen SCT Mapping"
+* name = "MII_CM_Onko_Verlauf_Fernmetastasen_SCT"
 * title = "MII CM Onko Verlauf Fernmetastasen SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -18,7 +18,7 @@ Usage: #definition
 * group[=].target = "http://snomed.info/sct/900000000000207008/version/20240401"
 
 * group[=].element[+].code = #K
-* group[=].element[=].display = "kein Fernmetastasen nachweisbar"
+* group[=].element[=].display = "keine Fernmetastasen nachweisbar"
 * group[=].element[=].target.code = #261985008
 * group[=].element[=].target.display = "No metastases (tumor staging)"
 * group[=].element[=].target.equivalence = #equivalent

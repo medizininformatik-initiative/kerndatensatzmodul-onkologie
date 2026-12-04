@@ -267,7 +267,8 @@
         "patternCoding": {
           "code": "445200009",
           "system": "http://snomed.info/sct"
-        }
+        },
+        "mustSupport": true
       },
       {
         "id": "Observation.code.coding:snomed.system",

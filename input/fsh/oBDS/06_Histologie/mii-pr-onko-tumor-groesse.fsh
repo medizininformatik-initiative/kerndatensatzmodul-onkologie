@@ -2,7 +2,7 @@ Profile: MII_PR_Onko_Tumorgroesse
 Parent: Observation
 Id: mii-pr-onko-tumorgroesse
 Title: "MII PR Onkologie Tumorgröße"
-Description: "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma. "
+Description: "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma."
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -56,6 +56,9 @@ Description: "Tumorgröße in mm. Gibt die Größe des Tumors in der größten D
 // Referenz zu Primärtumor
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
+
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Mamma-Tumorgroesse
 Id: oBDS

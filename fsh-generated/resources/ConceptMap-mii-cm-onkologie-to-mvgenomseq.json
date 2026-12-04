@@ -151,7 +151,7 @@
     }
   ],
   "version": "2027.0.0-ballot.1",
-  "name": "MII_CM_MVGenomSeq_Onkologie",
+  "name": "MII_CM_Onko_Onkologie_To_MVGenomSeq",
   "status": "draft",
   "experimental": true,
   "date": "2025-04-25",
@@ -283,7 +283,7 @@
               "code": "diagnosisOD.germlineDiagnosisCode",
               "display": "Diagnosecode",
               "equivalence": "narrower",
-              "comment": "Nachgewiesene Keimbahnerkrankungen.Über ICD-10-GM und (OrphaCode und/oder AlphaID) jeweils mit Code/System/Version. "
+              "comment": "Nachgewiesene Keimbahnerkrankungen.Über ICD-10-GM und (OrphaCode und/oder AlphaID) jeweils mit Code/System/Version."
             },
             {
               "code": "diagnosisOD.germlineDiagnosisConfirmed",

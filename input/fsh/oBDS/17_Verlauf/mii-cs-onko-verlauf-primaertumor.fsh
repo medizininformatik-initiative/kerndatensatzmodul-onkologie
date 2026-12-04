@@ -1,7 +1,7 @@
 CodeSystem: MII_CS_Onko_Verlauf_Primaertumor
 Id: mii-cs-onko-verlauf-primaertumor
 Title: "MII CS Onkologie Verlauf Primärtumor"
-Description: "oBDS-spezifisches Codesystem für die Beurteilung des Primärtumors im Behandlungsverlauf "
+Description: "oBDS-spezifisches Codesystem für die Beurteilung des Primärtumors im Behandlungsverlauf"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-primaertumor"
 * ^status = #active

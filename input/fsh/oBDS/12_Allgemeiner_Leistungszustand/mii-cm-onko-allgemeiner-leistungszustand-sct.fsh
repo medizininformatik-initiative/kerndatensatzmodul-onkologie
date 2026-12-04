@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-allgemeiner-leistungszustand-sct"
-* name = "mii-cm-onko-allgemeiner-leistungszustand-sct"
+* name = "MII_CM_Onko_Allgemeiner_Leistungszustand_SCT"
 * title = "MII CM Onko Allgemeiner Leistungszustand SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

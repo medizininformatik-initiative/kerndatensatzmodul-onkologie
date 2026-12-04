@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-tnm-uicc-sct-pathological"
-* name = "MII CM Onko Pathological TNM UICC SCT Mapping"
+* name = "MII_CM_Onko_TNM_UICC_SCT_Pathological"
 * title = "MII CM Onko Pathological TNM UICC SNOMED"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -217,7 +217,7 @@ Usage: #definition
 * group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #T2c
-* group.element[=].display = "T2c2"
+* group.element[=].display = "T2c"
 * group.element[=].target.code = #1352569002
 * group.element[=].target.display = "Union for International Cancer Control pT2c (qualifier value)"
 * group.element[=].target.equivalence = #equivalent
@@ -253,7 +253,7 @@ Usage: #definition
 * group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #T3d
-* group.element[=].display = "Td3"
+* group.element[=].display = "T3d"
 * group.element[=].target.code = #1352531007
 * group.element[=].target.display = "Union for International Cancer Control pT3d (qualifier value)"
 * group.element[=].target.equivalence = #equivalent
@@ -300,53 +300,53 @@ Usage: #definition
 * group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #m
-* group.element[=].display = "m"
+* group.element[=].display = "(m)"
 * group.element[=].target.code = #1380157001
 * group.element[=].target.display = "m (UICC)"
 * group.element[=].target.equivalence = #equivalent
 
 * group.element[+].code = #2
-* group.element[=].display = "2"
+* group.element[=].display = "(2)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #3
-* group.element[=].display = "3"
+* group.element[=].display = "(3)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #4
-* group.element[=].display = "4"
+* group.element[=].display = "(4)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #5
-* group.element[=].display = "5"
+* group.element[=].display = "(5)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #6
-* group.element[=].display = "6"
+* group.element[=].display = "(6)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #7
-* group.element[=].display = "7"
+* group.element[=].display = "(7)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #8
-* group.element[=].display = "8"
+* group.element[=].display = "(8)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #9
-* group.element[=].display = "9"
+* group.element[=].display = "(9)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
 * group.element[+].code = #10
-* group.element[=].display = "10"
+* group.element[=].display = "(10)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
 
@@ -481,27 +481,27 @@ Usage: #definition
 * group.element[=].target.comment = "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
 
 * group.element[+].code = #i+
-* group.element[=].display = "i+"
+* group.element[=].display = "(i+)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
 
 * group.element[+].code = #i-
-* group.element[=].display = "i-"
+* group.element[=].display = "(i-)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
 
 * group.element[+].code = #mol+
-* group.element[=].display = "mol+"
+* group.element[=].display = "(mol+)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
 
 * group.element[+].code = #mol-
-* group.element[=].display = "mol-"
+* group.element[=].display = "(mol-)"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "Nur präkoordiniert verfügbar (z. B. pN0(mol-) 1380146006), kein Einzelwert für das Suffix."
 
 * group.element[+].code = #sn
-* group.element[=].display = "sn"
+* group.element[=].display = "(sn)"
 * group.element[=].target.code = #1380160008
 * group.element[=].target.display = "sn (UICC)"
 * group.element[=].target.equivalence = #equivalent

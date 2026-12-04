@@ -11,7 +11,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Condition_Extension_Morphology_Behavior_ICD-O-3"
+* name = "MII_SP_Onko_Condition_Extension_Morphology_Behavior_ICDO3"
 * experimental = false
 * date = 2026-08-25
 * description = "SearchParameter for Condition.extension[morphology-behavior-icdo3]"
@@ -34,7 +34,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Observation_TNM_cp_Praefix"
+* name = "MII_SP_Onko_Observation_TNM_cp_Praefix"
 * description = "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
 * status = #active
 * experimental = false
@@ -52,7 +52,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Observation_TNM_y_Praefix"
+* name = "MII_SP_Onko_Observation_TNM_y_Praefix"
 * description = "SearchParameter for Observation.modifierExtension[y-praefix]. Kennzeichnet TNM-Kategorien, die während oder nach initialer multimodaler Therapie festgestellt wurden (UICC y-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
 * status = #active
 * experimental = false
@@ -70,7 +70,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Observation_TNM_r_Praefix"
+* name = "MII_SP_Onko_Observation_TNM_r_Praefix"
 * description = "SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
 * status = #active
 * experimental = false
@@ -88,7 +88,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Observation_Extension_TNM_N_ITC"
+* name = "MII_SP_Onko_Observation_Extension_TNM_N_ITC"
 * description = "SearchParameter for Observation.extension[itc]"
 * status = #active 
 * experimental = true
@@ -106,7 +106,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Observation_Extension_TNM_N__SN_Suffix"
+* name = "MII_SP_Onko_Observation_Extension_TNM_N_SN_Suffix"
 * description = "SearchParameter for Observation.extension[sn-suffix]"
 * status = #active 
 * experimental = true
@@ -124,7 +124,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Operation_Intention"
+* name = "MII_SP_Onko_Procedure_Extension_Operation_Intention"
 * description = "SearchParameter for Procedure.extension[intention]"
 * status = #active 
 * experimental = true
@@ -142,7 +142,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Strahlentherapie_Intention"
+* name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Intention"
 * description = "SearchParameter for Procedure.extension[intention]"
 * status = #active 
 * date = 2024-04-15
@@ -158,7 +158,7 @@ Usage: #definition
 * insert OnkoCRMISearchParameter(MII SP Procedure Extension Strahlentherapie StellungZurOp)
 * insert SP_Publisher
 * insert Version
-* name = "MII_SP_Procedure_Extension_Strahlentherapie_StellungZurOp"
+* name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_StellungZurOp"
 * description = "SearchParameter for Procedure.extension[StellungZurOp]"
 * status = #active 
 * experimental = true
@@ -176,7 +176,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Strahlentherapie_Applikationsart"
+* name = "MII_SP_Onko_Procedure_Strahlentherapie_Applikationsart"
 * description = "SearchParameter for Procedure.usedCode:Applikationsart"
 * status = #active 
 * experimental = true
@@ -194,7 +194,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Strahlentherapie_Strahlenart"
+* name = "MII_SP_Onko_Procedure_Strahlentherapie_Strahlenart"
 * description = "SearchParameter for Procedure.usedCode:Strahlenart"
 * status = #active 
 * date = 2024-04-15
@@ -213,7 +213,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Strahlentherapie_Lateralitaet"
+* name = "MII_SP_Onko_Procedure_Strahlentherapie_Lateralitaet"
 * description = "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation"
 * status = #active 
 * experimental = true
@@ -233,7 +233,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Strahlentherapie_Bestrahlung_Gesamtdosis"
+* name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Gesamtdosis"
 * description = "SearchParameter for Procedure.extension:gesamtdosis"
 * status = #active 
 * experimental = true
@@ -251,7 +251,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Strahlentherapie_Bestrahlung_Einzeldosis"
+* name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Einzeldosis"
 * description = "SearchParameter for Procedure.extension:einzeldosis"
 * status = #active 
 * date = 2024-04-15
@@ -269,7 +269,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost"
+* name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost"
 * description = "SearchParameter for Procedure.extension:boost"
 * status = #active 
 * experimental = true
@@ -287,7 +287,7 @@ Usage: #definition
 * insert LicenseCodeableCCBY40Instance
 * insert SP_Profile
 * insert Version
-* name = "MII_SP_Procedure_Extension_Systemischetherapie_Intention"
+* name = "MII_SP_Onko_Procedure_Extension_Systemischetherapie_Intention"
 * description = "SearchParameter for Procedure.extension[intention]"
 * status = #active 
 * experimental = true
@@ -303,7 +303,7 @@ Usage: #definition
 * insert OnkoCRMISearchParameter(MII SP Procedure Extension Systemischetherapie StellungZurOp)
 * insert SP_Publisher
 * insert Version
-* name = "MII_SP_Procedure_Extension_Systemischetherapie_StellungZurOp"
+* name = "MII_SP_Onko_Procedure_Extension_Systemischetherapie_StellungZurOp"
 * description = "SearchParameter for Procedure.extension[StellungZurOp]"
 * status = #active 
 * date = 2024-04-15

@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-intention-sct"
-* name = "MII CM Onko Intention SNOMED Mapping"
+* name = "MII_CM_Onko_Intention_SCT"
 * title = "MII CM Onko Intention SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

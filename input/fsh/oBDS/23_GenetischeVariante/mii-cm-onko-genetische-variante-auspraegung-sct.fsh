@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-genetische-variante-auspraegung-sct"
-* name = "MII CM Onko Genetische Variante Auspraegung SCT Mapping"
+* name = "MII_CM_Onko_Genetische_Variante_Auspraegung_SCT"
 * title = "MII CM Onko Genetische Variante Auspraegung SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

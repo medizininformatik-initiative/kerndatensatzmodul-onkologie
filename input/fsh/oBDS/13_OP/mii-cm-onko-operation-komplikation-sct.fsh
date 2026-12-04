@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-operation-komplikation-sct"
-* name = "MII CM Onko Operation Komplikation SCT Mapping"
+* name = "MII_CM_Onko_Operation_Komplikation_SCT"
 * title = "MII CM Onko Operation Komplikation SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
@@ -124,7 +124,7 @@ Usage: #definition
 * group[=].element[+].code = #CHI
 * group[=].element[=].display = "Cholangitis"
 * group[=].element[=].target.code = #82403002
-* group[=].element[=].target.display = "Cholangitis (disorder) "
+* group[=].element[=].target.display = "Cholangitis (disorder)"
 * group[=].element[=].target.equivalence = #equivalent
 
 * group[=].element[+].code = #DAI

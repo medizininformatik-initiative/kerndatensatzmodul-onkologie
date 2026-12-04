@@ -416,7 +416,8 @@
         "short": "Standard oBDS therapy recommendation with category only",
         "definition": "Standard tumor board recommendation using oBDS 19.1 therapy type categorization",
         "min": 0,
-        "max": "*"
+        "max": "*",
+        "mustSupport": true
       },
       {
         "id": "CarePlan.activity:obds.reference",
@@ -431,7 +432,7 @@
           {
             "key": "tumorkonferenz-empfehlung-entscheidung-patient",
             "severity": "error",
-            "human": "Therapieabweichung aufgrund Patientenwunsch: Bei nichtangetretener oder abgebrochener Therapie ist anzugeben, ob dies dem Patientenwunsch entspricht oder ggfs. andere Gründe hat ",
+            "human": "Therapieabweichung aufgrund Patientenwunsch: Bei nichtangetretener oder abgebrochener Therapie ist anzugeben, ob dies dem Patientenwunsch entspricht oder ggfs. andere Gründe hat",
             "expression": "status = 'cancelled' or status = 'stopped' implies statusReason.exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz"
           }
@@ -630,7 +631,8 @@
         "short": "Extended molecular tumor board recommendation with detailed protocols",
         "definition": "Detailed molecular tumor board recommendation using RequestGroup for structured multi-agent protocols and specific medication choices",
         "min": 0,
-        "max": "*"
+        "max": "*",
+        "mustSupport": true
       },
       {
         "id": "CarePlan.activity:extended.progress",

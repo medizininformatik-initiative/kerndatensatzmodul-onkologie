@@ -7,7 +7,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onkologie-to-mvgenomseq"
 * insert Version
-* name = "MII_CM_MVGenomSeq_Onkologie"
+* name = "MII_CM_Onko_Onkologie_To_MVGenomSeq"
 * status = #draft
 * experimental = true
 * date = "2025-04-25"
@@ -81,7 +81,7 @@ Usage: #definition
 * group[=].element[=].target[+].code = #diagnosisOD.germlineDiagnosisCode
 * group[=].element[=].target[=].display = "Diagnosecode"
 * group[=].element[=].target[=].equivalence = #narrower
-* group[=].element[=].target[=].comment = "Nachgewiesene Keimbahnerkrankungen.Über ICD-10-GM und (OrphaCode und/oder AlphaID) jeweils mit Code/System/Version. "
+* group[=].element[=].target[=].comment = "Nachgewiesene Keimbahnerkrankungen.Über ICD-10-GM und (OrphaCode und/oder AlphaID) jeweils mit Code/System/Version."
 * group[=].element[=].target[+].code = #diagnosisOD.germlineDiagnosisConfirmed
 * group[=].element[=].target[=].display = "Diagnosecode"
 * group[=].element[=].target[=].equivalence = #unmatched

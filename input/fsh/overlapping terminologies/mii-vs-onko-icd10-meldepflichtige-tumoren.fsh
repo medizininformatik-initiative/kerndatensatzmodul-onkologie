@@ -2,7 +2,7 @@
 // C00-C97, D00-D09, benigne NUR intrakraniell/ZNS-nah (D32, D33, D35.2-D35.4)
 // sowie D37-D48 (unsicheres Verhalten, inkl. D42/D43/D44.3-.5 und hämato D45-D47).
 // D10-D31/D34-D36 (benigne außerhalb ZNS, z. B. D29.1) sind bewusst NICHT enthalten.
-// Verwendung: Warning-Invariante onko-icd-meldepflicht auf der Diagnose (extensible-
+// Dokumentiert die Meldepflicht-Menge; die Warning-Invariante onko-icd-meldepflicht prüft per Code-Muster (extensible-
 // Semantik) — das required-Binding des Basis-Diagnose-Profils bleibt unberührt.
 // Filter nutzen die ICD-10-GM-Gruppen-/Blockcodes der ClaML-Hierarchie (is-a).
 // VERSIONS-PIN |2026 ist notwendig: Der TermServ hält mehrere Jahrgänge parallel,

@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-verlauf-lymphknoten-sct"
-* name = "MII CM Onko Verlauf Lymphknoten SCT Mapping"
+* name = "MII_CM_Onko_Verlauf_Lymphknoten_SCT"
 * title = "MII CM Onko Verlauf Lymphknoten SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

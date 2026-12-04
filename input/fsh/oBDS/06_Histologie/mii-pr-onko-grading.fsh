@@ -53,6 +53,8 @@ Description: "Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumor
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Histologie-Grading
 Id: oBDS

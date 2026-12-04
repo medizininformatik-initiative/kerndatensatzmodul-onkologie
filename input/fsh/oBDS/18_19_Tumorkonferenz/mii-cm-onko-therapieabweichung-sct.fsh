@@ -4,7 +4,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-therapieabweichung-sct"
-* name = "MII CM Onko Therapieabweichung SCT Mappingg"
+* name = "MII_CM_Onko_Therapieabweichung_SCT"
 * title = "MII CM Onko Therapieabweichung SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
