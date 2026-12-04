@@ -1,247 +1,263 @@
-//left to right direction
-
-@startuml
+@startuml onco_merged
+' oBDS-Gesamtmodell (Domänensicht) des Moduls Onkologie.
+' Layout für A4 quer: Therapie oben links, Befunde oben rechts, Diagnose
+' in der Mitte, Planung/Verlauf unten. Attributnamen ohne Klassenpräfix.
 skinparam linetype ortho
+skinparam defaultFontSize 11
+skinparam nodesep 25
+skinparam ranksep 35
 top to bottom direction
+
+' ---------------------------------------------------------------- Diagnose
 object Diagnose #FFFF66 {
-  Tumor_ID : String
-  Primaertumor_ICD_Code : String
-  Primaertumor_ICD_Version : Code
-  Primaertumor_Diagnosetext : String
-  Primaertumor_Topographie_ICD_O : String
-  Primaertumor_Topographie_ICD_O_Version : Code
-  Primaertumor_Topographie_ICD_O_Freitext : String
-  Primaertumor_Diagnosedatum : Date
-  Primaertumor_Diagnosesicherung : Code
+  ICD_Code : String
+  ICD_Version : Code
+  Diagnosetext : String
+  Topographie_ICD_O : String
+  Topographie_ICD_O_Version : Code
+  Topographie_Freitext : String
+  Diagnosedatum : Date
+  Diagnosesicherung : Code
   Seitenlokalisation : Code
-  Fruehere_Tumorerkrankung_ICD_Code: String
-  Fruehere_Tumorerkrankung_ICD_Version: Code
-  Fruehere_Tumorerkrankung_Freitext: String
-  Fruehere_Tumorerkrankung_Diagnosedatum : Date
+  Fruehere_Tumorerkrankung_ICD_Code : String
+  Fruehere_Tumorerkrankung_ICD_Version : Code
+  Fruehere_Tumorerkrankung_Freitext : String
+  Fruehere_Tumorerkrankung_Datum : Date
   Anmerkung : String
 }
 
-
-
-object Allgemeiner_Leistungszustand  #22FF22 {
-  Allgemeiner_Leistungszustand : Code
-  ASA_Klassifikation : Code
-
-}
-
+' ---------------------------------------------------------------- Therapie
 object OP #9999FF {
-  OP_Intention : Code
-  OP_Dringlichkeit : Code
-  OP_Datum : String
-  OPS: Code
+  Intention : Code
+  Dringlichkeit : Code <color:#B45F06>[KRK KR6]</color>
+  Datum : Date
+  OPS_Code : Code
   OPS_Version : Code
-  OP_Komplikation : Code
+  Komplikation : Code
   Anmerkung : String
-
 }
 
-object Strahlentherapie  #9999FF {
-  ST_Intention : Code
-  ST_Stellung_OP : Code
-  ST_Beginn_Datum : Date
-  ST_Ende_Datum : Date
-  ST_Ende_Grund : Code
+object Strahlentherapie #9999FF {
+  Intention : Code
+  Stellung_OP : Code
+  Beginn : Date
+  Ende : Date
+  Ende_Grund : Code
   Anmerkung : String
-  
 }
+
 object Bestrahlung #9999FF {
-  ST_Zielgebiet : Code
-  ST_Seite_Zielgebiet : Code
-  ST_Applikationsart : Code
+  Zielgebiet : Code
+  Seite_Zielgebiet : Code
+  Applikationsart : Code
   Strahlenart : Code
-  ST_Gesamtdosis_Dosis : Float
-  ST_Einzeldosis_pro_Tag_Dosis : Float
-  ST_Einheit : Code
-  Boost: Code
-
+  Gesamtdosis : Float
+  Einzeldosis_pro_Tag : Float
+  Einheit : Code
+  Boost : Code
 }
 
-
-object Nebenwirkungen_Strahlentherapie_SystemischeTherapie  #FF9999 {
-  Nebenwirkungen_nach_CTCAE-Grad  : Code
-  Nebenwirkungen_nach_CTCAE-Art  : String
-  Nebenwirkungen_nach_CTCAE-Version : Code
+object Systemische_Therapie #9999FF {
+  Intention : Code
+  Stellung_OP : Code
+  Art : Code
+  Protokoll : Code
+  Beginn : Date
+  Substanz : String
+  Ende_Grund : Code
+  Ende : Date
 }
 
-object Systemische_Therapie  #9999FF {
-  Intention_der_systemischen_Therapie : Code
-  Systemische_Therapie_Stellung_zu_operativer_Therapie : Code
-  Art_der_systemischen_oder_abwartenden_Therapie : Code
-  Systemische_Therapie_Protokoll : Code
-  Systemische_Therapie_Beginn : Date
-  Systemische_Therapie_Substanz : String
-  Systemische_Therapie_Ende Grund : Code
-  Systemische_Therapie_Ende : Date
+object Nebenwirkung #FF9999 {
+  CTCAE_Grad : Code
+  CTCAE_Art : String
+  CTCAE_Version : Code
 }
 
-object Verlauf  #22FF22 {
-  Untersuchungsdatum_Verlauf : String
-  Gesamtbeurteilung_Tumorstatus : Code
-  Verlauf_Lokaler_Tumorstatus : Code
-  Verlauf_Tumorstatus_Lymphknoten : Code
-  Verlauf_Tumorstatus_Fernmetastasen : Code
-  Anmerkung : String
+object Residualstatus #22FF22 {
+  Lokal : Code
+  Gesamt : Code
 }
 
+' ---------------------------------------------------------------- Befunde
+object Histologie #22FF22 {
+  Histologiedatum : Date
+  Einsendenummer : String
+  Morphologie_Code : String
+  Morphologie_ICD_O_Version : Code
+  Morphologie_Freitext : String
+  Grading : Code
+  Tumorgroesse : Float <color:#B45F06>[Mamma M7/M8]</color>
+  LK_untersucht : Integer
+  LK_befallen : Integer
+  Sentinel_LK_untersucht : Integer
+  Sentinel_LK_befallen : Integer
+  Befund : String
+}
 
-object Tumorkonferenz_Therapieplanung #CCCCFF {
-  Tumorkonferenz_Datum : String
-  Tumorkonferenz_Typ : Code
+object TNM_Klassifikation #22FF22 {
+  Datum : Date
+  Version : Code
+  y_Symbol : Code
+  r_Symbol : Code
+  a_Symbol : Code
+  cpu_Praefix_T : Code
+  T : Code
+  m_Symbol : String
+  cpu_Praefix_N : Code
+  N : Code
+  cpu_Praefix_M : Code
+  M : Code
+  L : Code
+  V : Code
+  Pn : Code
+  S : Code
+  UICC_Stadium : Code
+  ITC_Suffix : Code <color:#7F7F7F>[MII]</color>
+  SN_Suffix : Code <color:#7F7F7F>[MII]</color>
+}
+
+object TNM_Synthetisiert #22FF22 {
+  <color:#7F7F7F>[MII-Erweiterung]</color>
+  UICC_Stadium : Code
+  TNM_Formel : String
+  Erzeugendes_System : String
+}
+
+object Weitere_Klassifikation #22FF22 {
+  Datum : Date
+  Name_Freitext : String
+  Name_Code : Code <color:#7F7F7F>[MII]</color>
+  Klassifikationssystem : Code <color:#7F7F7F>[MII]</color>
+  Einstufung : Code
+}
+
+object Fernmetastasen #22FF22 {
+  Datum : Date
+  Lokalisation : Code
+}
+
+object Tumormarker #22FF22 {
+  <color:#7F7F7F>[MII-Erweiterung]</color>
+  Code : Code
+  Wert : Quantity
+  Datum : Date
+}
+
+object Probe #44FFFF {
+  <color:#7F7F7F>[Modul Biobank, kein oBDS]</color>
+  Identifikation : String
+  Entnahmezeitpunkt : Date
+  Laboreingangszeitpunkt : Date
+  Probenart : Code
+  Koerperstelle : Code
+  Kommentar : String
+}
+
+' ---------------------------------------------------------------- weitere Angaben
+object Allgemeiner_Leistungszustand #22FF22 {
+  ECOG_Karnofsky : Code
+  ASA_Klassifikation : Code <color:#B45F06>[KRK KR9]</color>
+}
+
+object Genetische_Variante #22FF22 {
+  Name : String
+  Auspraegung : String
+}
+
+object Studienteilnahme #22FF22 {
+  Status : Code
+  Datum : Date
+}
+
+' ---------------------------------------------------------------- Planung und Verlauf
+object Tumorkonferenz #CCCCFF {
+  Datum : Date
+  Typ : Code
   Anmerkung : String
 }
 
 object Therapieempfehlung #CCCCFF {
-  Tumorkonferenz_Therapieempfehlung_Typ : Code
-  Tumorkonferenz_Therapieempfehlung_Protokoll : Code
-  Tumorkonferenz_Therapieempfehlung_Medikation : Code
-  Tumorkonferenz/Therapieempfehlung_Therapieabweichung_auf_Wunsch_des_Patienten : Code
+  Typ : Code
+  Protokoll : Code <color:#7F7F7F>[MII]</color>
+  Medikation : Code <color:#7F7F7F>[MII]</color>
+  Abweichung_Patientenwunsch : Code
 }
 
+object Verlauf #22FF22 {
+  Untersuchungsdatum : Date
+  Gesamtbeurteilung_Tumorstatus : Code
+  Tumorstatus_lokal : Code
+  Tumorstatus_Lymphknoten : Code
+  Tumorstatus_Fernmetastasen : Code
+  Anmerkung : String
+}
 
-object Tod  #22FF22 {
+object Tod #22FF22 {
   Sterbedatum : Date
-  Tod_tumorbedingt : Code
-  Todesursache_ICD_Version : Code
+  Tumorbedingt : Code
   Todesursache_ICD : String
+  Todesursache_ICD_Version : Code
 }
 
+' ================================================================ Beziehungen
+' Zeile 1 (oben): Therapie-Details links, Befund-Details rechts
+Bestrahlung "0..*" -down- "1" Strahlentherapie
+Nebenwirkung "0..*" -down- Strahlentherapie
+Nebenwirkung "0..*" -down- Systemische_Therapie
+TNM_Synthetisiert "0..*" -down- "1..*" TNM_Klassifikation : abgeleitet aus
+Probe "0..*" -down- "0..*" Histologie
+Probe "0..*" -down- "0..*" TNM_Klassifikation
 
-
-object Histologie #22FF22 {
-  Histologie_ID : String
-  Tumor_Histologiedatum : String
-  Histologie_EinsendeNr : String
-  Morphologie_Code : String
-  Morphologie_ICD_O_Version : Code
-  Morphologie_Freitext : String
-  Grading : Cod
-  Tumorgroesse : Float
-  Anzahl_der_untersuchten_Lymphknoten : Integer
-  Anzahl_der_befallenen_Lymphknoten : Integer
-  Anzahl_der_untersuchten_Sentinel-Lymphknoten : Integer
-  Anzahl_der_befallenen_Sentinel-Lymphknoten : Integer
-  Befund : String
-}
-
-
-object TNM_Klassifikation #22FF22 {
-  TNM_ID : String
-  TNM_Datum : String
-  TNM_Version : Code
-  TNM_y_Symbol : Code
-  TNM_r_Symbol : Code
-  TNM_a_Symbol : Code
-  TNM_c_p_u_Praefix_T : Code
-  TNM_T : Code
-  TNM_m_Symbol : String
-  TNM_c_p_u_Praefix_N : Code
-  TNM_N : Code
-  TNM_c_p_u_Praefix_M : Code
-  TNM_M : Code
-  TNM_L : Code
-  TNM_V : Code
-  TNM_Pn : Code
-  TNM_S : Code
-  UICC_Stadium : Code
-}
-
-
-object Weitere_Klassifikation  #22FF22 {
-  Hämatoonkologische_und_sonstige_Klassifikationen_Datum : Date
-  Hämatoonkologische_und_sonstige_Klassifikationen_Name_Freitext : String
-  Hämatoonkologische_und_sonstige_Klassifikationen_Name_Code : Code
-  Hämatoonkologische_und_sonstige_Klassifikationen_Klassifikationssystem : Code
-  Hämatoonkologische_und_sonstige_Klassifikationen_Einstufung : Code
-}
-
-object Residualstatus  #22FF22 {
-  Beurteilung_des_lokalen_Residualstatus_nach_Abschluss_der_Operation : Code
-  Gesamtbeurteilung_des_Residualstatus : Code
-}
-
-
-object Fernmetastasen #22FF22 {
-  Datum_der_diagnostischen_Sicherung_von_Fernmetastasen  : String
-  Lokalisation_von_Fernmetastase(n)  : Code
-
-}
-
-object Genetische_Variante  #22FF22 {
-
-  Genetische_Variante_Name : String
-  Genetische_Variante_Ausprägung : String
-
-}
-
-object Studienteilnahme  #22FF22 {
-  Studienteilnahme_Status : Code
-  Studienteilnahme_Datum : Date
-
-}
-
-object Specimen  #44FFFF {
-
-  Identifikation : String
-  Ent-/Abnahmezeitpunkt : Date
-  Laboreingangszeitpunkt : Date
-  Probenart : Code
-  Körperstelle : Code
-  Kommentar : String
-}
-
-
-Therapieempfehlung "0..*" -- Tumorkonferenz_Therapieplanung
-Nebenwirkungen_Strahlentherapie_SystemischeTherapie  "0..*" -- Strahlentherapie
-Nebenwirkungen_Strahlentherapie_SystemischeTherapie  "0..*" -- Systemische_Therapie
-Verlauf "0..*" ---- "1" Diagnose
-Allgemeiner_Leistungszustand "0..*" -- "1" Diagnose
-Allgemeiner_Leistungszustand "0..*" -- "1" Verlauf
-Specimen "0..*" -- "0..*" Verlauf
-Specimen "0..*" -- "1" Diagnose
-Specimen "0..*" -- "0..*" OP
-Specimen "0..*" -- "0..*" Histologie
-Specimen "0..*" -- "0..*" TNM_Klassifikation
-Strahlentherapie "0..*" -- "1" Diagnose
-Systemische_Therapie "0..*" -- "1" Diagnose
-Bestrahlung "0..*" -- "1" Strahlentherapie
-Histologie "0..*" -- "1" Diagnose
-Histologie "0..*" -- "1" Residualstatus
-TNM_Klassifikation "0..*" -- "1" Diagnose
-TNM_Klassifikation "0..*" -- "1" OP
-OP "0..*" -- "1" Diagnose
-TNM_Klassifikation "0..*" -- "1" Verlauf
-Histologie "0..*" -- "1" OP
-Histologie "0..*" -- "1" Verlauf
-Weitere_Klassifikation "0..*" -- "1" Diagnose
-Weitere_Klassifikation "0..*" -- "1" Verlauf
-Fernmetastasen "0..*" -- "1" Diagnose
-Fernmetastasen "0..*" -- "1" Verlauf
-Tod "0..1" -- "1" Verlauf
+' Zeile 2: Therapie und Befunde, alle mit Bezug auf die Diagnose
+OP "0..*" -down- "1" Diagnose
+Strahlentherapie "0..*" -down- "1" Diagnose
+Systemische_Therapie "0..*" -down- "1" Diagnose
+Histologie "0..*" -down- "1" Diagnose
+TNM_Klassifikation "0..*" -down- "1" Diagnose
 Residualstatus "0..1" -- "1" OP
 Residualstatus "0..1" -- "1" Strahlentherapie
 Residualstatus "0..1" -- "1" Systemische_Therapie
-Tumorkonferenz_Therapieplanung "0..1" -- "1" Diagnose
-Genetische_Variante "0..*" -- "1" Diagnose
-Genetische_Variante "0..*" -- "0..*" Specimen
-Studienteilnahme "0..*" -- "1" Diagnose
+Histologie "0..*" -- "1" Residualstatus
+Histologie "0..*" -- "1" OP
+TNM_Klassifikation "0..*" -- "1" OP
+Probe "0..*" -- "0..*" OP
 
-legend left
+' Zeile 3: Diagnose mit seitlichen Befunden
+Weitere_Klassifikation "0..*" -left- "1" Diagnose
+Fernmetastasen "0..*" -left- "1" Diagnose
+Tumormarker "0..*" -left- "1" Diagnose
 
-|Color|Type|
-|<#FFFF66>|Condition|
-|<#CCCCFF>|CarePlan|
-|<#9999FF>|Procedure|
-|<#DDFFDD>|ServiceRequest|
-|<#88FF88>|DiagnosticReport|
-|<#22FF22>|Observation|
-|<#FFCCFF>|Medication|
-|<#FF9999>|AdverseEvent|
-|<#44FFFF>|Specimen|
+' Zeile 4 (unten): Planung, Verlauf, weitere Angaben
+Diagnose "1" -down- "0..1" Tumorkonferenz
+Tumorkonferenz -right- "0..*" Therapieempfehlung
+Diagnose "1" -down- "0..*" Verlauf
+Diagnose "1" -down- "0..*" Allgemeiner_Leistungszustand
+Diagnose "1" -down- "0..*" Genetische_Variante
+Diagnose "1" -down- "0..*" Studienteilnahme
+Verlauf "1" -down- "0..1" Tod
+Genetische_Variante "0..*" -- "0..*" Probe
+Probe "0..*" -- "1" Diagnose
+
+' Verlauf-Bezüge (gestrichelt, damit das Bild lesbar bleibt)
+TNM_Klassifikation "0..*" .. "1" Verlauf
+Histologie "0..*" .. "1" Verlauf
+Weitere_Klassifikation "0..*" .. "1" Verlauf
+Fernmetastasen "0..*" .. "1" Verlauf
+Allgemeiner_Leistungszustand "0..*" .. "1" Verlauf
+Probe "0..*" .. "0..*" Verlauf
+
+legend right
+|= Farbe |= Typ |
+|<#FFFF66>| Condition |
+|<#CCCCFF>| CarePlan |
+|<#9999FF>| Procedure |
+|<#22FF22>| Observation |
+|<#FF9999>| AdverseEvent |
+|<#44FFFF>| Specimen (Probe) |
+| <color:#B45F06>[KRK KR6]</color> | organspezifisches oBDS-Modul |
+| <color:#7F7F7F>[MII]</color> | MII-Erweiterung, kein oBDS |
+| ..... | Bezug zum Verlauf |
 endlegend
 
 @enduml
