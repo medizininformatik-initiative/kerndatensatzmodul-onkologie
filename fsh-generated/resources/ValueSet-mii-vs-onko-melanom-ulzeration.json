@@ -7,6 +7,7 @@
   "description": "Codes für die Ulzeration beim Malignen Melanom der Haut",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-melanom-ulzeration",
   "version": "2027.0.0-ballot.1",
+  "date": "2026-09-15",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -68,6 +69,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]

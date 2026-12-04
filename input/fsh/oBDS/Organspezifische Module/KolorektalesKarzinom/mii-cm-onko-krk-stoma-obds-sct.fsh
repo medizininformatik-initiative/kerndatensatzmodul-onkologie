@@ -4,6 +4,7 @@ Usage: #definition
 Title: "Mapping oBDS Stoma-Anzeichnung zu SNOMED CT"
 Description: "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNOMED CT"
 * insert OnkoCRMIConceptMap
+* date = "2026-09-15"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true
