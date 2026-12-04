@@ -1715,8 +1715,8 @@
         "reference": {
           "reference": "Bundle/mii-exa-onko-tnm-bundle"
         },
-        "name": "MII EXA Onko TNM Bundle (cT2 cN3 cM0)",
-        "description": "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, wie T und N eindeutig demselben Staging zugeordnet werden können.",
+        "name": "MII EXA Onko TNM Bundle (cT2 cN2 cM0)",
+        "description": "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN2 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, wie T und N eindeutig demselben Staging zugeordnet werden können.",
         "exampleBoolean": true
       },
       {
@@ -1731,8 +1731,8 @@
         "reference": {
           "reference": "Bundle/mii-exa-onko-tnm-bundle-legacy"
         },
-        "name": "MII EXA Onko TNM Bundle Legacy (cT2 cN3 cM0, UICC-only)",
-        "description": "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, dass die Grouper-zentrierte Suchlogik unabhängig vom Wertcoding funktioniert.",
+        "name": "MII EXA Onko TNM Bundle Legacy (cT2 cN2 cM0, UICC-only)",
+        "description": "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ein TNM-Staging-Ereignis (cT2 cN2 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, dass die Grouper-zentrierte Suchlogik unabhängig vom Wertcoding funktioniert.",
         "exampleBoolean": true
       },
       {
@@ -4133,9 +4133,9 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0"
+          "reference": "Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0"
         },
-        "name": "mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0",
+        "name": "mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation"
       },
       {
@@ -4147,9 +4147,9 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0"
+          "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0"
         },
-        "name": "mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0",
+        "name": "mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation"
       },
       {
@@ -4161,9 +4161,9 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"
+          "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2"
         },
-        "name": "mii-exa-onko-tnm-bundle-legacy-n-cN3",
+        "name": "mii-exa-onko-tnm-bundle-legacy-n-cN2",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie"
       },
       {
@@ -4189,9 +4189,9 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3"
+          "reference": "Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"
         },
-        "name": "mii-exa-onko-tnm-bundle-n-kategorie-cN3",
+        "name": "mii-exa-onko-tnm-bundle-n-kategorie-cN2",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie"
       },
       {

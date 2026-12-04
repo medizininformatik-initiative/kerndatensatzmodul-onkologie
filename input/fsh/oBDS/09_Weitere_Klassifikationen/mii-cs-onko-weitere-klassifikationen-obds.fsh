@@ -5,6 +5,7 @@ Description: "oBDS-specific classification systems and scoring systems not yet c
 * ^status = #active
 // QA-Fix: crmi-shareablecodesystem verlangt caseSensitive 1..1
 * ^caseSensitive = true
+* ^hierarchyMeaning = #grouped-by
 * ^experimental = false
 * insert Publisher
 * insert PR_CS_VS_Version

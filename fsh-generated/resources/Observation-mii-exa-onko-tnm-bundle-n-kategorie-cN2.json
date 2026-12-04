@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "mii-exa-onko-tnm-bundle-legacy-n-cN3",
+  "id": "mii-exa-onko-tnm-bundle-n-kategorie-cN2",
   "meta": {
     "profile": [
       "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0-ballot.1"
@@ -10,8 +10,13 @@
     "coding": [
       {
         "system": "https://www.uicc.org/resources/tnm",
-        "code": "N3",
-        "display": "N3"
+        "code": "N2",
+        "display": "N2"
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "code": "1353047008",
+        "display": "Union for International Cancer Control cN2 (qualifier value)"
       }
     ]
   },
@@ -40,7 +45,7 @@
     ]
   },
   "subject": {
-    "reference": "Patient/mii-exa-onko-tnm-bundle-legacy-patient"
+    "reference": "Patient/mii-exa-onko-tnm-bundle-patient"
   },
   "effectiveDateTime": "2024-01-11",
   "method": {

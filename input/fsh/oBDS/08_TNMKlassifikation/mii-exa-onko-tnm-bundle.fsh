@@ -1,12 +1,12 @@
 // =============================================================================
 // MII EXA Onkologie TNM Bundle
 // -----------------------------------------------------------------------------
-// Demonstrates how a single TNM staging event (here: cT2 cN3 cM0, UICC IIIB)
+// Demonstrates how a single TNM staging event (here: cT2 cN2 cM0, UICC IIIB)
 // is grouped via the TNM-Klassifikation Observation. The grouper carries
 // hasMember references to the per-category Observations (T, N, M), which is
 // the link that lets a query unambiguously identify *one* staging event.
 //
-// Search pattern to find patients whose staging event contains T2 AND N3
+// Search pattern to find patients whose staging event contains T2 AND N2
 // (anchor on the grouper, NOT on the individual T/N observations):
 //
 //   GET Observation
@@ -14,7 +14,7 @@
 //     &_has:Observation:has-member:code-value-concept=
 //        http://snomed.info/sct|399504009$http://uicc.org|T2
 //     &_has:Observation:has-member:code-value-concept=
-//        http://snomed.info/sct|399534004$http://uicc.org|N3
+//        http://snomed.info/sct|399534004$http://uicc.org|N2
 // =============================================================================
 
 // -------------------------
@@ -60,8 +60,8 @@ Usage: #example
 * valueCodeableConcept.coding[uicc] = $UICC#T2 "T2"
 * valueCodeableConcept.coding[snomed-ct] = $SCT#1352993004 "Union for International Cancer Control cT2 (qualifier value)"
 
-// N-Kategorie: cN3
-Instance: mii-exa-onko-tnm-bundle-n-kategorie-cN3
+// N-Kategorie: cN2
+Instance: mii-exa-onko-tnm-bundle-n-kategorie-cN2
 InstanceOf: mii-pr-onko-tnm-n-kategorie
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)
@@ -72,8 +72,8 @@ Usage: #example
 * subject = Reference(mii-exa-onko-tnm-bundle-patient)
 * effectiveDateTime = "2024-01-11"
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
-* valueCodeableConcept.coding[uicc] = $UICC#N3 "N3"
-* valueCodeableConcept.coding[snomed-ct] = $SCT#1353045000 "Union for International Cancer Control cN3 (qualifier value)"
+* valueCodeableConcept.coding[uicc] = $UICC#N2 "N2"
+* valueCodeableConcept.coding[snomed-ct] = $SCT#1353047008 "Union for International Cancer Control cN2 (qualifier value)"
 
 // M-Kategorie: cM0
 Instance: mii-exa-onko-tnm-bundle-m-kategorie-cM0
@@ -94,7 +94,7 @@ Usage: #example
 // TNM-Klassifikation (grouper)
 // -------------------------
 
-Instance: mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0
+Instance: mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0
 InstanceOf: mii-pr-onko-tnm-klassifikation
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation)
@@ -105,7 +105,7 @@ Usage: #example
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
 * focus = Reference(mii-exa-onko-tnm-bundle-diagnose)
 * hasMember[0] = Reference(mii-exa-onko-tnm-bundle-t-kategorie-cT2)
-* hasMember[1] = Reference(mii-exa-onko-tnm-bundle-n-kategorie-cN3)
+* hasMember[1] = Reference(mii-exa-onko-tnm-bundle-n-kategorie-cN2)
 * hasMember[2] = Reference(mii-exa-onko-tnm-bundle-m-kategorie-cM0)
 * valueCodeableConcept = $UICC#IIIB "Stadium IIIB"
 
@@ -116,8 +116,8 @@ Usage: #example
 Instance: mii-exa-onko-tnm-bundle
 InstanceOf: Bundle
 Usage: #example
-Title: "MII EXA Onko TNM Bundle (cT2 cN3 cM0)"
-Description: "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, wie T und N eindeutig demselben Staging zugeordnet werden können."
+Title: "MII EXA Onko TNM Bundle (cT2 cN2 cM0)"
+Description: "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN2 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, wie T und N eindeutig demselben Staging zugeordnet werden können."
 * meta.profile = "http://hl7.org/fhir/StructureDefinition/Bundle"
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"
 * identifier.value = "tnm-bundle-2024-001"
@@ -139,8 +139,8 @@ Description: "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB)
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
-* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3"
-* entry[=].resource = mii-exa-onko-tnm-bundle-n-kategorie-cN3
+* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"
+* entry[=].resource = mii-exa-onko-tnm-bundle-n-kategorie-cN2
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
@@ -149,7 +149,7 @@ Description: "Beispiel-Bundle: ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB)
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
-* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0"
-* entry[=].resource = mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0
+* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0"
+* entry[=].resource = mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"

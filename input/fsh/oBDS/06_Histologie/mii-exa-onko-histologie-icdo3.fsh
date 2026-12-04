@@ -4,7 +4,7 @@ Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3)
 * status = #final
 * code.coding = $LNC#59847-4
-* valueCodeableConcept.coding = $ICDO3#8500/3 "Infiltrating duct carcinoma, NOS"
+* valueCodeableConcept.coding = $ICDO3#8500/3 "Invasives duktales Karzinom o.n.A."
 * valueCodeableConcept.coding.version = "2019"
 * valueCodeableConcept.text = "Invasives duktales Karzinom o.n.A."
 * subject = Reference(Patient/example)

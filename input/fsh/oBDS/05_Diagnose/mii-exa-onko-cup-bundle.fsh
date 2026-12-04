@@ -27,7 +27,7 @@ Title: "MII EXA Onkologie Diagnose CUP (C80.0)"
 * category[onkologie] = $SCT#55342001 "Neoplastic disease"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 // Tumor-ID: bleibt bei späterer CUP-Auflösung IDENTISCH (gleiche Tumor-Entität)
-* identifier.system = "https://dizmusterstadt.example.org/fhir/sid/tumor-id"
+* identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id"
 * identifier.value = "TUMOR-CUP-0815"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus.coding[condition-ver-status] = $condition-ver-status#confirmed
@@ -189,7 +189,7 @@ Title: "MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand 
 * category[onkologie] = $SCT#55342001 "Neoplastic disease"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 // Tumor-ID: UNVERÄNDERT — dieselbe Tumor-Entität
-* identifier.system = "https://dizmusterstadt.example.org/fhir/sid/tumor-id"
+* identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id"
 * identifier.value = "TUMOR-CUP-0815"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus.coding[condition-ver-status] = $condition-ver-status#confirmed

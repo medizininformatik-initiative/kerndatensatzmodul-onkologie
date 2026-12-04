@@ -4,7 +4,7 @@
 // Mirror of mii-exa-onko-tnm-bundle.fsh but using only the legacy single
 // UICC coding on valueCodeableConcept (no [snomed-ct] slice). Demonstrates
 // that the grouper-anchored search pattern works identically without the
-// SNOMED CT mapping — what ties T2 and N3 to "the same staging" is the
+// SNOMED CT mapping — what ties T2 and N2 to "the same staging" is the
 // hasMember graph on the TNM-Klassifikation Observation, NOT the codings
 // on the values.
 //
@@ -15,8 +15,8 @@
 //        http://snomed.info/sct|399504009$http://uicc.org|T2,
 //        http://snomed.info/sct|384625004$http://uicc.org|T2
 //     &_has:Observation:has-member:code-value-concept=
-//        http://snomed.info/sct|399534004$http://uicc.org|N3,
-//        http://snomed.info/sct|371494008$http://uicc.org|N3
+//        http://snomed.info/sct|399534004$http://uicc.org|N2,
+//        http://snomed.info/sct|371494008$http://uicc.org|N2
 //
 // The Observation.code SCT terms are profile-defined (cT/pT/cN/pN category
 // observable entities) and exist independently of the dual-coding on value.
@@ -64,8 +64,8 @@ Usage: #example
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
 * valueCodeableConcept = $UICC#T2 "T2"
 
-// N-Kategorie: cN3
-Instance: mii-exa-onko-tnm-bundle-legacy-n-cN3
+// N-Kategorie: cN2
+Instance: mii-exa-onko-tnm-bundle-legacy-n-cN2
 InstanceOf: mii-pr-onko-tnm-n-kategorie
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)
@@ -76,7 +76,7 @@ Usage: #example
 * subject = Reference(mii-exa-onko-tnm-bundle-legacy-patient)
 * effectiveDateTime = "2024-01-11"
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
-* valueCodeableConcept = $UICC#N3 "N3"
+* valueCodeableConcept = $UICC#N2 "N2"
 
 // M-Kategorie: cM0
 Instance: mii-exa-onko-tnm-bundle-legacy-m-cM0
@@ -96,7 +96,7 @@ Usage: #example
 // TNM-Klassifikation (grouper) — same pattern as new bundle
 // -------------------------
 
-Instance: mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0
+Instance: mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0
 InstanceOf: mii-pr-onko-tnm-klassifikation
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation)
@@ -107,7 +107,7 @@ Usage: #example
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
 * focus = Reference(mii-exa-onko-tnm-bundle-legacy-diagnose)
 * hasMember[0] = Reference(mii-exa-onko-tnm-bundle-legacy-t-cT2)
-* hasMember[1] = Reference(mii-exa-onko-tnm-bundle-legacy-n-cN3)
+* hasMember[1] = Reference(mii-exa-onko-tnm-bundle-legacy-n-cN2)
 * hasMember[2] = Reference(mii-exa-onko-tnm-bundle-legacy-m-cM0)
 * valueCodeableConcept = $UICC#IIIB "Stadium IIIB"
 
@@ -118,8 +118,8 @@ Usage: #example
 Instance: mii-exa-onko-tnm-bundle-legacy
 InstanceOf: Bundle
 Usage: #example
-Title: "MII EXA Onko TNM Bundle Legacy (cT2 cN3 cM0, UICC-only)"
-Description: "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ein TNM-Staging-Ereignis (cT2 cN3 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, dass die Grouper-zentrierte Suchlogik unabhängig vom Wertcoding funktioniert."
+Title: "MII EXA Onko TNM Bundle Legacy (cT2 cN2 cM0, UICC-only)"
+Description: "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ein TNM-Staging-Ereignis (cT2 cN2 cM0, UICC IIIB), zusammengehalten durch die TNM-Klassifikation als hasMember-Grouper. Demonstriert, dass die Grouper-zentrierte Suchlogik unabhängig vom Wertcoding funktioniert."
 * meta.profile = "http://hl7.org/fhir/StructureDefinition/Bundle"
 * identifier.system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"
 * identifier.value = "tnm-bundle-legacy-2024-001"
@@ -141,8 +141,8 @@ Description: "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ei
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
-* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"
-* entry[=].resource = mii-exa-onko-tnm-bundle-legacy-n-cN3
+* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2"
+* entry[=].resource = mii-exa-onko-tnm-bundle-legacy-n-cN2
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
@@ -151,7 +151,7 @@ Description: "Beispiel-Bundle in der Legacy-Form (vor SNOMED-CT-Dual-Coding): ei
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"
 
-* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0"
-* entry[=].resource = mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0
+* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0"
+* entry[=].resource = mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0
 * entry[=].request.method = #POST
 * entry[=].request.url = "Observation"

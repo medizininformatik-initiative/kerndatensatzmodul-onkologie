@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0",
+  "id": "mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0",
   "meta": {
     "profile": [
       "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"
@@ -17,7 +17,7 @@
     ]
   },
   "subject": {
-    "reference": "Patient/mii-exa-onko-tnm-bundle-legacy-patient"
+    "reference": "Patient/mii-exa-onko-tnm-bundle-patient"
   },
   "effectiveDateTime": "2024-01-11",
   "method": {
@@ -31,18 +31,18 @@
   },
   "focus": [
     {
-      "reference": "Condition/mii-exa-onko-tnm-bundle-legacy-diagnose"
+      "reference": "Condition/mii-exa-onko-tnm-bundle-diagnose"
     }
   ],
   "hasMember": [
     {
-      "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-t-cT2"
+      "reference": "Observation/mii-exa-onko-tnm-bundle-t-kategorie-cT2"
     },
     {
-      "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"
+      "reference": "Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"
     },
     {
-      "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-m-cM0"
+      "reference": "Observation/mii-exa-onko-tnm-bundle-m-kategorie-cM0"
     }
   ],
   "valueCodeableConcept": {
