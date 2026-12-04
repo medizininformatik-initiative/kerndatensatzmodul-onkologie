@@ -64,6 +64,9 @@ extension:
     valueCodeableConcept:
       coding:
         - system: http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes
+          # Pinned: hl7.fhir.uv.extensions.r4 5.2.0 ships an older copy of this
+          # CodeSystem (version 5.2.0, no 'package'); the validator would pick it.
+          version: 3.0.0
           code: package
           display: Package
   # Package provenance: must repeat packageId, version, and canonical.
