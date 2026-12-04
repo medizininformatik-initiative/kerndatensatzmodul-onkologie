@@ -157,6 +157,7 @@
   "title": "MII EX Onkologie TNM r-Präfix",
   "status": "active",
   "experimental": false,
+  "date": "2026-09-15",
   "description": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung zur Beurteilung eines Rezidivs erfolgte (UICC r-Präfix, z. B. rcT2). Als modifierExtension zu verwenden, da das r-Präfix die Interpretation des Kategorie-Wertes verändert.",
   "fhirVersion": "4.0.1",
   "kind": "complex-type",

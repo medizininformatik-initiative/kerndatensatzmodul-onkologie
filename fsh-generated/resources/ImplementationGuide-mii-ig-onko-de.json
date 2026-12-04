@@ -1026,6 +1026,14 @@
       },
       {
         "reference": {
+          "reference": "ConceptMap/mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor"
+        },
+        "name": "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq",
+        "description": "Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"
         },
         "name": "MII CodeSystem Onkologie - Weitere Klassifikationen oBDS",
@@ -3514,13 +3522,6 @@
         },
         "name": "MII VS Onkologie Verlauf Primärtumor",
         "description": "oBDS-spezifisches ValueSet für die Beurteilung des Primärtumors im Behandlungsverlauf",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ConceptMap/mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor"
-        },
-        "name": "mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor",
         "exampleBoolean": false
       },
       {

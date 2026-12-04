@@ -24,6 +24,7 @@ Description: "Deterministischer Algorithmus zur Synthese einer TNM-Klassifikatio
 * version = "1.0.0"
 * name = "MIIOnkoSynthesizeTNM"
 * status = #active
+* date = "2026-09-15"
 * experimental = false
 * type = http://terminology.hl7.org/CodeSystem/library-type#logic-library
 * publisher = "Medizininformatik-Initiative"
