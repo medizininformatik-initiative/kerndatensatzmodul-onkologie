@@ -3,7 +3,7 @@
 CodeSystem: MII_CS_Onko_Nebenwirkung_MedDRA_DE
 Id: mii-cs-onko-nebenwirkung-meddra-de
 Title: "MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement)"
-Description: "Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4)."
+Description: "Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4). Die zusätzlichen Bezeichnungen (designation, use = Synonym) sind die Suchbegriffe dieser Liste; einzelne sind breiter als der MedDRA-Term (z. B. „Gerinnungsstörung“ zu 10013442 Disseminierte intravaskuläre Koagulation) und sollten nicht als gleichbedeutend interpretiert werden."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMICodeSystemSupplement
