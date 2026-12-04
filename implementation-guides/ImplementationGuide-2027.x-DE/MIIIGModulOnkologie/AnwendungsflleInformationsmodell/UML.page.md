@@ -3,10 +3,10 @@
 Das folgende UML-Diagramm zeigt die umgesetzten Inhalte und Kardinalitäten des oBDS, die gemäß dessen Vorgaben durch das KDS-Modul Onkologie umgesetzt wurden.
 
 <div style="width: 100%; overflow-x: auto;">
-<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/onco_merged.svg" style="width: 100%; height: auto;" />
+<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/onco_merged.svg" style="width: 100%; height: auto;" />
 </div>
 
-Die Bildatei kann [hier (Github)](https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/onco_merged.svg) zur besseren Darstellung einzeln betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
+Die Bildatei kann [hier (Github)](https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/onco_merged.svg) zur besseren Darstellung einzeln betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
 
 ### Organspezifische Module - UML Diagramme
 
