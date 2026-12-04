@@ -10,4 +10,4 @@
 Invariant: onko-icd-meldepflicht
 Description: "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für die Diagnose eines Primärtumors."
 Severity: #warning
-Expression: "code.matches('^(C[0-8][0-9]|C9[0-7]|D0[0-9]|D3[23]|D35\\.[2-4]|D3[7-9]|D4[0-8])')"
+Expression: "code.matches('^(C[0-8][0-9]|C9[0-7]|D0[0-9]|D3[23]|D35[.][2-4]|D3[7-9]|D4[0-8])')"
