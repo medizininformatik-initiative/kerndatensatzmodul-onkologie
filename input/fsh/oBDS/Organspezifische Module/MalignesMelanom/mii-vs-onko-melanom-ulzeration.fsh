@@ -8,6 +8,6 @@ Description: "Codes für die Ulzeration beim Malignen Melanom der Haut"
 * ^status = #active
 * ^experimental = false
 
-* MII_CS_Onko_Melanom_Ulzeration#J "Ja"
-* MII_CS_Onko_Melanom_Ulzeration#N "Nein"
-* MII_CS_Onko_Melanom_Ulzeration#U "Unbekannt"
+* insert OnkoCode(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration, J, "Ja")
+* insert OnkoCode(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration, N, "Nein")
+* insert OnkoCode(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration, U, "Unbekannt")

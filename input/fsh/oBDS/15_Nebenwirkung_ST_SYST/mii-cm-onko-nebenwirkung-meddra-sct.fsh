@@ -29,6 +29,7 @@ Usage: #definition
 * targetUri = "http://snomed.info/sct/900000000000207008/version/20260501?fhir_vs"
 
 * group[+].source = "https://www.meddra.org"
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct"
 * group[=].targetVersion = "http://snomed.info/sct/900000000000207008/version/20260501"
 

@@ -14,6 +14,7 @@ Description: "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNO
 * targetUri = "http://snomed.info/sct?fhir_vs"
 
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung"
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct"
 * group[=].targetVersion = "http://snomed.info/sct/900000000000207008/version/20250701"
 

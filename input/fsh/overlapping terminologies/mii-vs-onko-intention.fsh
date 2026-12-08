@@ -11,4 +11,4 @@ Description: "Alle Intentions-Codes des oBDS (OP 13.2, Strahlentherapie 14.2, Sy
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention
+* insert OnkoCS($mii-cs-onko-intention)

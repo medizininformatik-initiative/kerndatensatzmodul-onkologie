@@ -9,18 +9,18 @@ Description: "Das ValueSet enthält die TNM N-Kategorie Codes aus der UICC TNM -
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#NX	"Nx"
-* $UICC#N0	"N0"
-* $UICC#N1	"N1"
-* $UICC#N1mi	"N1(mi)"
-* $UICC#N1a	"N1a"
-* $UICC#N1b	"N1b"
-* $UICC#N1c	"N1c"
-* $UICC#N2	"N2"
-* $UICC#N2a	"N2a"
-* $UICC#N2b	"N2b"
-* $UICC#N2c	"N2c"
-* $UICC#N3	"N3"
-* $UICC#N3a	"N3a"
-* $UICC#N3b	"N3b"
-* $UICC#N3c	"N3c"
+* insert OnkoCode($UICC, NX, "Nx")
+* insert OnkoCode($UICC, N0, "N0")
+* insert OnkoCode($UICC, N1, "N1")
+* insert OnkoCode($UICC, N1mi, "N1(mi\)")
+* insert OnkoCode($UICC, N1a, "N1a")
+* insert OnkoCode($UICC, N1b, "N1b")
+* insert OnkoCode($UICC, N1c, "N1c")
+* insert OnkoCode($UICC, N2, "N2")
+* insert OnkoCode($UICC, N2a, "N2a")
+* insert OnkoCode($UICC, N2b, "N2b")
+* insert OnkoCode($UICC, N2c, "N2c")
+* insert OnkoCode($UICC, N3, "N3")
+* insert OnkoCode($UICC, N3a, "N3a")
+* insert OnkoCode($UICC, N3b, "N3b")
+* insert OnkoCode($UICC, N3c, "N3c")

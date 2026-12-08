@@ -17,6 +17,7 @@ Description: "Mapping der oBDS-Codes für ECOG Performance Status zu LOINC Answe
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc"
 
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog"
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://loinc.org"
 
 * group[=].element[+].code = #0

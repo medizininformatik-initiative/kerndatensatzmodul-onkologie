@@ -17,6 +17,7 @@ Description: "Mapping der Fernmetastasen-Codesystems  auf SNOMED"
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-fernmetastasen"
 * targetUri = "http://snomed.info/sct?fhir_vs"
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen"					
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct/900000000000207008/version/20240401"					
 
 * group[=].element[+].code = #PUL					

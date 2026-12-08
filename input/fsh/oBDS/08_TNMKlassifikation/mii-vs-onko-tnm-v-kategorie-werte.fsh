@@ -9,7 +9,7 @@ Description: "Das ValueSet enthält die TNM Codes für die Beurteilung der Venen
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#V0 "V0"
-* $UICC#V1 "V1"
-* $UICC#V2 "V2"
-* $UICC#VX "VX"
+* insert OnkoCode($UICC, V0, "V0")
+* insert OnkoCode($UICC, V1, "V1")
+* insert OnkoCode($UICC, V2, "V2")
+* insert OnkoCode($UICC, VX, "VX")

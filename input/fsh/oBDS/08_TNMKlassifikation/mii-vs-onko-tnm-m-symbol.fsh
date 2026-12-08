@@ -9,13 +9,13 @@ Description: "Kennzeichnet Vorhandensein multipler Primärtumoren in einem anato
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#m "(m)"
-* $UICC#2 "(2)"
-* $UICC#3 "(3)"
-* $UICC#4 "(4)"
-* $UICC#5 "(5)"
-* $UICC#6 "(6)"
-* $UICC#7 "(7)"
-* $UICC#8 "(8)"
-* $UICC#9 "(9)"
-* $UICC#10 "(10)"
+* insert OnkoCode($UICC, m, "(m\)")
+* insert OnkoCode($UICC, 2, "(2\)")
+* insert OnkoCode($UICC, 3, "(3\)")
+* insert OnkoCode($UICC, 4, "(4\)")
+* insert OnkoCode($UICC, 5, "(5\)")
+* insert OnkoCode($UICC, 6, "(6\)")
+* insert OnkoCode($UICC, 7, "(7\)")
+* insert OnkoCode($UICC, 8, "(8\)")
+* insert OnkoCode($UICC, 9, "(9\)")
+* insert OnkoCode($UICC, 10, "(10\)")

@@ -12,4 +12,4 @@ Description: "Alle TNM-Werte des Moduls nach UICC (Kategorien T/N/M, Stadien, Pr
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.uicc.org/resources/tnm
+* insert OnkoCS($UICC)

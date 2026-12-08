@@ -9,4 +9,4 @@ Description: "Value Set für semantische Kodierung der oBDS-präoperativen Stoma
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system MII_CS_Onko_KRK_Stoma_Anzeichnung
+* insert OnkoCS(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung)

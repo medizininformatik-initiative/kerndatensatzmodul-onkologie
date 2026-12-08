@@ -9,16 +9,16 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation der Art der systemi
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-therapie-typ#CH "Chemotherapie"
-* $mii-cs-onko-therapie-typ#HO "Hormontherapie"
-* $mii-cs-onko-therapie-typ#IM "Immun-/Antikörpertherapie"
-* $mii-cs-onko-therapie-typ#ZS "zielgerichtete Substanzen"
-* $mii-cs-onko-therapie-typ#SZ "Stammzelltransplantation (inklusive Knochenmarktransplantation)"
-* $mii-cs-onko-therapie-typ#CI "Chemo- + Immun-/Antikörpertherapie"
-* $mii-cs-onko-therapie-typ#CZ "Chemotherapie + zielgerichtete Substanzen"
-* $mii-cs-onko-therapie-typ#CIZ "Chemo- + Immun-/Antikörpertherapie + zielgerichtete Substanzen"
-* $mii-cs-onko-therapie-typ#IZ "Immun-/Antikörpertherapie + zielgerichtete Substanzen"
-* $mii-cs-onko-therapie-typ#WW "Watchful Waiting"
-* $mii-cs-onko-therapie-typ#AS "Active Surveillance"
-* $mii-cs-onko-therapie-typ#WS "Wait and see"
-* $mii-cs-onko-therapie-typ#SO "Sonstiges"
+* insert OnkoCode($mii-cs-onko-therapie-typ, CH, "Chemotherapie")
+* insert OnkoCode($mii-cs-onko-therapie-typ, HO, "Hormontherapie")
+* insert OnkoCode($mii-cs-onko-therapie-typ, IM, "Immun-/Antikörpertherapie")
+* insert OnkoCode($mii-cs-onko-therapie-typ, ZS, "zielgerichtete Substanzen")
+* insert OnkoCode($mii-cs-onko-therapie-typ, SZ, "Stammzelltransplantation (inklusive Knochenmarktransplantation\)")
+* insert OnkoCode($mii-cs-onko-therapie-typ, CI, "Chemo- + Immun-/Antikörpertherapie")
+* insert OnkoCode($mii-cs-onko-therapie-typ, CZ, "Chemotherapie + zielgerichtete Substanzen")
+* insert OnkoCode($mii-cs-onko-therapie-typ, CIZ, "Chemo- + Immun-/Antikörpertherapie + zielgerichtete Substanzen")
+* insert OnkoCode($mii-cs-onko-therapie-typ, IZ, "Immun-/Antikörpertherapie + zielgerichtete Substanzen")
+* insert OnkoCode($mii-cs-onko-therapie-typ, WW, "Watchful Waiting")
+* insert OnkoCode($mii-cs-onko-therapie-typ, AS, "Active Surveillance")
+* insert OnkoCode($mii-cs-onko-therapie-typ, WS, "Wait and see")
+* insert OnkoCode($mii-cs-onko-therapie-typ, SO, "Sonstiges")
