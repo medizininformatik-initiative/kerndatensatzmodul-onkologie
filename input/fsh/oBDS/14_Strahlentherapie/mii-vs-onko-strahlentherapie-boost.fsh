@@ -9,4 +9,4 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation von Boosts bei Stra
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-boost-v
+* insert OnkoCS($mii-cs-onko-strahlentherapie-boost)

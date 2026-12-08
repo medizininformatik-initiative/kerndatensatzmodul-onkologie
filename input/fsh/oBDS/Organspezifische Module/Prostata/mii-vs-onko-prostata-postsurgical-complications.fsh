@@ -10,4 +10,4 @@ Description: "Value Set für Clavien-Dindo Klassifikation"
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system $mii-cs-onko-prostata-postsurgical-complications-v
+* insert OnkoCS($mii-cs-onko-prostata-postsurgical-complications)

@@ -9,5 +9,5 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation von Zielgebiet bei 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-zielgebiet-v
-* include codes from system $mii-cs-onko-strahlentherapie-zielgebiet-2014-v
+* insert OnkoCS($mii-cs-onko-strahlentherapie-zielgebiet)
+* insert OnkoCS($mii-cs-onko-strahlentherapie-zielgebiet-2014)

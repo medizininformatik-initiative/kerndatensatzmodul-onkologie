@@ -9,4 +9,4 @@ Description: "Codes für Primärtumor Diagnosesicherung, d.h. die höchste errei
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-primaertumor-diagnosesicherung-v
+* insert OnkoCS($mii-cs-onko-primaertumor-diagnosesicherung)

@@ -9,4 +9,4 @@ Description: "Value Set für oBDS-Codes turmorbedingter Tod"
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-tod-v
+* insert OnkoCS($mii-cs-onko-tod)

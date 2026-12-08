@@ -9,38 +9,38 @@ Description: "The ValueSet enthält Codes für die TNM-Stadien zur prognostische
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC-v#okk	"Stadium X"
-* $UICC-v#0	    "Stadium 0"
-* $UICC-v#0a	"Stadium 0a"
-* $UICC-v#0is	"Stadium 0is"
-* $UICC-v#I	    "Stadium I"
-* $UICC-v#IA	"Stadium IA"
-* $UICC-v#IA1	"Stadium IA1"
-* $UICC-v#IA2	"Stadium IA2"
-* $UICC-v#IA3   "Stadium IA3"
-* $UICC-v#IB	"Stadium IB"
-* $UICC-v#IB1	"Stadium IB1"
-* $UICC-v#IB2	"Stadium IB2"
-* $UICC-v#IC	"Stadium IC"
-* $UICC-v#IS	"Stadium IS"
-* $UICC-v#II	"Stadium II"
-* $UICC-v#IIA	"Stadium IIA"
-* $UICC-v#IIA1	"Stadium IIA1"
-* $UICC-v#IIA2	"Stadium IIA2"
-* $UICC-v#IIB	"Stadium IIB"
-* $UICC-v#IIC	"Stadium IIC"
-* $UICC-v#III	"Stadium III"
-* $UICC-v#IIIA	"Stadium IIIA"
-* $UICC-v#IIIA1 "Stadium IIIA1"
-* $UICC-v#IIIA2 "Stadium IIIA2"
-* $UICC-v#IIIB	"Stadium IIIB"
-* $UICC-v#IIIC	"Stadium IIIC"
-* $UICC-v#IIIC1 "Stadium IIIC1"
-* $UICC-v#IIIC2 "Stadium IIIC2"
-* $UICC-v#IIID	"Stadium IIID"
-* $UICC-v#IV	"Stadium IV"
-* $UICC-v#IVA	"Stadium IVA"
-* $UICC-v#IVA1	"Stadium IVA1"
-* $UICC-v#IVA2	"Stadium IVA2"
-* $UICC-v#IVB	"Stadium IVB"
-* $UICC-v#IVC	"Stadium IVC"
+* insert OnkoCode($UICC, okk, "Stadium X")
+* insert OnkoCode($UICC, 0, "Stadium 0")
+* insert OnkoCode($UICC, 0a, "Stadium 0a")
+* insert OnkoCode($UICC, 0is, "Stadium 0is")
+* insert OnkoCode($UICC, I, "Stadium I")
+* insert OnkoCode($UICC, IA, "Stadium IA")
+* insert OnkoCode($UICC, IA1, "Stadium IA1")
+* insert OnkoCode($UICC, IA2, "Stadium IA2")
+* insert OnkoCode($UICC, IA3, "Stadium IA3")
+* insert OnkoCode($UICC, IB, "Stadium IB")
+* insert OnkoCode($UICC, IB1, "Stadium IB1")
+* insert OnkoCode($UICC, IB2, "Stadium IB2")
+* insert OnkoCode($UICC, IC, "Stadium IC")
+* insert OnkoCode($UICC, IS, "Stadium IS")
+* insert OnkoCode($UICC, II, "Stadium II")
+* insert OnkoCode($UICC, IIA, "Stadium IIA")
+* insert OnkoCode($UICC, IIA1, "Stadium IIA1")
+* insert OnkoCode($UICC, IIA2, "Stadium IIA2")
+* insert OnkoCode($UICC, IIB, "Stadium IIB")
+* insert OnkoCode($UICC, IIC, "Stadium IIC")
+* insert OnkoCode($UICC, III, "Stadium III")
+* insert OnkoCode($UICC, IIIA, "Stadium IIIA")
+* insert OnkoCode($UICC, IIIA1, "Stadium IIIA1")
+* insert OnkoCode($UICC, IIIA2, "Stadium IIIA2")
+* insert OnkoCode($UICC, IIIB, "Stadium IIIB")
+* insert OnkoCode($UICC, IIIC, "Stadium IIIC")
+* insert OnkoCode($UICC, IIIC1, "Stadium IIIC1")
+* insert OnkoCode($UICC, IIIC2, "Stadium IIIC2")
+* insert OnkoCode($UICC, IIID, "Stadium IIID")
+* insert OnkoCode($UICC, IV, "Stadium IV")
+* insert OnkoCode($UICC, IVA, "Stadium IVA")
+* insert OnkoCode($UICC, IVA1, "Stadium IVA1")
+* insert OnkoCode($UICC, IVA2, "Stadium IVA2")
+* insert OnkoCode($UICC, IVB, "Stadium IVB")
+* insert OnkoCode($UICC, IVC, "Stadium IVC")

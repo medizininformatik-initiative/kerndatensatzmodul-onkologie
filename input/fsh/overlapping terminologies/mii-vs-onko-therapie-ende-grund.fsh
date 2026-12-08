@@ -11,4 +11,4 @@ Description: "Alle Codes für den Grund des Therapieendes des oBDS (Strahlenther
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-therapie-ende-grund-v
+* insert OnkoCS($mii-cs-onko-therapie-ende-grund)

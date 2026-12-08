@@ -32,4 +32,4 @@ Description: "Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-nebenwirkung-ctcae-version-v
+* insert OnkoCS($mii-cs-onko-nebenwirkung-ctcae-version)

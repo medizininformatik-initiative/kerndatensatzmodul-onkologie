@@ -9,6 +9,6 @@ Description: "Das ValueSet enthält die TNM Codes für den Grad der perineuralen
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC-v#Pn0 "Pn0"
-* $UICC-v#Pn1 "Pn1"
-* $UICC-v#PnX "PnX"
+* insert OnkoCode($UICC, Pn0, "Pn0")
+* insert OnkoCode($UICC, Pn1, "Pn1")
+* insert OnkoCode($UICC, PnX, "PnX")

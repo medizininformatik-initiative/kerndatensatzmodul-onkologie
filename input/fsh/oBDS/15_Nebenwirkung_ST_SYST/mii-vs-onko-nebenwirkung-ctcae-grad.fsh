@@ -9,4 +9,4 @@ Description: "oBDS-spezifisches ValueSet für Nebenwirkung nach CTCAE-Grad"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-ctcae-grad"
 * ^status = #active
 * ^experimental = false
-* include codes from system $mii-cs-onko-nebenwirkung-ctcae-grad-v
+* insert OnkoCS($mii-cs-onko-nebenwirkung-ctcae-grad)

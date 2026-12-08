@@ -11,4 +11,4 @@ Description: "Alle Codes für die Stellung der Therapie zur Operation (oBDS 14.3
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-therapie-stellungzurop-v
+* insert OnkoCS($mii-cs-onko-therapie-stellungzurop)

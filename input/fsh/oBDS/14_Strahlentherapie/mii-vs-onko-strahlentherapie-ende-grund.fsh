@@ -9,11 +9,11 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation des Grundes der Bee
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-therapie-ende-grund-v#E "reguläres Ende"
-* $mii-cs-onko-therapie-ende-grund-v#F "Zieldosis erreicht mit Unterbrechung > 3 Kalendertage"
-* $mii-cs-onko-therapie-ende-grund-v#A "Abbruch wegen Nebenwirkungen"
-* $mii-cs-onko-therapie-ende-grund-v#P "Abbruch wegen Progress"
-* $mii-cs-onko-therapie-ende-grund-v#S "Abbruch aus sonstigen Gründen"
-* $mii-cs-onko-therapie-ende-grund-v#V "Patient verweigert weitere Therapie"
-* $mii-cs-onko-therapie-ende-grund-v#T "Patient verstorben"
-* $mii-cs-onko-therapie-ende-grund-v#U "unbekannt"
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, E, "reguläres Ende")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, F, "Zieldosis erreicht mit Unterbrechung > 3 Kalendertage")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, A, "Abbruch wegen Nebenwirkungen")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, P, "Abbruch wegen Progress")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, S, "Abbruch aus sonstigen Gründen")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, V, "Patient verweigert weitere Therapie")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, T, "Patient verstorben")
+* insert OnkoCode($mii-cs-onko-therapie-ende-grund, U, "unbekannt")

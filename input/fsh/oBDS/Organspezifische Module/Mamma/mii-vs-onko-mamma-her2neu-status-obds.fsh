@@ -9,4 +9,4 @@ Description: "Value Set für Her2neu Status nach oBDS"
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system $mii-cs-onko-mamma-her2neu-status-obds-v
+* insert OnkoCS(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-obds)

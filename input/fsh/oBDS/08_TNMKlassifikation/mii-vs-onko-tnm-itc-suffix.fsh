@@ -9,7 +9,7 @@ Description: "Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe fü
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC-v#i+ "(i+)"
-* $UICC-v#i- "(i-)"
-* $UICC-v#mol+ "(mol+)"
-* $UICC-v#mol- "(mol-)"
+* insert OnkoCode($UICC, i+, "(i+\)")
+* insert OnkoCode($UICC, i-, "(i-\)")
+* insert OnkoCode($UICC, mol+, "(mol+\)")
+* insert OnkoCode($UICC, mol-, "(mol-\)")

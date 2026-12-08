@@ -9,4 +9,4 @@ Description: "Value Set für semantische Kodierung der oBDS-Modalität der Eingr
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system $mii-cs-onko-operation-urgency-v
+* insert OnkoCS($mii-cs-onko-operation-urgency)

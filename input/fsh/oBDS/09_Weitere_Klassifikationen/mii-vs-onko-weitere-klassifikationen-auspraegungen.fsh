@@ -12,27 +12,27 @@ Description: "Comprehensive collection of cancer staging systems and classificat
 * ^contact.telecom.value = "https://www.medizininformatik-initiative.de"
 
 // oBDS-specific classification systems - include only descendant values, not parent concepts - GitHub issue #206
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #binet
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #ann-arbor-stadium
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #iss
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #isswm
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #who-grad
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #formen
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #eln-klassifikation
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #durie-salmon-stadium
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #figo
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #bismuth
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #masaoka
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #mitoserate-gist
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #p16
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #eutos-score
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #sanz-score
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #ipi
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #flipi
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #mipi
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #risikogruppen-ghsg
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #ipss
-* include codes from system $mii-cs-onko-weitere-klassifikationen-obds-v where concept is-a #her2-neu
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #binet)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #ann-arbor-stadium)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #iss)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #isswm)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #who-grad)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #formen)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #eln-klassifikation)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #durie-salmon-stadium)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #figo)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #bismuth)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #masaoka)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #mitoserate-gist)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #p16)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #eutos-score)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #sanz-score)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #ipi)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #flipi)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #mipi)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #risikogruppen-ghsg)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #ipss)
+* insert OnkoCSWhere($mii-cs-onko-weitere-klassifikationen-obds, concept is-a #her2-neu)
 
 
 // FIGO Grading System for gynecological tumors - histological grading

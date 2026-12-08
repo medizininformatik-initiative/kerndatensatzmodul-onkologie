@@ -9,4 +9,4 @@ Description: "Value Set für oBDS-Codes für den Allgemeinen Leistungszustand na
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-allgemeiner-leistungszustand-ecog-v
+* insert OnkoCS($mii-cs-onko-allgemeiner-leistungszustand-ecog)

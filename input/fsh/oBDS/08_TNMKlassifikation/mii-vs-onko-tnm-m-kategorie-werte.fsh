@@ -9,13 +9,13 @@ Description: "Das ValueSet enthält die TNM M-Kategorie Codes aus der UICC TNM -
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC-v#M0 "M0"
-* $UICC-v#M1 "M1"
-* $UICC-v#M1a "M1a"
-* $UICC-v#M1b "M1b"
-* $UICC-v#M1c "M1c"
-* $UICC-v#M1c1 "M1c1"
-* $UICC-v#M1c2 "M1c2"
-* $UICC-v#M1d "M1d"
+* insert OnkoCode($UICC, M0, "M0")
+* insert OnkoCode($UICC, M1, "M1")
+* insert OnkoCode($UICC, M1a, "M1a")
+* insert OnkoCode($UICC, M1b, "M1b")
+* insert OnkoCode($UICC, M1c, "M1c")
+* insert OnkoCode($UICC, M1c1, "M1c1")
+* insert OnkoCode($UICC, M1c2, "M1c2")
+* insert OnkoCode($UICC, M1d, "M1d")
 //* $UICC#M1cy "M1(cy)"
-* $UICC-v#MX "MX"
+* insert OnkoCode($UICC, MX, "MX")
