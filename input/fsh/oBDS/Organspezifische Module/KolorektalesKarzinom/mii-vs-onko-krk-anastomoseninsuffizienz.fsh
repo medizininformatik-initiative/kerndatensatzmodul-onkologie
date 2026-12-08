@@ -9,4 +9,4 @@ Description: "Value Set für die Bewertung der Anastomoseninsuffizienz beim Kolo
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system MII_CS_Onko_KRK_Anastomoseninsuffizienz
+* include codes from system $mii-cs-onko-krk-anastomoseninsuffizienz-v

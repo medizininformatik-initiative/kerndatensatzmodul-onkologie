@@ -9,4 +9,4 @@ Description: "Das ValueSet enthält das Schildwächterlymphknoten (Sentinel Lymp
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#sn "(sn)"
+* $UICC-v#sn "(sn)"

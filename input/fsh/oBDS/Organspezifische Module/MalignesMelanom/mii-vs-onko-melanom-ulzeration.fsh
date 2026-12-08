@@ -8,6 +8,6 @@ Description: "Codes für die Ulzeration beim Malignen Melanom der Haut"
 * ^status = #active
 * ^experimental = false
 
-* MII_CS_Onko_Melanom_Ulzeration#J "Ja"
-* MII_CS_Onko_Melanom_Ulzeration#N "Nein"
-* MII_CS_Onko_Melanom_Ulzeration#U "Unbekannt"
+* $mii-cs-onko-melanom-ulzeration-v#J "Ja"
+* $mii-cs-onko-melanom-ulzeration-v#N "Nein"
+* $mii-cs-onko-melanom-ulzeration-v#U "Unbekannt"

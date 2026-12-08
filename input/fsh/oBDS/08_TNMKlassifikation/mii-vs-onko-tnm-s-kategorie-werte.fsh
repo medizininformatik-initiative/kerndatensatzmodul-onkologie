@@ -9,8 +9,8 @@ Description: "Das ValueSet enthält die TNM Codes für Serumtumormarker aus der 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#S0 "S0"
-* $UICC#S1 "S1"
-* $UICC#S2 "S2"
-* $UICC#S3 "S3"
-* $UICC#SX "SX"
+* $UICC-v#S0 "S0"
+* $UICC-v#S1 "S1"
+* $UICC-v#S2 "S2"
+* $UICC-v#S3 "S3"
+* $UICC-v#SX "SX"

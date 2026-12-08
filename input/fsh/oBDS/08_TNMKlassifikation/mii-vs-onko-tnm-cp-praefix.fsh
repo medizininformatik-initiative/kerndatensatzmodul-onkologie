@@ -9,6 +9,6 @@ Description: "Codes für TNM c/p/u-Präfix. Gibt an, ob die Klassifikation klini
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#c "c"
-* $UICC#p "p"
-* $UICC#u "u"
+* $UICC-v#c "c"
+* $UICC-v#p "p"
+* $UICC-v#u "u"

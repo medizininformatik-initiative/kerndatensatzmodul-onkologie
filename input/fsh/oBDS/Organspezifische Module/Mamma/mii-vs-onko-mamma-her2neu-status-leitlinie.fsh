@@ -9,4 +9,4 @@ Description: "Value Set für Her2neu Status nach S3-Leitlinie und ASCO/CAP Guide
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie
+* include codes from system $mii-cs-onko-mamma-her2neu-status-leitlinie-v

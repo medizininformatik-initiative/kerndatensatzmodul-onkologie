@@ -14,6 +14,7 @@ Usage: #definition
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc"
 * targetUri = "http://snomed.info/sct?fhir_vs=isa/1352503003"
 * group.source = "https://www.uicc.org/resources/tnm"
+* insert CMSourceVersionOnko(group)
 * group.target = "http://snomed.info/sct"
 * group.targetVersion = "http://snomed.info/sct/900000000000207008/version/20261001"
 * group.element[+].code = #y

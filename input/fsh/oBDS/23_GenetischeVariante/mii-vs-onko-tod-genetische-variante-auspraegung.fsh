@@ -9,4 +9,4 @@ Description: "Value Set für oBDS-Codes für Ausprägung der Genetischen Variant
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-genetische-variante-auspraegung
+* include codes from system $mii-cs-onko-genetische-variante-auspraegung-v

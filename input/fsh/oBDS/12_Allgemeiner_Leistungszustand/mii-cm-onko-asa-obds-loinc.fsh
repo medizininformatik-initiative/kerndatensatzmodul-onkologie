@@ -72,3 +72,5 @@ Usage: #definition
     * target[+]
       * equivalence = #unmatched
       * comment = "Kein entsprechender LOINC-Code für 'Unbekannt' verfügbar"
+// group defined with indented rules above; pin the source version here
+* insert CMSourceVersionOnko(group[0])

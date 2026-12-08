@@ -9,4 +9,4 @@ Description: "Value Set für oBDS-Rezeptorstatus Mamma"
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie
+* include codes from system $mii-cs-onko-mamma-rezeptorstatus-leitlinie-v

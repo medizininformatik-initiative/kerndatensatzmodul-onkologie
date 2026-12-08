@@ -9,8 +9,8 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-therapie-stellungzurop#O "ohne Bezug zur operativen Therapie"
-* $mii-cs-onko-therapie-stellungzurop#A "adjuvant"
-* $mii-cs-onko-therapie-stellungzurop#N "neoadjuvant"
-* $mii-cs-onko-therapie-stellungzurop#I "intraoperativ"
-* $mii-cs-onko-therapie-stellungzurop#S "Sonstiges"
+* $mii-cs-onko-therapie-stellungzurop-v#O "ohne Bezug zur operativen Therapie"
+* $mii-cs-onko-therapie-stellungzurop-v#A "adjuvant"
+* $mii-cs-onko-therapie-stellungzurop-v#N "neoadjuvant"
+* $mii-cs-onko-therapie-stellungzurop-v#I "intraoperativ"
+* $mii-cs-onko-therapie-stellungzurop-v#S "Sonstiges"

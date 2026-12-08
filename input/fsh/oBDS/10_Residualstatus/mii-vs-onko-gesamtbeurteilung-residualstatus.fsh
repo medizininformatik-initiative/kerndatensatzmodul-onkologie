@@ -9,4 +9,4 @@ Description: "Value Set für oBDS-Codes für die Gesamtbeurteilung des Residuals
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-residualstatus
+* include codes from system $mii-cs-onko-residualstatus-v

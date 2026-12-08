@@ -9,4 +9,4 @@ Description: "oBDS-spezifisches ValueSet für Klassifikation von Strahlenart bei
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-strahlenart
+* include codes from system $mii-cs-onko-strahlentherapie-strahlenart-v

@@ -9,9 +9,9 @@ Description: "Value Set für oBDS-Codes für Klassifikation von Intention der OP
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-intention#K "kurativ"
-* $mii-cs-onko-intention#P "palliativ"
-* $mii-cs-onko-intention#D "diagnostisch"
-* $mii-cs-onko-intention#R "Revision/Komplikation"
-* $mii-cs-onko-intention#S "Sonstiges"
-* $mii-cs-onko-intention#X "fehlende Angabe"
+* $mii-cs-onko-intention-v#K "kurativ"
+* $mii-cs-onko-intention-v#P "palliativ"
+* $mii-cs-onko-intention-v#D "diagnostisch"
+* $mii-cs-onko-intention-v#R "Revision/Komplikation"
+* $mii-cs-onko-intention-v#S "Sonstiges"
+* $mii-cs-onko-intention-v#X "fehlende Angabe"

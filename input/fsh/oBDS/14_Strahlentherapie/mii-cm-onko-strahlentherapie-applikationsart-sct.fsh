@@ -15,6 +15,7 @@ Usage: #definition
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-applikationsart"
 * targetUri = "http://snomed.info/sct?fhir_vs"
 * group[+].source = $mii-cs-onko-strahlentherapie-applikationsart
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct"
 * group[=].targetVersion = "http://snomed.info/sct/900000000000207008/version/20261001"
 

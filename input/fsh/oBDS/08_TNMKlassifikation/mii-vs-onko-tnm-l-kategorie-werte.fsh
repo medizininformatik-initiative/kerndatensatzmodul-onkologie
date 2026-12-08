@@ -9,6 +9,6 @@ Description: "Das ValueSet enthält die TNM Codes für die Beurteilung der Lymph
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#L0 "L0"
-* $UICC#L1 "L1"
-* $UICC#LX "LX"
+* $UICC-v#L0 "L0"
+* $UICC-v#L1 "L1"
+* $UICC-v#LX "LX"
