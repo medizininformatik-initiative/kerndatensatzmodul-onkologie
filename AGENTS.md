@@ -60,7 +60,7 @@ tags; go-publish.yml is the manual formal publication. Terminology comes from SU
   uploads them unchanged; before trusting a run compare the artifact MD5 and require txlog.html.
 - Never float a version (#current, #latest, #dev) in `ig.ini` or a dependency; the convention
   check fails, and a rebuild years later must reproduce the same site.
-- Do not edit the vendored `ig-template/` or the catalog skills in `skills/`; CI fails on drift.
+- Do not edit the vendored catalog skills in `skills/`; CI fails on drift.
   Fix upstream and bump the pin with the sync script in `scripts/`.
 - Published packages are permanent. Never publish to Simplifier or the registry unless asked.
 - Example instances contain synthetic data only; never real or realistic patient data.

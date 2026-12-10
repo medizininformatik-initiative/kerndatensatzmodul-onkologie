@@ -176,7 +176,7 @@ dependencies:
   # Canonical Resource Management Infrastructure — required by the CRMI
   # profiles claimed under meta.profile above (kerndatensatz-basis pins the
   # same 2.0.0).
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # ── Modul-Dependencies (Quelle: sushi-config v2026.0.3; floating Pins lt. fhirpkg.lock.json 2026-03-28 aufgelöst) ──
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
@@ -200,10 +200,10 @@ dependencies:
   # when this pin drifts from what the pinned meta package ships (meta
   # 2026.0.0 pins none yet), and the Monday dependency check proposes newer
   # releases like for every other pin.
-  hl7.terminology.r4: 7.3.0
+  hl7.terminology.r4: 7.5.0
   # HL7 Extensions Pack — same rationale and same drift watch as
   # hl7.terminology.r4 above.
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 #
 #
 # The pages property corresponds to IG.definition.page. SUSHI can
