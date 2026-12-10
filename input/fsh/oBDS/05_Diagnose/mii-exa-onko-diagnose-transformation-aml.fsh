@@ -34,7 +34,7 @@ Title: "MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)"
 * verificationStatus.coding[primaertumorDiagnosesicherung].display = "histologische Untersuchung eines Primärtumors"
 * code.coding[icd10-gm] = $ICD10GM#C92.0 "Akute myeloblastische Leukämie [AML]"
 * code.coding[icd10-gm].version = "2025"
-* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3#9895/3 "Akute myeloische Leukämie mit myelodysplasieassoziierten Veränderungen"
+* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3#9895/3 "Akute myeloische Leukämie mit Myelodysplasie-ähnlichen Veränderungen"
 * extension[morphology-behavior-icdo3].valueCodeableConcept.coding.version = "2019"
 * subject = Reference(Patient/example)
 * recordedDate = "2025-06-02"

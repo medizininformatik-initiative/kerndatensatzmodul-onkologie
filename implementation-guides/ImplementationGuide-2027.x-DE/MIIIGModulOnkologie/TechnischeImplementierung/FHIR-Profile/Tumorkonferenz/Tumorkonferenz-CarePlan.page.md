@@ -33,10 +33,10 @@ Für detaillierte molekulare Tumorboards mit strukturierten Therapieprotokollen:
 
 Beide Slices teilen die gemeinsamen CarePlan-Elemente:
 * **Patient-Referenz**: `subject`
-* **Primärdiagnose-Referenz**: `addresses`
+* **Diagnose Primärtumor-Referenz**: `addresses`
 * **Tumorboard-Kategorie**: `category` nach oBDS 18.2
 * **Datum**: `created` gemäß oBDS 18.1
-* **Zusätzliche Informationen**: `supportingInfo` für relevante Verlaufs-Stagings
+* **Zusätzliche Informationen**: `supportingInfo` für den besprochenen Zustand - vorzugsweise die Verlauf-Observation (zuletzt strukturiert dokumentierter Zustand zum Zeitpunkt der Konferenz), außerdem TNM-Klassifikationen (auch synthetisiert) und Befunde; weitere Observations und DiagnosticReports sind zulässig (Zieltypen seit Ballot HDB-680 im Profil benannt)
 
 ### Status-Management
 
@@ -54,7 +54,7 @@ Die CarePlan-Ressource sieht eine verpflichtende Angabe des `status`-Elements ei
 #### Für extended Slice (molekulare Tumorboards):
 Status-Tracking erfolgt in den referenzierten Ressourcen (RequestGroup, MedicationRequest, ServiceRequest). `activity.progress` kann für narrative Fortschrittsnotizen verwendet werden.
 
-Jede Tumorkonferenz mit Therapieempfehlung SOLL als einzelne Ressource gespeichert und über `CarePlan.addresses(Reference(Condition))` auf die Primärdiagnose referenzieren. 
+Jede Tumorkonferenz mit Therapieempfehlung SOLL als einzelne Ressource gespeichert und über `CarePlan.addresses(Reference(Condition))` auf die Diagnose Primärtumor referenzieren. 
 
 ### FHIR Invariant Management
 

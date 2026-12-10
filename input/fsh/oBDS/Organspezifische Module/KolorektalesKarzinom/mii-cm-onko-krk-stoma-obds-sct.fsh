@@ -4,12 +4,14 @@ Usage: #definition
 Title: "Mapping oBDS Stoma-Anzeichnung zu SNOMED CT"
 Description: "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNOMED CT"
 * insert OnkoCRMIConceptMap
+* date = "2026-09-15"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true
 * insert Version
 
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-stoma-anzeichnung"
+* targetUri = "http://snomed.info/sct?fhir_vs"
 
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung"
 * group[=].target = "http://snomed.info/sct"

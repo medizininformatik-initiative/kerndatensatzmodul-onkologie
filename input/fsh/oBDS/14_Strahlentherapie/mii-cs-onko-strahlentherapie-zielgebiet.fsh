@@ -10,7 +10,6 @@ Description: "oBDS-spezifisches Codesystem für Klassifikation von Zielgebiet vo
 * insert PR_CS_VS_Version
 * insert OnkoCRMICodeSystem
 * ^caseSensitive = true
-* ^valueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-zielgebiet"
 * ^content = #complete
 // Bereich: ZNS
 * #1.1 "Ganzhirn (Neurokranium, inklusive Meningen)"

@@ -28,7 +28,7 @@
           {
             "system": "http://terminology.hl7.org/CodeSystem/icd-o-3",
             "code": "8500/3",
-            "display": "Infiltrating duct carcinoma, NOS",
+            "display": "Invasives duktales Karzinom o.n.A.",
             "version": "2019"
           }
         ],
@@ -98,5 +98,28 @@
   "subject": {
     "reference": "Patient/example"
   },
-  "recordedDate": "2020-02-16"
+  "recordedDate": "2020-02-16",
+  "evidence": [
+    {
+      "detail": [
+        {
+          "reference": "Observation/mii-exa-onko-tnm-klassifikation-TisN0M0"
+        }
+      ]
+    },
+    {
+      "detail": [
+        {
+          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
+        }
+      ]
+    },
+    {
+      "detail": [
+        {
+          "reference": "DiagnosticReport/mii-exa-onko-befund-1"
+        }
+      ]
+    }
+  ]
 }

@@ -174,6 +174,7 @@
   },
   "status": "active",
   "experimental": false,
+  "date": "2026-09-15",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -246,6 +247,38 @@
         "id": "Condition.extension:Feststellungsdatum",
         "path": "Condition.extension",
         "sliceName": "Feststellungsdatum",
+        "short": "Diagnosedatum",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Diagnosedatum"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Asserted date"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            }
+          ]
+        },
+        "definition": "Datum der Erstdiagnose gemäß oBDS 5.6: der Zeitpunkt, an dem der Tumor erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde. Nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs. Ab wann eine Diagnose hinreichend klinisch gesichert ist, liegt im Ermessen der Behandelnden; das Datum fällt daher nicht zwingend mit der histologischen Sicherung zusammen. Verdachtsdiagnosen werden nicht gemeldet. Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der ENCR-Empfehlung zum Inzidenzdatum von 2022 bestimmt (Manual der Tumordokumentation, Plattform §65c, Tumorzuordnung).",
         "min": 1,
         "mapping": [
           {
@@ -670,7 +703,7 @@
           {
             "key": "onko-icd-meldepflicht",
             "severity": "warning",
-            "human": "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für eine onkologische Primärdiagnose.",
+            "human": "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für die Diagnose eines Primärtumors.",
             "expression": "$this.memberOf('https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icd10-meldepflichtige-tumoren')",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
           }
@@ -873,7 +906,6 @@
       {
         "id": "Condition.evidence",
         "path": "Condition.evidence",
-        "max": "1",
         "mustSupport": true
       },
       {
@@ -897,7 +929,7 @@
             }
           ]
         },
-        "definition": "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen",
+        "definition": "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig",
         "_definition": {
           "extension": [
             {
@@ -909,7 +941,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen"
+                  "valueString": "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig"
                 }
               ]
             }
@@ -919,6 +951,8 @@
           {
             "code": "Reference",
             "targetProfile": [
+              "http://hl7.org/fhir/StructureDefinition/Observation",
+              "http://hl7.org/fhir/StructureDefinition/DiagnosticReport",
               "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose"
             ]
           }

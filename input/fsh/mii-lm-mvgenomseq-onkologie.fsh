@@ -204,6 +204,10 @@ Instance: mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor
 InstanceOf: ConceptMap
 Usage: #definition
 * insert OnkoCRMIConceptMap
+* insert Version
+* date = "2026-09-15"
+* title = "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq"
+* description = "Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq)."
 * status = #draft
 // einzige CM ohne experimental (QA-Befund) — analog zur Schwester
 // mii-cm-onkologie-to-mvgenomseq als draft/experimental gekennzeichnet

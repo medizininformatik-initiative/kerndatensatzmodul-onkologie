@@ -17,7 +17,7 @@ Title: "MII EXA Onkologie Tumormarker CEA"
 Description: "CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster <LOINC>_<Meldungs-ID> für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker)
 * identifier[analyseBefundCode].type = http://terminology.hl7.org/CodeSystem/v2-0203#OBI
-* identifier[analyseBefundCode].system = "https://example.org/fhir/sid/onko-tumormarker-befunde"
+* identifier[analyseBefundCode].system = "https://www.medizininformatik-initiative.de/fhir/sid/onko-tumormarker-befunde"
 * identifier[analyseBefundCode].value = "2039-6_M2026-0042"
 * identifier[analyseBefundCode].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[analyseBefundCode].assigner.identifier.value = "DIZ-ID"

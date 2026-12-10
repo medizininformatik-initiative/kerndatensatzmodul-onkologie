@@ -160,10 +160,10 @@
       }
     },
     {
-      "fullUrl": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3",
+      "fullUrl": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2",
       "resource": {
         "resourceType": "Observation",
-        "id": "mii-exa-onko-tnm-bundle-legacy-n-cN3",
+        "id": "mii-exa-onko-tnm-bundle-legacy-n-cN2",
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0-ballot.1"
@@ -173,8 +173,8 @@
           "coding": [
             {
               "system": "https://www.uicc.org/resources/tnm",
-              "code": "N3",
-              "display": "N3"
+              "code": "N2",
+              "display": "N2"
             }
           ]
         },
@@ -284,10 +284,10 @@
       }
     },
     {
-      "fullUrl": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0",
+      "fullUrl": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0",
       "resource": {
         "resourceType": "Observation",
-        "id": "mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0",
+        "id": "mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0",
         "meta": {
           "profile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"
@@ -326,7 +326,7 @@
             "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-t-cT2"
           },
           {
-            "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"
+            "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2"
           },
           {
             "reference": "Observation/mii-exa-onko-tnm-bundle-legacy-m-cM0"

@@ -47,6 +47,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -147,6 +148,10 @@
       }
     }
   ],
+  "version": "2027.0.0-ballot.1",
+  "date": "2026-09-15",
+  "title": "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq",
+  "description": "Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq).",
   "status": "draft",
   "experimental": true,
   "sourceCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onkologie/StructureDefinition/mii-pr-onko-diagnose-primaertumor",

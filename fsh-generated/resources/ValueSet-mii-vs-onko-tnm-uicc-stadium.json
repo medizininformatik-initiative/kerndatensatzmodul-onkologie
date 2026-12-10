@@ -50,6 +50,7 @@
     }
   ],
   "version": "2027.0.0-ballot.1",
+  "date": "2026-09-15",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -70,6 +71,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -196,6 +198,10 @@
             "display": "Stadium I"
           },
           {
+            "code": "IA",
+            "display": "Stadium IA"
+          },
+          {
             "code": "IA1",
             "display": "Stadium IA1"
           },
@@ -284,12 +290,24 @@
             "display": "Stadium IIIC2"
           },
           {
+            "code": "IIID",
+            "display": "Stadium IIID"
+          },
+          {
             "code": "IV",
             "display": "Stadium IV"
           },
           {
             "code": "IVA",
             "display": "Stadium IVA"
+          },
+          {
+            "code": "IVA1",
+            "display": "Stadium IVA1"
+          },
+          {
+            "code": "IVA2",
+            "display": "Stadium IVA2"
           },
           {
             "code": "IVB",

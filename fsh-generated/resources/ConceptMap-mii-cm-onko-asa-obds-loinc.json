@@ -47,6 +47,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -147,6 +148,7 @@
       }
     }
   ],
+  "date": "2026-09-15",
   "version": "2027.0.0-ballot.1",
   "name": "MII_CM_Onko_ASA_oBDS_LOINC",
   "title": "MII CM Onkologie ASA oBDS zu LOINC",

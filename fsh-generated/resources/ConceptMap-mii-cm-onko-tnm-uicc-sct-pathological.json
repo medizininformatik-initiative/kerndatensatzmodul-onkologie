@@ -47,6 +47,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -154,7 +155,9 @@
   "copyright": "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "experimental": true,
   "date": "2026-11-04",
-  "description": "Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "description": "Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "sourceCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc",
+  "targetUri": "http://snomed.info/sct?fhir_vs=isa/1352503003",
   "group": [
     {
       "source": "https://www.uicc.org/resources/tnm",
@@ -166,8 +169,8 @@
           "display": "y",
           "target": [
             {
-              "code": "421755005",
-              "display": "Tumor staging descriptor y (tumor staging)",
+              "code": "1380184000",
+              "display": "y (UICC)",
               "equivalence": "equivalent"
             }
           ]
@@ -177,8 +180,8 @@
           "display": "r",
           "target": [
             {
-              "code": "421188008",
-              "display": "Tumor staging descriptor r (tumor staging)",
+              "code": "1380183006",
+              "display": "r (UICC)",
               "equivalence": "equivalent"
             }
           ]
@@ -188,8 +191,8 @@
           "display": "a",
           "target": [
             {
-              "code": "421426001",
-              "display": "Tumor staging descriptor a (tumor staging)",
+              "code": "1380182001",
+              "display": "a (UICC)",
               "equivalence": "equivalent"
             }
           ]
@@ -692,8 +695,9 @@
           "display": "m",
           "target": [
             {
-              "equivalence": "unmatched",
-              "comment": "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
+              "code": "1380157001",
+              "display": "m (UICC)",
+              "equivalence": "equivalent"
             }
           ]
         },
@@ -1063,7 +1067,7 @@
           "target": [
             {
               "equivalence": "unmatched",
-              "comment": "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+              "comment": "Nur präkoordiniert verfügbar (z. B. pN0(mol-) 1380146006), kein Einzelwert für das Suffix."
             }
           ]
         },
@@ -1072,8 +1076,9 @@
           "display": "sn",
           "target": [
             {
-              "equivalence": "unmatched",
-              "comment": "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+              "code": "1380160008",
+              "display": "sn (UICC)",
+              "equivalence": "equivalent"
             }
           ]
         },
