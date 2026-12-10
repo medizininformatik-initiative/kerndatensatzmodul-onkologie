@@ -212,7 +212,7 @@
     },
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
@@ -254,13 +254,13 @@
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.3.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
