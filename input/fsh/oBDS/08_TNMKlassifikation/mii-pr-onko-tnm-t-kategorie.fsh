@@ -98,7 +98,10 @@ Description: "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors
 // m_Symbol neben "m" die Anzahl 2-999. Eine Zahl ist kein Code - daher valueInteger
 // statt einer Aufzaehlung (2)...(n) im ValueSet. oBDS fuehrt entweder "m" oder eine
 // Zahl: "m" -> multipleTumoren, Zahl -> anzahlTumoren.
-* component[anzahlTumoren].code = $LNC#42032-3 "Number of tumors at diagnosis Cancer"
+// Component-Code SCT 443748007: generisch, weder an ein Praeparat gebunden (anders als
+// 1264481003 / 246214002 "... in excised tissue specimen", die nur fuer pT passen)
+// noch an den Diagnosezeitpunkt (anders als LOINC 42032-3 "Number of tumors at diagnosis").
+* component[anzahlTumoren].code = $SCT#443748007 "Number of malignant neoplasm foci"
 * component[anzahlTumoren].value[x] only integer
 * component[anzahlTumoren].valueInteger 1..1
 * component[anzahlTumoren].valueInteger ^minValueInteger = 2

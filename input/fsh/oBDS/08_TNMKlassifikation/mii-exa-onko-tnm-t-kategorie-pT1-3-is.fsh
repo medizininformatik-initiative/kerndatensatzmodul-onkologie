@@ -12,7 +12,7 @@ Title: "MII EXA Onkologie TNM T-Kategorie pT1(3,is)"
 * effectiveDateTime = "2024-01-11"
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
 * valueCodeableConcept = $UICC#T1 "T1"
-* component[anzahlTumoren].code = $LNC#42032-3 "Number of tumors at diagnosis Cancer"
+* component[anzahlTumoren].code = $SCT#443748007 "Number of malignant neoplasm foci"
 * component[anzahlTumoren].valueInteger = 3
 * component[inSituAnteil].code = MII_CS_Onko_TNM_In_Situ_Anteil#in-situ-anteil "In-situ-Anteil"
 * component[inSituAnteil].valueCodeableConcept = $UICC#is "(is)"

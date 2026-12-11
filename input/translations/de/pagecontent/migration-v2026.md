@@ -53,8 +53,8 @@ als unbehandelte.
 modifierExtension an der referenzierten Kategorie setzen; das m-Symbol wird zu
 einer Component an der T-Kategorie: `(m)` zur `component[multipleTumoren]`
 (Component-Code LOINC `42030-7`, Wert `m` aus dem UICC-CodeSystem), eine Anzahl
-`(2)`, `(3)` … zur `component[anzahlTumoren]` (LOINC `42032-3`,
-`valueInteger`). Der Schritt ist mechanisch
+`(2)`, `(3)` … zur `component[anzahlTumoren]` (SNOMED CT
+`443748007`, `valueInteger`). Der Schritt ist mechanisch
 und skriptbar, da die Symbol-Beobachtungen die Zielkategorie eindeutig
 referenzieren.
 

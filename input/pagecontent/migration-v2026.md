@@ -52,8 +52,8 @@ reads neoadjuvantly pre-treated findings as untreated ones.
 corresponding modifierExtension on the referenced category; the m symbol
 becomes a component on the T category: `(m)` becomes `component[multipleTumoren]`
 (component code LOINC `42030-7`, value `m` from the UICC code system), a count
-`(2)`, `(3)` … becomes `component[anzahlTumoren]` (LOINC `42032-3`,
-`valueInteger`). The step is mechanical and
+`(2)`, `(3)` … becomes `component[anzahlTumoren]` (SNOMED CT
+`443748007`, `valueInteger`). The step is mechanical and
 scriptable, since the symbol observations reference their target category
 unambiguously.
 
