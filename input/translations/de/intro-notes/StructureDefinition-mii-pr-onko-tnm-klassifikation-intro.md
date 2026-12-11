@@ -48,7 +48,7 @@ oder *die Kategorie selbst* ist:
 |---|---|---|
 | **c/p-Präfix** | Wie wurde die Kategorie festgestellt? | Extension am `code` der Kategorie |
 | **y-, r-, a-Präfix** | binäres Präfix — trifft zu oder nicht (multimodale Vortherapie, Rezidiv, Autopsie) | **`modifierExtension`** an der jeweiligen Kategorie (sie verändern die Interpretation des Werts) |
-| **(m)-Suffix** | **wertetragend**: multiple Primärtumoren, oBDS 8.10 — `(m)`, `(2)`, `(3)`, `(4)` | **`component[multipleTumoren]`** an der T-Kategorie (LOINC `42030-7` als Component-Code, Wert aus dem UICC-CodeSystem) — das Suffix ist T-exklusiv |
+| **(m)-Suffix** | **wertetragend**: multiple Primärtumoren, oBDS 8.10 — `(m)` oder eine Anzahl `(2)`…`(999)`, optional mit dem Zusatz `is` | an der T-Kategorie, das Suffix ist T-exklusiv: **`component[multipleTumoren]`** für `(m)` (LOINC `42030-7`, Wert `m` aus dem UICC-CodeSystem), **`component[anzahlTumoren]`** für eine Anzahl (LOINC `42032-3`, `valueInteger`), **`component[inSituAnteil]`** für den Zusatz `is` |
 | **Kategoriewert** (T2, N0, M1c …) | die Kategorie selbst | Dual-Coding im `valueCodeableConcept`: `uicc` (1..1) + optional `snomed-ct` (0..1) |
 
 **Warum das (m)-Symbol anders aussieht als y/r/a.** Es ist kein Präsenz-Flag,

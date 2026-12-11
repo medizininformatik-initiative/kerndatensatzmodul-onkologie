@@ -84,13 +84,28 @@ Description: "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors
 * component ^slicing.rules = #open
 * component contains
     multipleTumoren 0..1 MS and
+    anzahlTumoren 0..1 MS and
     inSituAnteil 0..1 MS
 * component[multipleTumoren].code = $LNC#42030-7 "Multiple tumors reported as single primary Cancer"
 * component[multipleTumoren].value[x] only CodeableConcept
-* component[multipleTumoren].valueCodeableConcept from MII_VS_Onko_TNM_m_Symbol (required)
-* component[multipleTumoren].valueCodeableConcept ^comment = "(m) = multiple Tumoren ohne Angabe der Zahl; (2)/(3)/(4) = Anzahl der multiplen Tumoren; nicht angegeben = keine multiplen Tumoren. Der oBDS-Zusatz is (zusaetzlicher In-situ-Anteil) gehoert nicht hierher, sondern in die Component inSituAnteil. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|; fuer die Zaehlvarianten gibt es keine Entsprechung, daher hier kein Dual-Coding."
+* component[multipleTumoren].valueCodeableConcept 1..1
+* component[multipleTumoren].valueCodeableConcept = $UICC#m
+* component[multipleTumoren].valueCodeableConcept ^comment = "(m) = multiple Tumoren ohne Angabe der Zahl; nicht angegeben = keine multiplen Tumoren oder Anzahl in der Component anzahlTumoren dokumentiert. Eine bekannte Anzahl gehoert in die Component anzahlTumoren - der oBDS-Zusatz is (zusaetzlicher In-situ-Anteil) in die Component inSituAnteil. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|."
 * insert Label(component[multipleTumoren], Multiple Primaertumoren als m-Suffix, Multiple Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - UICC-m-Suffix der T-Kategorie)
 * insert Translation(component[multipleTumoren] ^short, de-DE, Multiple Primaertumoren - m-Suffix)
+
+// Anzahl der multiplen Primaertumoren (oBDS 8.10, HDB-1004): oBDS erlaubt im Feld
+// m_Symbol neben "m" die Anzahl 2-999. Eine Zahl ist kein Code - daher valueInteger
+// statt einer Aufzaehlung (2)...(n) im ValueSet. oBDS fuehrt entweder "m" oder eine
+// Zahl: "m" -> multipleTumoren, Zahl -> anzahlTumoren.
+* component[anzahlTumoren].code = $LNC#42032-3 "Number of tumors at diagnosis Cancer"
+* component[anzahlTumoren].value[x] only integer
+* component[anzahlTumoren].valueInteger 1..1
+* component[anzahlTumoren].valueInteger ^minValueInteger = 2
+* component[anzahlTumoren].valueInteger ^maxValueInteger = 999
+* component[anzahlTumoren].valueInteger ^comment = "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird stattdessen die Component multipleTumoren mit (m) angegeben. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil."
+* insert Label(component[anzahlTumoren], Anzahl multipler Primaertumoren, Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - Zahl im UICC-m-Suffix der T-Kategorie)
+* insert Translation(component[anzahlTumoren] ^short, de-DE, Anzahl multipler Primaertumoren)
 
 // Zusaetzlicher In-situ-Anteil, UICC-Zusatz (is) (oBDS 8.10, HDB-1004): oBDS fuehrt
 // m/Anzahl und is im selben Feld m_Symbol ("m,is", "3,is", "is"), fachlich sind es
@@ -101,7 +116,7 @@ Description: "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors
 * component[inSituAnteil].value[x] only CodeableConcept
 * component[inSituAnteil].valueCodeableConcept 1..1
 * component[inSituAnteil].valueCodeableConcept = $UICC#is
-* component[inSituAnteil].valueCodeableConcept ^comment = "Nicht angegeben = kein In-situ-Anteil dokumentiert; das Fehlen sagt nichts ueber die Invasivitaet des Tumors aus. oBDS-Mapping: m_Symbol 'is' -> nur diese Component; 'm,is' bzw. '3,is' -> multipleTumoren und diese Component."
+* component[inSituAnteil].valueCodeableConcept ^comment = "Nicht angegeben = kein In-situ-Anteil dokumentiert; das Fehlen sagt nichts ueber die Invasivitaet des Tumors aus. oBDS-Mapping: m_Symbol 'is' -> nur diese Component; 'm,is' -> multipleTumoren und diese Component; '3,is' -> anzahlTumoren und diese Component."
 * insert Label(component[inSituAnteil], Zusaetzlicher In-situ-Anteil als is-Zusatz, Zusaetzlicher In-situ-Anteil eines invasiven Primaertumors nach 8.10 oBDS 2021 - UICC-Zusatz is der T-Kategorie)
 * insert Translation(component[inSituAnteil] ^short, de-DE, Zusaetzlicher In-situ-Anteil - is-Zusatz)
 
@@ -120,5 +135,6 @@ Source: MII_PR_Onko_TNM_T_Kategorie
 * modifierExtension[yPraefix].valueCodeableConcept.coding.code -> "8.3" "TNM y-Symbol"
 * modifierExtension[rPraefix].valueCodeableConcept.coding.code -> "8.4" "TNM r-Symbol"
 * modifierExtension[aPraefix].valueCodeableConcept.coding.code -> "8.5" "TNM a-Symbol"
-* component[multipleTumoren].valueCodeableConcept.coding.code -> "8.10" "TNM m-Symbol (m bzw. Anzahl)"
+* component[multipleTumoren].valueCodeableConcept.coding.code -> "8.10" "TNM m-Symbol (m)"
+* component[anzahlTumoren].valueInteger -> "8.10" "TNM m-Symbol (Anzahl 2-999)"
 * component[inSituAnteil].valueCodeableConcept.coding.code -> "8.10" "TNM m-Symbol (Zusatz is)"
