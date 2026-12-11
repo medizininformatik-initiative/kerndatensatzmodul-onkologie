@@ -50,9 +50,11 @@ System, das die Extension ignoriert, liest neoadjuvant vorbehandelte Befunde
 als unbehandelte.
 
 **Migration.** Je vorhandener y-/r-/a-Symbol-Beobachtung die entsprechende
-modifierExtension an der referenzierten Kategorie setzen; das m-Symbol wird zur
-`component[multipleTumoren]` an der T-Kategorie (Component-Code LOINC
-`42030-7`, Wert weiterhin aus dem UICC-CodeSystem). Der Schritt ist mechanisch
+modifierExtension an der referenzierten Kategorie setzen; das m-Symbol wird zu
+einer Component an der T-Kategorie: `(m)` zur `component[multipleTumoren]`
+(Component-Code LOINC `42030-7`, Wert `m` aus dem UICC-CodeSystem), eine Anzahl
+`(2)`, `(3)` … zur `component[anzahlTumoren]` (SNOMED CT
+`443748007`, `valueInteger`). Der Schritt ist mechanisch
 und skriptbar, da die Symbol-Beobachtungen die Zielkategorie eindeutig
 referenzieren.
 

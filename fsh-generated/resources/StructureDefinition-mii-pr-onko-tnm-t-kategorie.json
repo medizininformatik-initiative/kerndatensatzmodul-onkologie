@@ -678,16 +678,195 @@
       {
         "id": "Observation.component:multipleTumoren.value[x]",
         "path": "Observation.component.value[x]",
-        "comment": "(m) = multiple Tumoren ohne Angabe der Zahl; (2)/(3)/(4) = Anzahl der multiplen Tumoren; nicht angegeben = keine multiplen Tumoren. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|; fuer die Zaehlvarianten gibt es keine Entsprechung, daher hier kein Dual-Coding.",
+        "comment": "(m) = multiple Tumoren ohne Angabe der Zahl; nicht angegeben = keine multiplen Tumoren oder Anzahl in der Component anzahlTumoren dokumentiert. Eine bekannte Anzahl gehoert in die Component anzahlTumoren - der oBDS-Zusatz is (zusaetzlicher In-situ-Anteil) in die Component inSituAnteil. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|.",
+        "min": 1,
         "type": [
           {
             "code": "CodeableConcept"
           }
         ],
-        "binding": {
-          "strength": "required",
-          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol"
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "m",
+              "system": "https://www.uicc.org/resources/tnm"
+            }
+          ]
         }
+      },
+      {
+        "id": "Observation.component:multipleTumoren.value[x].coding.code",
+        "path": "Observation.component.value[x].coding.code",
+        "mapping": [
+          {
+            "identity": "oBDS",
+            "map": "8.10",
+            "comment": "TNM m-Symbol (m)"
+          }
+        ]
+      },
+      {
+        "id": "Observation.component:anzahlTumoren",
+        "path": "Observation.component",
+        "sliceName": "anzahlTumoren",
+        "short": "Anzahl multipler Primaertumoren",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Anzahl multipler Primaertumoren"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - Zahl im UICC-m-Suffix der T-Kategorie",
+        "min": 0,
+        "max": "1",
+        "constraint": [
+          {
+            "key": "onko-tnm-anzahl-wert-oder-grund",
+            "severity": "error",
+            "human": "Entweder valueInteger oder dataAbsentReason muss angegeben sein (genau eines von beiden). dataAbsentReason ist nur zulässig, wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt.",
+            "expression": "(value.exists() xor dataAbsentReason.exists()) and (dataAbsentReason.exists() implies %resource.component.where(value.ofType(CodeableConcept).coding.where(system = 'https://www.uicc.org/resources/tnm' and code = 'm').exists()).exists())",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
+          }
+        ],
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:anzahlTumoren.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "443748007",
+              "system": "http://snomed.info/sct",
+              "display": "Number of malignant neoplasm foci"
+            }
+          ]
+        }
+      },
+      {
+        "id": "Observation.component:anzahlTumoren.value[x]",
+        "path": "Observation.component.value[x]",
+        "comment": "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird die Component multipleTumoren mit (m) angegeben - diese Component kann dann zusaetzlich mit dataAbsentReason statt Wert gefuehrt werden. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil.",
+        "type": [
+          {
+            "code": "integer"
+          }
+        ],
+        "minValueInteger": 2,
+        "maxValueInteger": 999,
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "oBDS",
+            "map": "8.10",
+            "comment": "TNM m-Symbol (Anzahl 2-999)"
+          }
+        ]
+      },
+      {
+        "id": "Observation.component:anzahlTumoren.dataAbsentReason",
+        "path": "Observation.component.dataAbsentReason",
+        "short": "Grund fuer fehlende Anzahl",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Grund fuer fehlende Anzahl"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Nur wenn keine Anzahl angegeben ist. Nur zulaessig wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt. Code unknown bedeutet: die Anzahl der multiplen Primaertumoren ist nicht bekannt",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:inSituAnteil",
+        "path": "Observation.component",
+        "sliceName": "inSituAnteil",
+        "short": "Zusaetzlicher In-situ-Anteil als is-Zusatz",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Zusaetzlicher In-situ-Anteil - is-Zusatz"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Zusaetzlicher In-situ-Anteil eines invasiven Primaertumors nach 8.10 oBDS 2021 - UICC-Zusatz is der T-Kategorie",
+        "min": 0,
+        "max": "1",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:inSituAnteil.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "in-situ-anteil",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-in-situ-anteil",
+              "display": "In-situ-Anteil"
+            }
+          ]
+        }
+      },
+      {
+        "id": "Observation.component:inSituAnteil.value[x]",
+        "path": "Observation.component.value[x]",
+        "comment": "Nicht angegeben = kein In-situ-Anteil dokumentiert; das Fehlen sagt nichts ueber die Invasivitaet des Tumors aus. oBDS-Mapping: m_Symbol 'is' -> nur diese Component; 'm,is' -> multipleTumoren und diese Component; '3,is' -> anzahlTumoren und diese Component.",
+        "min": 1,
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "is",
+              "system": "https://www.uicc.org/resources/tnm"
+            }
+          ]
+        }
+      },
+      {
+        "id": "Observation.component:inSituAnteil.value[x].coding.code",
+        "path": "Observation.component.value[x].coding.code",
+        "mapping": [
+          {
+            "identity": "oBDS",
+            "map": "8.10",
+            "comment": "TNM m-Symbol (Zusatz is)"
+          }
+        ]
       }
     ]
   }

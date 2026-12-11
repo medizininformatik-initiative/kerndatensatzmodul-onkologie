@@ -50,8 +50,10 @@ reads neoadjuvantly pre-treated findings as untreated ones.
 
 **Migration.** For each existing y/r/a symbol observation, set the
 corresponding modifierExtension on the referenced category; the m symbol
-becomes `component[multipleTumoren]` on the T category (component code LOINC
-`42030-7`, value still from the UICC code system). The step is mechanical and
+becomes a component on the T category: `(m)` becomes `component[multipleTumoren]`
+(component code LOINC `42030-7`, value `m` from the UICC code system), a count
+`(2)`, `(3)` … becomes `component[anzahlTumoren]` (SNOMED CT
+`443748007`, `valueInteger`). The step is mechanical and
 scriptable, since the symbol observations reference their target category
 unambiguously.
 
