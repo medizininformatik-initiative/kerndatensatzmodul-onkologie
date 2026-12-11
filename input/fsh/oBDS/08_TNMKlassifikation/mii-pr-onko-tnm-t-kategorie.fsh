@@ -103,12 +103,16 @@ Description: "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors
 // noch an den Diagnosezeitpunkt (anders als LOINC 42032-3 "Number of tumors at diagnosis").
 * component[anzahlTumoren].code = $SCT#443748007 "Number of malignant neoplasm foci"
 * component[anzahlTumoren].value[x] only integer
-* component[anzahlTumoren].valueInteger 1..1
+* component[anzahlTumoren] obeys onko-tnm-anzahl-wert-oder-grund
+* component[anzahlTumoren].valueInteger 0..1 MS
 * component[anzahlTumoren].valueInteger ^minValueInteger = 2
 * component[anzahlTumoren].valueInteger ^maxValueInteger = 999
-* component[anzahlTumoren].valueInteger ^comment = "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird stattdessen die Component multipleTumoren mit (m) angegeben. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil."
+* component[anzahlTumoren].valueInteger ^comment = "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird die Component multipleTumoren mit (m) angegeben - diese Component kann dann zusaetzlich mit dataAbsentReason statt Wert gefuehrt werden. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil."
 * insert Label(component[anzahlTumoren], Anzahl multipler Primaertumoren, Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - Zahl im UICC-m-Suffix der T-Kategorie)
 * insert Translation(component[anzahlTumoren] ^short, de-DE, Anzahl multipler Primaertumoren)
+* component[anzahlTumoren].dataAbsentReason MS
+* insert Label(component[anzahlTumoren].dataAbsentReason, Grund fuer fehlende Anzahl, Nur wenn keine Anzahl angegeben ist. Nur zulaessig wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt. Code unknown bedeutet: die Anzahl der multiplen Primaertumoren ist nicht bekannt)
+* insert Translation(component[anzahlTumoren].dataAbsentReason ^short, de-DE, Grund fuer fehlende Anzahl)
 
 // Zusaetzlicher In-situ-Anteil, UICC-Zusatz (is) (oBDS 8.10, HDB-1004): oBDS fuehrt
 // m/Anzahl und is im selben Feld m_Symbol ("m,is", "3,is", "is"), fachlich sind es

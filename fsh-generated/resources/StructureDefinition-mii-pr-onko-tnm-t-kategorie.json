@@ -730,6 +730,15 @@
         "definition": "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - Zahl im UICC-m-Suffix der T-Kategorie",
         "min": 0,
         "max": "1",
+        "constraint": [
+          {
+            "key": "onko-tnm-anzahl-wert-oder-grund",
+            "severity": "error",
+            "human": "Entweder valueInteger oder dataAbsentReason muss angegeben sein (genau eines von beiden). dataAbsentReason ist nur zulässig, wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt.",
+            "expression": "(value.exists() xor dataAbsentReason.exists()) and (dataAbsentReason.exists() implies %resource.component.where(value.ofType(CodeableConcept).coding.where(system = 'https://www.uicc.org/resources/tnm' and code = 'm').exists()).exists())",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
+          }
+        ],
         "mustSupport": true
       },
       {
@@ -748,8 +757,7 @@
       {
         "id": "Observation.component:anzahlTumoren.value[x]",
         "path": "Observation.component.value[x]",
-        "comment": "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird stattdessen die Component multipleTumoren mit (m) angegeben. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil.",
-        "min": 1,
+        "comment": "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird die Component multipleTumoren mit (m) angegeben - diese Component kann dann zusaetzlich mit dataAbsentReason statt Wert gefuehrt werden. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil.",
         "type": [
           {
             "code": "integer"
@@ -757,6 +765,7 @@
         ],
         "minValueInteger": 2,
         "maxValueInteger": 999,
+        "mustSupport": true,
         "mapping": [
           {
             "identity": "oBDS",
@@ -764,6 +773,30 @@
             "comment": "TNM m-Symbol (Anzahl 2-999)"
           }
         ]
+      },
+      {
+        "id": "Observation.component:anzahlTumoren.dataAbsentReason",
+        "path": "Observation.component.dataAbsentReason",
+        "short": "Grund fuer fehlende Anzahl",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Grund fuer fehlende Anzahl"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Nur wenn keine Anzahl angegeben ist. Nur zulaessig wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt. Code unknown bedeutet: die Anzahl der multiplen Primaertumoren ist nicht bekannt",
+        "mustSupport": true
       },
       {
         "id": "Observation.component:inSituAnteil",
