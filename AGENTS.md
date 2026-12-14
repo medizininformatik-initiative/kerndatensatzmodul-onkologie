@@ -17,12 +17,11 @@ node scripts/convention-check.mjs         # MII metadata contract; M6 currently 
 bash scripts/language-model-check.sh      # EN-default / DE-translation language guard
 python3 .claude/scripts/analyze_validation.py validation.json   # categorise a downloaded CI validation.json
 bash .claude/scripts/qa_filter.sh         # dev-preview QA errors minus the known SU-TermServ noise
-gh run list --workflow="CI (FHIR Validation & Release)" --limit 5   # main.yml; artifact name: validation-output
+gh run list --workflow="FHIR validation" --limit 5   # validation.yml; artifact name: validation-output
 ```
 
-CI in `.github/workflows/`: main.yml runs the MII .NET QC plus an inlined Java validator over
-`fsh-generated/resources/` with the dependencies from `package.json`; validation.yml calls the
-MII reusable workflows; ig-publisher.yml deploys branch previews; module-release.yml reacts to
+CI in `.github/workflows/`: validation.yml calls the reusable workflows of the module template
+(MII .NET QC and the HL7 Java validator over `fsh-generated/resources/`); ig-publisher.yml deploys branch previews; module-release.yml reacts to
 tags; go-publish.yml is the manual formal publication. Terminology comes from SU-TermServ
 (mTLS client certificate) and falls back to tx.fhir.org without one.
 

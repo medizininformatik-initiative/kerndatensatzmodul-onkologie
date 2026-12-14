@@ -4,16 +4,16 @@ Relocated from the former CLAUDE.md (2026-11-16). The advisor.json rules in dept
 project skill `.claude/skills/fhir-validation/`; the IG-Publisher QA reports of all MII modules
 are covered by the user skill `mii-qa-reports`.
 
-## Two validation pipelines run in CI
+## Validation pipelines in CI
 
 | Workflow | What | Trigger |
 |---|---|---|
-| `.github/workflows/main.yml` "CI (FHIR Validation & Release)" | MII reusable .NET QC (`qc/custom.rules.yaml`) + an inlined HL7 Java validator over `fsh-generated/resources/*.json` with `-ig <dep>#<version>` for every dependency in `package.json`, terminology via a local NGINX mTLS proxy to the terminology server; also the tag-driven draft GitHub Release and the Zulip announcement (copied from the GenetischeTests module 2025-12-09) | push/PR to `dev`/`main`, tags `v*`, release published |
-| `.github/workflows/validation.yml` "FHIR validation" | the MII reusable workflows (`ci_dotnet_validation.yml`, `ci_java_validation.yml` pinned to a kerndatensatz-meta SHA) from the module template | push to `dev`/`main`, every PR |
+| `.github/workflows/validation.yml` "FHIR validation" | the MII reusable workflows (`ci_dotnet_validation.yml`, `ci_java_validation.yml`) of the module template, pinned to its release commit; .NET QC with `qc/custom.rules.yaml`, HL7 Java validator over `fsh-generated/resources` against SU-TermServ | push to `dev`/`main`, every PR |
 | `.github/workflows/ig-publisher.yml` | SUSHI + IG Publisher build, preview at `https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/branches/<branch>/` | push to any branch except `main` |
 
-The two Java validations overlap; `main.yml` is the one whose `validation-output` artifact the
-local tooling analyses. The .NET QC job is configured upstream to always pass; read its log.
+The Java validation uploads the `validation-output` artifact the local tooling analyses. The
+former `main.yml` (inlined validator, tag-driven draft release, Zulip announcement) was removed
+with the move to template v1.0.0. The .NET QC job is configured upstream to always pass; read its log.
 
 ## Local validation
 
@@ -35,7 +35,7 @@ certificate; without one validate against tx.fhir.org or omit `--tx`.
 ## Tracking a CI run
 
 The slash command `/commit-push-track-evaluate` (`.claude/commands/`) does: commit, push, poll the
-`main.yml` run for the commit, download the `validation-output` artifact into
+`validation.yml` run for the commit, download the `validation-output` artifact into
 `.validation-history/{timestamp}_{short_sha}/`, run the analysis script. `/validation-check` only
 does the last two steps for the latest run. Manually:
 

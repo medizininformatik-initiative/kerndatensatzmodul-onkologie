@@ -4,7 +4,7 @@
 
 [![FHIR Project on GitHub.com](https://img.shields.io/badge/FHIR_project_on_GitHub.com-kerndatensatzmodul--onkologie-green)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie) 
 
-[![CI (FHIR Validation)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/actions/workflows/main.yml/badge.svg)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/actions/workflows/main.yml)
+[![FHIR validation](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/actions/workflows/validation.yml/badge.svg)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/actions/workflows/validation.yml)
 
 Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Onkologie'. Die hier veröffentlichten FHIR-Profile und ImplemenationGuides dienen als zentrale und verbindliche Spezifikation für die syntaktische und semantische Kodierung der Modulinhalte.
 

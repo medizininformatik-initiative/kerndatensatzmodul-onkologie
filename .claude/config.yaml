@@ -142,7 +142,7 @@ versioning:
 # ═══════════════════════════════════════════════════════════════════════════════
 ci:
   # GitHub Actions workflow name for FHIR validation
-  workflow_name: "CI (FHIR Validation)"
+  workflow_name: "FHIR validation"
 
   # Artifact name containing validation results
   artifact_name: "validation-output"

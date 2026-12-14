@@ -14,7 +14,7 @@ Perform the complete workflow of committing, pushing, waiting for CI validation,
    - Note the commit SHA for tracking
 
 3. **Monitor CI validation**:
-   - Wait for the GitHub Actions workflow "CI (FHIR Validation)" to complete
+   - Wait for the GitHub Actions workflow "FHIR validation" to complete
    - Poll every 30 seconds for up to 10 minutes
    - **Use `run_in_background: true`** for the polling command to avoid user prompts
    - Use this polling pattern:
