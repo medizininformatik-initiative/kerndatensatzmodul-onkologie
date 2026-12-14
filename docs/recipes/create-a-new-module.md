@@ -51,8 +51,9 @@
    - `{{MODULE_NAME}}` — CamelCase (`Person`) → `name: MII_IG_Person`.
    - `{{MODULE_TITLE}}` — the human-readable title part (`Person`), which becomes
      `title: MII Implementation Guide Person`.
-   - `{{CALVER_VERSION}}` — `YYYY.n.n` (e.g. `2027.0.0`; drafts/pre-releases add a
-     SemVer prerelease suffix such as `2027.0.0-draft.1`), and the related dates.
+   - `{{CALVER_VERSION}}` — `YYYY.n.n` (e.g. `2027.0.0`; pre-releases add a
+     suffix such as `2027.0.0-alpha.1`, see [`docs/release.md`](../release.md#calver-format)),
+     and the related dates.
    `sushi-config.yaml` is where you start, not where you finish: its header lists
    all **19** placeholders (15 active, 4 optional) and the files each occurs in.
    Update `ig.ini`'s `ig =` line to match your `id`, then
@@ -103,8 +104,10 @@
    `ig.ini`'s `;` notes, `qc/custom.rules.yaml`, `go-publish.yml` and the FSH
    ruleset notes — are documentation, not values. They stay. The digit in
    `[A-Z0-9_]` matters: without it `{{SPECIAL_URL_1}}` is invisible to the sweep.
-6. **Template reference.** Leave `ig.ini` at `template = #ig-template` (the vendored
-   copy) until the MII template package is published; then follow
+6. **Template reference.** Leave `ig.ini`'s `template =` line at its default —
+   the template repository URL, which the publisher fetches at build time;
+   `template = #ig-template` (the vendored copy) is the offline/reproducibility
+   fallback — until the MII template package is published; then follow
    [switch-template-to-published.md](switch-template-to-published.md).
 7. **Add content.** Replace the example profile in `input/fsh/` with your own
    ([add-a-profile.md](add-a-profile.md)) and the English starter pages in
@@ -121,8 +124,8 @@
    ```sh
    sushi .
    curl -L -o publisher.jar \
-     https://github.com/HL7/fhir-ig-publisher/releases/download/2.3.2/publisher.jar
-   java -Xmx6g -jar publisher.jar -ig ig.ini
+     https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.11/publisher.jar
+   java -Xmx6g -jar publisher.jar -ig ig.ini -fhir-settings .github/fhir-settings.json
    ```
 
    then read `output/qa.html`. The dev container brings SUSHI, Java and Jekyll —
@@ -161,6 +164,6 @@ your profile, examples and pages. No Release Please anywhere.
 | The bootstrap PR's `build` check is red | Placeholders are still in `sushi-config.yaml`; SUSHI cannot compile them | Commit steps 2 and 3 on the same branch (step 2) |
 | Build fails on `{{…}}` | A placeholder was left unreplaced | Run both sweeps in step 5 and fill each hit |
 | German pages render with English titles, breadcrumbs and ToC | The IG-level translation catalogue was not renamed | Rename it to `ImplementationGuide-<your-ig-id>.po` (step 4) |
-| "template not found" | Published package not available yet | Keep the vendored `template = #ig-template` |
+| "template not found" | Published package not available yet | Keep the default repository-URL form (or the vendored `template = #ig-template` fallback for offline builds) |
 | Convention check fails | id/name/canonical/version pattern wrong | Match the MII naming convention (the check message names the field) |
 | The preview URL on the PR 404s | GitHub Pages is not enabled, or the Pages setting and `PAGES_ACTIONS_ENABLED` do not match | Enable Pages and pair it with the variable (step 8) |
