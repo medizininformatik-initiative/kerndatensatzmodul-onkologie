@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
-  "description": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung während oder nach initialer multimodaler Therapie erfolgte (UICC y-Präfix, z. B. ycT2, ypN0). Als modifierExtension zu verwenden, da das y-Präfix die Interpretation des Kategorie-Wertes verändert.",
+  "description": "Marks a TNM T, N or M category that was determined during or after initial multimodal therapy (UICC y prefix, e.g. ycT2, ypN0). To be used as a modifierExtension because the y prefix changes the interpretation of the category value.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung während oder nach initialer multimodaler Therapie erfolgte (UICC y-Präfix, z. B. ycT2, ypN0). Als modifierExtension zu verwenden, da das y-Präfix die Interpretation des Kategorie-Wertes verändert."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -177,7 +194,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie TNM y-Präfix",
-        "definition": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung während oder nach initialer multimodaler Therapie erfolgte (UICC y-Präfix, z. B. ycT2, ypN0). Als modifierExtension zu verwenden, da das y-Präfix die Interpretation des Kategorie-Wertes verändert.",
+        "definition": "Marks a TNM T, N or M category that was determined during or after initial multimodal therapy (UICC y prefix, e.g. ycT2, ypN0). To be used as a modifierExtension because the y prefix changes the interpretation of the category value.",
         "isModifier": true,
         "isModifierReason": "Das y-Präfix verändert die Interpretation der TNM-Kategorie: eine posttherapeutische Klassifikation (ypT2) ist nicht mit einer prätherapeutischen (pT2) vergleichbar."
       },

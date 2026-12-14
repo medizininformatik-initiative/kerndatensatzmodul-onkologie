@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Praeoperative_Markierung_Modalitaet",
   "id": "mii-vs-onko-mamma-praeoperative-markierung-modalitaet",
   "title": "MII VS Onkologie Mamma Präoperative Markierung Modalität",
-  "description": "Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzinom",
+  "description": "Value set for the imaging modality of the preoperative marking in breast carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die Imagingmodalität der präoperativen Markierung beim Mammakarzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-praeoperative-markierung-modalitaet",
   "meta": {
     "profile": [

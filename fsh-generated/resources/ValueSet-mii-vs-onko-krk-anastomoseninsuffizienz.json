@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_KRK_Anastomoseninsuffizienz",
   "id": "mii-vs-onko-krk-anastomoseninsuffizienz",
   "title": "MII VS Onkologie KRK Anastomoseninsuffizienz",
-  "description": "Value Set für die Bewertung der Anastomoseninsuffizienz beim Kolorektalen Karzinom",
+  "description": "Value set for the assessment of anastomotic leakage in colorectal carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die Bewertung der Anastomoseninsuffizienz beim kolorektalen Karzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-anastomoseninsuffizienz",
   "meta": {
     "profile": [

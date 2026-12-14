@@ -149,7 +149,7 @@
     }
   ],
   "name": "MII_CM_Onko_Nebenwirkung_MedDRA_SCT",
-  "title": "MII CM Onko Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03)",
+  "title": "MII CM Onkologie Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03)",
   "status": "active",
   "experimental": false,
   "date": "2026-08-28",
@@ -165,7 +165,24 @@
       ]
     }
   ],
-  "description": "Kuratierte Zuordnung der MedDRA-Codes der CTCAE-v4.03-Nebenwirkungsterme zu SNOMED CT für die optionale SNOMED-Zweitkodierung in AdverseEvent.event (Profil mii-pr-onko-nebenwirkung-adverse-event). WICHTIGE HINWEISE: (1) Es existiert eine offizielle, lizenzpflichtige MedDRA-SNOMED-CT-Map (MedDRA MSSO / SNOMED International); diese ConceptMap ist eine davon unabhängige, projektseitig kuratierte Zuordnung und ersetzt die offizielle Map nicht. (2) Die Zuordnungen wurden automatisiert erstellt und stichproben- bzw. einzelfallkuratiert; für Vollständigkeit und Korrektheit wird KEINE GEWÄHR übernommen. Vor einer Nutzung in Produktivsystemen ist eine eigenverantwortliche fachliche Prüfung erforderlich. (3) Nicht jeder CTCAE-/MedDRA-Term hat ein SNOMED-CT-Äquivalent — solche Terme sind als unmatched gekennzeichnet und verbleiben MedDRA-only.",
+  "description": "Curated mapping of the MedDRA codes of the CTCAE v4.03 adverse event terms to SNOMED CT for the optional second coding in SNOMED CT in AdverseEvent.event (profile mii-pr-onko-nebenwirkung-adverse-event). IMPORTANT NOTES: (1) An official MedDRA to SNOMED CT map exists that is subject to a license (MedDRA MSSO / SNOMED International); this ConceptMap is an independent, project-curated mapping and does not replace the official map. (2) The mappings were created automatically and curated by sampling and case by case; NO WARRANTY is given for completeness and correctness. Before use in production systems, an expert review under the user's own responsibility is required. (3) Not every CTCAE/MedDRA term has a SNOMED CT equivalent - such terms are marked as unmatched and remain MedDRA-only.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Kuratierte Zuordnung der MedDRA-Codes der CTCAE-v4.03-Nebenwirkungsterme zu SNOMED CT für die optionale SNOMED-Zweitkodierung in AdverseEvent.event (Profil mii-pr-onko-nebenwirkung-adverse-event). WICHTIGE HINWEISE: (1) Es existiert eine offizielle, lizenzpflichtige MedDRA-SNOMED-CT-Map (MedDRA MSSO / SNOMED International); diese ConceptMap ist eine davon unabhängige, projektseitig kuratierte Zuordnung und ersetzt die offizielle Map nicht. (2) Die Zuordnungen wurden automatisiert erstellt und stichproben- bzw. einzelfallkuratiert; für Vollständigkeit und Korrektheit wird KEINE GEWÄHR übernommen. Vor einer Nutzung in Produktivsystemen ist eine eigenverantwortliche fachliche Prüfung erforderlich. (3) Nicht jeder CTCAE-/MedDRA-Term hat ein SNOMED-CT-Äquivalent — solche Terme sind als unmatched gekennzeichnet und verbleiben MedDRA-only."
+          }
+        ]
+      }
+    ]
+  },
   "purpose": "Ableitung der optionalen SNOMED-CT-Zweitkodierung (event.coding[snomed]) aus der MedDRA-Pflichtkodierung der Nebenwirkungsart (oBDS 15.2).",
   "sourceCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-art",
   "targetUri": "http://snomed.info/sct/900000000000207008/version/20260501?fhir_vs",

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_r_Symbol
 Parent: Observation
 Id: mii-pr-onko-tnm-r-symbol
 Title: "MII PR Onkologie TNM r-Symbol"
-Description: "DEPRECATED seit v2027: Die eigenständigen Symbol-Profile sind abgelöst — das r-Symbol wird als modifierExtension an den T-/N-/M-Kategorien erfasst (oBDS 8.3–8.5). Dieses Profil bleibt zum Lesen von Bestandsdaten definiert. — TNM-Klassifikation: TNM r-Symbol. Gibt an, ob die Klassifikation ein Rezidiv beurteilt."
+Description: "DEPRECATED since v2027: the stand-alone symbol profiles are superseded - the r symbol is recorded as a modifierExtension on the T, N and M categories (oBDS 8.3-8.5). This profile remains defined for reading legacy data. - TNM classification: TNM r symbol. States whether the classification assesses a recurrence."
+* insert Translation(^description, de-DE, [[DEPRECATED seit v2027: Die eigenständigen Symbol-Profile sind abgelöst — das r-Symbol wird als modifierExtension an den T-/N-/M-Kategorien erfasst (oBDS 8.3–8.5). Dieses Profil bleibt zum Lesen von Bestandsdaten definiert. — TNM-Klassifikation: TNM r-Symbol. Gibt an, ob die Klassifikation ein Rezidiv beurteilt.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Anzahl_Befallene_Lymphknoten
 Parent: Observation
 Id: mii-pr-onko-anzahl-befallene-lymphknoten
 Title: "MII PR Onkologie Anzahl der befallenen Lymphknoten"
-Description: "Histologie: Anzahl der befallenen Lymphknoten. Gibt an, wie viele Lymphknoten befallen sind (einschließlich Sentinel)."
+Description: "Histology: number of involved lymph nodes. States how many lymph nodes are involved (including sentinel nodes)."
+* insert Translation(^description, de-DE, [[Histologie: Anzahl der befallenen Lymphknoten. Gibt an, wie viele Lymphknoten befallen sind (einschließlich Sentinel).]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

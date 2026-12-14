@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Bewertung der Anastomoseninsuffizienz nach einer Operation beim Kolorektalen Karzinom",
+  "description": "This profile describes the assessment of anastomotic leakage after surgery for colorectal carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt die Bewertung der Anastomoseninsuffizienz nach einer Operation beim kolorektalen Karzinom."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

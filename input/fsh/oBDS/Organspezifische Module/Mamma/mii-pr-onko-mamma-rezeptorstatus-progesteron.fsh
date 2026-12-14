@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Rezeptorstatus_Progesteron
 Id: mii-pr-onko-mamma-rezeptorstatus-progesteron
 Parent: Observation
-Title: "MII PR Onkologie Rezeptorstatus Progesteron"
-Description: "Dieses Profil beschreibt den diagnostischen Progesteron-Rezeptorstatus eines pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie"
+Title: "MII PR Onkologie Mamma Rezeptorstatus Progesteron"
+Description: "This profile describes the diagnostic progesterone receptor status of a pathologically examined specimen in breast carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den diagnostischen Progesteron-Rezeptorstatus einer pathologisch untersuchten Probe beim Mammakarzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

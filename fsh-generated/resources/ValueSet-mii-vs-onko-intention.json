@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Intention",
   "id": "mii-vs-onko-intention",
   "title": "MII VS Onkologie Intention (modulübergreifend)",
-  "description": "Alle Intentions-Codes des oBDS (OP 13.2, Strahlentherapie 14.2, Systemische Therapie 16.2). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-intention-sct; die Profile binden die therapiespezifischen Teilmengen.",
+  "description": "All intention codes of the oBDS (surgery 13.2, radiotherapy 14.2, systemic therapy 16.2). Cross-module overall value set, among other things as the source of the ConceptMap mii-cm-onko-intention-sct; the profiles bind the therapy-specific subsets.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Alle Intentions-Codes des oBDS (OP 13.2, Strahlentherapie 14.2, Systemische Therapie 16.2). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-intention-sct; die Profile binden die therapiespezifischen Teilmengen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-intention",
   "meta": {
     "profile": [

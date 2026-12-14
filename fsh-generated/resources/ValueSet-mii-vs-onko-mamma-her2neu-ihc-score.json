@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Her2neu_IHC_Score",
   "id": "mii-vs-onko-mamma-her2neu-ihc-score",
   "title": "MII VS Onkologie Mamma Her2neu IHC Score",
-  "description": "HER2-Score der Immunhistochemie (0, 1+, 2+, 3+, Indeterminate). Enumerierte Fassung der LOINC-Answer-List LL4396-9.",
+  "description": "HER2 score of the immunohistochemistry (0, 1+, 2+, 3+, Indeterminate). Enumerated version of the LOINC answer list LL4396-9.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "HER2-Score der Immunhistochemie (0, 1+, 2+, 3+, Indeterminate). Enumerierte Fassung der LOINC-Answer-List LL4396-9."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-her2neu-ihc-score",
   "meta": {
     "profile": [

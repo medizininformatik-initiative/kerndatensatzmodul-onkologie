@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_Mamma_Rezeptorstatus_Leitlinie",
   "id": "mii-cs-onko-mamma-rezeptorstatus-leitlinie",
-  "title": "MII CS Onkologie Mamma Rezeptorstatus",
-  "description": "oBDS-spezifisches Codesystem Mamma-Rezeptorstatus, basierend auf der S3-Leitlinie Mammakarzinom v5.02 Abschnitt 4.5.4",
+  "title": "MII CS Onkologie Mamma Rezeptorstatus Leitlinie",
+  "description": "Code system for the hormone receptor status in breast carcinoma, based on the German S3 guideline on breast carcinoma v5.02, section 4.5.4.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem für den Mamma-Rezeptorstatus, basierend auf der S3-Leitlinie Mammakarzinom v5.02, Abschnitt 4.5.4."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie",
   "concept": [
     {

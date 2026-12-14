@@ -150,11 +150,28 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_CM_Onko_ATC_Transitions_2024",
-  "title": "MII CM Onko ATC Code Changes 2023 to 2024",
+  "title": "MII CM Onkologie ATC Code Changes 2023 to 2024",
   "status": "active",
   "experimental": false,
   "date": "2024-12-12",
-  "description": "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere immunmodulatorische Substanzen wurden in neue Kategorien umklassifiziert, und Kombinationspräparate erhielten neue Codes.",
+  "description": "This ConceptMap documents the ATC code changes from 2023 to 2024. Several immunomodulating substances were reclassified into new categories, and combination products received new codes.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere immunmodulatorische Substanzen wurden in neue Kategorien umklassifiziert, und Kombinationspräparate erhielten neue Codes."
+          }
+        ]
+      }
+    ]
+  },
   "purpose": "Migration von ATC-Codes für immunmodulatorische Substanzen und Kombinationspräparate, die 2024 umkodiert wurden.",
   "sourceCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2023",
   "targetCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2024",

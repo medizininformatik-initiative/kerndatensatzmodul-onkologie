@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_T_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-t-kategorie
 Title: "MII PR Onkologie TNM T-Kategorie"
-Description: "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors, erfolgt gemäß Tumorentität nach TNM."
+Description: "TNM classification: TNM T category. Extent of the primary tumor, according to the tumor entity as defined by TNM."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors, erfolgt gemäß Tumorentität nach TNM.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

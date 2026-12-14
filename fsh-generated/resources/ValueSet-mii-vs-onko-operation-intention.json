@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Operation_Intention",
   "id": "mii-vs-onko-operation-intention",
   "title": "MII VS Onkologie Operation Intention",
-  "description": "Value Set für oBDS-Codes für Klassifikation von Intention der OP",
+  "description": "Value set of oBDS codes for classifying the intention of surgery.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Klassifikation der Intention der OP."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-operation-intention",
   "meta": {
     "profile": [

@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_TNM_Klassifikation_Typ
 Id: mii-vs-onko-tnm-klassifikation-typ
 Title: "MII VS Onkologie TNM Klassifikation Typ"
-Description: "Codes für TNM-Klassifikation Typ. Gibt an, ob die Klassifikation klinisch oder pathologisch erfolgte."
+Description: "Codes for the type of TNM classification. States whether the classification was made clinically or pathologically."
+* insert Translation(^description, de-DE, [[Codes für TNM-Klassifikation Typ. Gibt an, ob die Klassifikation klinisch oder pathologisch erfolgte.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-klassifikation-typ"
 * ^status = #active

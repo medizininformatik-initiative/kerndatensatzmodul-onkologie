@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
-  "description": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.",
+  "description": "Marks a TNM T, N or M category that was determined only in the course of an autopsy (UICC a prefix). To be used as a modifierExtension because the a prefix changes the interpretation of the category value.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -177,7 +194,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie TNM a-Präfix",
-        "definition": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.",
+        "definition": "Marks a TNM T, N or M category that was determined only in the course of an autopsy (UICC a prefix). To be used as a modifierExtension because the a prefix changes the interpretation of the category value.",
         "isModifier": true,
         "isModifierReason": "Das a-Präfix verändert die Interpretation der TNM-Kategorie: die Klassifikation wurde erst durch eine Autopsie festgestellt und ist nicht mit prämortalen Klassifikationen vergleichbar."
       },

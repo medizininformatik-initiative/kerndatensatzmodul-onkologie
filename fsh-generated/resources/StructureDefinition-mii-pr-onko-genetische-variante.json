@@ -180,7 +180,24 @@
       ]
     }
   ],
-  "description": "Genetische Variante wie im oBDS beschrieben",
+  "description": "This profile describes a genetic variant as defined in the oBDS.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt eine genetische Variante, wie sie im oBDS beschrieben ist."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

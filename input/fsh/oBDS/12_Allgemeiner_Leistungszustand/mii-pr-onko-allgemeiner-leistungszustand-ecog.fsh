@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Allgemeiner_Leistungszustand_ECOG
 Parent: Observation
 Id: mii-pr-onko-allgemeiner-leistungszustand-ecog
 Title: "MII PR Onkologie Allgemeiner Leistungszustand ECOG"
-Description: "OBDS Beschreibung des allgemeines Leistungszustandes nach ECOG"
+Description: "Description of the general performance status according to ECOG, as defined in oBDS."
+* insert Translation(^description, de-DE, [[Beschreibung des allgemeinen Leistungszustands nach ECOG gemäß oBDS.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

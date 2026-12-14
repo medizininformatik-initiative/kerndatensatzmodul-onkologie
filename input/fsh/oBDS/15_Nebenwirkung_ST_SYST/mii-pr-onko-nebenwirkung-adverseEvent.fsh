@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Nebenwirkung_Adverse_Event
 Parent: AdverseEvent
 Id: mii-pr-onko-nebenwirkung-adverse-event
 Title: "MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische Therapie"
-Description: "Dieses Profil beschreibt die Nebenwirkung von Strahlentherapie und systemische Therapie in der Onkologie."
+Description: "This profile describes an adverse event of radiotherapy or systemic therapy in oncology."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Nebenwirkung von Strahlentherapie und systemischer Therapie in der Onkologie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

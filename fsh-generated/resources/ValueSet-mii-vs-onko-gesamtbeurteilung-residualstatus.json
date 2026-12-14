@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Gesamtbeurteilung_Residualstatus",
   "id": "mii-vs-onko-gesamtbeurteilung-residualstatus",
   "title": "MII VS Onkologie Gesamtbeurteilung des Residualstatus",
-  "description": "Value Set für oBDS-Codes für die Gesamtbeurteilung des Residualstatus",
+  "description": "Value set of oBDS codes for the overall assessment of the residual status.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Gesamtbeurteilung des Residualstatus."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-gesamtbeurteilung-residualstatus",
   "meta": {
     "profile": [

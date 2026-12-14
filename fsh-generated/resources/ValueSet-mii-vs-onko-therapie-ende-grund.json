@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Therapie_Ende_Grund",
   "id": "mii-vs-onko-therapie-ende-grund",
   "title": "MII VS Onkologie Therapie Ende Grund (modulübergreifend)",
-  "description": "Alle Codes für den Grund des Therapieendes des oBDS (Strahlentherapie 14.13, Systemische Therapie 16.9). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-ende-sct; die Profile binden die therapiespezifischen Teilmengen.",
+  "description": "All oBDS codes for the reason for the end of therapy (radiotherapy 14.13, systemic therapy 16.9). Cross-module overall value set, among other things as the source of the ConceptMap mii-cm-onko-therapie-ende-sct; the profiles bind the therapy-specific subsets.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Alle Codes für den Grund des Therapieendes des oBDS (Strahlentherapie 14.13, Systemische Therapie 16.9). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-ende-sct; die Profile binden die therapiespezifischen Teilmengen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-therapie-ende-grund",
   "meta": {
     "profile": [

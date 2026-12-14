@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Prostata_Clavien_Dindo
 Id: mii-vs-onko-prostata-clavien-dindo
 Title: "MII VS Onkologie Prostata Clavien Dindo"
-Description: "Value Set für Gleason Score"
+Description: "Value set of SNOMED CT codes for the Clavien-Dindo classification of postoperative complications."
+* insert Translation(^description, de-DE, [[Value Set der SNOMED-CT-Codes für die Clavien-Dindo-Klassifikation postoperativer Komplikationen.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 //* ^url = ""
 * ^status = #active

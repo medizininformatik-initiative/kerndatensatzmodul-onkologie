@@ -148,7 +148,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Procedure_Extension_Systemischetherapie_StellungZurOp",
-  "description": "SearchParameter for Procedure.extension[StellungZurOp]",
+  "description": "SearchParameter for Procedure.extension[StellungZurOp] of the systemic therapy profile: search for systemic therapies by their relation to surgery.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.extension[StellungZurOp] des Profils Systemische Therapie: Suche nach systemischen Therapien über die Stellung zur OP."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "date": "2024-04-15",
   "experimental": true,

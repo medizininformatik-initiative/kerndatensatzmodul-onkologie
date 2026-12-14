@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Prostata_Clavien_Dindo",
   "id": "mii-vs-onko-prostata-clavien-dindo",
   "title": "MII VS Onkologie Prostata Clavien Dindo",
-  "description": "Value Set für Gleason Score",
+  "description": "Value set of SNOMED CT codes for the Clavien-Dindo classification of postoperative complications.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der SNOMED-CT-Codes für die Clavien-Dindo-Klassifikation postoperativer Komplikationen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-clavien-dindo",
   "meta": {
     "profile": [

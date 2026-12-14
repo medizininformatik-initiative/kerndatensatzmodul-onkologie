@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Strahlentherapie_Strahlenart
 Id: mii-cs-onko-strahlentherapie-strahlenart
 Title: "MII CS Onkologie Strahlentherapie Strahlenart"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von eingesetzter Strahlenart"
+Description: "oBDS-specific code system for classifying the type of radiation used."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation der eingesetzten Strahlenart.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-strahlenart"
 * ^status = #active

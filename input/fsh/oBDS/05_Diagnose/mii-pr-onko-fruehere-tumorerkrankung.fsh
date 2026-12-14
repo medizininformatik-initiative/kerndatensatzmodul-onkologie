@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Fruehere_Tumorerkrankung
 Parent: Condition
 Id: mii-pr-onko-fruehere-tumorerkrankung
 Title: "MII PR Onkologie Frühere Tumorerkrankung"
-Description: "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen."
+Description: "This profile describes earlier tumor diseases from the patient history that were diagnosed or treated at an earlier point in time. It is based on FHIR Condition because historical data are often available as free text only."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

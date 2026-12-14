@@ -40,14 +40,15 @@ Usage: #definition
 * insert Version
 * insert OnkoCRMICapabilityStatement
 * name = "MII_CPS_Onkology_CapabilityStatement"
-* title = "MII CPS Onkology CapabilityStatement"
+* title = "MII CPS Onkologie CapabilityStatement"
 * status = #active
 * experimental = false
 * date = "2025-12-04"
 * publisher = "Medizininformatik Initiative"
 * contact.telecom.system = #url
 * contact.telecom.value = "https://www.medizininformatik-initiative.de"
-* description = "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik Initiative zu implementieren."
+* description = "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Oncology module of the Medical Informatics Initiative."
+* insert Translation(description, de-DE, [[Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik-Initiative zu implementieren.]])
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * kind = #requirements
 * fhirVersion = #4.0.1

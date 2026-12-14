@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_Version",
   "id": "mii-vs-onko-tnm-version",
   "title": "MII VS Onkologie TNM Version",
-  "description": "Codes für TNM Version/Auflage nach welcher Version des TNM klassifiziert wird.",
+  "description": "Value set for the TNM version, i.e. the edition of the TNM according to which the classification was made.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die TNM-Version, d. h. die Auflage des TNM, nach der klassifiziert wird."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-version",
   "meta": {
     "profile": [

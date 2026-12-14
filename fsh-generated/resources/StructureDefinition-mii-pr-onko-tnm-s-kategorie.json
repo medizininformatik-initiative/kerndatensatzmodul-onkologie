@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "TNM-Klassifikation: TNM S-Kategorie. Serumtumormarker.",
+  "description": "TNM classification: TNM S category. Serum tumor markers.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "TNM-Klassifikation: TNM S-Kategorie. Serumtumormarker."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

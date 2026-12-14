@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_KRK_MRT_Mesorektale_Faszie_Status",
   "id": "mii-cs-onko-krk-mrt-mesorektale-faszie-status",
   "title": "MII CS Onkologie KRK MRT Mesorektale Faszie Status",
-  "description": "oBDS-basiertes Codesystem für den Status der MRT/CT Untersuchung zur mesorektalen Faszie beim Kolorektalen Karzinom (KR5)",
+  "description": "oBDS-based code system for the status of the MRI/CT examination of the mesorectal fascia in colorectal carcinoma (KR5).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-basiertes Codesystem für den Status der MRT/CT-Untersuchung zur mesorektalen Faszie beim kolorektalen Karzinom (KR5)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status",
   "concept": [
     {

@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Melanom_Ulzeration",
   "id": "mii-vs-onko-melanom-ulzeration",
   "title": "MII VS Onkologie Melanom Ulzeration",
-  "description": "Codes für die Ulzeration beim Malignen Melanom der Haut",
+  "description": "Value set of codes for ulceration in malignant melanoma of the skin.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der Codes für die Ulzeration beim malignen Melanom der Haut."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-melanom-ulzeration",
   "version": "2027.0.0-ballot.1",
   "date": "2026-09-15",

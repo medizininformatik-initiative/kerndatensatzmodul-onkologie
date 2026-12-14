@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
-  "description": "Die Extension verleiht der TNM N-Kategorie das Schildwächterlymphknoten (Sentinel Lymph Node) Suffix.",
+  "description": "The extension gives the TNM N category the sentinel lymph node suffix.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Die Extension verleiht der TNM N-Kategorie das Schildwächterlymphknoten (Sentinel Lymph Node) Suffix."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -177,7 +194,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie TNM SN Suffix",
-        "definition": "Die Extension verleiht der TNM N-Kategorie das Schildwächterlymphknoten (Sentinel Lymph Node) Suffix."
+        "definition": "The extension gives the TNM N category the sentinel lymph node suffix."
       },
       {
         "id": "Extension.extension",

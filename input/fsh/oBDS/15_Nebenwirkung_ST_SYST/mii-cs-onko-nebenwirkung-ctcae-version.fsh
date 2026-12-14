@@ -7,7 +7,8 @@
 CodeSystem: MII_CS_Onko_Nebenwirkung_CTCAE_Version
 Id: mii-cs-onko-nebenwirkung-ctcae-version
 Title: "MII CS Onkologie Nebenwirkung CTCAE-Version"
-Description: "Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3. Werte gemaess oBDS-XML-Schema (Nebenwirkung/Version)."
+Description: "Version identifiers of the CTCAE catalogue according to oBDS 15.3. Values as in the oBDS XML schema (Nebenwirkung/Version)."
+* insert Translation(^description, de-DE, [[Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3. Werte gemaess oBDS-XML-Schema (Nebenwirkung/Version).]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-version"
 * ^status = #active
 * ^experimental = false
@@ -24,7 +25,8 @@ Description: "Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3. Werte gem
 ValueSet: MII_VS_Onko_Nebenwirkung_CTCAE_Version
 Id: mii-vs-onko-nebenwirkung-ctcae-version
 Title: "MII VS Onkologie Nebenwirkung CTCAE-Version"
-Description: "Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3."
+Description: "Version identifiers of the CTCAE catalogue according to oBDS 15.3."
+* insert Translation(^description, de-DE, [[Versionsbezeichnungen des CTCAE-Katalogs nach oBDS 15.3.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-ctcae-version"
 * ^status = #active

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Genetische_Variante
 Parent: https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante
 Id: mii-pr-onko-genetische-variante
 Title: "MII PR Onkologie Genetische Variante"
-Description: "Genetische Variante wie im oBDS beschrieben"
+Description: "This profile describes a genetic variant as defined in the oBDS."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt eine genetische Variante, wie sie im oBDS beschrieben ist.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 // UK-Variante noetig, seit molgen 2027.0.0-ballot selbst CRMI-Extensions am

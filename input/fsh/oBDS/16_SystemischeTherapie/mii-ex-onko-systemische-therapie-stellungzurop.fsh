@@ -1,7 +1,8 @@
 Extension: MII_EX_Onko_Systemische_Therapie_StellungZurOp
 Id: mii-ex-onko-systemische-therapie-stellungzurop
-Title: "MII EX Onko Systemische Therapie Stellung zur OP"
-Description: "Systemische Therapie Stellung zur OP"
+Title: "MII EX Onkologie Systemische Therapie Stellung zur OP"
+Description: "Relation of the systemic therapy to the surgical therapy (e.g. neoadjuvant, adjuvant, intraoperative) as defined in oBDS 16.3."
+* insert Translation(^description, de-DE, [[Stellung der systemischen Therapie zur operativen Therapie (z. B. neoadjuvant, adjuvant, intraoperativ) nach oBDS 16.3.]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-stellungzurop"
 * insert PR_CS_VS_Version
 * insert Publisher

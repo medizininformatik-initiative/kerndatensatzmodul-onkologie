@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Therapieabweichung",
   "id": "mii-cs-onko-therapieabweichung",
   "title": "MII CS Onkologie Therapieabweichung",
-  "description": "oBDS-spezifisches Codesystem für die Therapieabweichung auf Wunsch des Patients.",
+  "description": "oBDS-specific code system for a deviation from the recommended therapy at the patient's request.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Therapieabweichung auf Wunsch der Patientin oder des Patienten."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieabweichung",
   "concept": [
     {

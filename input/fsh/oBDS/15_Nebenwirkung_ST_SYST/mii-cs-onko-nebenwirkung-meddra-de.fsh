@@ -2,8 +2,9 @@
 // Deutschsprachiges Supplement für MedDRA-Codes der oBDS-Nebenwirkungen (Art, 15.2)
 CodeSystem: MII_CS_Onko_Nebenwirkung_MedDRA_DE
 Id: mii-cs-onko-nebenwirkung-meddra-de
-Title: "MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement)"
-Description: "Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4)."
+Title: "MII CS Onkologie Nebenwirkung MedDRA Deutsch (Supplement)"
+Description: "German-language code system supplement for the MedDRA codes of the CTCAE v4.03 adverse events. Source: section 65c platform / cancer registry list (German translation of CTCAE version 4)."
+* insert Translation(^description, de-DE, [[Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4).]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMICodeSystemSupplement

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Therapieempfehlung_Medikation
 Parent: https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest
 Id: mii-pr-onko-therapieempfehlung-medikation
 Title: "MII PR Onkologie Therapieempfehlung Medikation"
-Description: "Dieses Profil beschreibt eine Medikations-Tumorempfehlung"
+Description: "This profile describes a recommendation for a drug therapy made by the tumor board."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt eine Empfehlung für eine medikamentöse Therapie im Rahmen der Tumorkonferenz.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

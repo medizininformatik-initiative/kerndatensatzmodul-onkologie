@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Therapie_StellungZurOp
 Id: mii-cs-onko-therapie-stellungzurop
-Title: "MII CS Onkologie Therapie Stellung"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Stellung zur OP"
+Title: "MII CS Onkologie Therapie Stellung zur OP"
+Description: "oBDS-specific code system for classifying the relation of a therapy to surgery."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation der Stellung einer Therapie zur OP.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop"
 * ^status = #active
