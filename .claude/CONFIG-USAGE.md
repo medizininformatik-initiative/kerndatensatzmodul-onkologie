@@ -104,7 +104,7 @@ git checkout -b "${RELEASE_PREFIX}${VERSION}"
 
 **Before (hardcoded)**:
 ```bash
-gh run list --workflow="CI (FHIR Validation)" --limit=1
+gh run list --workflow="FHIR validation" --limit=1
 ```
 
 **After (using config)**:
