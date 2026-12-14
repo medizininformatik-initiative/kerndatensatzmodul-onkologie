@@ -159,7 +159,7 @@ These are **not fixable by us** and should be suppressed:
 
 ```bash
 git push
-gh run list --workflow="CI (FHIR Validation)" --limit=3
+gh run list --workflow="FHIR validation" --limit=3
 ```
 
 ### 2. Download Artifacts
