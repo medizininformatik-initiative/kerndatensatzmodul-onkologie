@@ -160,7 +160,7 @@
     }
   ],
   "version": "2027.0.0-ballot.1",
-  "name": "MII_SP_Observation_TNM_cp_Praefix",
+  "name": "MII_SP_Onko_Observation_TNM_cp_Praefix",
   "description": "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`).",
   "_description": {
     "extension": [

@@ -12,7 +12,7 @@ Description: "Example radiation therapy conformant with MII Prozedur as bracket 
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#A // adjuvant
 * extension[StellungZurOp].url = $mii-ex-onko-strahlentherapie-stellungzurop
 * category = $SCT#399315003 "Radionuclide therapy"
-* code.coding = $OPS#8-53 // allgemeiner OPS-Code, ggfs noch beispiel mit zwei spezifischeren OPS-Codes
+* code.coding = $OPS#8-530 "Therapie mit offenen Radionukliden"
 * code.coding.version = "2019"
 * performedPeriod.start = "2019-07-04"
 * performedPeriod.end = "2019-09-14"

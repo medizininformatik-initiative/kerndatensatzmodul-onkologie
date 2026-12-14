@@ -98,6 +98,9 @@ Description: "This profile describes the tumor board and its therapy recommendat
 * activity[extended].progress MS
 * activity[extended].progress ^short = "Progress notes for recommendation implementation"
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* activity[obds] MS
+* activity[extended] MS
 
 Mapping: FHIR-oBDS-Therapieplanung-Tumorkonferenz
 Id: oBDS

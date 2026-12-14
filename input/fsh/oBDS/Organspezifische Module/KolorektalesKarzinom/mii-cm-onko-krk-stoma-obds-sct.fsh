@@ -5,6 +5,7 @@ Title: "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT"
 Description: "Mapping of the oBDS codes for the preoperative stoma marking to SNOMED CT."
 * insert Translation(description, de-DE, [[Mapping der oBDS-Codes für die präoperative Stoma-Anzeichnung zu SNOMED CT.]])
 * insert OnkoCRMIConceptMap
+* name = "MII_CM_Onko_KRK_Stoma_oBDS_SCT"
 * date = "2026-09-15"
 * status = #active
 * insert SNOMEDCopyrightForInstance

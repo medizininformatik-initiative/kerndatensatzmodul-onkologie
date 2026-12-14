@@ -3,6 +3,7 @@ InstanceOf: mii-pr-onko-allgemeiner-leistungszustand-karnofsky
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky)
 * status = #final
+* effectiveDateTime = "2021-05-10"
 * code.coding[snomed] = $SCT#761869008
 * code.coding[loinc] = $LNC#89243-0
 * subject = Reference(Patient/example)

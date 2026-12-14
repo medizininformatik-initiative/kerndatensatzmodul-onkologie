@@ -59,7 +59,7 @@ Description: "Medication of the systemic therapy. This profile describes the spe
 * note MS // 
 * note.text MS 
 * note.text ^short = "Protokoll"
-* note.text ^definition = "Protokoll der systemischen Medikation. Bei Angabe eines Schemas sind alle Wirkstoffe in einzelnen Ressourcen unter MedicationStatement.medication[x] gesondert zu kodieren "
+* note.text ^definition = "Protokoll der systemischen Medikation. Bei Angabe eines Schemas sind alle Wirkstoffe in einzelnen Ressourcen unter MedicationStatement.medication[x] gesondert zu kodieren"
 * insert Translation(note.text ^short, de-DE, Protokoll der systemischen Medikation)
 * insert Translation(note.text ^definition, de-DE, Protokoll der systemischen Medikation gemäß 16.4 oBDS 2021. )
 

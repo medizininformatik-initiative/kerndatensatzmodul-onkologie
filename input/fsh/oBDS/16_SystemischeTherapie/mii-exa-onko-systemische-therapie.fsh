@@ -12,7 +12,7 @@ Description: "Example systemic therapy"
 * extension[StellungZurOp].url = $mii-ex-onko-systemische-therapie-stellungzurop
 * category = $SCT#367336001 "Chemotherapy (procedure)" 
 * code.coding[+] = $mii-cs-onko-therapie-typ#CH // Chemotherapie , ggfs. hier auch ein slice, weil OPS mit angegeben werden kann
-* code.coding[+] = $OPS#8-52 // Chemotherapie nach OPS
+* code.coding[+] = $OPS#8-542 "Nicht komplexe Chemotherapie"
 * code.coding[=].version = "2021"
 * usedCode = $mii-cs-onko-systemische-therapie-protokolle#AC "AC" // AC Protokoll (Cyclophosphamid und Doxorubicin)
 
@@ -23,7 +23,7 @@ Instance: mii-exa-onko-systemische-therapie-medikation1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
 Title: "Example chemotherapy 1"
-Description: "Example for the FHIR profile systemic therapy based on German "
+Description: "Example for the FHIR profile systemic therapy based on German"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation)
 * subject = Reference(Patient/example)
 * status = #completed
@@ -41,7 +41,7 @@ Instance: mii-exa-onko-systemische-therapie-medikation2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
 Title: "Example chemotherapy 2"
-Description: "Example for the FHIR profile systemic therapy based on German "
+Description: "Example for the FHIR profile systemic therapy based on German"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation)
 * subject = Reference(Patient/example)
 * status = #completed

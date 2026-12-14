@@ -30,7 +30,7 @@ Description: "This profile describes the follow-up assessment of the disease cou
 
 * effective[x] MS
 * effectiveDateTime  0..1 MS
-* effectiveDateTime ^comment = "In der vorliegenden ersten Version des Moduls Onkologie ist das letzte (= späteste) Datum der verlinkten Observations anzugeben, entsprechend Punkt 17.1 des oBDS 2021. Langfristig ist zu überlegen, hier über eine effectivePeriod eine Datumsrange abzubilden. "
+* effectiveDateTime ^comment = "In der vorliegenden ersten Version des Moduls Onkologie ist das letzte (= späteste) Datum der verlinkten Observations anzugeben, entsprechend Punkt 17.1 des oBDS 2021. Langfristig ist zu überlegen, hier über eine effectivePeriod eine Datumsrange abzubilden."
 * insert Label(valueCodeableConcept.coding, Datum der Untersuchung im Verlauf, Datum der letzten Untersuchung in dieser Verlaufsbeurteilung gemäß 17.1 oBDS 2021. )
 * insert Translation(valueCodeableConcept.coding ^short, de-DE, Datum der Untersuchung im Verlauf )
 * insert Translation(valueCodeableConcept.coding ^definition, de-DE, Datum der letzten Untersuchung in dieser Verlaufsbeurteilung gemäß 17.1 oBDS 2021. )
@@ -92,6 +92,8 @@ Description: "This profile describes the follow-up assessment of the disease cou
 * focus 1..1
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* valueCodeableConcept MS
 
 Mapping: FHIR-oBDS-Verlauf
 Id: oBDS

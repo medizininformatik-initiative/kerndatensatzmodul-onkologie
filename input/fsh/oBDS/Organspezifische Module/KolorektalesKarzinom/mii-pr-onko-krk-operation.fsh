@@ -20,7 +20,7 @@ Description: "This profile describes a surgical procedure on the colon or rectum
 * status MS
 * code MS
 * code 1..1 
-* code ^definition = "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors, "
+* code ^definition = "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors,"
 * code ^short = "Kolorektale Operation"
 * code.coding MS // OPS-2025 Code einfach, oder 
 //* code.coding[sct] from mii-vs-onko-mamma-operationen (extensible)

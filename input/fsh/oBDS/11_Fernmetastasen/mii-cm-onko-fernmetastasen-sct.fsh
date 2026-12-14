@@ -7,7 +7,7 @@ Description: "Mapping of the oBDS codes for the site of distant metastases to SN
 * date = "2026-09-15"
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-fernmetastasen-sct"
-* name = "mii-cm-onko-fernmetastasen-sct-mapping"					
+* name = "MII_CM_Onko_Fernmetastasen_SCT"					
 * title = "MII CM Onkologie Fernmetastasen SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance

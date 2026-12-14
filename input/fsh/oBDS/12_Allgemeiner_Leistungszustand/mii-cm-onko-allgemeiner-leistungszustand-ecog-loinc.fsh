@@ -5,6 +5,7 @@ Title: "MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC"
 Description: "Mapping of the oBDS codes for the ECOG performance status to the LOINC answer list LL529-9."
 * insert Translation(description, de-DE, [[Mapping der oBDS-Codes für den ECOG Performance Status zur LOINC Answer List LL529-9.]])
 * insert OnkoCRMIConceptMap
+* name = "MII_CM_Onko_Allgemeiner_Leistungszustand_ECOG_LOINC"
 * date = "2026-09-15"
 * status = #active
 * experimental = false

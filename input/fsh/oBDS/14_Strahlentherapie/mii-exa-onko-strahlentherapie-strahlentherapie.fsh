@@ -12,7 +12,7 @@ Description: "Example radiation therapy conformant with MII Prozedur as bracket 
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#A // adjuvant
 * extension[StellungZurOp].url = $mii-ex-onko-strahlentherapie-stellungzurop
 * category = $SCT#1287742003 "Radiotherapy (procedure)"
-* code.coding = $OPS#8-52 // allgemeiner OPS-Code, ggfs noch beispiel mit zwei spezifischeren OPS-Codes
+* code.coding = $OPS#8-522 "Hochvoltstrahlentherapie"
 * code.coding.version = "2019"
 * performedPeriod.start = "2019-07-04"
 * performedPeriod.end = "2019-09-14"
@@ -20,7 +20,7 @@ Description: "Example radiation therapy conformant with MII Prozedur as bracket 
 Instance: mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1
 InstanceOf: MII_PR_Onko_Strahlentherapie_Bestrahlung_Strahlentherapie
 Usage: #example
-Title: "Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52"
+Title: "Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522"
 Description: "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie)
 * subject = Reference(Patient/example)
@@ -29,7 +29,7 @@ Description: "Example radiation therapy conformant with MII Prozedur as bracket 
 
 * bodySite.extension[Seitenlokalisation].valueCodeableConcept =  $mii-cs-onko-seitenlokalisation#L
 * category = $SCT#1287742003 "Radiotherapy (procedure)"
-* code.coding = $OPS#8-52 // allgemeiner OPS-Code, ggfs noch beispiel mit zwei spezifischeren OPS-Codes
+* code.coding = $OPS#8-522 "Hochvoltstrahlentherapie"
 * code.coding.version = "2019"
 * performedPeriod.start = "2019-07-04"
 * performedPeriod.end = "2019-09-14"
@@ -60,7 +60,7 @@ Title: "MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch)"
 * extension[StellungZurOp].url = $mii-ex-onko-strahlentherapie-stellungzurop
 * extension[StellungZurOp].valueCodeableConcept = $mii-cs-onko-therapie-stellungzurop#S // Sonstiges (prophylaktisch)
 * category = $SCT#1287742003 "Radiotherapy (procedure)"
-* code.coding = $OPS#8-52
+* code.coding = $OPS#8-522 "Hochvoltstrahlentherapie"
 * code.coding.version = "2026"
 * performedPeriod.start = "2026-05-04"
 * performedPeriod.end = "2026-05-18"
@@ -75,7 +75,7 @@ Title: "MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1)"
 * partOf = Reference(mii-exa-onko-strahlentherapie-pci-sclc)
 * bodySite.coding = $mii-cs-onko-strahlentherapie-zielgebiet#1.1 "Ganzhirn (Neurokranium, inklusive Meningen)"
 * category = $SCT#1287742003 "Radiotherapy (procedure)"
-* code.coding = $OPS#8-52
+* code.coding = $OPS#8-522 "Hochvoltstrahlentherapie"
 * code.coding.version = "2026"
 * performedPeriod.start = "2026-05-04"
 * performedPeriod.end = "2026-05-18"

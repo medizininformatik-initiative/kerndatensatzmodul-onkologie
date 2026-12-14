@@ -80,7 +80,7 @@ Usage: #example
 * category = $SCT#18629005	// Administration of drug or medicament
 * code.coding[systemische_therapie_art].system = $mii-cs-onko-therapie-typ
 * code.coding[systemische_therapie_art].code = #ZS
-* code.coding[ops] = $OPS#8-54 "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie"
+* code.coding[ops] = $OPS#8-542 "Nicht komplexe Chemotherapie"
 * code.coding[ops].version = "2024"
 * code.text = "Palbociclib"
 * subject = Reference(Patient/example)

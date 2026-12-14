@@ -160,7 +160,7 @@
     }
   ],
   "version": "2027.0.0-ballot.1",
-  "name": "MII_SP_Observation_TNM_y_Praefix",
+  "name": "MII_SP_Onko_Observation_TNM_y_Praefix",
   "description": "SearchParameter for Observation.modifierExtension[y-praefix]. Marks TNM categories that were determined during or after initial multimodal therapy (UICC y prefix). T, N and M category are distinguished by the category code of the Observation.",
   "_description": {
     "extension": [

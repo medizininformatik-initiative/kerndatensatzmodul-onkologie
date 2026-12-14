@@ -135,6 +135,7 @@
           ]
         },
         "status": "final",
+        "effectiveDateTime": "2020-03-07",
         "subject": {
           "reference": "Patient/mii-exa-onko-mamma-bundle-patient"
         },
@@ -216,6 +217,7 @@
           }
         ],
         "status": "final",
+        "effectiveDateTime": "2020-03-07",
         "subject": {
           "reference": "Patient/mii-exa-onko-mamma-bundle-patient"
         },
@@ -306,6 +308,7 @@
           }
         ],
         "status": "final",
+        "effectiveDateTime": "2020-03-07",
         "subject": {
           "reference": "Patient/mii-exa-onko-mamma-bundle-patient"
         },
@@ -386,15 +389,6 @@
           ]
         },
         "status": "completed",
-        "category": {
-          "coding": [
-            {
-              "code": "103693007",
-              "system": "http://snomed.info/sct",
-              "display": "Diagnostic procedure (procedure)"
-            }
-          ]
-        },
         "code": {
           "coding": [
             {

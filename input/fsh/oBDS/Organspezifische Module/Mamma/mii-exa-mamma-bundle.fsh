@@ -102,6 +102,7 @@ InstanceOf: MII_PR_Onko_Mamma_Menopausenstatus
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status)
 * status = #final
+* effectiveDateTime = "2020-03-07"
 * code.coding = $SCT#161712005 "Menopause, function (observable entity)"
 * subject = Reference(mii-exa-onko-mamma-bundle-patient)
 * focus = Reference(Condition/mii-exa-onko-mamma-diagnose)
@@ -112,6 +113,7 @@ InstanceOf: MII_PR_Onko_Mamma_Rezeptorstatus_Estrogen
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-estrogen)
 * status = #final
+* effectiveDateTime = "2020-03-07"
 * subject = Reference(mii-exa-onko-mamma-bundle-patient)
 * focus = Reference(Condition/mii-exa-onko-mamma-diagnose)
 * code.coding = $LNC#40556-3 "Estrogen receptor Ag [Presence] in Tissue by Immune stain" 
@@ -126,6 +128,7 @@ InstanceOf: MII_PR_Onko_Mamma_Rezeptorstatus_Progesteron
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-progesteron)
 * status = #final
+* effectiveDateTime = "2020-03-07"
 * code.coding = $LNC#85339-0 "Progesterone receptor Ag [Presence] in Breast cancer specimen by Immune stain"
 * subject = Reference(mii-exa-onko-mamma-bundle-patient)
 * focus = Reference(Condition/mii-exa-onko-mamma-diagnose)
@@ -142,7 +145,6 @@ InstanceOf: MII_PR_Onko_Mamma_Praeoperative_Markierung
 Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung)
 * status = #completed
-* category = $SCT#103693007 "Diagnostic procedure (procedure)"
 * code.coding = $SCT#433222002 "Insertion of guide wire into breast using ultrasound guidance (procedure)"
 * subject = Reference(mii-exa-onko-mamma-bundle-patient)
 * reasonReference = Reference(Condition/mii-exa-onko-mamma-diagnose)

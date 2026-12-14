@@ -58,6 +58,9 @@ Description: "Tumor size in mm. States the size of the tumor in its largest dime
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
+
 Mapping: FHIR-oBDS-Mamma-Tumorgroesse
 Id: oBDS
 Title: "Mapping FHIR zu oBDS"

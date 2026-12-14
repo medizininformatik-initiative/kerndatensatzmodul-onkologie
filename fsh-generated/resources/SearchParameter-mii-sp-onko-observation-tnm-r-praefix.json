@@ -160,7 +160,7 @@
     }
   ],
   "version": "2027.0.0-ballot.1",
-  "name": "MII_SP_Observation_TNM_r_Praefix",
+  "name": "MII_SP_Onko_Observation_TNM_r_Praefix",
   "description": "SearchParameter for Observation.modifierExtension[r-praefix]. Marks TNM categories that were determined to assess a recurrence (UICC r prefix). T, N and M category are distinguished by the category code of the Observation.",
   "_description": {
     "extension": [

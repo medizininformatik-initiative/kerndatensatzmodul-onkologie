@@ -273,7 +273,8 @@
           "code": "371479009",
           "system": "http://snomed.info/sct",
           "display": "Tumor size, largest dimension (observable entity)"
-        }
+        },
+        "mustSupport": true
       },
       {
         "id": "Observation.code.coding:snomed.system",

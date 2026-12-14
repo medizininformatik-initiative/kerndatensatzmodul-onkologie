@@ -368,7 +368,7 @@
           "reference": "MedicationStatement/mii-exa-onko-systemische-therapie-medikation1"
         },
         "name": "Example chemotherapy 1",
-        "description": "Example for the FHIR profile systemic therapy based on German ",
+        "description": "Example for the FHIR profile systemic therapy based on German",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation"
       },
       {
@@ -376,7 +376,7 @@
           "reference": "MedicationStatement/mii-exa-onko-systemische-therapie-medikation2"
         },
         "name": "Example chemotherapy 2",
-        "description": "Example for the FHIR profile systemic therapy based on German ",
+        "description": "Example for the FHIR profile systemic therapy based on German",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation"
       },
       {
@@ -1189,7 +1189,7 @@
           "reference": "CodeSystem/mii-cs-onko-nebenwirkung-meddra-de"
         },
         "name": "MII CS Onkologie Nebenwirkung MedDRA Deutsch (Supplement)",
-        "description": "German-language code system supplement for the MedDRA codes of the CTCAE v4.03 adverse events. Source: section 65c platform / cancer registry list (German translation of CTCAE version 4).",
+        "description": "German-language code system supplement for the MedDRA codes of the CTCAE v4.03 adverse events. Source: section 65c platform / cancer registry list (German translation of CTCAE version 4). The additional designations (designation, use = synonym) are the search terms of that list; some are broader than the MedDRA term (e.g. „Gerinnungsstörung“ for 10013442 Disseminated intravascular coagulation) and should not be interpreted as equivalent.",
         "exampleBoolean": false
       },
       {
@@ -5043,7 +5043,7 @@
           "reference": "Observation/PatientKimMusterperson-Verlauf-2022-01-22"
         },
         "name": "PatientKimMusterperson-Verlauf-2022-01-22",
-        "description": ". ",
+        "description": "KIM-Musterperson: Verlaufsbeurteilung vom 22.01.2022.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf"
       },
       {
@@ -5114,7 +5114,7 @@
         "reference": {
           "reference": "Procedure/mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1"
         },
-        "name": "Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52",
+        "name": "Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522",
         "description": "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie"
       },
@@ -5197,7 +5197,7 @@
           "reference": "Observation/TNM-Klassifikation-Observation-2"
         },
         "name": "TNM-Klassifikation-Observation-2",
-        "description": ". ",
+        "description": "KIM-Musterperson: pathologische TNM-Klassifikation vom 22.06.2021 (UICC, 8. Auflage).",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation"
       },
       {
@@ -5229,7 +5229,7 @@
           "reference": "Observation/TNM-T-Observation-2"
         },
         "name": "TNM-T-Observation-2",
-        "description": "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %. ",
+        "description": "Lokale Tumorausbreitung: Ovartumor links mit einer max. Größe von 2,2 cm und tumorinfiltrierter Kapsel mit Nachweis von Tumorzellen auf der Ovaroberfläche, Anteil vitaler Tumorzellen von ca. 80 %.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
       },
       {
