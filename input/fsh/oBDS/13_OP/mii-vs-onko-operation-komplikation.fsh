@@ -10,4 +10,4 @@ Description: "Value set of oBDS codes for classifying complications of the surgi
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-operation-komplikation
+* insert OnkoCS($mii-cs-onko-operation-komplikation)

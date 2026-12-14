@@ -73,6 +73,7 @@ Description: "Codes for TNM UICC values. NOTE on edition versioning: this code s
 * #8 "(8)"
 * #9 "(9)"
 * #10 "(10)"
+* #is "(is)" "Zusätzlicher In-situ-Anteil eines invasiven Primärtumors"
 * #NX   "Nx"   
 * #N0	"N0"    
 * #N1	"N1"

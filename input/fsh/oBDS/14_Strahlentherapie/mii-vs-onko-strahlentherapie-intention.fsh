@@ -10,8 +10,8 @@ Description: "Value set of oBDS codes for classifying the intention of radiother
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-intention#K "kurativ"
-* $mii-cs-onko-intention#P "palliativ"
-* $mii-cs-onko-intention#S "Sonstiges"
-* $mii-cs-onko-intention#X "keine Angabe"
-* $mii-cs-onko-intention#O "lokal kurativ bei Oligometastasierung"
+* insert OnkoCode($mii-cs-onko-intention, K, "kurativ")
+* insert OnkoCode($mii-cs-onko-intention, P, "palliativ")
+* insert OnkoCode($mii-cs-onko-intention, S, "Sonstiges")
+* insert OnkoCode($mii-cs-onko-intention, X, "keine Angabe")
+* insert OnkoCode($mii-cs-onko-intention, O, "lokal kurativ bei Oligometastasierung")

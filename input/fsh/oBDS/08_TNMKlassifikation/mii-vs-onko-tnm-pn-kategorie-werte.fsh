@@ -10,6 +10,6 @@ Description: "The value set contains the TNM codes for the degree of perineural 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#Pn0 "Pn0"
-* $UICC#Pn1 "Pn1"
-* $UICC#PnX "PnX"
+* insert OnkoCode($UICC, Pn0, "Pn0")
+* insert OnkoCode($UICC, Pn1, "Pn1")
+* insert OnkoCode($UICC, PnX, "PnX")

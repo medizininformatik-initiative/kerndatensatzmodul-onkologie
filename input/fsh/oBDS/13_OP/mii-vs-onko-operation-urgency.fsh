@@ -10,4 +10,4 @@ Description: "Value set for the semantic coding of the oBDS modality of performi
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system MII_CS_Onko_Operation_Urgency
+* insert OnkoCS($mii-cs-onko-operation-urgency)

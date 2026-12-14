@@ -10,4 +10,4 @@ Description: "Value set for the HER2/neu status according to the German S3 guide
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie
+* insert OnkoCS(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie)

@@ -10,8 +10,8 @@ Description: "oBDS-specific value set for classifying the relation of systemic t
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-therapie-stellungzurop#O "ohne Bezug zur operativen Therapie"
-* $mii-cs-onko-therapie-stellungzurop#A "adjuvant"
-* $mii-cs-onko-therapie-stellungzurop#N "neoadjuvant"
-* $mii-cs-onko-therapie-stellungzurop#I "intraoperativ"
-* $mii-cs-onko-therapie-stellungzurop#S "Sonstiges"
+* insert OnkoCode($mii-cs-onko-therapie-stellungzurop, O, "ohne Bezug zur operativen Therapie")
+* insert OnkoCode($mii-cs-onko-therapie-stellungzurop, A, "adjuvant")
+* insert OnkoCode($mii-cs-onko-therapie-stellungzurop, N, "neoadjuvant")
+* insert OnkoCode($mii-cs-onko-therapie-stellungzurop, I, "intraoperativ")
+* insert OnkoCode($mii-cs-onko-therapie-stellungzurop, S, "Sonstiges")

@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for the assessment of lymph nodes in the c
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-verlauf-lymphknoten
+* insert OnkoCS($mii-cs-onko-verlauf-lymphknoten)

@@ -12,4 +12,4 @@ Description: "All oBDS codes for the reason for the end of therapy (radiotherapy
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund
+* insert OnkoCS($mii-cs-onko-therapie-ende-grund)

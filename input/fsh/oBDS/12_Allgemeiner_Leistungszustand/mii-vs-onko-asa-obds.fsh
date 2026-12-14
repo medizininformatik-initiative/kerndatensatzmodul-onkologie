@@ -10,4 +10,4 @@ Description: "Value set of oBDS codes for the ASA classification (originally KR9
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds
+* insert OnkoCS(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds)

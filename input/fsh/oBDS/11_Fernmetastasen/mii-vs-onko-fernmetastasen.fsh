@@ -10,4 +10,4 @@ Description: "Value set of oBDS codes for the site of distant metastases."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-fernmetastasen
+* insert OnkoCS($mii-cs-onko-fernmetastasen)

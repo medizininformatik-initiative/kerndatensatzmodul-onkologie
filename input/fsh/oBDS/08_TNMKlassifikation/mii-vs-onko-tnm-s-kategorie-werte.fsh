@@ -10,8 +10,8 @@ Description: "The value set contains the TNM codes for serum tumor markers from 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#S0 "S0"
-* $UICC#S1 "S1"
-* $UICC#S2 "S2"
-* $UICC#S3 "S3"
-* $UICC#SX "SX"
+* insert OnkoCode($UICC, S0, "S0")
+* insert OnkoCode($UICC, S1, "S1")
+* insert OnkoCode($UICC, S2, "S2")
+* insert OnkoCode($UICC, S3, "S3")
+* insert OnkoCode($UICC, SX, "SX")

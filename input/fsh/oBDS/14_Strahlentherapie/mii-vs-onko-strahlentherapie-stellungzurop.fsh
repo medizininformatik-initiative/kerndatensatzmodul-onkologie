@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for classifying the relation of radiothera
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-therapie-stellungzurop
+* insert OnkoCS($mii-cs-onko-therapie-stellungzurop)

@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for classifying the type of radiation used
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-strahlenart
+* insert OnkoCS($mii-cs-onko-strahlentherapie-strahlenart)

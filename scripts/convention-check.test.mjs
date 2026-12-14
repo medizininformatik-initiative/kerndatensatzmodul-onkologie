@@ -32,10 +32,58 @@ function ids(findings, status) {
   return findings.filter((f) => f.status === status).map((f) => f.id);
 }
 
+function m5(canonical, release = true) {
+  const sushi = CONCRETE.replace(
+    "canonical: https://www.medizininformatik-initiative.de/fhir/modul-base",
+    `canonical: ${canonical}`
+  );
+  const { findings } = evaluate({ sushiConfig: sushi, igIni: CONCRETE_IGINI, release });
+  return findings.find((f) => f.id === "M5 canonical");
+}
+
+test("M5 accepts all three MII canonical spaces (ext/core/bare are published reality)", () => {
+  // Measured 2026-08-27 across the medizininformatik-initiative repos:
+  // ext ×14, core ×7, bare ×5 — and a canonical is immutable, so the check
+  // must accept them all (raised by the Pathologie module team).
+  for (const canonical of [
+    "https://www.medizininformatik-initiative.de/fhir/modul-base",
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho",
+    "https://www.medizininformatik-initiative.de/fhir/core/modul-labor",
+  ]) {
+    assert.equal(m5(canonical).status, "pass", `${canonical} must pass M5`);
+  }
+});
+
+test("M5 still rejects what is genuinely outside the canonical universe", () => {
+  for (const canonical of [
+    "https://example.org/fhir/modul-x",                                   // wrong host
+    "https://www.medizininformatik-initiative.de/fhir/ext/",              // empty module
+    "https://www.medizininformatik-initiative.de/fhir/ext/a/b",           // nested deeper
+    "https://www.medizininformatik-initiative.de/fhir/core/ext/modul-x",  // stacked spaces
+    "https://www.medizininformatik-initiative.de/fhir/Modul-X",           // uppercase
+  ]) {
+    assert.equal(m5(canonical).status, "fail", `${canonical} must fail M5`);
+  }
+  assert.match(m5("https://www.medizininformatik-initiative.de/fhir/ext/a/b").message,
+    /allowed canonical spaces/);
+});
+
+test("M5 keeps placeholder handling in the ext/core spaces", () => {
+  const finding = m5("https://www.medizininformatik-initiative.de/fhir/ext/modul-{{MODULE_SLUG}}", false);
+  assert.equal(finding.status, "parameterized");
+});
+
 test("extractors read values, strip quotes and comments", () => {
   assert.equal(readTopLevel(SCAFFOLD, "id"), "mii-ig-{{MODULE_SLUG}}");
   assert.equal(readTopLevel(CONCRETE, "version"), "2026.0.1");
   assert.equal(readTopLevel("status: active # a comment\n", "status"), "active");
+  // Quoted value WITH a trailing comment: the quotes end the value, the
+  // comment is not part of it (annotating above the line is no longer the
+  // only safe form - the measured M4 false-failure class).
+  assert.equal(readTopLevel('title: "MII Modul X" # decided 2026-08-28\n', "title"), "MII Modul X");
+  assert.equal(readTopLevel("license: 'CC0-1.0' # carried from the source\n", "license"), "CC0-1.0");
+  // A hash INSIDE the quotes is content, never a comment.
+  assert.equal(readTopLevel('title: "MII # 1"\n', "title"), "MII # 1");
   assert.equal(readDependencies(SCAFFOLD).length, 2);
   assert.equal(readIgIniTemplate(CONCRETE_IGINI), "de.medizininformatikinitiative.template#0.1.0");
 });
@@ -50,15 +98,6 @@ test("scaffold passes in development mode (placeholders are parameterized)", () 
   );
   // No template package manifest → 1b is skipped.
   assert.ok(ids(findings, "skip").includes("Section 1b"));
-});
-
-test("M5 accepts the ext namespace of the Erweiterungsmodule (module-local adaptation, upstream issue filed)", () => {
-  const cfg = CONCRETE.replace(
-    "canonical: https://www.medizininformatik-initiative.de/fhir/modul-base",
-    "canonical: https://www.medizininformatik-initiative.de/fhir/ext/modul-onko");
-  const { findings, ok } = evaluate({ sushiConfig: cfg, igIni: CONCRETE_IGINI, release: true });
-  assert.equal(ok, true, "ext-namespace canonical must pass M5");
-  assert.ok(!ids(findings, "fail").includes("M5 canonical"));
 });
 
 test("scaffold FAILS on a release branch (placeholders unresolved)", () => {
@@ -92,11 +131,47 @@ test("malformed concrete values fail", () => {
   assert.ok(failed.includes("M6 version"));
 });
 
+test("a CalVer prerelease suffix passes M6 (create-a-new-module.md and go-publish.yml both sanction it)", () => {
+  const rc = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-ballot.rc1"');
+  const { findings } = evaluate({ sushiConfig: rc, igIni: CONCRETE_IGINI, release: false });
+  assert.ok(!ids(findings, "fail").includes("M6 version"));
+  const draft = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-draft.1"');
+  const r2 = evaluate({ sushiConfig: draft, igIni: CONCRETE_IGINI, release: false });
+  assert.ok(!ids(r2.findings, "fail").includes("M6 version"));
+});
+
 test("a floating dependency pin fails M7 on every branch", () => {
   const floating = CONCRETE.replace("de.basisprofil.r4: 1.5.4", "de.basisprofil.r4: current");
   const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
   assert.equal(ok, false);
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
+});
+
+// #95: a long-form entry (version + uri) is one dependency under its own name.
+// Before, its `version:` and `uri:` lines were read as two more dependencies,
+// so M7 named "version" instead of the floating dependency.
+const IHE_LONG = `  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+`;
+
+test("readDependencies reads SUSHI's long form as one dependency (#95)", () => {
+  assert.deepEqual(readDependencies(CONCRETE + IHE_LONG), [
+    { name: "de.basisprofil.r4", version: "1.5.4" },
+    { name: "de.ihe-d.terminology", version: "3.0.1" },
+  ]);
+  const { ok, findings } = evaluate({ sushiConfig: CONCRETE + IHE_LONG, igIni: CONCRETE_IGINI, release: true });
+  assert.equal(ok, true);
+  assert.ok(ids(findings, "pass").includes("M7 no floating pins"));
+});
+
+test("a floating long-form version fails M7 under the dependency's own name (#95)", () => {
+  const floating = CONCRETE + IHE_LONG.replace("version: 3.0.1", "version: current");
+  const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
+  assert.equal(ok, false);
+  const m7 = findings.find((f) => f.id === "M7 no floating pins");
+  assert.equal(m7.status, "fail");
+  assert.equal(m7.observed, "dependency de.ihe-d.terminology: current");
 });
 
 test("a floating ig.ini template fails M7", () => {
@@ -115,8 +190,12 @@ test("a #cibuild ig.ini template fails M7", () => {
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
 });
 
-test("a pinned package reference and the vendored local folder both pass M7", () => {
-  for (const tmpl of ["de.medizininformatikinitiative.template#1.0.0", "#ig-template"]) {
+test("a pinned package reference, the vendored folder and the interim URL all pass M7", () => {
+  // The repository-URL form is the sanctioned interim (decision 2026-08-28,
+  // docs/concepts.md section 2): it carries no floating LABEL, and the
+  // published id#version pin replaces it once the package is on the registry.
+  for (const tmpl of ["de.medizininformatikinitiative.template#1.0.0", "#ig-template",
+    "https://github.com/medizininformatik-initiative/ig-template-mii-kds"]) {
     const { findings } = evaluate({ sushiConfig: CONCRETE, igIni: `template = ${tmpl}\n`, release: false });
     assert.ok(ids(findings, "pass").includes("M7 no floating pins"), tmpl);
   }
@@ -273,7 +352,15 @@ test("scanOptionalPages pairs the languages of this repository's scaffold", () =
   // migration's CI). In every repository, whatever optional pages DO exist
   // must agree across the two languages.
   const sushi = readFileSync(`${root}/sushi-config.yaml`, "utf8");
-  const isTemplateRepo = sushi.includes("{{MODULE_SLUG}}");
+  // Detected by the PARSED id value, never by a substring of the whole file:
+  // a module that keeps the placeholder documentation as COMMENTS still
+  // contains "{{MODULE_SLUG}}" textually, and the substring test forced the
+  // full-scaffold assertions below onto a real module that had legitimately
+  // removed optional pages per its M9 decision (issue #165, measured on the
+  // Onkologie migration). The full-scaffold pins further down are DELIBERATE
+  // for the template repository itself — they catch scanner regressions — and
+  // with this detection they can no longer reach a created module.
+  const isTemplateRepo = String(readTopLevel(sushi, "id") ?? "").includes("{{");
   for (const e of entries) {
     assert.equal(e.en, e.de,
       `${e.page}: the EN and DE copies must agree on the OPTIONAL-PAGE marker (undecided in both, or decided in both)`);
@@ -289,13 +376,4 @@ test("scanOptionalPages pairs the languages of this repository's scaffold", () =
       assert.ok(names.includes(p), `${p} should be scanned as optional`);
     }
   }
-});
-
-test("a CalVer prerelease suffix passes M6 (create-a-new-module.md and go-publish.yml both sanction it)", () => {
-  const rc = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-ballot.rc1"');
-  const { findings } = evaluate({ sushiConfig: rc, igIni: CONCRETE_IGINI, release: false });
-  assert.ok(!ids(findings, "fail").includes("M6 version"));
-  const draft = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-draft.1"');
-  const r2 = evaluate({ sushiConfig: draft, igIni: CONCRETE_IGINI, release: false });
-  assert.ok(!ids(r2.findings, "fail").includes("M6 version"));
 });

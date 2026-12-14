@@ -36,8 +36,8 @@ specific to the Onkologie module and the history of the former development guide
    `/release-prepare <version>` creates `release/v<version>` from `dev`, bumps `package.json`,
    `sushi-config.yaml`, `qc/custom.rules.yaml`, drafts release notes from git history, commits;
    `/release-status` checks version consistency and the phase checklist; `/release-finalize`
-   switches to `main`, tags `v<version>`, pushes the tag (which triggers the `RELEASE` job in
-   `main.yml`: draft GitHub Release with `fhir install` instructions). `/update-release-notes` and
+   switches to `main`, tags `v<version>`, pushes the tag (which triggers `module-release.yml`: build gate and
+   draft GitHub Release). `/update-release-notes` and
    the project skill `release-notes` maintain `Release-Notes.page.md` (German, categorised by change
    type; summary copied to the `package.json` description).
 2. **Template workflow** (`docs/release.md`): same branch model, but the tag triggers
@@ -45,9 +45,8 @@ specific to the Onkologie module and the history of the former development guide
    and the formal FHIR publication is the manual `go-publish.yml` dispatch (`publish=false` dry run
    first, then `publish=true`; IG-registry change exported as a patch for a human PR).
 
-Both `main.yml` and `module-release.yml` react to the same tag glob `v[0-9]+.[0-9]+.[0-9]+*`, so a
-tag currently creates two draft releases unless one workflow is disabled (`ENABLE_MODULE_RELEASE`
-or editing `main.yml`). Decide before the next tag.
+`main.yml`, which reacted to the same tag glob, was removed with the move to template v1.0.0;
+`module-release.yml` is now the only workflow a tag triggers.
 
 ## Package publishing to Simplifier
 
@@ -55,8 +54,7 @@ The package is built with SUSHI + Firely Bake (`package.bake.yaml`: to-json, gen
 move conformance resources with `status='active'` and drop IG/onLoad/onGenerate files, move
 ConceptMaps, move examples, manifest, index). Use the user skills `mii-build-package` and
 `mii-publish-package` (three-phase Restore/Bake/Pack); the former `/publish-simplifier` and
-`/release-simplifier` commands were removed. `scripts/simplifier-build.sh <project>` downloads the
-Simplifier project ZIP with a cached API token (credentials in `.env`).
+`/release-simplifier` commands were removed.
 
 | Status | releaseLabel | Usage |
 |---|---|---|

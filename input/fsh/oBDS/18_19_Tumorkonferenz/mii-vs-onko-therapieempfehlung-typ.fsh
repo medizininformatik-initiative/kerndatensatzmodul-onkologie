@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for the type of therapy recommendation."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-therapie-typ
+* insert OnkoCS($mii-cs-onko-therapie-typ)
