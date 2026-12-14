@@ -10,4 +10,4 @@ Description: "Value set of oBDS codes stating whether a death was tumor-related.
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-tod
+* insert OnkoCS($mii-cs-onko-tod)

@@ -10,5 +10,5 @@ Description: "oBDS-specific value set for classifying the target region of radio
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-zielgebiet
-* include codes from system $mii-cs-onko-strahlentherapie-zielgebiet-2014
+* insert OnkoCS($mii-cs-onko-strahlentherapie-zielgebiet)
+* insert OnkoCS($mii-cs-onko-strahlentherapie-zielgebiet-2014)

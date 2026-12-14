@@ -10,6 +10,6 @@ Description: "Codes for the TNM c/p/u prefix. States whether the classification 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#c "c"
-* $UICC#p "p"
-* $UICC#u "u"
+* insert OnkoCode($UICC, c, "c")
+* insert OnkoCode($UICC, p, "p")
+* insert OnkoCode($UICC, u, "u")

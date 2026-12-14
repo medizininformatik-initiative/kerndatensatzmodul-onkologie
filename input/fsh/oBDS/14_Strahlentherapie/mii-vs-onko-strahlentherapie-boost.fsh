@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for classifying boosts in radiotherapy."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-strahlentherapie-boost
+* insert OnkoCS($mii-cs-onko-strahlentherapie-boost)

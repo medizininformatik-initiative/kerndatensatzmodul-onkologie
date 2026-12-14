@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for protocols of systemic therapies."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-systemische-therapie-protokolle
+* insert OnkoCS($mii-cs-onko-systemische-therapie-protokolle)

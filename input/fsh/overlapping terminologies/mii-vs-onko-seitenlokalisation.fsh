@@ -10,4 +10,4 @@ Description: "Value set for laterality, i.e. the organ-specific statement of the
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-seitenlokalisation
+* insert OnkoCS($mii-cs-onko-seitenlokalisation)

@@ -10,4 +10,4 @@ Description: "Value set for the semantic coding of the oBDS status of the MRI/CT
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
 
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status
+* insert OnkoCS(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status)

@@ -10,4 +10,4 @@ Description: "The value set contains the sentinel lymph node suffix for the N ca
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $UICC#sn "(sn)"
+* insert OnkoCode($UICC, sn, "(sn\)")

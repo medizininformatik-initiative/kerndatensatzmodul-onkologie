@@ -13,4 +13,4 @@ Description: "All TNM values of the module according to UICC (categories T/N/M, 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.uicc.org/resources/tnm
+* insert OnkoCS($UICC)

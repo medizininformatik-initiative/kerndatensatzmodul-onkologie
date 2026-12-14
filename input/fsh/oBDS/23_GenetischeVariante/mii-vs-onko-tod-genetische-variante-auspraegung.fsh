@@ -10,4 +10,4 @@ Description: "Value set of oBDS codes for the expression of a genetic variant."
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-genetische-variante-auspraegung
+* insert OnkoCS($mii-cs-onko-genetische-variante-auspraegung)

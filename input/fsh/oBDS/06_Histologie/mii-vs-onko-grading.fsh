@@ -10,4 +10,4 @@ Description: "Value set for histological grading. States the degree of different
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-grading
+* insert OnkoCS($mii-cs-onko-grading)

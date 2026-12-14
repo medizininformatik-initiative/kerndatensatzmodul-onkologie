@@ -12,4 +12,4 @@ Description: "All codes for the relation of a therapy to surgery (oBDS 14.3, 16.
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop
+* insert OnkoCS($mii-cs-onko-therapie-stellungzurop)

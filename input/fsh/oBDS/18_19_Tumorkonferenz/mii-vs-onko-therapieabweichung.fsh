@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for a deviation from the recommended thera
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-therapieabweichung
+* insert OnkoCS($mii-cs-onko-therapieabweichung)

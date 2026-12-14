@@ -10,4 +10,4 @@ Description: "oBDS-specific value set for the overall assessment of the disease 
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-verlauf-gesamtbeurteilung
+* insert OnkoCS($mii-cs-onko-verlauf-gesamtbeurteilung)

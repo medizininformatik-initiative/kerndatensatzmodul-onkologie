@@ -12,4 +12,4 @@ Description: "All therapy type codes of the oBDS (systemic therapy 16.1, tumor b
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ
+* insert OnkoCS($mii-cs-onko-therapie-typ)

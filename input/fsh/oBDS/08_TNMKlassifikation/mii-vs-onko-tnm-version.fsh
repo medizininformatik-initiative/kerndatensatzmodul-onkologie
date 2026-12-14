@@ -10,4 +10,4 @@ Description: "Value set for the TNM version, i.e. the edition of the TNM accordi
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-tnm-version
+* insert OnkoCS($mii-cs-onko-tnm-version)

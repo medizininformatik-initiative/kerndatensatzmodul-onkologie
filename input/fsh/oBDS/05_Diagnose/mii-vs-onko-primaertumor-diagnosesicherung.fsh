@@ -10,4 +10,4 @@ Description: "Value set for the diagnostic confirmation of the primary tumor, i.
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* include codes from system $mii-cs-onko-primaertumor-diagnosesicherung
+* insert OnkoCS($mii-cs-onko-primaertumor-diagnosesicherung)
