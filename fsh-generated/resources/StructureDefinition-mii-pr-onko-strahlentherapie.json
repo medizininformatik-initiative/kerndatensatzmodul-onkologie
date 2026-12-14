@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Strahlentherapie. Dieses Profil beschreibt eine Strahlentherapie in der Onkologie.",
+  "description": "Radiotherapy: this profile describes a radiotherapy in oncology as a whole, including intention and relation to surgery; the individual irradiations are recorded as separate procedures.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Strahlentherapie: Dieses Profil beschreibt eine Strahlentherapie in der Onkologie als Ganzes, einschließlich Intention und Stellung zur OP; die einzelnen Bestrahlungen werden als eigene Prozeduren erfasst."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

@@ -1,18 +1,19 @@
 Instance: mii-cm-onko-fernmetastasen-sct
 InstanceOf: ConceptMap 
 Usage: #example
-Title: "MII CM Onko Fernmetastasen SCT Mapping"
-Description: "Mapping der Fernmetastasen-Codesystems  auf SNOMED"
+Title: "MII CM Onkologie Fernmetastasen SNOMED Mapping"
+Description: "Mapping of the oBDS codes for the site of distant metastases to SNOMED CT."
 * insert OnkoCRMIConceptMap
 * date = "2026-09-15"
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-fernmetastasen-sct"
 * name = "mii-cm-onko-fernmetastasen-sct-mapping"					
-* title = "Fernmetastasen Mapping"					
+* title = "MII CM Onkologie Fernmetastasen SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true					
-* description = "Fernmetastasen STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."					
+* description = "Mapping of the oBDS codes for the site of distant metastases to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required."
+* insert Translation(description, de-DE, [[Mapping der oBDS-Codes für die Lokalisation von Fernmetastasen auf SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.]])
 * purpose = "Technical mapping to transform oBDS-Data into SNOMED"					
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-fernmetastasen"
 * targetUri = "http://snomed.info/sct?fhir_vs"

@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Breslow-Tumordicke beim Malignen Melanom der Haut",
+  "description": "This profile describes the Breslow tumor thickness in malignant melanoma of the skin.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt die Breslow-Tumordicke beim malignen Melanom der Haut."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

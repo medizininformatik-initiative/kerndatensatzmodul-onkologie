@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_KRK_Abstand_Circumferelle_Resektionsrand",
   "id": "mii-vs-onko-krk-abstand-circumferelle-resektionsrand",
   "title": "MII VS Onkologie KRK Abstand Circumferelle Resektionsrand",
-  "description": "Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circumferellen Resektionsrand im Kolorektalen Karzinom",
+  "description": "Value set for the semantic coding of the oBDS distance of the tumor margin to the circumferential resection margin in colorectal carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die semantische Kodierung des oBDS-Abstands des Tumorrandes zum circumferentiellen Resektionsrand beim kolorektalen Karzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-abstand-circumferelle-resektionsrand",
   "meta": {
     "profile": [

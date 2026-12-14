@@ -2,7 +2,8 @@ Logical: MII_LM_MVGenomSeq_Onkologie
 Parent: Element
 Id: mii-lm-mvgenomseq-onkologie
 Title: "MII LM Modellvorhaben Genomsequenzierung Onkologie"
-Description: "MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie"
+Description: "Logical model of the oncological data set of the model project genome sequencing (Modellvorhaben Genomsequenzierung, section 64e SGB V): the clinical case data of the oncology data set (OncologyCase) to which the profiles of this module are mapped."
+* insert Translation(^description, de-DE, [[Logisches Modell des onkologischen Datensatzes des Modellvorhabens Genomsequenzierung (§ 64e SGB V): die klinischen Falldaten des Datenkranzes Onkologie (OncologyCase), auf die die Profile dieses Moduls abgebildet werden.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMILogicalModel
@@ -207,7 +208,8 @@ Usage: #definition
 * insert Version
 * date = "2026-09-15"
 * title = "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq"
-* description = "Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq)."
+* description = "Draft: mapping of the profile Diagnose Primärtumor to the logical model of the model project genome sequencing (MVGenomSeq)."
+* insert Translation(description, de-DE, [[Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq).]])
 * status = #draft
 // einzige CM ohne experimental (QA-Befund) — analog zur Schwester
 // mii-cm-onkologie-to-mvgenomseq als draft/experimental gekennzeichnet

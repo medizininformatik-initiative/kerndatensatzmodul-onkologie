@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Operation nach OPS inklusive Intention, Datum und Komplikationen:",
+  "description": "Surgical procedure coded with OPS, including intention, date and complications.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Operation nach OPS inklusive Intention, Datum und Komplikationen."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

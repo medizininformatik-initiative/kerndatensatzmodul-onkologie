@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen",
+  "description": "This profile describes the tumor board and its therapy recommendations.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

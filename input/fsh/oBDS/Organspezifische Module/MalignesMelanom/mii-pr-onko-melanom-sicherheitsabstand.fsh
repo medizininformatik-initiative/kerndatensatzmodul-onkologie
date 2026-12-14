@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Melanom_Sicherheitsabstand
 Parent: Observation
 Id: mii-pr-onko-melanom-sicherheitsabstand
 Title: "MII PR Onkologie Melanom Sicherheitsabstand"
-Description: "Dieses Profil beschreibt den minimalen Sicherheitsabstand zum Primärtumor beim Malignen Melanom basierend auf oBDS Feld MM1. Bei nicht beurteilbaren Fällen (oBDS Wert -1) wird dataAbsentReason verwendet statt valueQuantity."
+Description: "This profile describes the minimal safety margin to the primary tumor in malignant melanoma, based on oBDS field MM1. For cases that cannot be assessed (oBDS value -1), dataAbsentReason is used instead of valueQuantity."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den minimalen Sicherheitsabstand zum Primärtumor beim Malignen Melanom basierend auf oBDS Feld MM1. Bei nicht beurteilbaren Fällen (oBDS Wert -1) wird dataAbsentReason verwendet statt valueQuantity.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

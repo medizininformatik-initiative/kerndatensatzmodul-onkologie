@@ -3,7 +3,8 @@ Profile: MII_PR_Onko_Grading
 Parent: Observation
 Id: mii-pr-onko-grading
 Title: "MII PR Onkologie Grading"
-Description: "Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an."
+Description: "Histology: tumor grading. States the degree of differentiation of the tumor according to the current TNM edition."
+* insert Translation(^description, de-DE, [[Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

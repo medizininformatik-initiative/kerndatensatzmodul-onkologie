@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_Pn_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-pn-kategorie
 Title: "MII PR Onkologie TNM Pn-Kategorie"
-Description: "TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion."
+Description: "TNM classification: TNM Pn category. Perineural invasion."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

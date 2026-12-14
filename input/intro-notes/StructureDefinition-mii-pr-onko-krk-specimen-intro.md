@@ -49,7 +49,7 @@ Mapping dataset to FHIR
 Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Specimen.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-krk-specimen.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie KRK Specimen](StructureDefinition-mii-pr-onko-krk-specimen.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**

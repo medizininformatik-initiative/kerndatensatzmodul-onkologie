@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency",
   "version": "2027.0.0-ballot.1",
   "name": "MII_EX_Onko_Operation_Urgency",
-  "title": "MII EX Onko Operation Urgency",
+  "title": "MII EX Onkologie Operation Urgency",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)",
+  "description": "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Modalität der Eingriffsdurchführung (Art des Eingriffs, z. B. elektiv oder Notfall) im Rahmen des oBDS (KR6)."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -193,8 +210,8 @@
       {
         "id": "Extension",
         "path": "Extension",
-        "short": "MII EX Onko Operation Urgency",
-        "definition": "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)"
+        "short": "MII EX Onkologie Operation Urgency",
+        "definition": "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6)."
       },
       {
         "id": "Extension.extension",

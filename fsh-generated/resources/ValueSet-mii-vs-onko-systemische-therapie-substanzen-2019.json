@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Systemische_Therapie_Substanzen_2019",
   "id": "mii-vs-onko-systemische-therapie-substanzen-2019",
   "title": "MII VS Onkologie Systemische Therapie Substanzen ATC 2019",
-  "description": "ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2019. Für historische Datenvalidierung.",
+  "description": "ATC codes for substances of systemic therapy, validated against ATC-DE version 2019. For validating historical data.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2019. Für historische Datenvalidierung."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2019",
   "meta": {
     "profile": [

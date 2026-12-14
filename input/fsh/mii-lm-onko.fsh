@@ -2,7 +2,8 @@ Logical: MII_LM_Onko
 Parent: Element
 Id: mii-lm-onko
 Title: "MII LM Onkologie"
-Description: "MII LogicalModel Modul Onkologie"
+Description: "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module."
+* insert Translation(^description, de-DE, [[Logisches Modell des MII-Kerndatensatzmoduls Onkologie. Es bildet die Inhalte des onkologischen Basisdatensatzes (oBDS) fachlich ab und ist die Grundlage für die FHIR-Profile dieses Moduls.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMILogicalModel

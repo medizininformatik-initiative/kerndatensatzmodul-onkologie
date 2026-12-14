@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Prostata_Anzahl_Positive_Stanzen
 Parent: Observation
 Id: mii-pr-onko-prostate-anzahl-positive-stanzen
 Title: "MII PR Onkologie Prostata Anzahl positiver Stanzen"
-Description: "Dieses Profil beschreibt die Anzahl positiver Stanzen einer Prostata-Biopsie in der Onkologie"
+Description: "This profile describes the number of positive cores of a prostate biopsy."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Anzahl positiver Stanzen einer Prostata-Biopsie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

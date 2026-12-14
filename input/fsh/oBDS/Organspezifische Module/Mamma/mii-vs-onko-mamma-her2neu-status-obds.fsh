@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Mamma_Her2neu_Status_oBDS
 Id: mii-vs-onko-mamma-her2neu-status-obds
 Title: "MII VS Onkologie Mamma Her2neu Status oBDS"
-Description: "Value Set für Her2neu Status nach oBDS"
+Description: "Value set for the HER2/neu status according to oBDS."
+* insert Translation(^description, de-DE, [[Value Set für den Her2neu-Status nach oBDS.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

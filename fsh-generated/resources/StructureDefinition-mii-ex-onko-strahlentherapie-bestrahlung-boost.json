@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-boost",
   "version": "2027.0.0-ballot.1",
   "name": "MII_EX_Onko_Strahlentherapie_Bestrahlung_Boost",
-  "title": "MII EX Onko Strahlentherapie Bestrahlung Boost",
+  "title": "MII EX Onkologie Strahlentherapie Bestrahlung Boost",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Strahlentherapie: Boost einer Bestrahlung",
+  "description": "Radiotherapy: boost of an irradiation, i.e. whether and how an additional dose was applied to a sub-volume.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Strahlentherapie: Boost einer Bestrahlung, d. h. ob und wie eine zusätzliche Dosis auf ein Teilvolumen appliziert wurde."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -187,8 +204,8 @@
       {
         "id": "Extension",
         "path": "Extension",
-        "short": "MII EX Onko Strahlentherapie Bestrahlung Boost",
-        "definition": "Strahlentherapie: Boost einer Bestrahlung"
+        "short": "MII EX Onkologie Strahlentherapie Bestrahlung Boost",
+        "definition": "Radiotherapy: boost of an irradiation, i.e. whether and how an additional dose was applied to a sub-volume."
       },
       {
         "id": "Extension.extension",

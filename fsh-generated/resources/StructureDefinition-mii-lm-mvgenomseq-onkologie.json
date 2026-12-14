@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie",
+  "description": "Logical model of the oncological data set of the model project genome sequencing (Modellvorhaben Genomsequenzierung, section 64e SGB V): the clinical case data of the oncology data set (OncologyCase) to which the profiles of this module are mapped.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Logisches Modell des onkologischen Datensatzes des Modellvorhabens Genomsequenzierung (§ 64e SGB V): die klinischen Falldaten des Datenkranzes Onkologie (OncologyCase), auf die die Profile dieses Moduls abgebildet werden."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -188,7 +205,7 @@
         "id": "mii-lm-mvgenomseq-onkologie",
         "path": "mii-lm-mvgenomseq-onkologie",
         "short": "MII LM Modellvorhaben Genomsequenzierung Onkologie",
-        "definition": "MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie"
+        "definition": "Logical model of the oncological data set of the model project genome sequencing (Modellvorhaben Genomsequenzierung, section 64e SGB V): the clinical case data of the oncology data set (OncologyCase) to which the profiles of this module are mapped."
       },
       {
         "id": "mii-lm-mvgenomseq-onkologie.OnkologieFall",

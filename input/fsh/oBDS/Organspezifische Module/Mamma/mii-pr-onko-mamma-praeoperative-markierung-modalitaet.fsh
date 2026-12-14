@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Praeoperative_Markierung
 Id: mii-pr-onko-mamma-praeoperative-markierung
 Parent: Procedure
-Title: "MII PR Onkologie Präoperative Markierung Mamma"
-Description: "Das vorliegende Profil beschreibt eine präoperativ durchgeführte Markierung von Tumorgewebe in der Brust. Dabei können verschiedene Markierungsmodalitäten gewählt werden, wie z.B. Drahtmarkierungen, Seed-Markierungen oder andere Lokalisationstechniken."
+Title: "MII PR Onkologie Mamma Präoperative Markierung"
+Description: "This profile describes a preoperative marking of tumor tissue in the breast. Different marking modalities can be chosen, such as wire markings, seed markings or other localization techniques."
+* insert Translation(^description, de-DE, [[Das vorliegende Profil beschreibt eine präoperativ durchgeführte Markierung von Tumorgewebe in der Brust. Dabei können verschiedene Markierungsmodalitäten gewählt werden, wie z.B. Drahtmarkierungen, Seed-Markierungen oder andere Lokalisationstechniken.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

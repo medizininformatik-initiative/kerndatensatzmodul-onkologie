@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_N_Kategorie",
   "id": "mii-vs-onko-tnm-n-kategorie",
   "title": "MII VS Onkologie TNM N Kategorie",
-  "description": "Codes für Codes zur Differenzierung der TNM N-Kategorie als entweder klinisch (cN) oder pathologisch (pN)",
+  "description": "Codes that distinguish the TNM N category as either clinical (cN) or pathological (pN).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codes zur Differenzierung der TNM N-Kategorie als entweder klinisch (cN) oder pathologisch (pN)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-n-kategorie",
   "meta": {
     "profile": [

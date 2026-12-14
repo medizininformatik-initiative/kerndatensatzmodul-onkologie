@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_M_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-m-kategorie
 Title: "MII PR Onkologie TNM M-Kategorie"
-Description: "TNM-Klassifikation: TNM M-Kategorie. Fehlen oder Vorhandensein von Fernmetastasen, gemäß Tumorentität nach TNM."
+Description: "TNM classification: TNM M category. Absence or presence of distant metastases, according to the tumor entity as defined by TNM."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM M-Kategorie. Fehlen oder Vorhandensein von Fernmetastasen, gemäß Tumorentität nach TNM.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

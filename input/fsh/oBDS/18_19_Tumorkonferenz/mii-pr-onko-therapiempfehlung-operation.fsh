@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Therapieempfehlung_Operation
 Parent: ServiceRequest
 Id: mii-pr-onko-therapieempfehlung-operation
 Title: "MII PR Onkologie Therapieempfehlung Operation"
-Description: "Dieses Profil beschreibt eine Empfehlung für eine Operation im Rahmen der Tumorkonferenz"
+Description: "This profile describes a recommendation for a surgical procedure made by the tumor board."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt eine Empfehlung für eine Operation im Rahmen der Tumorkonferenz.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

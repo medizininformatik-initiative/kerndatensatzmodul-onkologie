@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_N_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-n-kategorie
 Title: "MII PR Onkologie TNM N-Kategorie"
-Description: "TNM-Klassifikation: TNM N-Kategorie. Ausbreitung von regionären Lymphknotenmetastasen, erfolgt gemäß Tumorentität nach TNM."
+Description: "TNM classification: TNM N category. Extent of regional lymph node metastases, according to the tumor entity as defined by TNM."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM N-Kategorie. Ausbreitung von regionären Lymphknotenmetastasen, erfolgt gemäß Tumorentität nach TNM.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

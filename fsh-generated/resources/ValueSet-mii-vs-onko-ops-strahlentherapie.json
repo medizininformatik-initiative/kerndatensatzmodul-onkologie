@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_OPS_Strahlentherapie",
   "id": "mii-vs-onko-ops-strahlentherapie",
   "title": "MII VS Onkologie OPS Strahlentherapie",
-  "description": "OPS-Codes für Strahlentherapie",
+  "description": "Value set of OPS codes for radiotherapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der OPS-Codes für Strahlentherapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-ops-strahlentherapie",
   "meta": {
     "profile": [

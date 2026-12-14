@@ -5,11 +5,12 @@ Usage: #definition
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2025"
 * name = "MII_CM_Onko_ATC_Transitions_2025"
-* title = "MII CM Onko ATC Code Changes 2024 to 2025"
+* title = "MII CM Onkologie ATC Code Changes 2024 to 2025"
 * status = #active
 * experimental = false
 * date = "2024-12-12"
-* description = "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2024 zu 2025. IDH-Inhibitoren wurden in eine neue spezifische Kategorie umklassifiziert."
+* description = "This ConceptMap documents the ATC code changes from 2024 to 2025. IDH inhibitors were reclassified into a new specific category."
+* insert Translation(description, de-DE, [[Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2024 zu 2025. IDH-Inhibitoren wurden in eine neue spezifische Kategorie umklassifiziert.]])
 * purpose = "Migration von ATC-Codes für IDH-Inhibitoren, die 2025 umkodiert wurden."
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2024"
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2025"

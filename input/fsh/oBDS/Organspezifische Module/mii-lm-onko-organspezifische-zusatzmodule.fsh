@@ -2,7 +2,8 @@ Logical: MII_LM_Onko_Organspezifische_Zusatzmodule
 Parent: Element
 Id: mii-lm-onko-organspezifische-zusatzmodule
 Title: "MII LM Onkologie Organspezifische Zusatzmodule"
-Description: "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de."
+Description: "Logical model for the organ-specific supplementary modules of the oBDS. Field numbers and structure follow the official oBDS XML schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) and the field catalogue on basisdatensatz.de."
+* insert Translation(^description, de-DE, [[Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMILogicalModel
