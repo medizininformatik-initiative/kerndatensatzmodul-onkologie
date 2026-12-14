@@ -191,7 +191,7 @@ that limitation in mind.</p>
 Nothing is stored on this site. The first run loads the package on the
 validator and can take a minute; later runs reuse that session.</p>
 </div>
-<form class="ig-validate" onsubmit="return false"
+<form class="ig-validate"
       data-validator-url="{{ validator_url }}"
       data-package-id="{{ site.data.fhir.packageId }}"
       data-package-version="{{ site.data.fhir.igVer }}"
@@ -226,7 +226,7 @@ validator and can take a minute; later runs reuse that session.</p>
   </div>
   <p class="ig-validate-status" role="status" aria-live="polite" style="margin-top:10px"></p>
   <div class="ig-validate-result"></div>
-  <button type="submit" class="btn btn-primary">Validate</button>
+  <button type="submit" class="btn btn-primary" disabled>Validate</button>
 <p class="ig-validate-status ig-validate-nojs">This live box needs JavaScript; without it use routes A to E above.</p>
 </form>
 {% endif %}
@@ -346,7 +346,7 @@ oben). Auf dieser Website wird nichts gespeichert. Der erste Lauf lädt das
 Paket auf dem Validator und kann eine Minute dauern; weitere Läufe nutzen diese
 Sitzung.</p>
 </div>
-<form class="ig-validate" onsubmit="return false"
+<form class="ig-validate"
       data-validator-url="{{ validator_url }}"
       data-package-id="{{ site.data.fhir.packageId }}"
       data-package-version="{{ site.data.fhir.igVer }}"
@@ -381,7 +381,7 @@ Sitzung.</p>
   </div>
   <p class="ig-validate-status" role="status" aria-live="polite" style="margin-top:10px"></p>
   <div class="ig-validate-result"></div>
-  <button type="submit" class="btn btn-primary">Validieren</button>
+  <button type="submit" class="btn btn-primary" disabled>Validieren</button>
 <p class="ig-validate-status ig-validate-nojs">Dieses Live-Feld braucht JavaScript; ohne JavaScript nutzen Sie die Wege A bis E oben.</p>
 </form>
 {% endif %}

@@ -135,7 +135,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
 
@@ -156,7 +156,7 @@ jobs:
       # `Cannot run program "jekyll" ... No such file or directory`. Pinned to the
       # same Jekyll version as go-publish.yml / the ig-template-mii-kds preview.
       - name: Set up Ruby (for Jekyll)
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: "3.3"
 
@@ -455,7 +455,7 @@ jobs:
         # never lands in the published preview.
         if: ${{ !cancelled() && steps.build.outputs.mode == 'full' && vars.ENABLE_QA_SUMMARY != 'false' && hashFiles('output/qa.xml') != '' }}
         continue-on-error: true
-        uses: patrick-werner/validation-outcome-markdown-renderer@09f430c50c24c4d8666158efa4922dd300de6b1b # v1.5.0
+        uses: patrick-werner/validation-outcome-markdown-renderer@f670de29644fe90e664d217af693a6bc18159fb5 # v1.5.1
         with:
           bundle-file: output/qa.xml
           include: ${{ vars.QA_SUMMARY_INCLUDE || 'errors' }}

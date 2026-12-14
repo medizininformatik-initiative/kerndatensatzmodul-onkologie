@@ -10,7 +10,7 @@ naming, versions and CRMI metadata are enforced by CI regexes, not by convention
 ## Build, test, validate
 
 ```bash
-sushi .                                   # compile FSH -> fsh-generated/ (SUSHI 3.20.1 = CI pin)
+sushi .                                   # compile FSH -> fsh-generated/ (SUSHI 3.21.1 = CI pin)
 ./_updatePublisher.sh && ./_genonce.sh    # full IG build -> output/qa.html (publisher.jar into input-cache/)
 node --test scripts/*.test.mjs            # script unit tests (what convention-check.yml runs)
 node scripts/convention-check.mjs         # MII metadata contract; M6 currently fails on the -ballot.1 version
