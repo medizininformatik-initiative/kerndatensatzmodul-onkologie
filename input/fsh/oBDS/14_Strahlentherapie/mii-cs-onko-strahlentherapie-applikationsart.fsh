@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Strahlentherapie_Applikationsart
 Id: mii-cs-onko-strahlentherapie-applikationsart
 Title: "MII CS Onkologie Strahlentherapie Applikationsart"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Intention der OP"
+Description: "oBDS-specific code system for the application type of radiotherapy (e.g. percutaneous, brachytherapy, metabolic)."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Applikationsart der Strahlentherapie (z. B. perkutan, Brachytherapie, metabolisch).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-applikationsart"
 * ^status = #active

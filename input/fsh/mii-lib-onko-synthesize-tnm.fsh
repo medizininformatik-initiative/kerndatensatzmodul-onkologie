@@ -18,7 +18,8 @@ Instance: mii-lib-onko-synthesize-tnm
 InstanceOf: Library
 Usage: #definition
 Title: "MII Onkologie TNM-Synthese Algorithmus"
-Description: "Deterministischer Algorithmus zur Synthese einer TNM-Klassifikation aus mehreren Meldungs-bezogenen Quell-Klassifikationen. Implementiert UICC General Rules nach Manual der Krebsregistrierung Kap. 6 (Stegmaier 2019). Drei Phasen: primary (kein y/r), post-neoadjuvant (y), recurrence (r). Symbol-Lesen aus hasMember (mii-pr-onko-tnm-{y,r,a,m}-symbol). Pre-therapeutic intentional NICHT Phase: nicht aus TNM-Daten ableitbar (Biopsien können pTNM ergeben), gehört in Workflow-Kontext (Tumorkonferenz.category=praeth)."
+Description: "Deterministic algorithm for synthesizing a TNM classification from several report-related source classifications. Implements the UICC General Rules according to the Manual der Krebsregistrierung, chapter 6 (Stegmaier 2019). Three phases: primary (no y/r), post-neoadjuvant (y), recurrence (r). Symbols are read from hasMember (mii-pr-onko-tnm-{y,r,a,m}-symbol). Pre-therapeutic is intentionally NOT a phase: it cannot be derived from TNM data (biopsies can yield a pTNM) and belongs in the workflow context (Tumorkonferenz.category=praeth)."
+* insert Translation(description, de-DE, [[Deterministischer Algorithmus zur Synthese einer TNM-Klassifikation aus mehreren Meldungs-bezogenen Quell-Klassifikationen. Implementiert UICC General Rules nach Manual der Krebsregistrierung Kap. 6 (Stegmaier 2019). Drei Phasen: primary (kein y/r), post-neoadjuvant (y), recurrence (r). Symbol-Lesen aus hasMember (mii-pr-onko-tnm-{y,r,a,m}-symbol). Pre-therapeutic intentional NICHT Phase: nicht aus TNM-Daten ableitbar (Biopsien können pTNM ergeben), gehört in Workflow-Kontext (Tumorkonferenz.category=praeth).]])
 * insert OnkoCRMILibrary
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Library/mii-lib-onko-synthesize-tnm"
 * version = "1.0.0"

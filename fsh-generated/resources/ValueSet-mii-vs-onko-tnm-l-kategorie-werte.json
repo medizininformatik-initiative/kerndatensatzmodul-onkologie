@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_L_Kategorie_Werte",
   "id": "mii-vs-onko-tnm-l-kategorie-werte",
   "title": "MII VS Onkologie TNM L Kategorie Werte",
-  "description": "Das ValueSet enthält die TNM Codes für die Beurteilung der Lymphgefäßinvasion aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage.",
+  "description": "The value set contains the TNM codes for the assessment of lymphatic invasion from the UICC TNM Classification of Malignant Tumours, eighth edition.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Das ValueSet enthält die TNM Codes für die Beurteilung der Lymphgefäßinvasion aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-l-kategorie-werte",
   "meta": {
     "profile": [

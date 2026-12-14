@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_Therapie_Typ",
   "id": "mii-cs-onko-therapie-typ",
-  "title": "MII CS Onko Therapie Typ",
-  "description": "Typ der Therapie",
+  "title": "MII CS Onkologie Therapie Typ",
+  "description": "oBDS-specific code system for the type of therapy (e.g. chemotherapy, hormone therapy, immunotherapy, targeted substances, stem cell transplantation), as used for systemic therapy (oBDS 16.1) and tumor board recommendations.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für den Typ der Therapie (z. B. Chemotherapie, Hormontherapie, Immuntherapie, zielgerichtete Substanzen, Stammzelltransplantation), verwendet für die systemische Therapie (oBDS 16.1) und die Therapieempfehlung der Tumorkonferenz."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
   "concept": [
     {

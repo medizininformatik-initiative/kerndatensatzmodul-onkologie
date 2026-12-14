@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Mamma_Operation
 Id: mii-pr-onko-mamma-operation
 Parent: MII_PR_Onko_Operation
 Title: "MII PR Onkologie Mamma Operation"
-Description: "Das vorliegende Profil beschreibt operative Eingriffe an der Brust im Rahmen der Mammakarzinom-Behandlung. Es erweitert das allgemeine Operationsprofil um Mamma-spezifische Aspekte und ermöglicht die detaillierte Erfassung von brustchirurgischen Verfahren."
+Description: "This profile describes surgical procedures on the breast in the treatment of breast carcinoma. It extends the general surgery profile with breast-specific aspects and allows breast surgery procedures to be recorded in detail."
+* insert Translation(^description, de-DE, [[Das vorliegende Profil beschreibt operative Eingriffe an der Brust im Rahmen der Mammakarzinom-Behandlung. Es erweitert das allgemeine Operationsprofil um Mamma-spezifische Aspekte und ermöglicht die detaillierte Erfassung von brustchirurgischen Verfahren.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

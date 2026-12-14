@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Prostata_Gleason_Pattern
 Parent: Observation
 Id: mii-pr-onko-prostate-gleason-patterns
 Title: "MII PR Onkologie Prostata Gleason Pattern"
-Description: "Dieses Profil beschreibt ein Gleason Pattern in der Onkologie. Es wird für das primäre, das sekundäre und das tertiäre Pattern gleichermaßen verwendet; welches Pattern gemeint ist, ergibt sich aus Observation.code."
+Description: "This profile describes a Gleason pattern. It is used equally for the primary, the secondary and the tertiary pattern; which pattern is meant follows from Observation.code."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt ein Gleason Pattern. Es wird für das primäre, das sekundäre und das tertiäre Pattern gleichermaßen verwendet; welches Pattern gemeint ist, ergibt sich aus Observation.code.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

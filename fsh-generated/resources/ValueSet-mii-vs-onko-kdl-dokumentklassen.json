@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_KDL_Dokumentklassen",
   "id": "mii-vs-onko-kdl-dokumentklassen",
   "title": "MII VS Onkologie KDL Dokumentklassen",
-  "description": "Kuratierte Auswahl der KDL-Dokumentklassen (KDL 2025) entlang des onkologischen Behandlungspfads (oBDS-Kapitel: Diagnose/Pathologie, Staging-Bildgebung, Tumorkonferenz, Operation, Strahlentherapie, Systemische Therapie, Verlauf/Labor, Tod, Studien, übergreifende Dokumente) als Begleitartefakt für DocumentReference.type. Teilmenge des KDL-Bindings im MII-KDS-Modul Dokument; deprecated-Klassen sind ausgeschlossen.",
+  "description": "Curated selection of the KDL document classes (KDL 2025) along the oncological treatment pathway (oBDS chapters: diagnosis/pathology, staging imaging, tumor board, surgery, radiotherapy, systemic therapy, follow-up/laboratory, death, studies, cross-cutting documents) as a companion artifact for DocumentReference.type. Subset of the KDL binding in the MII core data set module Document; deprecated classes are excluded.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Kuratierte Auswahl der KDL-Dokumentklassen (KDL 2025) entlang des onkologischen Behandlungspfads (oBDS-Kapitel: Diagnose/Pathologie, Staging-Bildgebung, Tumorkonferenz, Operation, Strahlentherapie, Systemische Therapie, Verlauf/Labor, Tod, Studien, übergreifende Dokumente) als Begleitartefakt für DocumentReference.type. Teilmenge des KDL-Bindings im MII-KDS-Modul Dokument; deprecated-Klassen sind ausgeschlossen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-kdl-dokumentklassen",
   "meta": {
     "profile": [

@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_OPS_Strahlentherapie
 Id: mii-vs-onko-ops-strahlentherapie
 Title: "MII VS Onkologie OPS Strahlentherapie"
-Description: "OPS-Codes für Strahlentherapie"
+Description: "Value set of OPS codes for radiotherapy."
+* insert Translation(^description, de-DE, [[Value Set der OPS-Codes für Strahlentherapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-ops-strahlentherapie"
 * ^status = #active

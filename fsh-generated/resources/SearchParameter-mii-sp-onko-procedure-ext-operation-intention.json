@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Procedure_Extension_Operation_Intention",
-  "description": "SearchParameter for Procedure.extension[intention]",
+  "description": "SearchParameter for Procedure.extension[intention] of the surgery profile: search for surgical procedures by their intention.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.extension[intention] des Operationsprofils: Suche nach Operationen über die Intention."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": true,
   "date": "2024-04-15",

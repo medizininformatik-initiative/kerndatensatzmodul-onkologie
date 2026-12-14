@@ -23,7 +23,8 @@
 ValueSet: MII_VS_Onko_IGHV_Gensegmente_HGNC
 Id: mii-vs-onko-ighv-gensegmente-hgnc
 Title: "MII VS Onkologie IGHV-Gensegmente HGNC"
-Description: "Alle IGHV-Gensegmente (Immunglobulin-Schwerketten-V-Region) als HGNC-Gen-IDs. Auswahlunterstuetzung fuer die Angabe des rearrangierten V-Segments in Observation.component:gene-studied — insbesondere bei der chronischen lymphatischen Leukaemie, wo einzelne Segmente wie IGHV3-21 eigene prognostische Bedeutung haben. Ob das Segment mutiert oder unmutiert ist, wird nicht hier, sondern ueber die Auspraegung der Varianten-Observation abgebildet (oBDS M = Mutation, W = Wildtyp)."
+Description: "All IGHV gene segments (immunoglobulin heavy chain V region) as HGNC gene IDs. Selection aid for stating the rearranged V segment in Observation.component:gene-studied - in particular in chronic lymphocytic leukemia, where individual segments such as IGHV3-21 have their own prognostic significance. Whether the segment is mutated or unmutated is not represented here but by the expression of the variant observation (oBDS M = mutation, W = wild type)."
+* insert Translation(^description, de-DE, [[Alle IGHV-Gensegmente (Immunglobulin-Schwerketten-V-Region) als HGNC-Gen-IDs. Auswahlunterstuetzung fuer die Angabe des rearrangierten V-Segments in Observation.component:gene-studied — insbesondere bei der chronischen lymphatischen Leukaemie, wo einzelne Segmente wie IGHV3-21 eigene prognostische Bedeutung haben. Ob das Segment mutiert oder unmutiert ist, wird nicht hier, sondern ueber die Auspraegung der Varianten-Observation abgebildet (oBDS M = Mutation, W = Wildtyp).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

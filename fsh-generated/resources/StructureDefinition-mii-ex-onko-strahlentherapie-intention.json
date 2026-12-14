@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
   "version": "2027.0.0-ballot.1",
   "name": "MII_EX_Onko_Strahlentherapie_Intention",
-  "title": "MII EX Onko Strahlentherapie Intention",
+  "title": "MII EX Onkologie Strahlentherapie Intention",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Strahlentherapie Intention",
+  "description": "Intention of the radiotherapy (e.g. curative, palliative) as defined in oBDS 14.2.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Intention der Strahlentherapie (z. B. kurativ, palliativ) nach oBDS 14.2."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -187,8 +204,8 @@
       {
         "id": "Extension",
         "path": "Extension",
-        "short": "MII EX Onko Strahlentherapie Intention",
-        "definition": "Strahlentherapie Intention"
+        "short": "MII EX Onkologie Strahlentherapie Intention",
+        "definition": "Intention of the radiotherapy (e.g. curative, palliative) as defined in oBDS 14.2."
       },
       {
         "id": "Extension.extension",

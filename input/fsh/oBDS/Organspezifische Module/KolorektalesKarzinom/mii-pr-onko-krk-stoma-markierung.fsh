@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_KRK_Stoma_Markierung
 Parent: $mii-procedure
 Id: mii-pr-onko-krk-stoma-markierung
 Title: "MII PR Onkologie KRK Stoma-Markierung"
-Description: "Dieses Profil beschreibt die präoperative Markierung der geplanten Stoma-Position beim Kolorektalen Karzinom"
+Description: "This profile describes the preoperative marking of the planned stoma position in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die präoperative Markierung der geplanten Stoma-Position beim kolorektalen Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

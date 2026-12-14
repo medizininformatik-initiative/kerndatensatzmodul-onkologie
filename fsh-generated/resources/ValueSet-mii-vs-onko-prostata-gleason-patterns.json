@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Prostata_Gleason_Patterns",
   "id": "mii-vs-onko-prostata-gleason-patterns",
   "title": "MII VS Onkologie Prostata Gleason Patterns",
-  "description": "Value Set für die histopathologische Bewertung von Prostata-Adenokarzinomen mittels Gleason-Patterns. Dieser Value Set wird verwendet, um die verschiedenen Gleason-Patterns zu kodieren, die bei der Beurteilung von Prostatakarzinomen auftreten können.",
+  "description": "Value set for the histopathological assessment of prostate adenocarcinomas by Gleason patterns. It is used to code the different Gleason patterns that can occur in the assessment of prostate carcinomas.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die histopathologische Bewertung von Prostata-Adenokarzinomen mittels Gleason-Patterns. Dieses Value Set wird verwendet, um die verschiedenen Gleason-Patterns zu kodieren, die bei der Beurteilung von Prostatakarzinomen auftreten können."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-gleason-patterns",
   "meta": {
     "profile": [

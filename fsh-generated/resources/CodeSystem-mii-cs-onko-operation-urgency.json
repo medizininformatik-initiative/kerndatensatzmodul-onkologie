@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Operation_Urgency",
   "id": "mii-cs-onko-operation-urgency",
   "title": "MII CS Onkologie Operation Urgency",
-  "description": "oBDS-basiertes Codesystem für die Modalität der Eingriffsdurchführung (Art des Eingriffs KR6)",
+  "description": "oBDS-based code system for the modality of performing the procedure (type of procedure, KR6).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-basiertes Codesystem für die Modalität der Eingriffsdurchführung (Art des Eingriffs, KR6)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency",
   "concept": [
     {

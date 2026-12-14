@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Faerbeintensitaet",
   "id": "mii-vs-onko-mamma-faerbeintensitaet",
   "title": "MII VS Onkologie Mamma Färbeintensität",
-  "description": "Färbeintensität der immunhistochemischen Rezeptorbestimmung (Weak, Moderate, Strong). Enumerierte Fassung der LOINC-Answer-List LL4358-9.",
+  "description": "Staining intensity of the immunohistochemical receptor determination (Weak, Moderate, Strong). Enumerated version of the LOINC answer list LL4358-9.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Färbeintensität der immunhistochemischen Rezeptorbestimmung (Weak, Moderate, Strong). Enumerierte Fassung der LOINC-Answer-List LL4358-9."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-faerbeintensitaet",
   "meta": {
     "profile": [

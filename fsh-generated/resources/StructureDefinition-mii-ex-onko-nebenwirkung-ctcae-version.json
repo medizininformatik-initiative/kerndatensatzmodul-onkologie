@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Version des CTCAE-Katalogs, aus dem die Nebenwirkungsart stammt (oBDS 15.3). Nicht zu verwechseln mit der MedDRA-Version in event.coding[meddra].version: Die CTCAE fuehrt ihre Terme mit MedDRA-Codes, CTCAE v4.03 basiert auf MedDRA v12.0.",
+  "description": "Version of the CTCAE catalogue from which the type of adverse event is taken (oBDS 15.3). Not to be confused with the MedDRA version in event.coding[meddra].version: CTCAE carries its terms with MedDRA codes; CTCAE v4.03 is based on MedDRA v12.0.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Version des CTCAE-Katalogs, aus dem die Nebenwirkungsart stammt (oBDS 15.3). Nicht zu verwechseln mit der MedDRA-Version in event.coding[meddra].version: Die CTCAE fuehrt ihre Terme mit MedDRA-Codes, CTCAE v4.03 basiert auf MedDRA v12.0."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -188,7 +205,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie Nebenwirkung CTCAE-Version",
-        "definition": "Version des CTCAE-Katalogs, aus dem die Nebenwirkungsart stammt (oBDS 15.3). Nicht zu verwechseln mit der MedDRA-Version in event.coding[meddra].version: Die CTCAE fuehrt ihre Terme mit MedDRA-Codes, CTCAE v4.03 basiert auf MedDRA v12.0."
+        "definition": "Version of the CTCAE catalogue from which the type of adverse event is taken (oBDS 15.3). Not to be confused with the MedDRA version in event.coding[meddra].version: CTCAE carries its terms with MedDRA codes; CTCAE v4.03 is based on MedDRA v12.0."
       },
       {
         "id": "Extension.extension",

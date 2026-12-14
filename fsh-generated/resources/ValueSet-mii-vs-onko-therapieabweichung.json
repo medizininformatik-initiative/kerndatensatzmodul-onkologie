@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Therapieabweichung",
   "id": "mii-vs-onko-therapieabweichung",
   "title": "MII VS Onkologie Therapieabweichung",
-  "description": "oBDS-spezifisches ValueSet für die Therapieabweichung auf Wunsch des Patients.",
+  "description": "oBDS-specific value set for a deviation from the recommended therapy at the patient's request.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Therapieabweichung auf Wunsch der Patientin oder des Patienten."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-therapieabweichung",
   "meta": {
     "profile": [

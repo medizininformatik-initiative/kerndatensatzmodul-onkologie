@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "OBDS Beschreibung von Fernmetastasen (Lokalisation und Datum)",
+  "description": "Description of distant metastases according to oBDS (site and date).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibung von Fernmetastasen nach oBDS (Lokalisation und Datum)."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

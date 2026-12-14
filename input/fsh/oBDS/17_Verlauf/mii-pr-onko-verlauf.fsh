@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Verlauf
 Parent: Observation
 Id: mii-pr-onko-verlauf
 Title: "MII PR Onkologie Verlauf"
-Description: "Dieses Profil beschreibt die Verlaufskontrolle und verweist ggfs. auf andere verlaufsrelevante diagnostische Maßnahmen"
+Description: "This profile describes the follow-up assessment of the disease course and, where applicable, refers to other diagnostic measures relevant to the course."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Verlaufskontrolle und verweist ggf. auf andere verlaufsrelevante diagnostische Maßnahmen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

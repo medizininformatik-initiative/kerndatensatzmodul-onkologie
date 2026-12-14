@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_ICDO3_Topographie_2014",
   "id": "mii-vs-onko-icdo3-topographie-2014",
   "title": "MII VS Onkologie ICD-O-3 Topographie 2014",
-  "description": "Codes für die Topographie einer neoplastischen Veränderung gemäß ICD-O-3 Erste Revision (deutsche Ausgabe 2014).",
+  "description": "Codes for the topography of a neoplasm according to ICD-O-3 First Revision (German edition 2014).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codes für die Topographie einer neoplastischen Veränderung gemäß ICD-O-3 Erste Revision (deutsche Ausgabe 2014)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-topographie-2014",
   "meta": {
     "profile": [

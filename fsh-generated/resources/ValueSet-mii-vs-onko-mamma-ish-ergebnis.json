@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_ISH_Ergebnis",
   "id": "mii-vs-onko-mamma-ish-ergebnis",
   "title": "MII VS Onkologie Mamma ISH Ergebnis",
-  "description": "Ergebnis der In-situ-Hybridisierung (ISH/FISH): Positive, Negative, Equivocal (LOINC-Answer-Codes).",
+  "description": "Result of the in situ hybridization (ISH/FISH): Positive, Negative, Equivocal (LOINC answer codes).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Ergebnis der In-situ-Hybridisierung (ISH/FISH): Positive, Negative, Equivocal (LOINC-Answer-Codes)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-ish-ergebnis",
   "meta": {
     "profile": [
