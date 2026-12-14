@@ -1,5 +1,5 @@
 {% comment %}
-  Override of the base's template-page.html (fhir2.base.template 0.1.0) for the
+  Override of the base's template-page.html (fhir2.base.template 1.1.1) for the
   translation notice on the pages the PUBLISHER generates — the table of
   contents and the artifact summary. Verbatim from the base except for the
   notice block, which carries two fixes:
@@ -8,8 +8,8 @@
      prints the notice with an inline border/background style instead of the
      template's highlight family, so it is the one block on a translated page
      that ignores `ig-highlight`. Here it is a
-     `div.ig-highlight.ig-highlight-grey` (markdown="1" keeps the catalog text
-     a paragraph and lets the catalog's markdown link render).
+     `div.ig-highlight.ig-highlight-grey`; the catalog text goes through
+     `markdownify` (as in the base), so its markdown link renders.
 
   2. TRUTH (issue #28): the base selects NO_TRANS ("There is no translation
      page available for the current page, so it has been rendered in the
@@ -30,12 +30,14 @@
   in the default language. The wording shown there is still wrong — that half
   belongs upstream, see the tracking issue.
 
+  Both defects are still present in base 1.1.1; the rest of the file follows
+  1.1.1, including its escaping of the catalog text.
+
   REMOVAL: delete this file the day the pinned base renders the notice with a
   class and guards on the presence of the map — a same-path override is
   invisible drift on base updates (styleguide §1).
 {% endcomment %}
-{% assign localPage = page.path | split: "/" | last %}
-{% include fragment-pagebegin.html lang=include.lang %}
+{% assign localPage = page.path | split: "/" | last %}{% include fragment-pagebegin.html lang=include.lang %}
 <style type="text/css">
 h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
 h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
@@ -47,11 +49,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <!--ReleaseHeader--><p id="publish-box">Publish Box goes here</p><!--EndReleaseHeader-->
   <h2>{{site.data.pages[localPage].titlelang[include.lang] | escape_once}}</h2>
   {% if site.data.languages.defLang != include.lang and site.data.pages[localPage].translated %}
-<div class="ig-highlight ig-highlight-grey" markdown="1">
+<div class="ig-highlight ig-highlight-grey">
 {% if site.data.pages[localPage].translated[include.lang] %}
-{{site.data.stringsBase[include.lang]['TRANS_HLP']}}
+{{site.data.stringsBase[include.lang]['TRANS_HLP'] | escape_once | markdownify}}
 {% else %}
-{{site.data.stringsBase[include.lang]['NO_TRANS']}}
+{{site.data.stringsBase[include.lang]['NO_TRANS'] | escape_once | markdownify}}
 {% endif %}
 </div>
   {% endif %}
