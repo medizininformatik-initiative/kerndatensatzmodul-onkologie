@@ -192,7 +192,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt eine Medikations-Tumorempfehlung",
+  "description": "This profile describes a recommendation for a drug therapy made by the tumor board.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt eine Empfehlung für eine medikamentöse Therapie im Rahmen der Tumorkonferenz."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

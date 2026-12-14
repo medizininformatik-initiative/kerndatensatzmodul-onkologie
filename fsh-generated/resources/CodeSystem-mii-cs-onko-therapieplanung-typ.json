@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Therapieplanung_Typ",
   "id": "mii-cs-onko-therapieplanung-typ",
   "title": "MII CS Onkologie Therapieplanung Typ",
-  "description": "oBDS-spezifisches Codesystem für den Therapieplanungstyp",
+  "description": "oBDS-specific code system for the type of therapy planning.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für den Therapieplanungstyp."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ",
   "concept": [
     {

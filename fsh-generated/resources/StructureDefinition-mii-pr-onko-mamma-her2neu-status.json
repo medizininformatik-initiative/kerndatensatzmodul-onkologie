@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-her2neu-status",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_Onko_Mamma_Her2neu_Status",
-  "title": "MII PR Onkologie Her2neu Status",
+  "title": "MII PR Onkologie Mamma Her2neu Status",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt den Her2neu Status einer pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie",
+  "description": "This profile describes the HER2/neu status of a pathologically examined specimen in breast carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt den Her2neu-Status einer pathologisch untersuchten Probe beim Mammakarzinom."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

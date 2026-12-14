@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_Weitere_Klassifikationen_OBDS",
   "id": "mii-cs-onko-weitere-klassifikationen-obds",
-  "title": "MII CodeSystem Onkologie - Weitere Klassifikationen oBDS",
+  "title": "MII CS Onkologie Weitere Klassifikationen oBDS",
   "description": "oBDS-specific classification systems and scoring systems not yet covered by international terminologies (SNOMED CT, NCI Thesaurus). These codes supplement the existing ValueSet for additional classifications. Research required: Check if SNOMED CT or LOINC codes exist for these scoring systems before using oBDS-specific codes.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifische Klassifikations- und Scoring-Systeme, die noch nicht durch internationale Terminologien (SNOMED CT, NCI Thesaurus) abgedeckt sind. Diese Codes ergänzen das bestehende ValueSet für weitere Klassifikationen. Recherche erforderlich: Vor der Verwendung oBDS-spezifischer Codes ist zu prüfen, ob für diese Scoring-Systeme SNOMED-CT- oder LOINC-Codes existieren."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
   "concept": [
     {

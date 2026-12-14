@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Strahlentherapie_Zielgebiet",
   "id": "mii-vs-onko-strahlentherapie-zielgebiet",
   "title": "MII VS Onkologie Strahlentherapie Zielgebiet",
-  "description": "oBDS-spezifisches ValueSet für Klassifikation von Zielgebiet bei Strahlentherapie - unterstützt sowohl oBDS 2021 als auch oBDS 2014 Legacy-Codes",
+  "description": "oBDS-specific value set for classifying the target region of radiotherapy - supports both oBDS 2021 codes and oBDS 2014 legacy codes.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Klassifikation des Zielgebiets bei Strahlentherapie - unterstützt sowohl oBDS 2021 als auch oBDS-2014-Legacy-Codes."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-zielgebiet",
   "meta": {
     "profile": [

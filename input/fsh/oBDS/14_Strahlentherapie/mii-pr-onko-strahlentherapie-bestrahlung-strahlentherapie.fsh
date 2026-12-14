@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Strahlentherapie_Bestrahlung_Strahlentherapie
 Parent: MII_PR_Prozedur_Procedure
 Id: mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie
-Title: "MII PR Onkologie Strahlentherapie"
-Description: "Strahlentherapie. Dieses Profil beschreibt eine Strahlentherapie in der Onkologie."
+Title: "MII PR Onkologie Strahlentherapie Bestrahlung"
+Description: "Radiotherapy: this profile describes a single irradiation (e.g. percutaneous radiotherapy or brachytherapy, coded with OPS) that is part of a radiotherapy in oncology."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Dieses Profil beschreibt eine einzelne Bestrahlung (z. B. perkutane Bestrahlung oder Brachytherapie, kodiert nach OPS) als Teil einer Strahlentherapie in der Onkologie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

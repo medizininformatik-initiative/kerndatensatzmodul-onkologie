@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Systemische_Therapie_Protokolle",
   "id": "mii-cs-onko-systemische-therapie-protokolle",
   "title": "MII CS Onkologie Systemische Therapie Protokolle",
-  "description": "oBDS-spezifisches Codesystem für Protokolle systemischer Therapien",
+  "description": "oBDS-specific code system for protocols of systemic therapies.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für Protokolle systemischer Therapien."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle",
   "concept": [
     {

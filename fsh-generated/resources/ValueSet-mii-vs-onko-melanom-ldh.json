@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Melanom_LDH",
   "id": "mii-vs-onko-melanom-ldh",
   "title": "MII VS Onkologie Melanom LDH",
-  "description": "Value Set für Laktatdehydrogenase (LDH) Laborwerte beim Malignen Melanom",
+  "description": "Value set of LOINC codes for lactate dehydrogenase (LDH) laboratory values in malignant melanoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der LOINC-Codes für Laborwerte der Laktatdehydrogenase (LDH) beim malignen Melanom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-melanom-ldh",
   "meta": {
     "profile": [

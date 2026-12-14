@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Rezeptorstatus_oBDS",
   "id": "mii-vs-onko-mamma-rezeptorstatus-obds",
   "title": "MII VS Onkologie Mamma Rezeptorstatus oBDS",
-  "description": "Value Set für oBDS-Rezeptorstatus Mamma",
+  "description": "Value set for the hormone receptor status in breast carcinoma according to oBDS (positive, negative, unknown), coded with LOINC answer codes.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für den Mamma-Rezeptorstatus nach oBDS (positiv, negativ, unbekannt), kodiert mit LOINC-Answer-Codes."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-rezeptorstatus-obds",
   "meta": {
     "profile": [

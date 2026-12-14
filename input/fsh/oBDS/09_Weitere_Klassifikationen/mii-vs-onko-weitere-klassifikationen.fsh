@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Weitere_Klassifikationen
 Id: mii-vs-onko-weitere-klassifikationen
-Title: "MII Value Set Onkologie - Weitere Klassifikationen"
+Title: "MII VS Onkologie Weitere Klassifikationen"
 Description: "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors."
+* insert Translation(^description, de-DE, [[Umfassende Sammlung der in der Onkologie neben der TNM-Klassifikation verwendeten Staging-Systeme und Klassifikationsschemata. Dazu gehören AJCC, FIGO, hämatologische Klassifikationen und spezialisierte organspezifische Systeme. Basiert auf mCODE STU4 und dem deutschen oBDS-Katalog. Deckt entitätsspezifische Klassifikationen (z. B. FIGO für gynäkologische Tumoren), hämatologische Klassifikationen und WHO-Klassifikationen für ZNS-Tumoren ab.]])
 * ^status = #active
 * ^experimental = false
 * insert Publisher

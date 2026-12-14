@@ -5,11 +5,12 @@ Usage: #definition
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2023"
 * name = "MII_CM_Onko_ATC_Transitions_2023"
-* title = "MII CM Onko ATC Code Changes 2022 to 2023"
+* title = "MII CM Onkologie ATC Code Changes 2022 to 2023"
 * status = #active
 * experimental = false
 * date = "2024-12-12"
-* description = "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2022 zu 2023. In diesem Jahr wurden CAR-T-Zelltherapien und onkolytische Viren in neue spezifische ATC-Kategorien umklassifiziert."
+* description = "This ConceptMap documents the ATC code changes from 2022 to 2023. In this year CAR-T cell therapies and oncolytic viruses were reclassified into new specific ATC categories."
+* insert Translation(description, de-DE, [[Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2022 zu 2023. In diesem Jahr wurden CAR-T-Zelltherapien und onkolytische Viren in neue spezifische ATC-Kategorien umklassifiziert.]])
 * purpose = "Migration von ATC-Codes für CAR-T-Zelltherapien und onkolytische Viren, die 2023 umkodiert wurden."
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2022"
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2023"

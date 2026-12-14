@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Histologie_ICDO3
 Parent: Observation
 Id: mii-pr-onko-histologie-icdo3
 Title: "MII PR Onkologie Histologie ICD-O-3"
-Description: "Histologie-Kodierung nach ICD-0 für die Verwendung von Folgediagnostik. Bei der histologischen Beurteilung des Primärtumors sind die histologischen Informationen direkt über die Condition-Ressource abzubilden."
+Description: "Histology coding according to ICD-O for use in follow-up diagnostics. For the histological assessment of the primary tumor, the histological information is to be represented directly in the Condition resource."
+* insert Translation(^description, de-DE, [[Histologie-Kodierung nach ICD-O für die Verwendung in der Folgediagnostik. Bei der histologischen Beurteilung des Primärtumors sind die histologischen Informationen direkt über die Condition-Ressource abzubilden.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

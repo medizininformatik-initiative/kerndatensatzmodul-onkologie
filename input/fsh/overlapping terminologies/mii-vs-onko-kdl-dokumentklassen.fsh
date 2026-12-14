@@ -10,7 +10,8 @@
 ValueSet: MII_VS_Onko_KDL_Dokumentklassen
 Id: mii-vs-onko-kdl-dokumentklassen
 Title: "MII VS Onkologie KDL Dokumentklassen"
-Description: "Kuratierte Auswahl der KDL-Dokumentklassen (KDL 2025) entlang des onkologischen Behandlungspfads (oBDS-Kapitel: Diagnose/Pathologie, Staging-Bildgebung, Tumorkonferenz, Operation, Strahlentherapie, Systemische Therapie, Verlauf/Labor, Tod, Studien, übergreifende Dokumente) als Begleitartefakt für DocumentReference.type. Teilmenge des KDL-Bindings im MII-KDS-Modul Dokument; deprecated-Klassen sind ausgeschlossen."
+Description: "Curated selection of the KDL document classes (KDL 2025) along the oncological treatment pathway (oBDS chapters: diagnosis/pathology, staging imaging, tumor board, surgery, radiotherapy, systemic therapy, follow-up/laboratory, death, studies, cross-cutting documents) as a companion artifact for DocumentReference.type. Subset of the KDL binding in the MII core data set module Document; deprecated classes are excluded."
+* insert Translation(^description, de-DE, [[Kuratierte Auswahl der KDL-Dokumentklassen (KDL 2025) entlang des onkologischen Behandlungspfads (oBDS-Kapitel: Diagnose/Pathologie, Staging-Bildgebung, Tumorkonferenz, Operation, Strahlentherapie, Systemische Therapie, Verlauf/Labor, Tod, Studien, übergreifende Dokumente) als Begleitartefakt für DocumentReference.type. Teilmenge des KDL-Bindings im MII-KDS-Modul Dokument; deprecated-Klassen sind ausgeschlossen.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

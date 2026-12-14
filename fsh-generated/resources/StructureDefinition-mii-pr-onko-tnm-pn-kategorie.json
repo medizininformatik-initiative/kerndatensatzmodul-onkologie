@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion.",
+  "description": "TNM classification: TNM Pn category. Perineural invasion.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

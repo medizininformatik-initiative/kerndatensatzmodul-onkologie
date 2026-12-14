@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Fernmetastasen",
   "id": "mii-cs-onko-fernmetastasen",
   "title": "MII CS Onkologie Fernmetastasen",
-  "description": "oBDS-spezifisches Codesystem für Fernmetastasen, basierend auf Spezifikation durch TNM-Klassifikation",
+  "description": "oBDS-specific code system for the site of distant metastases, based on the specification in the TNM classification.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Lokalisation von Fernmetastasen, basierend auf der Spezifikation der TNM-Klassifikation."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen",
   "concept": [
     {

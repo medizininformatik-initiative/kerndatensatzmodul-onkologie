@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Systemische_Therapie_Substanzen",
   "id": "mii-vs-onko-systemische-therapie-substanzen",
   "title": "MII VS Onkologie Systemische Therapie Substanzen",
-  "description": "Validierte ATC-Codes für Substanzen der systemischen Therapie basierend auf oBDS Umsetzungsleitfaden. Automatisch generiert und gegen MII-Terminologieserver validiert.",
+  "description": "Validated ATC codes for substances of systemic therapy, based on the oBDS implementation guide. Generated automatically and validated against the MII terminology server.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Validierte ATC-Codes für Substanzen der systemischen Therapie basierend auf oBDS Umsetzungsleitfaden. Automatisch generiert und gegen MII-Terminologieserver validiert."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen",
   "meta": {
     "profile": [

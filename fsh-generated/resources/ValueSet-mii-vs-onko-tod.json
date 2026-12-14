@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Tod",
   "id": "mii-vs-onko-tod",
   "title": "MII VS Onkologie Tod",
-  "description": "Value Set für oBDS-Codes turmorbedingter Tod",
+  "description": "Value set of oBDS codes stating whether a death was tumor-related.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Angabe, ob ein Tod tumorbedingt war."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tod",
   "meta": {
     "profile": [

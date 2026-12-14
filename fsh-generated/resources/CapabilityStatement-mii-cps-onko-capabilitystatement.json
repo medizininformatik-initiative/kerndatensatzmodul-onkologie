@@ -117,7 +117,7 @@
     }
   ],
   "name": "MII_CPS_Onkology_CapabilityStatement",
-  "title": "MII CPS Onkology CapabilityStatement",
+  "title": "MII CPS Onkologie CapabilityStatement",
   "status": "active",
   "experimental": false,
   "date": "2025-12-04",
@@ -132,7 +132,24 @@
       ]
     }
   ],
-  "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik Initiative zu implementieren.",
+  "description": "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Oncology module of the Medical Informatics Initiative.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik-Initiative zu implementieren."
+          }
+        ]
+      }
+    ]
+  },
   "jurisdiction": [
     {
       "coding": [

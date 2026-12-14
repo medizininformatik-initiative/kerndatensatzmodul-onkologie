@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_KRK_Anastomoseninsuffizienz",
   "id": "mii-cs-onko-krk-anastomoseninsuffizienz",
   "title": "MII CS Onkologie KRK Anastomoseninsuffizienz",
-  "description": "oBDS-spezifisches Codesystem für Anastomoseninsuffizienz beim Kolorektalen Karzinom",
+  "description": "oBDS-specific code system for anastomotic leakage in colorectal carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Anastomoseninsuffizienz beim kolorektalen Karzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz",
   "concept": [
     {

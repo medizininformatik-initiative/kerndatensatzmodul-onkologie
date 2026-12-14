@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Allgemeiner_Leistungszustand_Karnofsky",
   "id": "mii-vs-onko-allgemeiner-leistungszustand-karnofsky",
   "title": "MII VS Onkologie Allgemeiner Leistungszustand nach Karnofsky",
-  "description": "Value Set für oBDS-Codes für den Allgemeinen Leistungszustand nach Karnofsky",
+  "description": "Value set of oBDS codes for the general performance status according to Karnofsky.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für den allgemeinen Leistungszustand nach Karnofsky."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-karnofsky",
   "meta": {
     "profile": [

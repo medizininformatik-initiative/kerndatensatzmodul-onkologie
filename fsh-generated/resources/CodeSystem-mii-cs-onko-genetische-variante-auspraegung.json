@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Genetische_Variante_Auspraegung",
   "id": "mii-cs-onko-genetische-variante-auspraegung",
   "title": "MII CS Onkologie Genetische Variante Ausprägung",
-  "description": "oBDS-spezifisches Codesystem Konsequenz der genetischen Variante Ausprägung",
+  "description": "oBDS-specific code system for the expression of a genetic variant (e.g. mutation, wild type).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Ausprägung einer genetischen Variante (z. B. Mutation, Wildtyp)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung",
   "concept": [
     {

@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Nebenwirkung_CTCAE_Grad",
   "id": "mii-vs-onko-nebenwirkung-ctcae-grad",
   "title": "MII VS Onkologie Nebenwirkung nach CTCAE Grad",
-  "description": "oBDS-spezifisches ValueSet für Nebenwirkung nach CTCAE-Grad",
+  "description": "oBDS-specific value set for the CTCAE grade of an adverse event.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für den CTCAE-Grad einer Nebenwirkung."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-ctcae-grad",
   "publisher": "Medizininformatik Initiative",
   "contact": [

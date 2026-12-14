@@ -5,7 +5,8 @@
 ValueSet: MII_VS_Onko_Mamma_ISH_Ergebnis
 Id: mii-vs-onko-mamma-ish-ergebnis
 Title: "MII VS Onkologie Mamma ISH Ergebnis"
-Description: "Ergebnis der In-situ-Hybridisierung (ISH/FISH): Positive, Negative, Equivocal (LOINC-Answer-Codes)."
+Description: "Result of the in situ hybridization (ISH/FISH): Positive, Negative, Equivocal (LOINC answer codes)."
+* insert Translation(^description, de-DE, [[Ergebnis der In-situ-Hybridisierung (ISH/FISH): Positive, Negative, Equivocal (LOINC-Answer-Codes).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

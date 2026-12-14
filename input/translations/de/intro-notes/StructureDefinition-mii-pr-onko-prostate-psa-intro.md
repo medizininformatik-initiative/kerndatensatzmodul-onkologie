@@ -36,7 +36,7 @@ Mapping Datensatz zu FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) zu FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Prostata/Prostata-PSA-Observation.page.md gate=B -->
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.html).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Beispiele**

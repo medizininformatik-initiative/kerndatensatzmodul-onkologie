@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Prostata_Postsurgical_Complications",
   "id": "mii-cs-onko-prostata-postsurgical-complications",
   "title": "MII CS Onkologie Prostata Postoperative Komplikationen",
-  "description": "CodeSystem zur Darstellung des Vorhandenseins von postoperativen Komplikationen nach Prostatektomie in der Onkologie",
+  "description": "Code system for representing the presence of postoperative complications after prostatectomy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem zur Darstellung des Vorhandenseins von postoperativen Komplikationen nach Prostatektomie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-prostata-postsurgical-complications",
   "concept": [
     {

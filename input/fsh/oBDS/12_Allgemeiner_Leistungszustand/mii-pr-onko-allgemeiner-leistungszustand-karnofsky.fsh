@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Allgemeiner_Leistungszustand_Karnofsky
 Parent: Observation
 Id: mii-pr-onko-allgemeiner-leistungszustand-karnofsky
 Title: "MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky"
-Description: "OBDS Beschreibung des allgemeines Leistungszustandes nach Karnofsky"
+Description: "Description of the general performance status according to Karnofsky, as defined in oBDS."
+* insert Translation(^description, de-DE, [[Beschreibung des allgemeinen Leistungszustands nach Karnofsky gemäß oBDS.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

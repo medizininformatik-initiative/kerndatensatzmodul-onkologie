@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_L_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-l-kategorie
 Title: "MII PR Onkologie TNM L-Kategorie"
-Description: "TNM-Klassifikation: TNM L-Kategorie. Lymphgefäßinvasion."
+Description: "TNM classification: TNM L category. Lymphatic invasion."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM L-Kategorie. Lymphgefäßinvasion.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

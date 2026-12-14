@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_KRK_Stoma_Anzeichnung",
   "id": "mii-vs-onko-krk-stoma-anzeichnung",
   "title": "MII VS Onkologie KRK Stoma Anzeichnung",
-  "description": "Value Set für semantische Kodierung der oBDS-präoperativen Stoma-Anzeichnung beim Rektumkarzinom",
+  "description": "Value set for the semantic coding of the oBDS preoperative marking of the stoma position in rectal carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die semantische Kodierung der präoperativen Stoma-Anzeichnung nach oBDS beim Rektumkarzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-stoma-anzeichnung",
   "meta": {
     "profile": [

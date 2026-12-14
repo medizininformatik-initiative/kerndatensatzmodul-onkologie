@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
-  "description": "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe.",
+  "description": "The extension gives TNM N and M categories the isolated tumor cells (ITC) suffixes.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -177,7 +194,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie TNM ITC Suffix",
-        "definition": "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe."
+        "definition": "The extension gives TNM N and M categories the isolated tumor cells (ITC) suffixes."
       },
       {
         "id": "Extension.extension",

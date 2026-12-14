@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de.",
+  "description": "Logical model for the organ-specific supplementary modules of the oBDS. Field numbers and structure follow the official oBDS XML schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) and the field catalogue on basisdatensatz.de.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -192,7 +209,7 @@
         "id": "mii-lm-onko-organspezifische-zusatzmodule",
         "path": "mii-lm-onko-organspezifische-zusatzmodule",
         "short": "MII LM Onkologie Organspezifische Zusatzmodule",
-        "definition": "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de."
+        "definition": "Logical model for the organ-specific supplementary modules of the oBDS. Field numbers and structure follow the official oBDS XML schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) and the field catalogue on basisdatensatz.de."
       },
       {
         "id": "mii-lm-onko-organspezifische-zusatzmodule.Mamma",

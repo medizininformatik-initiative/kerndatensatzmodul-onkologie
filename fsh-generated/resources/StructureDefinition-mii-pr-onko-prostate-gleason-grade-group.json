@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt einen Gleasonscore in der Onkologie",
+  "description": "This profile describes the Gleason score together with the ISUP grade group in prostate carcinoma. If only the total score is documented without a grade group, MII_PR_Onko_Prostata_Gleason_Score_Gesamt is to be used.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Dieses Profil beschreibt den Gleason-Score zusammen mit der ISUP Grade Group beim Prostatakarzinom. Liegt nur das Score-Ergebnis ohne Grade Group vor, ist MII_PR_Onko_Prostata_Gleason_Score_Gesamt zu verwenden."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

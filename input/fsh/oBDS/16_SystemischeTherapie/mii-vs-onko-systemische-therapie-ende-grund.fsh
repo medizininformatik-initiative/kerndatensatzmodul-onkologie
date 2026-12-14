@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Systemische_Therapie_Ende_Grund
 Id: mii-vs-onko-systemische-therapie-ende-grund
 Title: "MII VS Onkologie Systemische Therapie Ende Grund"
-Description: "oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Systemischen Therapie"
+Description: "oBDS-specific value set for classifying the reason for ending systemic therapy."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches ValueSet für die Klassifikation des Grundes der Beendigung der systemischen Therapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-ende-grund"
 * ^status = #active

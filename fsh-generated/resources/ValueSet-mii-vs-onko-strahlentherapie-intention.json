@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Strahlentherapie_Intention",
   "id": "mii-vs-onko-strahlentherapie-intention",
   "title": "MII VS Onkologie Strahlentherapie Intention",
-  "description": "Value Set für oBDS-Codes für Klassifikation von Intention der Strahlentherapie",
+  "description": "Value set of oBDS codes for classifying the intention of radiotherapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Klassifikation der Intention der Strahlentherapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-intention",
   "meta": {
     "profile": [

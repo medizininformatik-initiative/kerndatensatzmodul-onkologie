@@ -7,7 +7,8 @@ Profile: MII_PR_Onko_Tumormarker
 Parent: https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab
 Id: mii-pr-onko-tumormarker
 Title: "MII PR Onkologie Tumormarker"
-Description: "Tumormarker-Bestimmung im Rahmen einer onkologischen Erkrankung. Das Profil leitet vom Laboruntersuchungs-Profil des KDS-Moduls Laborbefund ab und schraenkt den LOINC-Code auf die kuratierte Tumormarker-Liste ein (extensible). Fachlicher Hintergrund und die Zuordnung Marker zu zulaessiger ICD-O-Morphologie nach ENCR Table 4: siehe IG-Seite Tumormarker."
+Description: "Tumor marker measurement in the context of an oncological disease. The profile derives from the laboratory observation profile of the core data set module Laboratory Findings and restricts the LOINC code to the curated tumor marker list (extensible). For the clinical background and the assignment of markers to permitted ICD-O morphologies according to ENCR Table 4, see the IG page Tumor Markers."
+* insert Translation(^description, de-DE, [[Tumormarker-Bestimmung im Rahmen einer onkologischen Erkrankung. Das Profil leitet vom Laboruntersuchungs-Profil des KDS-Moduls Laborbefund ab und schraenkt den LOINC-Code auf die kuratierte Tumormarker-Liste ein (extensible). Fachlicher Hintergrund und die Zuordnung Marker zu zulaessiger ICD-O-Morphologie nach ENCR Table 4: siehe IG-Seite Tumormarker.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

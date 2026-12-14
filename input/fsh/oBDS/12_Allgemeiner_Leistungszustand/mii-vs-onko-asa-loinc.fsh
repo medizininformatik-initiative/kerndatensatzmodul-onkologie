@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_ASA_LOINC
 Id: mii-vs-onko-asa-loinc
 Title: "MII VS Onkologie ASA LOINC"
-Description: "Value Set für LOINC ASA Physical Status Classification (generalisiert für alle onkologischen Indikationen)"
+Description: "Value set of LOINC codes for the ASA Physical Status Classification (generalized for all oncological indications)."
+* insert Translation(^description, de-DE, [[Value Set für die LOINC-Codes der ASA Physical Status Classification (generalisiert für alle onkologischen Indikationen).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Strahlentherapie_Zielgebiet",
   "id": "mii-cs-onko-strahlentherapie-zielgebiet",
   "title": "MII CS Onkologie Strahlentherapie Zielgebiet",
-  "description": "oBDS-spezifisches Codesystem für Klassifikation von Zielgebiet von Strahlentherapie",
+  "description": "oBDS-specific code system for classifying the target region of radiotherapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Klassifikation des Zielgebiets der Strahlentherapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet",
   "concept": [
     {

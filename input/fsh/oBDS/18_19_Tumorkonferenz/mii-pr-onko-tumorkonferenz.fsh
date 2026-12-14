@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Tumorkonferenz
 Parent: CarePlan
 Id: mii-pr-onko-tumorkonferenz
 Title: "MII PR Onkologie Tumorkonferenz"
-Description: "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen"
+Description: "This profile describes the tumor board and its therapy recommendations."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

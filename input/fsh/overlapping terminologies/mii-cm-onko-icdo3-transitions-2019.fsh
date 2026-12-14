@@ -22,13 +22,14 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-icdo3-transitions-2019"
 * name = "MII_CM_Onko_ICDO3_Transitions_2019"
-* title = "MII CM Onko ICD-O-3 Code Changes 2014 to 2019"
+* title = "MII CM Onkologie ICD-O-3 Code Changes 2014 to 2019"
 * status = #active
 * experimental = false
 * date = "2026-11-09"
 * insert Version
 * insert SP_Publisher
-* description = "Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von der Ersten Revision (deutsche Ausgabe 2014, ICD-O-3.1) zur Zweiten Revision (2019, ICD-O-3.2): Dignitäts-Neubewertungen (z. B. GIST, Phäochromozytom, Thymome, Paragangliome), Entitäts-Zusammenlegungen (z. B. Ewing-Sarkom, Hämangioperizytom in solitärer fibröser Tumor) und entfallene Konzepte. Werkzeug für die Migration von Krebsregister-Bestandsdaten."
+* description = "This ConceptMap documents the morphology code changes of ICD-O-3 from the First Revision (German edition 2014, ICD-O-3.1) to the Second Revision (2019, ICD-O-3.2): reassessments of behavior (e.g. GIST, pheochromocytoma, thymomas, paragangliomas), merged entities (e.g. Ewing sarcoma, hemangiopericytoma into solitary fibrous tumor) and removed concepts. A tool for migrating legacy cancer registry data."
+* insert Translation(description, de-DE, [[Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von der Ersten Revision (deutsche Ausgabe 2014, ICD-O-3.1) zur Zweiten Revision (2019, ICD-O-3.2): Dignitäts-Neubewertungen (z. B. GIST, Phäochromozytom, Thymome, Paragangliome), Entitäts-Zusammenlegungen (z. B. Ewing-Sarkom, Hämangioperizytom in solitärer fibröser Tumor) und entfallene Konzepte. Werkzeug für die Migration von Krebsregister-Bestandsdaten.]])
 * purpose = "Migration von ICD-O-3-Morphologie-Codes der Ersten Revision (2014) auf die Zweite Revision (2019)."
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-morphologie-2014"
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-morphologie-2019"

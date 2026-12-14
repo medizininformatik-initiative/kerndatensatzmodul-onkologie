@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_TNM_UICC_Stadium
 Id: mii-vs-onko-tnm-uicc-stadium
 Title: "MII VS Onkologie TNM UICC Stadium"
-Description: "The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinteilung von Patienten."
+Description: "The value set contains codes for the TNM stages used for the prognostic grouping of patients."
+* insert Translation(^description, de-DE, [[Das ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinteilung von Patienten.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc-stadium"
 * ^status = #active
