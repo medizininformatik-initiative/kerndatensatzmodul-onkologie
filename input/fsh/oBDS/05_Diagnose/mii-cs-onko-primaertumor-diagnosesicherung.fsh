@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Primaertumor_Diagnosesicherung
 Id: mii-cs-onko-primaertumor-diagnosesicherung
 Title: "MII CS Onkologie Primärtumor Diagnosesicherung"
-Description: "Codes für Primärtumor Diagnosesicherung, d.h. die höchste erreichte Diagnosesicherheit der Diagnose."
+Description: "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis."
+* insert Translation(^description, de-DE, [[Codesystem für die Diagnosesicherung des Primärtumors, d. h. die höchste erreichte Diagnosesicherheit der Diagnose.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung"
 * ^status = #active

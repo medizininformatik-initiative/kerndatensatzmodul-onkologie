@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Strahlentherapie_Zielgebiet_2014
 Id: mii-cs-onko-strahlentherapie-zielgebiet-2014
 Title: "MII CS Onkologie Strahlentherapie Zielgebiet oBDS 2014 (Legacy)"
-Description: "oBDS 2014 Legacy-Codesystem für Klassifikation von Zielgebiet von Strahlentherapie - nur für Datenimport und Migration"
+Description: "oBDS 2014 legacy code system for classifying the target region of radiotherapy - for data import and migration only."
+* insert Translation(^description, de-DE, [[oBDS-2014-Legacy-Codesystem für die Klassifikation des Zielgebiets der Strahlentherapie - nur für Datenimport und Migration.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet-2014"
 * ^status = #active

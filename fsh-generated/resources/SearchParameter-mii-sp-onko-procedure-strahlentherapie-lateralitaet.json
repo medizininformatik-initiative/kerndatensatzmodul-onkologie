@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Onko_Procedure_Strahlentherapie_Lateralitaet",
-  "description": "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation",
+  "description": "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation: search for irradiations by the laterality of the target region.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.bodySite.extension:Seitenlokalisation: Suche nach Bestrahlungen über die Seitenlokalisation des Zielgebiets."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": true,
   "date": "2025-05-17",

@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Verlauf_Lymphknoten",
   "id": "mii-cs-onko-verlauf-lymphknoten",
   "title": "MII CS Onkologie Verlauf Lymphknoten",
-  "description": "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf",
+  "description": "oBDS-specific code system for the assessment of lymph nodes in the course of treatment.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Beurteilung von Lymphknoten im Behandlungsverlauf."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten",
   "concept": [
     {

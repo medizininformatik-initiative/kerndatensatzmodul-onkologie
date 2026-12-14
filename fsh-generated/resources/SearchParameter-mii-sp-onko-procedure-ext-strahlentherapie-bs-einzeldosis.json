@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Einzeldosis",
-  "description": "SearchParameter for Procedure.extension:einzeldosis",
+  "description": "SearchParameter for Procedure.extension:einzeldosis: search for irradiations by their single dose.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.extension:einzeldosis: Suche nach Bestrahlungen über die Einzeldosis."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "date": "2024-04-15",
   "experimental": true,

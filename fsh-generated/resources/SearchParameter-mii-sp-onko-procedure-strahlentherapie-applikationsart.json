@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Onko_Procedure_Strahlentherapie_Applikationsart",
-  "description": "SearchParameter for Procedure.usedCode:Applikationsart",
+  "description": "SearchParameter for Procedure.usedCode:Applikationsart: search for irradiations by their application type.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.usedCode:Applikationsart: Suche nach Bestrahlungen über die Applikationsart."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": true,
   "date": "2024-04-15",

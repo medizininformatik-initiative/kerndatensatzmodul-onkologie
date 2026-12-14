@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Onko_Observation_TNM_cp_Praefix",
-  "description": "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`).",
+  "description": "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": false,
   "date": "2026-08-25",

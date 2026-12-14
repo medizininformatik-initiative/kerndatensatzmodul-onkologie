@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Prostata_Gleason_Pattern_LOINC",
   "id": "mii-vs-onko-prostata-gleason-pattern-loinc",
   "title": "MII VS Onkologie Prostata Gleason Pattern LOINC",
-  "description": "Value Set der LOINC-Codes für Primär-, Sekundär- und Tertiär-Gleason-Pattern. Dient als optionale LOINC-Zweitkodierung zum verpflichtenden SNOMED-CT-Slice im Profil MII_PR_Onko_Prostata_Gleason_Pattern (GitHub-Issue #259).",
+  "description": "Value set of the LOINC codes for the primary, secondary and tertiary Gleason pattern. Serves as an optional second coding in LOINC next to the mandatory SNOMED CT slice in the profile MII_PR_Onko_Prostata_Gleason_Pattern (GitHub issue #259).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der LOINC-Codes für Primär-, Sekundär- und Tertiär-Gleason-Pattern. Dient als optionale LOINC-Zweitkodierung zum verpflichtenden SNOMED-CT-Slice im Profil MII_PR_Onko_Prostata_Gleason_Pattern (GitHub-Issue #259)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-gleason-pattern-loinc",
   "meta": {
     "profile": [

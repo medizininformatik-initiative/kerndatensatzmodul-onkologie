@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Intraoperatives_Imaging_Praeparat",
   "id": "mii-vs-onko-mamma-intraoperatives-imaging-praeparat",
   "title": "MII VS Onkologie Mamma Intraoperatives Imaging Präparat",
-  "description": "Value Set für intraoperatives Imaging des Präparats nach Exzision bei Mamma-Karzinom",
+  "description": "Value set for intraoperative imaging of the specimen after excision in breast carcinoma.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für das intraoperative Imaging des Präparats nach Exzision beim Mammakarzinom."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-intraoperatives-imaging-praeparat",
   "meta": {
     "profile": [

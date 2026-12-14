@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Strahlentherapie. Dieses Profil beschreibt eine Nuklearmedizinische  in der Onkologie.",
+  "description": "Radiotherapy: this profile describes a single nuclear medicine treatment (radionuclide therapy) that is part of a radiotherapy in oncology.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Strahlentherapie: Dieses Profil beschreibt eine einzelne nuklearmedizinische Therapie (Radionuklidtherapie) als Teil einer Strahlentherapie in der Onkologie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

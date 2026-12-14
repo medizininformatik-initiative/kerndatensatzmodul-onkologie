@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Menopause_Status",
   "id": "mii-vs-onko-mamma-menopause-status",
   "title": "MII VS Onkologie Mamma Menopause Status",
-  "description": "Value Set für (prätherapeutischen) Status der Menopause Score",
+  "description": "Value set for the (pre-therapeutic) menopausal status.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für den (prätherapeutischen) Menopausenstatus."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-menopause-status",
   "meta": {
     "profile": [

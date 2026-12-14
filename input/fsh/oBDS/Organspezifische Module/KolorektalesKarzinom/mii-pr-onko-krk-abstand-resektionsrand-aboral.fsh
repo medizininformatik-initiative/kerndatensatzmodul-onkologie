@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_KRK_Abstand_Aboral
 Parent: Observation
 Id: mii-pr-onko-krk-abstand-aboral
-Title: "MII PR Onkologie Abstand Aboral"
-Description: "Dieses Profil beschreibt den minimalen Abstand des Tumorrandes zur aboralen Dissektionlinie im Kolorektalen Karzinom"
+Title: "MII PR Onkologie KRK Abstand Aboral"
+Description: "This profile describes the minimal distance of the tumor margin to the aboral resection line in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den minimalen Abstand des Tumorrandes zur aboralen Resektionslinie beim kolorektalen Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

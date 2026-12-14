@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Sozialdienst
 Id: mii-pr-onko-mamma-sozialdienst
 Parent: MII_PR_Onko_Operation
-Title: "MII PR Onkologie Präoperative Drahtmarkierung Mamma"
-Description: "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die"
+Title: "MII PR Onkologie Mamma Sozialdienstkontakt"
+Description: "This profile describes a contact with the social service that supports the patient in coping with the disease, as defined in oBDS field M9. It records the date of the social service contact."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt einen Sozialdienstkontakt zur Unterstützung der Patientin oder des Patienten bei der Bewältigung der Erkrankung nach oBDS-Feld M9. Erfasst wird das Datum des Kontakts mit dem Sozialdienst.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_KRK_Operation
 Id: mii-pr-onko-krk-operation
 Parent: MII_PR_Onko_Operation
-Title: "MII PR Onkologie Präoperative Drahtmarkierung Mamma"
-Description: "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die"
+Title: "MII PR Onkologie KRK Operation"
+Description: "This profile describes a surgical procedure on the colon or rectum in the treatment of colorectal carcinoma. It specializes the general oncological surgery profile with colorectal-specific aspects of the oBDS module for colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt eine Operation am Kolon oder Rektum im Rahmen der Behandlung des kolorektalen Karzinoms. Es spezialisiert das allgemeine onkologische Operationsprofil um die kolorektalspezifischen Angaben des oBDS-Zusatzmoduls Kolorektales Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Praedispositionsgene_HGNC",
   "id": "mii-vs-onko-praedispositionsgene-hgnc",
   "title": "MII VS Onkologie Krebsprädispositionsgene HGNC",
-  "description": "Krebsprädispositionsgene der §65c-Liste (Manual Plus, Krebsprädispositionssyndrom und -gen) als HGNC-Gen-IDs, inkl. Expansion der Sammel-Einträge (FANCA-FANCW, IDH1/2, XP-Komplementationsgruppen). Begleitartefakt ohne Profil-Binding (Andockung an die genetischen Profile folgt mit dem Konzept für genetische Marker). Zytogenetische Aberrationen der Quell-Liste (11p13/11p15, Trisomien, ETV-RUNX1-Fusion) sind keine Gene und hier nicht enthalten. Projektseitige Code-Auflösung ohne Gewähr; fachliche Prüfung vor Produktivnutzung erforderlich.",
+  "description": "Cancer predisposition genes of the section 65c list (Manual Plus, cancer predisposition syndrome and gene) as HGNC gene IDs, including the expansion of collective entries (FANCA-FANCW, IDH1/2, XP complementation groups). Companion artifact without a profile binding (it will be attached to the genetic profiles with the concept for genetic markers). Cytogenetic aberrations of the source list (11p13/11p15, trisomies, ETV-RUNX1 fusion) are not genes and are not included here. Project-internal code resolution without warranty; expert review is required before productive use.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Krebsprädispositionsgene der §65c-Liste (Manual Plus, Krebsprädispositionssyndrom und -gen) als HGNC-Gen-IDs, inkl. Expansion der Sammel-Einträge (FANCA-FANCW, IDH1/2, XP-Komplementationsgruppen). Begleitartefakt ohne Profil-Binding (Andockung an die genetischen Profile folgt mit dem Konzept für genetische Marker). Zytogenetische Aberrationen der Quell-Liste (11p13/11p15, Trisomien, ETV-RUNX1-Fusion) sind keine Gene und hier nicht enthalten. Projektseitige Code-Auflösung ohne Gewähr; fachliche Prüfung vor Produktivnutzung erforderlich."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-praedispositionsgene-hgnc",
   "meta": {
     "profile": [

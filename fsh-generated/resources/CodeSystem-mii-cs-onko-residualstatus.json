@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Residualstatus",
   "id": "mii-cs-onko-residualstatus",
   "title": "MII CS Onkologie Residualstatus",
-  "description": "oBDS-spezifisches Codesystem für R-Klassifikation",
+  "description": "oBDS-specific code system for the R classification (residual tumor status).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die R-Klassifikation (Residualstatus)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus",
   "concept": [
     {

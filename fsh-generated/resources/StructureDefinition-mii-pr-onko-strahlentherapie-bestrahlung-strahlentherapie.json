@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_Onko_Strahlentherapie_Bestrahlung_Strahlentherapie",
-  "title": "MII PR Onkologie Strahlentherapie",
+  "title": "MII PR Onkologie Strahlentherapie Bestrahlung",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Strahlentherapie. Dieses Profil beschreibt eine Strahlentherapie in der Onkologie.",
+  "description": "Radiotherapy: this profile describes a single irradiation (e.g. percutaneous radiotherapy or brachytherapy, coded with OPS) that is part of a radiotherapy in oncology.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Strahlentherapie: Dieses Profil beschreibt eine einzelne Bestrahlung (z. B. perkutane Bestrahlung oder Brachytherapie, kodiert nach OPS) als Teil einer Strahlentherapie in der Onkologie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

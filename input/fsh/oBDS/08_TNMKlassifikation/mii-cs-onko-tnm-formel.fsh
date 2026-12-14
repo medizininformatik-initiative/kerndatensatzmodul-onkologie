@@ -5,7 +5,8 @@
 CodeSystem: MII_CS_Onko_TNM_Formel
 Id: mii-cs-onko-tnm-formel
 Title: "MII CS Onkologie TNM Formel"
-Description: "Codes für die Darstellung der zusammengeführten TNM-Gesamtformel als Component der synthetisierten TNM-Klassifikation."
+Description: "Codes for representing the merged overall TNM formula as a component of the synthesized TNM classification."
+* insert Translation(^description, de-DE, [[Codes für die Darstellung der zusammengeführten TNM-Gesamtformel als Component der synthetisierten TNM-Klassifikation.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^status = #active
 * ^experimental = false

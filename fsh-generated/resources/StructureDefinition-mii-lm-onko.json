@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "MII LogicalModel Modul Onkologie",
+  "description": "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Logisches Modell des MII-Kerndatensatzmoduls Onkologie. Es bildet die Inhalte des onkologischen Basisdatensatzes (oBDS) fachlich ab und ist die Grundlage für die FHIR-Profile dieses Moduls."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -192,7 +209,7 @@
         "id": "mii-lm-onko",
         "path": "mii-lm-onko",
         "short": "MII LM Onkologie",
-        "definition": "MII LogicalModel Modul Onkologie"
+        "definition": "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module."
       },
       {
         "id": "mii-lm-onko.Diagnose",

@@ -14,7 +14,8 @@ Usage: #definition
 * name = "MII_SP_Onko_Condition_Extension_Morphology_Behavior_ICDO3"
 * experimental = false
 * date = 2026-08-25
-* description = "SearchParameter for Condition.extension[morphology-behavior-icdo3]"
+* description = "SearchParameter for Condition.extension[morphology-behavior-icdo3]: search for diagnoses by ICD-O-3 morphology and behavior code."
+* insert Translation(description, de-DE, [[SearchParameter für Condition.extension[morphology-behavior-icdo3]: Suche nach Diagnosen über den ICD-O-3-Morphologie- und Verhaltenscode.]])
 * status = #active 
 * code = #morphology-behavior-icdo3
 * base = #Condition
@@ -35,7 +36,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Observation_TNM_cp_Praefix"
-* description = "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
+* description = "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`)."
+* insert Translation(description, de-DE, [[SearchParameter für Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`).]])
 * status = #active
 * experimental = false
 * date = 2026-08-25
@@ -53,7 +55,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Observation_TNM_y_Praefix"
-* description = "SearchParameter for Observation.modifierExtension[y-praefix]. Kennzeichnet TNM-Kategorien, die während oder nach initialer multimodaler Therapie festgestellt wurden (UICC y-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
+* description = "SearchParameter for Observation.modifierExtension[y-praefix]. Marks TNM categories that were determined during or after initial multimodal therapy (UICC y prefix). T, N and M category are distinguished by the category code of the Observation."
+* insert Translation(description, de-DE, [[SearchParameter für Observation.modifierExtension[y-praefix]. Kennzeichnet TNM-Kategorien, die während oder nach initialer multimodaler Therapie festgestellt wurden (UICC y-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation.]])
 * status = #active
 * experimental = false
 * date = 2026-08-25
@@ -71,7 +74,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Observation_TNM_r_Praefix"
-* description = "SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
+* description = "SearchParameter for Observation.modifierExtension[r-praefix]. Marks TNM categories that were determined to assess a recurrence (UICC r prefix). T, N and M category are distinguished by the category code of the Observation."
+* insert Translation(description, de-DE, [[SearchParameter für Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation.]])
 * status = #active
 * experimental = false
 * date = 2026-08-25
@@ -89,7 +93,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Observation_Extension_TNM_N_ITC"
-* description = "SearchParameter for Observation.extension[itc]"
+* description = "SearchParameter for Observation.extension[itc]: search for TNM N and M categories by their isolated tumor cells (ITC) suffix."
+* insert Translation(description, de-DE, [[SearchParameter für Observation.extension[itc]: Suche nach TNM N- und M-Kategorien über das Suffix für isolierte Tumorzellen (ITC).]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -107,7 +112,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Observation_Extension_TNM_N_SN_Suffix"
-* description = "SearchParameter for Observation.extension[sn-suffix]"
+* description = "SearchParameter for Observation.extension[sn-suffix]: search for TNM N categories by their sentinel lymph node suffix."
+* insert Translation(description, de-DE, [[SearchParameter für Observation.extension[sn-suffix]: Suche nach TNM N-Kategorien über das Sentinel-Lymphknoten-Suffix.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -125,7 +131,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Operation_Intention"
-* description = "SearchParameter for Procedure.extension[intention]"
+* description = "SearchParameter for Procedure.extension[intention] of the surgery profile: search for surgical procedures by their intention."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension[intention] des Operationsprofils: Suche nach Operationen über die Intention.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -143,7 +150,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Intention"
-* description = "SearchParameter for Procedure.extension[intention]"
+* description = "SearchParameter for Procedure.extension[intention] of the radiotherapy profile: search for radiotherapies by their intention."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension[intention] des Strahlentherapieprofils: Suche nach Strahlentherapien über die Intention.]])
 * status = #active 
 * date = 2024-04-15
 * experimental = true
@@ -159,7 +167,8 @@ Usage: #definition
 * insert SP_Publisher
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_StellungZurOp"
-* description = "SearchParameter for Procedure.extension[StellungZurOp]"
+* description = "SearchParameter for Procedure.extension[StellungZurOp] of the radiotherapy profile: search for radiotherapies by their relation to surgery."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension[StellungZurOp] des Strahlentherapieprofils: Suche nach Strahlentherapien über die Stellung zur OP.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -177,7 +186,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Strahlentherapie_Applikationsart"
-* description = "SearchParameter for Procedure.usedCode:Applikationsart"
+* description = "SearchParameter for Procedure.usedCode:Applikationsart: search for irradiations by their application type."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.usedCode:Applikationsart: Suche nach Bestrahlungen über die Applikationsart.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -195,7 +205,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Strahlentherapie_Strahlenart"
-* description = "SearchParameter for Procedure.usedCode:Strahlenart"
+* description = "SearchParameter for Procedure.usedCode:Strahlenart: search for irradiations by the type of radiation."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.usedCode:Strahlenart: Suche nach Bestrahlungen über die Strahlenart.]])
 * status = #active 
 * date = 2024-04-15
 * experimental = true
@@ -214,7 +225,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Strahlentherapie_Lateralitaet"
-* description = "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation"
+* description = "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation: search for irradiations by the laterality of the target region."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.bodySite.extension:Seitenlokalisation: Suche nach Bestrahlungen über die Seitenlokalisation des Zielgebiets.]])
 * status = #active 
 * experimental = true
 * date = 2025-05-17
@@ -234,7 +246,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Gesamtdosis"
-* description = "SearchParameter for Procedure.extension:gesamtdosis"
+* description = "SearchParameter for Procedure.extension:gesamtdosis: search for irradiations by their total dose."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension:gesamtdosis: Suche nach Bestrahlungen über die Gesamtdosis.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -252,7 +265,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Einzeldosis"
-* description = "SearchParameter for Procedure.extension:einzeldosis"
+* description = "SearchParameter for Procedure.extension:einzeldosis: search for irradiations by their single dose."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension:einzeldosis: Suche nach Bestrahlungen über die Einzeldosis.]])
 * status = #active 
 * date = 2024-04-15
 * experimental = true
@@ -270,7 +284,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost"
-* description = "SearchParameter for Procedure.extension:boost"
+* description = "SearchParameter for Procedure.extension:boost: search for irradiations by their boost."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension:boost: Suche nach Bestrahlungen über den Boost.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -288,7 +303,8 @@ Usage: #definition
 * insert SP_Profile
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Systemischetherapie_Intention"
-* description = "SearchParameter for Procedure.extension[intention]"
+* description = "SearchParameter for Procedure.extension[intention] of the systemic therapy profile: search for systemic therapies by their intention."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension[intention] des Profils Systemische Therapie: Suche nach systemischen Therapien über die Intention.]])
 * status = #active 
 * experimental = true
 * date = 2024-04-15
@@ -304,7 +320,8 @@ Usage: #definition
 * insert SP_Publisher
 * insert Version
 * name = "MII_SP_Onko_Procedure_Extension_Systemischetherapie_StellungZurOp"
-* description = "SearchParameter for Procedure.extension[StellungZurOp]"
+* description = "SearchParameter for Procedure.extension[StellungZurOp] of the systemic therapy profile: search for systemic therapies by their relation to surgery."
+* insert Translation(description, de-DE, [[SearchParameter für Procedure.extension[StellungZurOp] des Profils Systemische Therapie: Suche nach systemischen Therapien über die Stellung zur OP.]])
 * status = #active 
 * date = 2024-04-15
 * experimental = true

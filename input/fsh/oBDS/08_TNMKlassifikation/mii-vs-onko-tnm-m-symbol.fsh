@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_TNM_m_Symbol
 Id: mii-vs-onko-tnm-m-symbol
 Title: "MII VS Onkologie TNM m-Symbol"
-Description: "Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk."
+Description: "Value set for the TNM m symbol, which indicates the presence of multiple primary tumors in one anatomical site."
+* insert Translation(^description, de-DE, [[Value Set für das TNM m-Symbol, das das Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk kennzeichnet.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol"
 * ^status = #active

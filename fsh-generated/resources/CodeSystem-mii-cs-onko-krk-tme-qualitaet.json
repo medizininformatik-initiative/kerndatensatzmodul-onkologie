@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_KRK_TME_Qualitaet",
   "id": "mii-cs-onko-krk-tme-qualitaet",
-  "title": "MII CS Onkologie TME Qualität",
-  "description": "oBDS-spezifisches Codesystem TME-Präparat, basierend auf der S3-Leitlinie Mammakarzinom v",
+  "title": "MII CS Onkologie KRK TME Qualität",
+  "description": "oBDS-specific code system for the quality of the TME specimen (total mesorectal excision) in rectal carcinoma, grade 1 (good) to grade 3 (poor).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Qualität des TME-Präparats (totale mesorektale Exzision) beim Rektumkarzinom, Grad 1 (gut) bis Grad 3 (schlecht)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet",
   "concept": [
     {

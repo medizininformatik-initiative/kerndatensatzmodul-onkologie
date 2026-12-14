@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Umfang eines Residualtumors nach einer Therapie",
+  "description": "Residual status: extent of a residual tumor after a therapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Residualstatus: Umfang eines Residualtumors nach einer Therapie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

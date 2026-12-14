@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Prostata_CA_Befall_Stanze
 Parent: Observation
 Id: mii-pr-onko-prostate-ca-befall-stanze
-Title: "MII PR Onkologie Ca-Befall Stanze"
-Description: "Dieses Profil beschreibt den prozentualen Befall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates in der Onkologie"
+Title: "MII PR Onkologie Prostata Ca-Befall Stanze"
+Description: "This profile describes the percentage of carcinoma involvement of the most heavily involved core of a prostate biopsy or of a prostate excision specimen."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den prozentualen Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

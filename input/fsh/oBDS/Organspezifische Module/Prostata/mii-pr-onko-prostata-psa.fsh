@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Prostata_PSA
 Parent: Observation // labor würde hier auch gehen, aber tatsächlich hat Labor kardinalität 1..* auf identifier etc, und daher nur passend, wenn 
 Id: mii-pr-onko-prostate-psa
-Title: "MII PR Onkologie PSA-Wert"
-Description: "Dieses Profil beschreibt den PSA-Wert sowohl beim Monitoring als auch in der Verlaufskontrolle in der Onkologie"
+Title: "MII PR Onkologie Prostata PSA-Wert"
+Description: "This profile describes the PSA value, both in monitoring and in follow-up of prostate carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den PSA-Wert sowohl beim Monitoring als auch in der Verlaufskontrolle des Prostatakarzinoms.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

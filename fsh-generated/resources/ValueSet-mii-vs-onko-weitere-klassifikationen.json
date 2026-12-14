@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Weitere_Klassifikationen",
   "id": "mii-vs-onko-weitere-klassifikationen",
-  "title": "MII Value Set Onkologie - Weitere Klassifikationen",
+  "title": "MII VS Onkologie Weitere Klassifikationen",
   "description": "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Umfassende Sammlung der in der Onkologie neben der TNM-Klassifikation verwendeten Staging-Systeme und Klassifikationsschemata. Dazu gehören AJCC, FIGO, hämatologische Klassifikationen und spezialisierte organspezifische Systeme. Basiert auf mCODE STU4 und dem deutschen oBDS-Katalog. Deckt entitätsspezifische Klassifikationen (z. B. FIGO für gynäkologische Tumoren), hämatologische Klassifikationen und WHO-Klassifikationen für ZNS-Tumoren ab."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen",
   "experimental": false,
   "publisher": "Medizininformatik Initiative",

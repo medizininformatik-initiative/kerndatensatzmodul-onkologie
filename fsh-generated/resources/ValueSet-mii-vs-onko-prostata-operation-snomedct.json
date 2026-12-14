@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Prostata_Operation_SNOMEDCT",
   "id": "mii-vs-onko-prostata-operation-snomedct",
-  "title": "MII VS Onko Prostata Operation SNOMED CT",
-  "description": "Value Set für Prostata-spezifische Operationen basierend auf SNOMED CT. Enthält alle Kinder von 118877007 |Procedure on prostate (procedure)|",
+  "title": "MII VS Onkologie Prostata Operation SNOMED CT",
+  "description": "Value set for prostate-specific surgical procedures based on SNOMED CT. Contains all descendants of 118877007 |Procedure on prostate (procedure)|.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für Prostata-spezifische Operationen basierend auf SNOMED CT. Enthält alle Kinder von 118877007 |Procedure on prostate (procedure)|."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-operation-snomedct",
   "meta": {
     "profile": [

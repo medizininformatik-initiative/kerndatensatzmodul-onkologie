@@ -44,7 +44,7 @@ Mapping dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Mamma/Mamma-Menopause-Status-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-onko-mamma-menopause-status.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onko-mamma-menopause-status.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**

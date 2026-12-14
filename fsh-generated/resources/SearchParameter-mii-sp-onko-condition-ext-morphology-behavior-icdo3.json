@@ -163,7 +163,24 @@
   "name": "MII_SP_Onko_Condition_Extension_Morphology_Behavior_ICDO3",
   "experimental": false,
   "date": "2026-08-25",
-  "description": "SearchParameter for Condition.extension[morphology-behavior-icdo3]",
+  "description": "SearchParameter for Condition.extension[morphology-behavior-icdo3]: search for diagnoses by ICD-O-3 morphology and behavior code.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Condition.extension[morphology-behavior-icdo3]: Suche nach Diagnosen über den ICD-O-3-Morphologie- und Verhaltenscode."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "code": "morphology-behavior-icdo3",
   "base": [

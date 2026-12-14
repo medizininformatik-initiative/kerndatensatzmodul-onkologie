@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Strahlentherapie_Applikationsart
 Id: mii-vs-onko-strahlentherapie-applikationsart
 Title: "MII VS Onkologie Strahlentherapie Applikationsart"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Applikationsart der Strahlentherapie"
+Description: "oBDS-specific value set for classifying the application type of radiotherapy."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches ValueSet für die Klassifikation der Applikationsart der Strahlentherapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-applikationsart"
 * ^status = #active

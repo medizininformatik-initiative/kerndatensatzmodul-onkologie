@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Strahlentherapie_Bestrahlung_Nuklearmedizin
 Parent: MII_PR_Prozedur_Procedure
 Id: mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin
 Title: "MII PR Onkologie Strahlentherapie Nuklearmedizin"
-Description: "Strahlentherapie. Dieses Profil beschreibt eine Nuklearmedizinische  in der Onkologie."
+Description: "Radiotherapy: this profile describes a single nuclear medicine treatment (radionuclide therapy) that is part of a radiotherapy in oncology."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Dieses Profil beschreibt eine einzelne nuklearmedizinische Therapie (Radionuklidtherapie) als Teil einer Strahlentherapie in der Onkologie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

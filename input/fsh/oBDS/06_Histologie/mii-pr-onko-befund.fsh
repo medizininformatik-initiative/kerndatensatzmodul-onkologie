@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Befund
 Parent: DiagnosticReport
 Id: mii-pr-onko-befund
 Title: "MII PR Onkologie Befund"
-Description: "Histologie: Befund. Vollständiger Befundbericht des Pathologen."
+Description: "Histology: report. Complete diagnostic report of the pathologist."
+* insert Translation(^description, de-DE, [[Histologie: Befund. Vollständiger Befundbericht des Pathologen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

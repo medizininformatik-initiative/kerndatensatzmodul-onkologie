@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Nebenwirkung_Art",
   "id": "mii-vs-onko-nebenwirkung-art",
   "title": "MII VS Onkologie Nebenwirkung nach CTCAE Art",
-  "description": "Alle MedDRA-Codes der CTCAE v4.03 (Art der Nebenwirkung). Deutsche/englische Displays via CodeSystem-Supplements mii-cs-onko-nebenwirkung-meddra-de/-en.",
+  "description": "All MedDRA codes of CTCAE v4.03 (type of adverse event). German and English displays via the code system supplements mii-cs-onko-nebenwirkung-meddra-de/-en.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Alle MedDRA-Codes der CTCAE v4.03 (Art der Nebenwirkung). Deutsche/englische Displays via CodeSystem-Supplements mii-cs-onko-nebenwirkung-meddra-de/-en."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-art",
   "publisher": "Medizininformatik Initiative",
   "contact": [

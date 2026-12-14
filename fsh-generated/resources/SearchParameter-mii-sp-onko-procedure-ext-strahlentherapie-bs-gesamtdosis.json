@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Gesamtdosis",
-  "description": "SearchParameter for Procedure.extension:gesamtdosis",
+  "description": "SearchParameter for Procedure.extension:gesamtdosis: search for irradiations by their total dose.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Procedure.extension:gesamtdosis: Suche nach Bestrahlungen über die Gesamtdosis."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": true,
   "date": "2024-04-15",

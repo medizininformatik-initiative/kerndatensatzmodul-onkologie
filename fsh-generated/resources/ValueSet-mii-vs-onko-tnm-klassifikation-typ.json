@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_Klassifikation_Typ",
   "id": "mii-vs-onko-tnm-klassifikation-typ",
   "title": "MII VS Onkologie TNM Klassifikation Typ",
-  "description": "Codes für TNM-Klassifikation Typ. Gibt an, ob die Klassifikation klinisch oder pathologisch erfolgte.",
+  "description": "Codes for the type of TNM classification. States whether the classification was made clinically or pathologically.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codes für TNM-Klassifikation Typ. Gibt an, ob die Klassifikation klinisch oder pathologisch erfolgte."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-klassifikation-typ",
   "meta": {
     "profile": [

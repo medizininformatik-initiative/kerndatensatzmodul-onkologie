@@ -16,7 +16,8 @@
 Extension: MII_EX_Onko_Transformation_Von
 Id: mii-ex-onko-transformation-von
 Title: "MII EX Onkologie Transformation von"
-Description: "Kennzeichnet, dass diese onkologische Diagnose eine Transformation aus einem bereits registrierten Primärtumor derselben Tumor-Linie ist — für Fälle, in denen das Krebsregister-Regelwerk eine neue Tumor-Entität führt (z. B. MDS → sekundäre AML, ZNS-Tumor /0 → /3). Abzugrenzen von occurredFollowing (rein zeitliche Abfolge unabhängiger Erkrankungen) und von der CUP-Auflösung nach der Best-Of-Regel, bei der dieselbe Entität aktualisiert wird (keine zweite Ressource)."
+Description: "Indicates that this oncological diagnosis is a transformation of an already registered primary tumor of the same tumor lineage - for cases in which the cancer registry rules lead to a new tumor entity (e.g. MDS to secondary AML, CNS tumor /0 to /3). To be distinguished from occurredFollowing (purely temporal sequence of independent diseases) and from the resolution of a CUP according to the best-of rule, in which the same entity is updated (no second resource)."
+* insert Translation(^description, de-DE, [[Kennzeichnet, dass diese onkologische Diagnose eine Transformation aus einem bereits registrierten Primärtumor derselben Tumor-Linie ist — für Fälle, in denen das Krebsregister-Regelwerk eine neue Tumor-Entität führt (z. B. MDS → sekundäre AML, ZNS-Tumor /0 → /3). Abzugrenzen von occurredFollowing (rein zeitliche Abfolge unabhängiger Erkrankungen) und von der CUP-Auflösung nach der Best-Of-Regel, bei der dieselbe Entität aktualisiert wird (keine zweite Ressource).]])
 * insert PR_CS_VS_Version
 * insert OnkoCRMIExtension
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-transformation-von"
