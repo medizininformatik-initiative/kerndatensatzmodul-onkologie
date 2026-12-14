@@ -4,7 +4,8 @@
 CodeSystem: MII_CS_Onko_TNM_In_Situ_Anteil
 Id: mii-cs-onko-tnm-in-situ-anteil
 Title: "MII CS Onkologie TNM In-situ-Anteil"
-Description: "Code für die Angabe eines zusätzlichen In-situ-Anteils eines invasiven Primärtumors (UICC-Zusatz is, oBDS 8.10) als Component der TNM T-Kategorie."
+Description: "Code for stating an additional in situ component of an invasive primary tumor (UICC suffix is, oBDS 8.10) as a component of the TNM T category."
+* insert Translation(^description, de-DE, [[Code für die Angabe eines zusätzlichen In-situ-Anteils eines invasiven Primärtumors (UICC-Zusatz is, oBDS 8.10) als Component der TNM T-Kategorie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^status = #active
 * ^experimental = false
