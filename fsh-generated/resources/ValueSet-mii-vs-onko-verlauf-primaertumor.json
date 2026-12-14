@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Verlauf_Primaertumor",
   "id": "mii-vs-onko-verlauf-primaertumor",
   "title": "MII VS Onkologie Verlauf Primärtumor",
-  "description": "oBDS-spezifisches ValueSet für die Beurteilung des Primärtumors im Behandlungsverlauf",
+  "description": "oBDS-specific value set for the assessment of the primary tumor in the course of treatment.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Beurteilung des Primärtumors im Behandlungsverlauf."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-verlauf-primaertumor",
   "meta": {
     "profile": [

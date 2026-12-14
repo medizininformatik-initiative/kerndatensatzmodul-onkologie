@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Verlauf_Gesamtbeurteilung",
   "id": "mii-vs-onko-verlauf-gesamtbeurteilung",
   "title": "MII VS Onkologie Verlauf Gesamtbeurteilung",
-  "description": "oBDS-spezifisches ValueSet für die Gesamtbeurteilung im Behandlungsverlauf",
+  "description": "oBDS-specific value set for the overall assessment of the disease status in the course of treatment.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Gesamtbeurteilung im Behandlungsverlauf."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-verlauf-gesamtbeurteilung",
   "meta": {
     "profile": [

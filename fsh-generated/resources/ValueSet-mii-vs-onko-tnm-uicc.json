@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_UICC",
   "id": "mii-vs-onko-tnm-uicc",
   "title": "MII VS Onkologie TNM UICC (gesamt)",
-  "description": "Alle TNM-Werte des Moduls nach UICC (Kategorien T/N/M, Stadien, Präfixe c/p/u/y/r/a, Symbole m, sn, i+/i-, mol+/mol-, L, V, Pn, S) als Gesamt-ValueSet, u. a. als Quelle der ConceptMaps mii-cm-onko-tnm-uicc-sct-clinical und -pathological. Die Profile binden die kategoriespezifischen Teilmengen.",
+  "description": "All TNM values of the module according to UICC (categories T/N/M, stages, prefixes c/p/u/y/r/a, symbols m, sn, i+/i-, mol+/mol-, L, V, Pn, S) as an overall value set, among other things as the source of the ConceptMaps mii-cm-onko-tnm-uicc-sct-clinical and -pathological. The profiles bind the category-specific subsets.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Alle TNM-Werte des Moduls nach UICC (Kategorien T/N/M, Stadien, Präfixe c/p/u/y/r/a, Symbole m, sn, i+/i-, mol+/mol-, L, V, Pn, S) als Gesamt-ValueSet, u. a. als Quelle der ConceptMaps mii-cm-onko-tnm-uicc-sct-clinical und -pathological. Die Profile binden die kategoriespezifischen Teilmengen."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc",
   "meta": {
     "profile": [

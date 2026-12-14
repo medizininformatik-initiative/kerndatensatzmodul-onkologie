@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Strahlentherapie_Applikationsart",
   "id": "mii-vs-onko-strahlentherapie-applikationsart",
   "title": "MII VS Onkologie Strahlentherapie Applikationsart",
-  "description": "oBDS-spezifisches Codesystem für Klassifikation von Applikationsart der Strahlentherapie",
+  "description": "oBDS-specific value set for classifying the application type of radiotherapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Klassifikation der Applikationsart der Strahlentherapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-applikationsart",
   "meta": {
     "profile": [

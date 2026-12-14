@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Strahlentherapie_Intention
 Id: mii-vs-onko-strahlentherapie-intention
 Title: "MII VS Onkologie Strahlentherapie Intention"
-Description: "Value Set für oBDS-Codes für Klassifikation von Intention der Strahlentherapie"
+Description: "Value set of oBDS codes for classifying the intention of radiotherapy."
+* insert Translation(^description, de-DE, [[Value Set für oBDS-Codes für die Klassifikation der Intention der Strahlentherapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-intention"
 * ^status = #active

@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Prostata_PSA_LOINC",
   "id": "mii-vs-onko-prostata-psa-loinc",
-  "title": "MII VS Onko Prostata PSA LOINC",
-  "description": "Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC Codes für Total-PSA und freies PSA, exkludiert gebundenes PSA Messungen.",
+  "title": "MII VS Onkologie Prostata PSA LOINC",
+  "description": "Value set of LOINC codes for prostate-specific antigen (PSA). Contains LOINC codes for total PSA and free PSA and excludes measurements of bound PSA.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der LOINC-Codes für das prostataspezifische Antigen (PSA). Enthält LOINC-Codes für Gesamt-PSA und freies PSA und schließt Messungen des gebundenen PSA aus."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-psa-loinc",
   "meta": {
     "profile": [

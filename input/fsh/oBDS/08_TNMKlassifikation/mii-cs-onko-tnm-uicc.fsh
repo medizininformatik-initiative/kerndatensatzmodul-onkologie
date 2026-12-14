@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_TNM_UICC
 Id: mii-cs-onko-tnm-uicc
 Title: "MII CS Onkologie TNM UICC"
-Description: "Codes für TNM UICC Ausprägungen. HINWEIS zur Auflagen-Versionierung: Dieses CodeSystem ist bewusst eine auflagen-übergreifende Union (8. Auflage + Ergänzungen der 9. Auflage, z.B. T1b3/M1c1/M1c2); die verwendete Auflage wird als eigenes Datenelement (TNM-Version, oBDS 8.2) dokumentiert. Eine formal strengere, auflagen-versionierte Validierung (je Auflage ein CS-/VS-Stand nach dem Muster der ATC-/ICD-O-Jahresversionen) ist als spätere Ausbaustufe vorgesehen."
+Description: "Codes for TNM UICC values. NOTE on edition versioning: this code system is deliberately a union across editions (8th edition plus additions of the 9th edition, e.g. T1b3/M1c1/M1c2); the edition used is documented as a separate data element (TNM version, oBDS 8.2). A formally stricter, edition-versioned validation (one CS/VS state per edition, following the pattern of the yearly ATC and ICD-O versions) is planned as a later stage."
+* insert Translation(^description, de-DE, [[Codes für TNM UICC Ausprägungen. HINWEIS zur Auflagen-Versionierung: Dieses CodeSystem ist bewusst eine auflagen-übergreifende Union (8. Auflage + Ergänzungen der 9. Auflage, z.B. T1b3/M1c1/M1c2); die verwendete Auflage wird als eigenes Datenelement (TNM-Version, oBDS 8.2) dokumentiert. Eine formal strengere, auflagen-versionierte Validierung (je Auflage ein CS-/VS-Stand nach dem Muster der ATC-/ICD-O-Jahresversionen) ist als spätere Ausbaustufe vorgesehen.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.uicc.org/resources/tnm"
 * ^status = #active

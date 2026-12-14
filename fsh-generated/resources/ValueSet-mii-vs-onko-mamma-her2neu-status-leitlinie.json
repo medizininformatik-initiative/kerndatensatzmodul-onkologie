@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Her2neu_Status_Leitlinie",
   "id": "mii-vs-onko-mamma-her2neu-status-leitlinie",
   "title": "MII VS Onkologie Mamma Her2neu Status Leitlinie",
-  "description": "Value Set für Her2neu Status nach S3-Leitlinie und ASCO/CAP Guidelines",
+  "description": "Value set for the HER2/neu status according to the German S3 guideline and the ASCO/CAP guidelines.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für den Her2neu-Status nach S3-Leitlinie und ASCO/CAP-Guidelines."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-her2neu-status-leitlinie",
   "meta": {
     "profile": [

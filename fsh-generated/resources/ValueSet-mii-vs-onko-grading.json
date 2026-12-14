@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Grading",
   "id": "mii-vs-onko-grading",
   "title": "MII VS Onkologie Grading",
-  "description": "Codes für Histologie Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an.",
+  "description": "Value set for histological grading. States the degree of differentiation of the tumor according to the current TNM edition.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für das histologische Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-grading",
   "meta": {
     "profile": [

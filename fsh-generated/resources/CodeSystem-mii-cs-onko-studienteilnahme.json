@@ -5,7 +5,24 @@
   "name": "Studienteilnahme",
   "id": "mii-cs-onko-studienteilnahme",
   "title": "MII CS Onkologie Studienteilnahme",
-  "description": "oBDS-spezifisches Codesystem den Status der Studienteilnahme",
+  "description": "oBDS-specific code system for the status of study participation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für den Status der Studienteilnahme."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-studienteilnahme",
   "concept": [
     {

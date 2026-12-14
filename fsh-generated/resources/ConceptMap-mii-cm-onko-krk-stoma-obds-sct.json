@@ -31,8 +31,25 @@
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-krk-stoma-obds-sct",
-  "title": "Mapping oBDS Stoma-Anzeichnung zu SNOMED CT",
-  "description": "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNOMED CT",
+  "title": "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT",
+  "description": "Mapping of the oBDS codes for the preoperative stoma marking to SNOMED CT.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Mapping der oBDS-Codes für die präoperative Stoma-Anzeichnung zu SNOMED CT."
+          }
+        ]
+      }
+    ]
+  },
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",

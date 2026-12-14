@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Genetische_Variante_Auspraegung",
   "id": "mii-vs-onko-genetische-variante-auspraegung",
-  "title": "MII_VS Onkologie Genetische Variante Ausprägung",
-  "description": "Value Set für oBDS-Codes für Ausprägung der Genetischen Variante",
+  "title": "MII VS Onkologie Genetische Variante Ausprägung",
+  "description": "Value set of oBDS codes for the expression of a genetic variant.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Ausprägung der genetischen Variante."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-genetische-variante-auspraegung",
   "meta": {
     "profile": [

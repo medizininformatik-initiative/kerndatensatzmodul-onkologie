@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Allgemeiner_Leistungszustand_ECOG",
   "id": "mii-vs-onko-allgemeiner-leistungszustand-ecog",
   "title": "MII VS Onkologie Allgemeiner Leistungszustand nach ECOG",
-  "description": "Value Set für oBDS-Codes für den Allgemeinen Leistungszustand nach ECOG",
+  "description": "Value set of oBDS codes for the general performance status according to ECOG.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für den allgemeinen Leistungszustand nach ECOG."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog",
   "meta": {
     "profile": [

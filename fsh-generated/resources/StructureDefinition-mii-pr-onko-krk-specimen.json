@@ -154,7 +154,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-specimen",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_Onko_KRK_Specimen",
-  "title": "MII PR Onkologie Specimen",
+  "title": "MII PR Onkologie KRK Specimen",
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie.",
+  "description": "Histology: this profile describes a tissue specimen in colorectal carcinoma. It specializes the general specimen profile with the quality of the TME specimen.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Histologie: Dieses Profil beschreibt eine Gewebeprobe beim kolorektalen Karzinom. Es spezialisiert das allgemeine Specimen-Profil um die Qualität des TME-Präparats."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

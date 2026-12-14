@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_Therapie_StellungZurOp",
   "id": "mii-cs-onko-therapie-stellungzurop",
-  "title": "MII CS Onkologie Therapie Stellung",
-  "description": "oBDS-spezifisches Codesystem für Klassifikation von Stellung zur OP",
+  "title": "MII CS Onkologie Therapie Stellung zur OP",
+  "description": "oBDS-specific code system for classifying the relation of a therapy to surgery.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Klassifikation der Stellung einer Therapie zur OP."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop",
   "concept": [
     {

@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_OPS_Nuklearmedizin",
   "id": "mii-vs-onko-ops-nuklearmedizin",
   "title": "MII VS Onkologie OPS Nuklearmedizin",
-  "description": "OPS-Codes für Nuklearmedizinische Therapie",
+  "description": "Value set of OPS codes for nuclear medicine therapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der OPS-Codes für nuklearmedizinische Therapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-ops-nuklearmedizin",
   "meta": {
     "profile": [

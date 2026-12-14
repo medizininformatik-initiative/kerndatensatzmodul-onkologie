@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_TNM_m_Symbol",
   "id": "mii-vs-onko-tnm-m-symbol",
   "title": "MII VS Onkologie TNM m-Symbol",
-  "description": "Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk.",
+  "description": "Value set for the TNM m symbol, which indicates the presence of multiple primary tumors in one anatomical site.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für das TNM m-Symbol, das das Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk kennzeichnet."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol",
   "meta": {
     "profile": [

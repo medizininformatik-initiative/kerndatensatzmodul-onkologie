@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Weitere_Klassifikationen_OBDS
 Id: mii-cs-onko-weitere-klassifikationen-obds
-Title: "MII CodeSystem Onkologie - Weitere Klassifikationen oBDS"
+Title: "MII CS Onkologie Weitere Klassifikationen oBDS"
 Description: "oBDS-specific classification systems and scoring systems not yet covered by international terminologies (SNOMED CT, NCI Thesaurus). These codes supplement the existing ValueSet for additional classifications. Research required: Check if SNOMED CT or LOINC codes exist for these scoring systems before using oBDS-specific codes."
+* insert Translation(^description, de-DE, [[oBDS-spezifische Klassifikations- und Scoring-Systeme, die noch nicht durch internationale Terminologien (SNOMED CT, NCI Thesaurus) abgedeckt sind. Diese Codes ergänzen das bestehende ValueSet für weitere Klassifikationen. Recherche erforderlich: Vor der Verwendung oBDS-spezifischer Codes ist zu prüfen, ob für diese Scoring-Systeme SNOMED-CT- oder LOINC-Codes existieren.]])
 * ^status = #active
 // QA-Fix: crmi-shareablecodesystem verlangt caseSensitive 1..1
 * ^caseSensitive = true

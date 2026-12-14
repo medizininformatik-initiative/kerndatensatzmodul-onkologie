@@ -1,7 +1,8 @@
 Extension: MII_EX_Onko_Strahlentherapie_Bestrahlung_Gesamtdosis
 Id: mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis
-Title: "MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis"
-Description: "Strahlentherapie: Gesamtdosis einer Bestrahlung"
+Title: "MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis"
+Description: "Radiotherapy: total dose of an irradiation."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Gesamtdosis einer Bestrahlung.]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis"
 * insert PR_CS_VS_Version
 * insert Publisher
@@ -17,8 +18,9 @@ Description: "Strahlentherapie: Gesamtdosis einer Bestrahlung"
 
 Extension: MII_EX_Onko_Strahlentherapie_Bestrahlung_Einzeldosis
 Id: mii-ex-onko-strahlentherapie-bestrahlung-einzeldosis
-Title: "MII EX Onko Strahlentherapie Bestrahlung Einzeldosis"
-Description: "Strahlentherapie: Einzeldosis einer Bestrahlung"
+Title: "MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis"
+Description: "Radiotherapy: single dose per fraction of an irradiation."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Einzeldosis einer Bestrahlung.]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-einzeldosis"
 * insert PR_CS_VS_Version
 * insert Publisher
@@ -34,8 +36,9 @@ Description: "Strahlentherapie: Einzeldosis einer Bestrahlung"
 
 Extension: MII_EX_Onko_Strahlentherapie_Bestrahlung_Boost
 Id: mii-ex-onko-strahlentherapie-bestrahlung-boost
-Title: "MII EX Onko Strahlentherapie Bestrahlung Boost"
-Description: "Strahlentherapie: Boost einer Bestrahlung"
+Title: "MII EX Onkologie Strahlentherapie Bestrahlung Boost"
+Description: "Radiotherapy: boost of an irradiation, i.e. whether and how an additional dose was applied to a sub-volume."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Boost einer Bestrahlung, d. h. ob und wie eine zusätzliche Dosis auf ein Teilvolumen appliziert wurde.]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-boost"
 * insert PR_CS_VS_Version
 * insert Publisher
@@ -50,8 +53,9 @@ Description: "Strahlentherapie: Boost einer Bestrahlung"
 
 Extension: MII_EX_Onko_Strahlentherapie_Bestrahlung_Seitenlokalisation
 Id: mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation
-Title: "MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation"
-Description: "Strahlentherapie: Seitenlokalisation einer Bestrahlung"
+Title: "MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation"
+Description: "Radiotherapy: laterality of the target region of an irradiation."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Seitenlokalisation des Zielgebiets einer Bestrahlung.]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation"
 * insert PR_CS_VS_Version
 * insert Publisher

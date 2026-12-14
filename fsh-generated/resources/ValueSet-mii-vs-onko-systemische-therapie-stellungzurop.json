@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Systemische_Therapie_StellungZurOp",
   "id": "mii-vs-onko-systemische-therapie-stellungzurop",
-  "title": "MII VS Onkologie Systemische Therapie Stellung",
-  "description": "oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP",
+  "title": "MII VS Onkologie Systemische Therapie Stellung zur OP",
+  "description": "oBDS-specific value set for classifying the relation of systemic therapy to surgery (oBDS 16.3).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Klassifikation der Stellung der systemischen Therapie zur OP (oBDS 16.3)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-stellungzurop",
   "meta": {
     "profile": [

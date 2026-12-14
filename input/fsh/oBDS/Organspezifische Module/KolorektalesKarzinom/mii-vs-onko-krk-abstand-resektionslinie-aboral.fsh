@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_KRK_Abstand_Resektionslinie_Aboral
 Id: mii-vs-onko-krk-abstand-resektionslinie-aboral
 Title: "MII VS Onkologie KRK Abstand Resektionslinie Aboral"
-Description: "Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur aboralen Resektionslinie im Kolorektalen Karzinom"
+Description: "Value set for the semantic coding of the oBDS distance of the tumor margin to the aboral resection line in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Value Set für die semantische Kodierung des oBDS-Abstands des Tumorrandes zur aboralen Resektionslinie beim kolorektalen Karzinom.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

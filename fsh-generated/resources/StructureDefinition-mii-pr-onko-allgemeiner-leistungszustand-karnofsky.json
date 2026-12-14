@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "OBDS Beschreibung des allgemeines Leistungszustandes nach Karnofsky",
+  "description": "Description of the general performance status according to Karnofsky, as defined in oBDS.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibung des allgemeinen Leistungszustands nach Karnofsky gemäß oBDS."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

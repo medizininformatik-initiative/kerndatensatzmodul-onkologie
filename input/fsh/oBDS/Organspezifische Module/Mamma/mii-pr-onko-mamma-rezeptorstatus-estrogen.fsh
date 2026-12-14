@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Rezeptorstatus_Estrogen
 Id: mii-pr-onko-mamma-rezeptorstatus-estrogen
 Parent: Observation
-Title: "MII PR Onkologie Rezeptorstatus Estrogen"
-Description: "Dieses Profil beschreibt den diagnostischen Estrogen-Rezeptorstatus eines pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie"
+Title: "MII PR Onkologie Mamma Rezeptorstatus Estrogen"
+Description: "This profile describes the diagnostic estrogen receptor status of a pathologically examined specimen in breast carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den diagnostischen Estrogen-Rezeptorstatus einer pathologisch untersuchten Probe beim Mammakarzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Her2neu_Status
 Id: mii-pr-onko-mamma-her2neu-status
 Parent: Observation
-Title: "MII PR Onkologie Her2neu Status"
-Description: "Dieses Profil beschreibt den Her2neu Status einer pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie"
+Title: "MII PR Onkologie Mamma Her2neu Status"
+Description: "This profile describes the HER2/neu status of a pathologically examined specimen in breast carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Her2neu-Status einer pathologisch untersuchten Probe beim Mammakarzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

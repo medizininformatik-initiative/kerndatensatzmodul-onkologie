@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Seitenlokalisation",
   "id": "mii-vs-onko-seitenlokalisation",
-  "title": "MII VS Onkologie Primärtumor Seitenlokalisation",
-  "description": "Codes für Seitenlokalisation, d.h. organspezifische Angabe der betroffenen Seite.",
+  "title": "MII VS Onkologie Seitenlokalisation",
+  "description": "Value set for laterality, i.e. the organ-specific statement of the affected side.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die Seitenlokalisation, d. h. die organspezifische Angabe der betroffenen Seite."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-seitenlokalisation",
   "meta": {
     "profile": [

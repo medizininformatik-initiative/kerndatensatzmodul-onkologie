@@ -12,7 +12,8 @@
 ValueSet: MII_VS_Onko_ICD10_Meldepflichtige_Tumoren
 Id: mii-vs-onko-icd10-meldepflichtige-tumoren
 Title: "MII VS Onkologie ICD-10-GM Meldepflichtige Tumoren"
-Description: "ICD-10-GM-Codes der nach KFRG/§65c krebsregister-meldepflichtigen Neubildungen: bösartige Neubildungen (C00-C97), In-situ-Neubildungen (D00-D09), gutartige Neubildungen der Meningen, des Gehirns/ZNS und intrakranieller endokriner Strukturen (D32, D33, D35.2-D35.4) sowie Neubildungen unsicheren oder unbekannten Verhaltens (D37-D48, einschließlich hämatologischer Entitäten D45-D47)."
+Description: "ICD-10-GM codes of the neoplasms that are reportable to the cancer registries under KFRG / section 65c SGB V: malignant neoplasms (C00-C97), in situ neoplasms (D00-D09), benign neoplasms of the meninges, of the brain/CNS and of intracranial endocrine structures (D32, D33, D35.2-D35.4) and neoplasms of uncertain or unknown behavior (D37-D48, including the hematological entities D45-D47)."
+* insert Translation(^description, de-DE, [[ICD-10-GM-Codes der nach KFRG/§65c krebsregister-meldepflichtigen Neubildungen: bösartige Neubildungen (C00-C97), In-situ-Neubildungen (D00-D09), gutartige Neubildungen der Meningen, des Gehirns/ZNS und intrakranieller endokriner Strukturen (D32, D33, D35.2-D35.4) sowie Neubildungen unsicheren oder unbekannten Verhaltens (D37-D48, einschließlich hämatologischer Entitäten D45-D47).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

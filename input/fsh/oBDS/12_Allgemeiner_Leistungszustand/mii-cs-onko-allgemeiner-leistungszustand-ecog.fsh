@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Allgemeiner_Leistungszustand_ECOG
 Id: mii-cs-onko-allgemeiner-leistungszustand-ecog
 Title: "MII CS Onkologie Allgemeiner Leistungszustand ECOG"
-Description: "oBDS-spezifisches Codesystem für den Allgemeinen Leistungszustand nach ECOG"
+Description: "oBDS-specific code system for the general performance status according to ECOG."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für den allgemeinen Leistungszustand nach ECOG.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog"
 * ^status = #active

@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Mamma_Her2neu_Status_oBDS",
   "id": "mii-vs-onko-mamma-her2neu-status-obds",
   "title": "MII VS Onkologie Mamma Her2neu Status oBDS",
-  "description": "Value Set für Her2neu Status nach oBDS",
+  "description": "Value set for the HER2/neu status according to oBDS.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für den Her2neu-Status nach oBDS."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-her2neu-status-obds",
   "meta": {
     "profile": [

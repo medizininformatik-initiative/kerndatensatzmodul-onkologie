@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Therapieempfehlung_Typ",
   "id": "mii-vs-onko-therapieempfehlung-typ",
   "title": "MII VS Onkologie Therapieempfehlung Typ",
-  "description": "oBDS-spezifisches ValueSet für den Therapieempfehlungstyp",
+  "description": "oBDS-specific value set for the type of therapy recommendation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für den Therapieempfehlungstyp."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-therapieempfehlung-typ",
   "meta": {
     "profile": [

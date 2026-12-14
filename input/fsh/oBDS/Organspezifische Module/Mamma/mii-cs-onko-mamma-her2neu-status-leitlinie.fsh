@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Mamma_Her2neu_Status_Leitlinie
 Id: mii-cs-onko-mamma-her2neu-status-leitlinie
 Title: "MII CS Onkologie Mamma Her2neu Status Leitlinie"
-Description: "Codesystem für Her2neu Status basierend auf der S3-Leitlinie Mammakarzinom und ASCO/CAP Guidelines mit erweiterten Klassifikationen (HER2-low, HER2-ultralow)"
+Description: "Code system for the HER2/neu status based on the German S3 guideline on breast carcinoma and the ASCO/CAP guidelines, with extended classifications (HER2-low, HER2-ultralow)."
+* insert Translation(^description, de-DE, [[Codesystem für den Her2neu-Status basierend auf der S3-Leitlinie Mammakarzinom und den ASCO/CAP-Guidelines mit erweiterten Klassifikationen (HER2-low, HER2-ultralow).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie"
 * ^status = #active

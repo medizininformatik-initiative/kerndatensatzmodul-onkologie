@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Strahlentherapie_Boost
 Id: mii-cs-onko-strahlentherapie-boost
 Title: "MII CS Onkologie Strahlentherapie Boost"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Strahlentherapie-Boosts"
+Description: "oBDS-specific code system for classifying radiotherapy boosts."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation von Strahlentherapie-Boosts.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-boost"
 * ^status = #active

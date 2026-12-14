@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_KRK_MRT_Mesorektale_Faszie
 Parent: Observation
 Id: mii-pr-onko-krk-mrt-mesorektale-faszie
 Title: "MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie"
-Description: "Dieses Profil beschreibt den Abstand des Tumors zur mesorektalen Faszie bei MRT oder Dünnschicht-CT Untersuchung beim Kolorektalen Karzinom (oBDS KR5)"
+Description: "This profile describes the distance of the tumor to the mesorectal fascia in MRI or thin-slice CT in colorectal carcinoma (oBDS KR5)."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Abstand des Tumors zur mesorektalen Faszie bei MRT oder Dünnschicht-CT Untersuchung beim Kolorektalen Karzinom (oBDS KR5)]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

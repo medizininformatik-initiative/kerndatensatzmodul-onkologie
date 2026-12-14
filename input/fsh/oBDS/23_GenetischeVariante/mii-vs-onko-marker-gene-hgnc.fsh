@@ -16,7 +16,8 @@
 ValueSet: MII_VS_Onko_Marker_Gene_HGNC
 Id: mii-vs-onko-marker-gene-hgnc
 Title: "MII VS Onkologie Marker-Gene HGNC"
-Description: "Gensymbole der onkologisch gebraeuchlichen Marker-Gene aus der Genetik-Markerliste der §65c-Plattform, als HGNC-Gen-IDs. Auswahlunterstuetzung fuer Observation.component:gene-studied im Profil MII_PR_Onko_Genetische_Variante (extensible gebunden — weitere Gene sind zulaessig). Nicht-Gene der Quellliste (IHC-Marker, zytogenetische Aberrationen) sind bewusst ausgeschlossen; siehe die Kommentare in der FSH-Quelle und die IG-Seite zu den Variantentypen."
+Description: "Gene symbols of the marker genes commonly used in oncology from the genetic marker list of the section 65c platform, as HGNC gene IDs. Selection aid for Observation.component:gene-studied in the profile MII_PR_Onko_Genetische_Variante (extensible binding - further genes are permitted). Non-genes of the source list (IHC markers, cytogenetic aberrations) are deliberately excluded; see the comments in the FSH source and the IG page on variant types."
+* insert Translation(^description, de-DE, [[Gensymbole der onkologisch gebraeuchlichen Marker-Gene aus der Genetik-Markerliste der §65c-Plattform, als HGNC-Gen-IDs. Auswahlunterstuetzung fuer Observation.component:gene-studied im Profil MII_PR_Onko_Genetische_Variante (extensible gebunden — weitere Gene sind zulaessig). Nicht-Gene der Quellliste (IHC-Marker, zytogenetische Aberrationen) sind bewusst ausgeschlossen; siehe die Kommentare in der FSH-Quelle und die IG-Seite zu den Variantentypen.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_KRK_Anastomoseninsuffizienz
 Parent: Observation
 Id: mii-pr-onko-krk-anastomoseninsuffizienz
 Title: "MII PR Onkologie KRK Anastomoseninsuffizienz"
-Description: "Dieses Profil beschreibt die Bewertung der Anastomoseninsuffizienz nach einer Operation beim Kolorektalen Karzinom"
+Description: "This profile describes the assessment of anastomotic leakage after surgery for colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Bewertung der Anastomoseninsuffizienz nach einer Operation beim kolorektalen Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

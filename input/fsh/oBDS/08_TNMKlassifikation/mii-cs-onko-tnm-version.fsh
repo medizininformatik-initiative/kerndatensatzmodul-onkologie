@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_TNM_Version
 Id: mii-cs-onko-tnm-version
 Title: "MII CS Onkologie TNM Version"
-Description: "Codes für TNM Version/Auflage nach welcher Version des TNM klassifiziert wird."
+Description: "Code system for the TNM version, i.e. the edition of the TNM according to which the classification was made."
+* insert Translation(^description, de-DE, [[Codesystem für die TNM-Version, d. h. die Auflage des TNM, nach der klassifiziert wird.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version"
 * ^status = #active

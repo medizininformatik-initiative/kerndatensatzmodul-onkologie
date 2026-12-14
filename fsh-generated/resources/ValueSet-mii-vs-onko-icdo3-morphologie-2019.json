@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_ICDO3_Morphologie_2019",
   "id": "mii-vs-onko-icdo3-morphologie-2019",
   "title": "MII VS Onkologie ICD-O-3 Morphologie 2019",
-  "description": "Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung gemäß ICD-O-3 Zweite Revision (deutsche Ausgabe 2019).",
+  "description": "Codes for the histological morphology and behavior of a neoplasm according to ICD-O-3 Second Revision (German edition 2019).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung gemäß ICD-O-3 Zweite Revision (deutsche Ausgabe 2019)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-morphologie-2019",
   "meta": {
     "profile": [

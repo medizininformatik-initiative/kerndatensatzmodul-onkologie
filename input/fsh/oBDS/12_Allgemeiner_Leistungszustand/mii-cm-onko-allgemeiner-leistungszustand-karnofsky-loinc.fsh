@@ -1,8 +1,9 @@
 Instance: mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "Mapping oBDS Karnofsky zu LOINC"
-Description: "Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL4986-7"
+Title: "MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC"
+Description: "Mapping of the oBDS codes for the Karnofsky performance status to the LOINC answer list LL4986-7."
+* insert Translation(description, de-DE, [[Mapping der oBDS-Codes für den Karnofsky Performance Status zur LOINC Answer List LL4986-7.]])
 * insert OnkoCRMIConceptMap
 * date = "2026-09-15"
 * status = #active

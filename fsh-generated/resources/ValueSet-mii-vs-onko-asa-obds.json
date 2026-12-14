@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_ASA_oBDS",
   "id": "mii-vs-onko-asa-obds",
   "title": "MII VS Onkologie ASA oBDS",
-  "description": "Value Set für oBDS ASA-Klassifikation (ursprünglich KR9 aus Kolorektales Karzinom Modul, generalisiert für alle onkologischen Indikationen)",
+  "description": "Value set of oBDS codes for the ASA classification (originally KR9 from the colorectal carcinoma module, generalized for all oncological indications).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die oBDS-Codes der ASA-Klassifikation (ursprünglich KR9 aus dem Modul Kolorektales Karzinom, generalisiert für alle onkologischen Indikationen)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-asa-obds",
   "meta": {
     "profile": [

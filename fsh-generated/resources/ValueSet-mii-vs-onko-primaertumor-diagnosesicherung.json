@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Primaertumor_Diagnosesicherung",
   "id": "mii-vs-onko-primaertumor-diagnosesicherung",
   "title": "MII VS Onkologie Primärtumor Diagnosesicherung",
-  "description": "Codes für Primärtumor Diagnosesicherung, d.h. die höchste erreichte Diagnosesicherheit der Diagnose.",
+  "description": "Value set for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für die Diagnosesicherung des Primärtumors, d. h. die höchste erreichte Diagnosesicherheit der Diagnose."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-primaertumor-diagnosesicherung",
   "meta": {
     "profile": [

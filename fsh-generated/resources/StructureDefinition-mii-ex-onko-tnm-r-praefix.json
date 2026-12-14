@@ -158,7 +158,24 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-15",
-  "description": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung zur Beurteilung eines Rezidivs erfolgte (UICC r-Präfix, z. B. rcT2). Als modifierExtension zu verwenden, da das r-Präfix die Interpretation des Kategorie-Wertes verändert.",
+  "description": "Marks a TNM T, N or M category that was determined to assess a recurrence (UICC r prefix, e.g. rcT2). To be used as a modifierExtension because the r prefix changes the interpretation of the category value.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung zur Beurteilung eines Rezidivs erfolgte (UICC r-Präfix, z. B. rcT2). Als modifierExtension zu verwenden, da das r-Präfix die Interpretation des Kategorie-Wertes verändert."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -177,7 +194,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX Onkologie TNM r-Präfix",
-        "definition": "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung zur Beurteilung eines Rezidivs erfolgte (UICC r-Präfix, z. B. rcT2). Als modifierExtension zu verwenden, da das r-Präfix die Interpretation des Kategorie-Wertes verändert.",
+        "definition": "Marks a TNM T, N or M category that was determined to assess a recurrence (UICC r prefix, e.g. rcT2). To be used as a modifierExtension because the r prefix changes the interpretation of the category value.",
         "isModifier": true,
         "isModifierReason": "Das r-Präfix verändert die Interpretation der TNM-Kategorie: eine Rezidiv-Klassifikation (rcT2) beurteilt nicht den Ersttumor und markiert eine neue Baseline."
       },

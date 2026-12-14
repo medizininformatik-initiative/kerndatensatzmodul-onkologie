@@ -169,7 +169,24 @@
       ]
     }
   ],
-  "description": "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie.",
+  "description": "Histology: this profile describes a tissue specimen in oncology.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {

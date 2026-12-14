@@ -1,8 +1,9 @@
 Instance: mii-cm-onko-krk-stoma-obds-sct
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "Mapping oBDS Stoma-Anzeichnung zu SNOMED CT"
-Description: "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNOMED CT"
+Title: "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT"
+Description: "Mapping of the oBDS codes for the preoperative stoma marking to SNOMED CT."
+* insert Translation(description, de-DE, [[Mapping der oBDS-Codes für die präoperative Stoma-Anzeichnung zu SNOMED CT.]])
 * insert OnkoCRMIConceptMap
 * date = "2026-09-15"
 * status = #active

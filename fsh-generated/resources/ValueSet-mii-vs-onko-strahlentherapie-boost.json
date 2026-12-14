@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Strahlentherapie_Boosts",
   "id": "mii-vs-onko-strahlentherapie-boost",
   "title": "MII VS Onkologie Strahlentherapie Boost",
-  "description": "oBDS-spezifisches ValueSet für Klassifikation von Boosts bei Strahlentherapie",
+  "description": "oBDS-specific value set for classifying boosts in radiotherapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für die Klassifikation von Boosts bei Strahlentherapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-boost",
   "meta": {
     "profile": [

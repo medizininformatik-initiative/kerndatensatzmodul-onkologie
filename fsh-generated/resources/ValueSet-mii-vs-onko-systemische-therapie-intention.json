@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Systemische_Therapie_Intention",
   "id": "mii-vs-onko-systemische-therapie-intention",
   "title": "MII VS Onkologie Systemische Therapie Intention",
-  "description": "Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen Therapie",
+  "description": "Value set of oBDS codes for classifying the intention of systemic therapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für oBDS-Codes für die Klassifikation der Intention der systemischen Therapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-intention",
   "meta": {
     "profile": [

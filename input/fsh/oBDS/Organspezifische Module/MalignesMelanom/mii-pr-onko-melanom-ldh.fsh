@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Melanom_LDH
 Parent: Observation
 Id: mii-pr-onko-melanom-ldh
 Title: "MII PR Onkologie Melanom LDH"
-Description: "Dieses Profil beschreibt die Laktatdehydrogenase (LDH) Laborwerte beim Malignen Melanom"
+Description: "This profile describes lactate dehydrogenase (LDH) laboratory values in malignant melanoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Laborwerte der Laktatdehydrogenase (LDH) beim malignen Melanom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

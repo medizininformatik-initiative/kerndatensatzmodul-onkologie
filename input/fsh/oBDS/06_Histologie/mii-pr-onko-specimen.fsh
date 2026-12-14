@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Specimen
 Parent: Specimen
 Id: mii-pr-onko-specimen
 Title: "MII PR Onkologie Specimen"
-Description: "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie."
+Description: "Histology: this profile describes a tissue specimen in oncology."
+* insert Translation(^description, de-DE, [[Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

@@ -161,7 +161,24 @@
   ],
   "version": "2027.0.0-ballot.1",
   "name": "MII_SP_Observation_Extension_TNM_N_ITC",
-  "description": "SearchParameter for Observation.extension[itc]",
+  "description": "SearchParameter for Observation.extension[itc]: search for TNM N and M categories by their isolated tumor cells (ITC) suffix.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "SearchParameter für Observation.extension[itc]: Suche nach TNM N- und M-Kategorien über das Suffix für isolierte Tumorzellen (ITC)."
+          }
+        ]
+      }
+    ]
+  },
   "status": "active",
   "experimental": true,
   "date": "2024-04-15",

@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_Nebenwirkung_CTCAE_Grad",
   "id": "mii-cs-onko-nebenwirkung-ctcae-grad",
-  "title": "MII CS Onko Nebenwirkung nach CTCAE-Grad",
-  "description": "Gibt an, zu welchem Schweregrad von Nebenwirkungen es bei der Bestrahlung oder der systemischen Therapie gekommen ist.",
+  "title": "MII CS Onkologie Nebenwirkung nach CTCAE-Grad",
+  "description": "Code system for the CTCAE grade: states the severity of the adverse events that occurred during radiotherapy or systemic therapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem für den CTCAE-Grad: Gibt an, zu welchem Schweregrad von Nebenwirkungen es bei der Bestrahlung oder der systemischen Therapie gekommen ist."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-grad",
   "concept": [
     {

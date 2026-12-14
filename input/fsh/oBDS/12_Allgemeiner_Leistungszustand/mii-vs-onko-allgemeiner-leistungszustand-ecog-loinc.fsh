@@ -4,7 +4,8 @@
 ValueSet: MII_VS_Onko_Allgemeiner_Leistungszustand_ECOG_LOINC
 Id: mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc
 Title: "MII VS Onkologie Allgemeiner Leistungszustand ECOG LOINC"
-Description: "LOINC-Answer-Codes für den ECOG Performance Status. Enumerierte Fassung der LOINC-Answer-List LL529-9."
+Description: "LOINC answer codes for the ECOG performance status. Enumerated version of the LOINC answer list LL529-9."
+* insert Translation(^description, de-DE, [[LOINC-Answer-Codes für den ECOG Performance Status. Enumerierte Fassung der LOINC-Answer-List LL529-9.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

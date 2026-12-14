@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Strahlentherapie_Strahlungseinheit",
   "id": "mii-vs-onko-strahlentherapie-strahlungseinheit",
   "title": "MII VS Onkologie Strahlentherapie Strahlungseinheit",
-  "description": "oBDS-spezifisches ValueSet für Strahlungseinheit en für Strahlen- und Nuklearmedizinische Therapie",
+  "description": "oBDS-specific value set of dose units for radiotherapy and nuclear medicine therapy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches ValueSet für Strahlungseinheiten der Strahlen- und der nuklearmedizinischen Therapie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-strahlungseinheit",
   "meta": {
     "profile": [

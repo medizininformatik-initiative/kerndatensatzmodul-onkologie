@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_Therapie_StellungZurOP",
   "id": "mii-vs-onko-therapie-stellungzurop",
   "title": "MII VS Onkologie Therapie Stellung zur OP (modulübergreifend)",
-  "description": "Alle Codes für die Stellung der Therapie zur Operation (oBDS 14.3, 16.3). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-stellung-sct.",
+  "description": "All codes for the relation of a therapy to surgery (oBDS 14.3, 16.3). Cross-module overall value set, among other things as the source of the ConceptMap mii-cm-onko-therapie-stellung-sct.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Alle Codes für die Stellung der Therapie zur Operation (oBDS 14.3, 16.3). Modulübergreifendes Gesamt-ValueSet, u. a. als Quelle der ConceptMap mii-cm-onko-therapie-stellung-sct."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-therapie-stellungzurop",
   "meta": {
     "profile": [

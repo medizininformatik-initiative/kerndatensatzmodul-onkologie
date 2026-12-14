@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Verlauf_Gesamtbeurteilung",
   "id": "mii-cs-onko-verlauf-gesamtbeurteilung",
   "title": "MII CS Onkologie Verlauf Gesamtbeurteilung",
-  "description": "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf ",
+  "description": "oBDS-specific code system for the overall assessment of the disease status in the course of treatment.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Gesamtbeurteilung im Behandlungsverlauf."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung",
   "concept": [
     {

@@ -5,11 +5,12 @@ Usage: #definition
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2021"
 * name = "MII_CM_Onko_ATC_Transitions_2021"
-* title = "MII CM Onko ATC Code Changes 2020 to 2021"
+* title = "MII CM Onkologie ATC Code Changes 2020 to 2021"
 * status = #active
 * experimental = false
 * date = "2024-12-12"
-* description = "Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 zu 2021. Im Jahr 2021 erfolgte eine umfassende Reorganisation der ATC-Klassifikation für onkologische Substanzen mit Umkodierung von über 60 Wirkstoffen."
+* description = "This ConceptMap documents only the ATC code changes from 2020 to 2021. In 2021 the ATC classification of oncological substances was comprehensively reorganized, with more than 60 active substances being recoded."
+* insert Translation(description, de-DE, [[Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 zu 2021. Im Jahr 2021 erfolgte eine umfassende Reorganisation der ATC-Klassifikation für onkologische Substanzen mit Umkodierung von über 60 Wirkstoffen.]])
 * purpose = "Migration von ATC-Codes für Substanzen, die 2021 umkodiert wurden. Enthält nur geänderte Codes, keine neuen oder unveränderten Einträge."
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2020"
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2021"

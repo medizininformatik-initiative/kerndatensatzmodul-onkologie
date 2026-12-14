@@ -4,7 +4,24 @@
   "name": "MII_VS_Onko_KRK_Stoma_Status_Reason",
   "id": "mii-vs-onko-krk-stoma-status-reason",
   "title": "MII VS Onkologie KRK Stoma Status Reason",
-  "description": "Value Set für SNOMED CT Codes zur Begründung des Status der präoperativen Stoma-Anzeichnung",
+  "description": "Value set of SNOMED CT codes giving the reason for the status of the preoperative stoma marking.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set für SNOMED-CT-Codes zur Begründung des Status der präoperativen Stoma-Anzeichnung."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-stoma-status-reason",
   "meta": {
     "profile": [

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Melanom_Ulzeration
 Parent: Observation
 Id: mii-pr-onko-melanom-ulzeration
 Title: "MII PR Onkologie Melanom Ulzeration"
-Description: "Dieses Profil beschreibt die Ulzeration beim Malignen Melanom der Haut"
+Description: "This profile describes ulceration in malignant melanoma of the skin."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Ulzeration beim malignen Melanom der Haut.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
