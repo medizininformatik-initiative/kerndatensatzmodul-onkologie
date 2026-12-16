@@ -227,21 +227,13 @@
               "display": "Abdominal abscess (disorder)",
               "equivalence": "narrower",
               "comment": "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "405950009",
               "display": "Abscess of thorax (disorder)",
               "equivalence": "narrower",
               "comment": "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "128477000",
               "display": "Abscess (disorder)",
@@ -393,11 +385,7 @@
               "display": "Large intestine anastomotic leak (disorder)",
               "equivalence": "narrower",
               "comment": "kein SNOMED-Term für Gesamtdarm-Anastomoseninsuffizienz"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "236090001",
               "display": "Small intestine anastomotic leak (disorder)",
@@ -839,11 +827,7 @@
               "display": "Bone inflammatory disease (disorder)",
               "equivalence": "narrower",
               "comment": "Spezifische Kodierung für Knochenentzündung"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "60168000",
               "display": "Osteomyelitis (disorder)",
