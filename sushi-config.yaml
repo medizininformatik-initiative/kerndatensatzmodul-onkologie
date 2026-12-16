@@ -178,8 +178,7 @@ dependencies:
   # same 2.0.0).
   hl7.fhir.uv.crmi: 3.0.0-ballot
   # ── Modul-Dependencies (Quelle: sushi-config v2026.0.3; floating Pins lt. fhirpkg.lock.json 2026-03-28 aufgelöst) ──
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
