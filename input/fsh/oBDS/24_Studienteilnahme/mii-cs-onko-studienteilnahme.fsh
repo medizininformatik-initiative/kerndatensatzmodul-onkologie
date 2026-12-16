@@ -1,4 +1,4 @@
-CodeSystem: Studienteilnahme
+CodeSystem: MII_CS_Onko_Studienteilnahme
 Id: mii-cs-onko-studienteilnahme
 Title: "MII CS Onkologie Studienteilnahme"
 Description: "oBDS-specific code system for the status of study participation."
