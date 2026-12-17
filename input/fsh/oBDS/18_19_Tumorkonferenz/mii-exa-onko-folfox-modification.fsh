@@ -215,6 +215,7 @@ Description: "Fluorouracil recommendation - completed for all 12 cycles"
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -233,6 +234,7 @@ Description: "Leucovorin recommendation - completed for all 12 cycles"
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -253,6 +255,7 @@ Description: "Oxaliplatin recommendation - stopped after cycle 6 due to grade 3 
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"
@@ -312,6 +315,7 @@ Description: "Fluorouracil administered during FOLFOX4 phase"
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -332,6 +336,7 @@ Description: "Leucovorin administered during FOLFOX4 phase"
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -354,6 +359,7 @@ Description: "Oxaliplatin administered for 6 cycles, then discontinued due to ne
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"
@@ -445,6 +451,7 @@ Description: "Fluorouracil continued for cycles 7-12 as part of modified LV5FU2 
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-lv5fu2-phase2)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -465,6 +472,7 @@ Description: "Leucovorin continued for cycles 7-12 as part of modified LV5FU2 pr
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-lv5fu2-phase2)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"

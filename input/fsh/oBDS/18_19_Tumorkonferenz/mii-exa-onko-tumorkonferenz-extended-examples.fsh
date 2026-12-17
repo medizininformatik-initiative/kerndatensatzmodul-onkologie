@@ -165,6 +165,7 @@ Usage: #example
 * authoredOn = "2024-01-15"
 * reasonReference[Primaertumor] = Reference(Condition/primaertumor-example)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01EF
 * medicationCodeableConcept.coding[atcClassDe].display = "Cyclin-abhängige Kinasen (CDK)-Inhibitoren"
 * medicationCodeableConcept.text = "CDK4/6 Inhibitor (Klasse L01EF) - Palbociclib, Ribociclib oder Abemaciclib"
@@ -181,6 +182,7 @@ Usage: #example
 * authoredOn = "2024-01-16"
 * reasonReference[Primaertumor] = Reference(Condition/primaertumor-example)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01FD03
 * medicationCodeableConcept.coding[atcClassDe].display = "Trastuzumab emtansin"
 * medicationCodeableConcept.text = "Trastuzumab Emtansine (T-DM1)"
@@ -197,6 +199,7 @@ Usage: #example
 * authoredOn = "2024-01-16"
 * reasonReference[Primaertumor] = Reference(Condition/primaertumor-example)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01EH03
 * medicationCodeableConcept.coding[atcClassDe].display = "Tucatinib"
 * medicationCodeableConcept.text = "Tucatinib + Trastuzumab + Capecitabin"

@@ -145,6 +145,7 @@ Description: "."
 * effectivePeriod.start = 2021-07-05  
 * effectivePeriod.end = 2021-09-05
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01CD01 "Paclitaxel"
+* medicationCodeableConcept.coding[atcClassDe][0].version = "2026"
 * partOf[systemischeTherapie] = Reference(PatientKimMusterperson-SystemicTherapy-1)
 * note.text = "CarboTax"
 
@@ -157,6 +158,7 @@ Description: "."
 * effectivePeriod.start = 2021-07-05  
 * effectivePeriod.end = 2021-09-05
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01XA02 "Carboplatin"
+* medicationCodeableConcept.coding[atcClassDe][0].version = "2026"
 * partOf[systemischeTherapie] = Reference(PatientKimMusterperson-SystemicTherapy-1)
 * note.text = "CarboTax"
 
@@ -471,6 +473,7 @@ Description: "."
 * effectivePeriod.start = 2021-11-08  
 * effectivePeriod.end = 2022-01-09
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01BC05 "Gemcitabin"
+* medicationCodeableConcept.coding[atcClassDe][0].version = "2026"
 * partOf = Reference(PatientKimMusterperson-SystemicTherapy-2)
 * note.text = "Gem-Carbo"
 
@@ -483,6 +486,7 @@ Description: "."
 * effectivePeriod.start = 2021-11-08  
 * effectivePeriod.end = 2022-01-09
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01XA02 "Carboplatin"
+* medicationCodeableConcept.coding[atcClassDe][0].version = "2026"
 * partOf = Reference(PatientKimMusterperson-SystemicTherapy-2)
 * note.text = "Gem-Carbo"
 
@@ -567,5 +571,6 @@ Description: "."
 * status = #completed
 * effectivePeriod.start = 2022-01-25  
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01XK02  "Niraparib"
+* medicationCodeableConcept.coding[atcClassDe][0].version = "2026"
 * partOf = Reference(PatientKimMusterperson-SystemicTherapy-3)
 * note.text = "Niraparib"
