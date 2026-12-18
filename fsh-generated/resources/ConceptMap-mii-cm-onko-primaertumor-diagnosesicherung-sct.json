@@ -202,51 +202,31 @@
               "display": "Cancer diagnosis based on investigations, without a tissue diagnosis (finding)",
               "equivalence": "equivalent",
               "comment": "übergreifender Begriff, gültig für alle diagnostischen Mittel"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "363680008",
               "display": "Radiographic imaging procedure (procedure)",
               "equivalence": "narrower",
               "comment": "Röntgen als Spezifizierung"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "423827005",
               "display": "Endoscopy (procedure)",
               "equivalence": "narrower",
               "comment": "Endoskopie als Spezifizierung"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "363679005",
               "display": "Imaging (procedure)",
               "equivalence": "narrower",
               "comment": "Imaging als Spezifizierung"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "16310003",
               "display": "Ultrasonography (procedure)",
               "equivalence": "narrower",
               "comment": "Ultraschall als Spezifizierung"
-            }
-          ]
-        },
-        {
-          "target": [
+            },
             {
               "code": "122458006",
               "display": "Exploration procedure (procedure)",

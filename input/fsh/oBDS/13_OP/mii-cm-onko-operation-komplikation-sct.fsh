@@ -46,14 +46,14 @@ Usage: #definition
 * group[=].element[=].target.display = "Abdominal abscess (disorder)"
 * group[=].element[=].target.equivalence = #narrower
 * group[=].element[=].target.comment = "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-* group[=].element[+].target.code = #405950009
-* group[=].element[=].target.display = "Abscess of thorax (disorder)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-* group[=].element[+].target.code = #128477000
-* group[=].element[=].target.display = "Abscess (disorder)"
-* group[=].element[=].target.equivalence = #wider
-* group[=].element[=].target.comment = "weiterfassend als Abszess kodiert"
+* group[=].element[=].target[+].code = #405950009
+* group[=].element[=].target[=].display = "Abscess of thorax (disorder)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
+* group[=].element[=].target[+].code = #128477000
+* group[=].element[=].target[=].display = "Abscess (disorder)"
+* group[=].element[=].target[=].equivalence = #wider
+* group[=].element[=].target[=].comment = "weiterfassend als Abszess kodiert"
 
 * group[=].element[+].code = #ASF
 * group[=].element[=].display = "Abszess, subfaszialer"
@@ -135,10 +135,10 @@ Usage: #definition
 * group[=].element[=].target.display = "Large intestine anastomotic leak (disorder)"
 * group[=].element[=].target.equivalence = #narrower
 * group[=].element[=].target.comment = "kein SNOMED-Term für Gesamtdarm-Anastomoseninsuffizienz"
-* group[=].element[+].target.code = #236090001
-* group[=].element[=].target.display = "Small intestine anastomotic leak (disorder)"
-* group[=].element[=].target.equivalence = #equivalent
-* group[=].element[=].target.comment = "kein SNOMED-Term für Gesamtdarm-Anastomoseninsuffizienz"
+* group[=].element[=].target[+].code = #236090001
+* group[=].element[=].target[=].display = "Small intestine anastomotic leak (disorder)"
+* group[=].element[=].target[=].equivalence = #equivalent
+* group[=].element[=].target[=].comment = "kein SNOMED-Term für Gesamtdarm-Anastomoseninsuffizienz"
 
 * group[=].element[+].code = #DPS
 * group[=].element[=].display = "Darmpassagestörungen (z. B. protrahierte Atonie, Subileus, Ileus)"
@@ -380,10 +380,10 @@ Usage: #definition
 * group[=].element[=].target.display = "Bone inflammatory disease (disorder)"
 * group[=].element[=].target.equivalence = #narrower
 * group[=].element[=].target.comment = "Spezifische Kodierung für Knochenentzündung"
-* group[=].element[+].target.code = #60168000
-* group[=].element[=].target.display = "Osteomyelitis (disorder)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Spezifische Kodierung für Knochenmarksentzündung"
+* group[=].element[=].target[+].code = #60168000
+* group[=].element[=].target[=].display = "Osteomyelitis (disorder)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Spezifische Kodierung für Knochenmarksentzündung"
 
 * group[=].element[+].code = #PAF
 * group[=].element[=].display = "Pankreasfistel"
