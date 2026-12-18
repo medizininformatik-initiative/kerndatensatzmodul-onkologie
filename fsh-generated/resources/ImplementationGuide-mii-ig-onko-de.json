@@ -200,7 +200,7 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
@@ -212,31 +212,25 @@
     },
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.base",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
       "id": "de_medizininformatikinitiative_kerndatensatz_base"
     },
     {
-      "packageId": "de.medizininformatikinitiative.kerndatensatz.biobank",
-      "version": "2027.0.0-ballot",
-      "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
-      "id": "de_medizininformatikinitiative_kerndatensatz_biobank"
-    },
-    {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.laborbefund",
-      "version": "2027.0.0-ballot",
-      "uri": "http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.laborbefund",
+      "version": "2027.0.0",
+      "uri": "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
       "id": "de_medizininformatikinitiative_kerndatensatz_laborbefund"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.medikation",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
       "id": "de_medizininformatikinitiative_kerndatensatz_medikation"
     },
@@ -254,13 +248,13 @@
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.3.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
