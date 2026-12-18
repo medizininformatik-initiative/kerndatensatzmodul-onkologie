@@ -33,10 +33,10 @@ Usage: #definition
 * group[=].element[=].target.equivalence = #narrower
 * group[=].element[=].target.comment = "Kodierung für neu aufgetretene Fernmetastasen"
 
-* group[=].element[+].target.code = #263855007
-* group[=].element[=].target.display = "Relapse phase (qualifier value)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Kodierung für Metastasenrezidiv"
+* group[=].element[=].target[+].code = #263855007
+* group[=].element[=].target[=].display = "Relapse phase (qualifier value)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Kodierung für Metastasenrezidiv"
 
 * group[=].element[+].code = #T
 * group[=].element[=].display = "Fernmetastasen Residuen"

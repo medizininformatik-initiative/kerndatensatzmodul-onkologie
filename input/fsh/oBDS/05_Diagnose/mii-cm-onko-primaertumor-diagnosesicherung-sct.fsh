@@ -36,26 +36,26 @@ Usage: #definition
 * group[=].element[=].target.display = "Cancer diagnosis based on investigations, without a tissue diagnosis (finding)"
 * group[=].element[=].target.equivalence = #equivalent
 * group[=].element[=].target.comment = "übergreifender Begriff, gültig für alle diagnostischen Mittel"
-* group[=].element[+].target.code = #363680008
-* group[=].element[=].target.display = "Radiographic imaging procedure (procedure)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Röntgen als Spezifizierung"
-* group[=].element[+].target.code = #423827005
-* group[=].element[=].target.display = "Endoscopy (procedure)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Endoskopie als Spezifizierung"
-* group[=].element[+].target.code = #363679005
-* group[=].element[=].target.display = "Imaging (procedure)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Imaging als Spezifizierung"
-* group[=].element[+].target.code = #16310003
-* group[=].element[=].target.display = "Ultrasonography (procedure)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Ultraschall als Spezifizierung"
-* group[=].element[+].target.code = #122458006
-* group[=].element[=].target.display = "Exploration procedure (procedure)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Explorativer Eingriff als Spezifizierung"
+* group[=].element[=].target[+].code = #363680008
+* group[=].element[=].target[=].display = "Radiographic imaging procedure (procedure)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Röntgen als Spezifizierung"
+* group[=].element[=].target[+].code = #423827005
+* group[=].element[=].target[=].display = "Endoscopy (procedure)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Endoskopie als Spezifizierung"
+* group[=].element[=].target[+].code = #363679005
+* group[=].element[=].target[=].display = "Imaging (procedure)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Imaging als Spezifizierung"
+* group[=].element[=].target[+].code = #16310003
+* group[=].element[=].target[=].display = "Ultrasonography (procedure)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Ultraschall als Spezifizierung"
+* group[=].element[=].target[+].code = #122458006
+* group[=].element[=].target[=].display = "Exploration procedure (procedure)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Explorativer Eingriff als Spezifizierung"
 
 * group[=].element[+].code = #4
 * group[=].element[=].display = "spezifische Tumor-Marker"
