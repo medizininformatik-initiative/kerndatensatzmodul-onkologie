@@ -1,9 +1,5 @@
 # Frühere Tumorerkrankung Cervix in situ - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Frühere Tumorerkrankung Cervix in situ**
-
 ## Example Condition: Frühere Tumorerkrankung Cervix in situ
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-
 
 **verificationStatus**: Confirmed
 
-**category**: Medical oncology (qualifier value), Neoplastic disease
+**category**: Neoplastic disease
 
 **code**: Cervix-Ca in situ
 
@@ -56,13 +52,6 @@ Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-
     }]
   },
   "category" : [{
-    "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "394593009",
-      "display" : "Medical oncology (qualifier value)"
-    }]
-  },
-  {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "55342001",

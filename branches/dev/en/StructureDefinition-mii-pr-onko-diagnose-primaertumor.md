@@ -1,18 +1,6 @@
 # MII PR Onkologie Diagnose Primärtumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Diagnose Primärtumor**
-
 ## Resource Profile: MII PR Onkologie Diagnose Primärtumor 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Diagnose_Primaertumor |
-
- 
-Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose. 
 
 ### Content
 
@@ -25,6 +13,20 @@ The oBDS requires the diagnosis to be coded via ICD-10, as well as the coding of
 * ICD-O-3 topography via `Condition.bodySite`.
 
 Further histological examinations with deviating morphologies during the course of therapy SHOULD be recorded via the Histologie profile.
+
+### Terms
+
+The following terms are used consistently throughout the IG (ballot HDB-692):
+
+| | |
+| :--- | :--- |
+| **Primärtumor**(primary tumour) | The original tumour of an oncological disease from which metastases may arise. In the oBDS every primary tumour is documented as its own tumour disease with its own tumour ID; a second tumour is a primary tumour of its own. |
+| **Diagnose Primärtumor** | The profile`MII_PR_Onko_Diagnose_Primaertumor`or its Condition resource. It represents the oncological disease as a whole and is also used for haematological neoplasms without a solid tumour. All observations, procedures and tumour boards reference it. |
+| **Erstdiagnose**(initial diagnosis) | The point in time at which the disease was first established with sufficient certainty, clinically or histologically (oBDS 5.6, see section on the date of diagnosis). Not a profile of its own but a point in time in the course of the Diagnose Primärtumor. Observations from the diagnosis report are referenced via`evidence.detail`. |
+| **Frühere Tumorerkrankung**(previous tumour disease) | Tumour disease known from the patient history and not registered in the same system (oBDS 5.9), separate profile. |
+| **Verlaufshistologie**(follow-up histology) | Histological examination after the initial diagnosis from pathology or follow-up reports, modelled as an Observation attached to the course. The histology of the initial diagnosis is recorded directly in the Diagnose Primärtumor. |
+
+The term **Primärdiagnose** ("primary diagnosis") is no longer used: it derives from the mCODE term **primary diagnosis** (the diagnosis currently in focus) and was ambiguous.
 
 ### Relations to previous tumour diseases: two axes
 
@@ -55,17 +57,26 @@ Both extensions can be combined (a transformation always also occurred temporall
 
 The oncological diagnosis is the central core element of the base data set. All case-related observations are linked to it directly or indirectly:
 
-* all observations reference the primary diagnosis via `Observation.focus`
-* the tumour board resource references the primary diagnosis via `CarePlan.addresses`
-* all procedures (surgery, radiotherapy, systemic therapy) reference the primary diagnosis via `reasonReference`
+* all observations reference the primary tumour diagnosis via `Observation.focus`
+* the tumour board resource references the primary tumour diagnosis via `CarePlan.addresses`
+* all procedures (surgery, radiotherapy, systemic therapy) reference the primary tumour diagnosis via `reasonReference`
 
 -------
+
+### Date of diagnosis (Feststellungsdatum)
+
+`extension[Feststellungsdatum]` (HL7 standard extension `condition-assertedDate`, inherited from the MII base profile Diagnose) carries the **date of initial diagnosis according to oBDS 5.6**. The tumour documentation manual ([Plattform §65c, Tumorzuordnung](https://plattform65c.atlassian.net/wiki/spaces/Dokumentat/pages/75366552/Tumorzuordnung)) defines it as the point in time at which the tumour was **first established with sufficient certainty, clinically or histologically**. Consequently (ballot HDB-694):
+
+* It is **not necessarily the date of histological confirmation**. A diagnosis that is sufficiently certain on clinical grounds carries the clinical date; when it counts as sufficiently certain is at the discretion of the treating physician. The kind of confirmation is recorded independently in `verificationStatus.coding[Diagnosesicherung]`.
+* It is neither the examination date during follow-up nor the date of diagnosis of a recurrence; suspected diagnoses are not reported.
+* If the date is not documented exactly, it is approximated according to the [ENCR recommendation on the date of incidence (2022)](https://encr.eu/sites/default/files/Recommendations/ENCR%20Recommendation%20DOI_Mar2022_DE_2022-11-29.pdf).
+* Because cancer registries merge reports from different reporters for the same tumour, reports may carry different dates of diagnosis. The profile does not model the diagnostic process as a chain of Conditions; the date consolidated by the registry is authoritative.
 
 ### Temporal assignment over the course of disease
 
 In the oBDS, the assignment of observations as relevant for establishing the initial diagnosis is given by the fact that they are part of the diagnosis report. Later reports can then be made, for example, as follow-up, pathology or death reports.
 
-Observations made after the initial diagnosis has been established reference, in the present profiling, a "Verlauf" (course) Observation resource with a date of its own. The observations that are known at the time the initial diagnosis is established are of particular interest for prognostic research questions. In order to identify these data points more easily, all observations from the oBDS diagnosis report **SHOULD** be referenced via `evidence.detail` in a FHIR list using the profile "[Evidenz Erstdiagnose](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.md)".
+Observations made after the initial diagnosis has been established reference, in the present profiling, a "Verlauf" (course) Observation resource with a date of its own. The observations that are known at the time the initial diagnosis is established are of particular interest for prognostic research questions. In order to identify these data points more easily, all observations and reports from the oBDS diagnosis report **SHOULD** be referenced directly via `evidence.detail` (Observation or DiagnosticReport, 0..*). The intermediate List resource (profile "Evidenz Erstdiagnose") foreseen up to v2027.0.0-ballot.1 has been retired following ballot comment HDB-678: it added nothing over the direct references and was not used. For legacy data a List remains a permitted target of `evidence.detail`. Searching continues to work via the search parameter `evidence-detail`.
 
 -------
 
@@ -81,15 +92,15 @@ The present profiling is compatible with the diagnosis profile of the ISiK base 
 
 **Usages:**
 
-* Refer to this Profile: [MII EX Onkologie Transformation von](StructureDefinition-mii-ex-onko-transformation-von.md), [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md), [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.md), [MII PR Onkologie Anzahl der befallenen Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-lymphknoten.md)... Show 61 more, [MII PR Onkologie Anzahl der befallenen Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-sentinel-lymphknoten.md), [MII PR Onkologie Anzahl der untersuchten Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-lymphknoten.md), [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md), [MII PR Onkologie ASA-Klassifikation](StructureDefinition-mii-pr-onko-asa-klassifikation.md), [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md), [MII PR Onkologie Fernmetastasen](StructureDefinition-mii-pr-onko-fernmetastasen.md), [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md), [MII PR Onkologie Grading](StructureDefinition-mii-pr-onko-grading.md), [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md), [MII PR Onkologie Abstand Aboral](StructureDefinition-mii-pr-onko-krk-abstand-aboral.md), [MII PR Onkologie Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.md), [MII PR Onkologie Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md), [MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie](StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.md), [MII PR Onkologie Präoperative Drahtmarkierung Mamma](StructureDefinition-mii-pr-onko-krk-operation.md), [MII PR Onkologie KRK Stoma-Markierung](StructureDefinition-mii-pr-onko-krk-stoma-markierung.md), [MII PR Onkologie Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md), [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-onko-mamma-menopause-status.md), [MII PR Onkologie Mamma Operation](StructureDefinition-mii-pr-onko-mamma-operation.md), [MII PR Onkologie Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.md), [MII PR Onkologie Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md), [MII PR Onkologie Präoperative Drahtmarkierung Mamma](StructureDefinition-mii-pr-onko-mamma-sozialdienst.md), [MII PR Onkologie Melanom Breslow Tiefe](StructureDefinition-mii-pr-onko-melanom-breslow-tiefe.md), [MII PR Onkologie Melanom LDH](StructureDefinition-mii-pr-onko-melanom-ldh.md), [MII PR Onkologie Melanom Sicherheitsabstand](StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand.md), [MII PR Onkologie Melanom Ulzeration](StructureDefinition-mii-pr-onko-melanom-ulzeration.md), [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md), [MII PR Onkologie Prostata Anzahl positiver Stanzen](StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen.md), [MII PR Onkologie Prostata Anzahl Stanzen](StructureDefinition-mii-pr-onko-prostate-anzahl-stanzen.md), [MII PR Onkologie Ca-Befall Stanze](StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze.md), [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md), [MII PR Onkologie Prostata Gleason Grade Group](StructureDefinition-mii-pr-onko-prostate-gleason-grade-group.md), [MII PR Onkologie Prostata Gleason Pattern](StructureDefinition-mii-pr-onko-prostate-gleason-patterns.md), [MII PR Onkologie Prostata Gleason Score Gesamt](StructureDefinition-mii-pr-onko-prostate-gleason-score-gesamt.md), [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md), [MII PR Onkologie Residualstatus](StructureDefinition-mii-pr-onko-residualstatus.md), [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md), [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md), [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md), [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md), [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md), [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md), [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md), [MII PR Onkologie Therapieempfehlung Operation](StructureDefinition-mii-pr-onko-therapieempfehlung-operation.md), [MII PR Onkologie TNM a-Symbol](StructureDefinition-mii-pr-onko-tnm-a-symbol.md), [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md), [MII PR Onkologie TNM L-Kategorie](StructureDefinition-mii-pr-onko-tnm-l-kategorie.md), [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md), [MII PR Onkologie TNM m-Symbol](StructureDefinition-mii-pr-onko-tnm-m-symbol.md), [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md), [MII PR Onkologie TNM Pn-Kategorie](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md), [MII PR Onkologie TNM r-Symbol](StructureDefinition-mii-pr-onko-tnm-r-symbol.md), [MII PR Onkologie TNM S-Kategorie](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md), [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md), [MII PR Onkologie TNM V-Kategorie](StructureDefinition-mii-pr-onko-tnm-v-kategorie.md), [MII PR Onkologie TNM y-Symbol](StructureDefinition-mii-pr-onko-tnm-y-symbol.md), [MII PR Onkologie Tod](StructureDefinition-mii-pr-onko-tod.md), [MII PR Onkologie Tumorgröße](StructureDefinition-mii-pr-onko-tumorgroesse.md), [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md), [MII PR Onkologie Tumormarker](StructureDefinition-mii-pr-onko-tumormarker.md), [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md) and [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-onko-weitere-klassifikationen.md)
+* Refer to this Profile: [MII EX Onkologie Transformation von](StructureDefinition-mii-ex-onko-transformation-von.md), [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md), [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.md), [MII PR Onkologie Anzahl der befallenen Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-lymphknoten.md)... Show 61 more, [MII PR Onkologie Anzahl der befallenen Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-sentinel-lymphknoten.md), [MII PR Onkologie Anzahl der untersuchten Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-lymphknoten.md), [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md), [MII PR Onkologie ASA-Klassifikation](StructureDefinition-mii-pr-onko-asa-klassifikation.md), [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md), [MII PR Onkologie Fernmetastasen](StructureDefinition-mii-pr-onko-fernmetastasen.md), [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md), [MII PR Onkologie Grading](StructureDefinition-mii-pr-onko-grading.md), [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md), [MII PR Onkologie KRK Abstand Aboral](StructureDefinition-mii-pr-onko-krk-abstand-aboral.md), [MII PR Onkologie KRK Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.md), [MII PR Onkologie KRK Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md), [MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie](StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.md), [MII PR Onkologie KRK Operation](StructureDefinition-mii-pr-onko-krk-operation.md), [MII PR Onkologie KRK Stoma-Markierung](StructureDefinition-mii-pr-onko-krk-stoma-markierung.md), [MII PR Onkologie Mamma Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md), [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onko-mamma-menopause-status.md), [MII PR Onkologie Mamma Operation](StructureDefinition-mii-pr-onko-mamma-operation.md), [MII PR Onkologie Mamma Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.md), [MII PR Onkologie Mamma Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md), [MII PR Onkologie Mamma Sozialdienstkontakt](StructureDefinition-mii-pr-onko-mamma-sozialdienst.md), [MII PR Onkologie Melanom Breslow Tiefe](StructureDefinition-mii-pr-onko-melanom-breslow-tiefe.md), [MII PR Onkologie Melanom LDH](StructureDefinition-mii-pr-onko-melanom-ldh.md), [MII PR Onkologie Melanom Sicherheitsabstand](StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand.md), [MII PR Onkologie Melanom Ulzeration](StructureDefinition-mii-pr-onko-melanom-ulzeration.md), [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md), [MII PR Onkologie Prostata Anzahl positiver Stanzen](StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen.md), [MII PR Onkologie Prostata Anzahl Stanzen](StructureDefinition-mii-pr-onko-prostate-anzahl-stanzen.md), [MII PR Onkologie Prostata Ca-Befall Stanze](StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze.md), [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md), [MII PR Onkologie Prostata Gleason Grade Group](StructureDefinition-mii-pr-onko-prostate-gleason-grade-group.md), [MII PR Onkologie Prostata Gleason Pattern](StructureDefinition-mii-pr-onko-prostate-gleason-patterns.md), [MII PR Onkologie Prostata Gleason Score Gesamt](StructureDefinition-mii-pr-onko-prostate-gleason-score-gesamt.md), [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md), [MII PR Onkologie Residualstatus](StructureDefinition-mii-pr-onko-residualstatus.md), [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md), [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md), [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md), [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md), [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md), [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md), [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md), [MII PR Onkologie Therapieempfehlung Operation](StructureDefinition-mii-pr-onko-therapieempfehlung-operation.md), [MII PR Onkologie TNM a-Symbol](StructureDefinition-mii-pr-onko-tnm-a-symbol.md), [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md), [MII PR Onkologie TNM L-Kategorie](StructureDefinition-mii-pr-onko-tnm-l-kategorie.md), [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md), [MII PR Onkologie TNM m-Symbol](StructureDefinition-mii-pr-onko-tnm-m-symbol.md), [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md), [MII PR Onkologie TNM Pn-Kategorie](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md), [MII PR Onkologie TNM r-Symbol](StructureDefinition-mii-pr-onko-tnm-r-symbol.md), [MII PR Onkologie TNM S-Kategorie](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md), [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md), [MII PR Onkologie TNM V-Kategorie](StructureDefinition-mii-pr-onko-tnm-v-kategorie.md), [MII PR Onkologie TNM y-Symbol](StructureDefinition-mii-pr-onko-tnm-y-symbol.md), [MII PR Onkologie Tod](StructureDefinition-mii-pr-onko-tod.md), [MII PR Onkologie Tumorgröße](StructureDefinition-mii-pr-onko-tumorgroesse.md), [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md), [MII PR Onkologie Tumormarker](StructureDefinition-mii-pr-onko-tumormarker.md), [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md) and [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-onko-weitere-klassifikationen.md)
 * Examples for this Profile: [Condition/PatientKimMusterperson-Diagnosis-1](Condition-PatientKimMusterperson-Diagnosis-1.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md), [Condition/mii-exa-onko-ascending-colon-cancer-diagnosis](Condition-mii-exa-onko-ascending-colon-cancer-diagnosis.md), [Condition/mii-exa-onko-colorectal-cancer-diagnosis](Condition-mii-exa-onko-colorectal-cancer-diagnosis.md)... Show 18 more, [Condition/mii-exa-onko-cup-diagnose-aufgeloest](Condition-mii-exa-onko-cup-diagnose-aufgeloest.md), [Condition/mii-exa-onko-cup-diagnose](Condition-mii-exa-onko-cup-diagnose.md), [Condition/mii-exa-onko-diagnose-aml-transformation](Condition-mii-exa-onko-diagnose-aml-transformation.md), [Condition/mii-exa-onko-diagnose-angiosarkom-nach-radiatio](Condition-mii-exa-onko-diagnose-angiosarkom-nach-radiatio.md), [Condition/mii-exa-onko-diagnose-mds](Condition-mii-exa-onko-diagnose-mds.md), [Condition/mii-exa-onko-diagnose-meningeom-benigne](Condition-mii-exa-onko-diagnose-meningeom-benigne.md), [Condition/mii-exa-onko-diagnose-meningeom-maligne-transformation](Condition-mii-exa-onko-diagnose-meningeom-maligne-transformation.md), [Condition/mii-exa-onko-diagnose-taml-nach-chemo](Condition-mii-exa-onko-diagnose-taml-nach-chemo.md), [Condition/mii-exa-onko-diagnose](Condition-mii-exa-onko-diagnose.md), [Condition/mii-exa-onko-kim-synth-diagnose](Condition-mii-exa-onko-kim-synth-diagnose.md), [Condition/mii-exa-onko-krk-diagnose](Condition-mii-exa-onko-krk-diagnose.md), [Condition/mii-exa-onko-mamma-diagnose](Condition-mii-exa-onko-mamma-diagnose.md), [Condition/mii-exa-onko-melanom-diagnose](Condition-mii-exa-onko-melanom-diagnose.md), [Condition/mii-exa-onko-prostata-diagnose](Condition-mii-exa-onko-prostata-diagnose.md), [Condition/mii-exa-onko-tnm-bundle-diagnose](Condition-mii-exa-onko-tnm-bundle-diagnose.md), [Condition/mii-exa-onko-tnm-bundle-legacy-diagnose](Condition-mii-exa-onko-tnm-bundle-legacy-diagnose.md), [Condition/mii-exa-onko-tnm-synth-diagnose](Condition-mii-exa-onko-tnm-synth-diagnose.md) and [Condition/primaertumor-example](Condition-primaertumor-example.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-diagnose-primaertumor.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -250,7 +261,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -259,7 +270,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose.",
+  "description" : "This profile describes the diagnosis of the primary tumor (or of the primary hematologic or myeloid neoplastic disease) and is based on the MII core data set module Diagnosis.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -268,7 +279,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
       },
       {
         "url" : "content",
-        "valueString" : "Diagnose des Primärtumors bzw. der primären hämatologisch-myeloneoplastischen Erkrankung im Rahmen einer onkologischen Erkrankung, basierend auf dem MII KDS Modul Diagnose"
+        "valueString" : "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -347,6 +358,32 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
       "id" : "Condition.extension:Feststellungsdatum",
       "path" : "Condition.extension",
       "sliceName" : "Feststellungsdatum",
+      "short" : "Diagnosedatum",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnosedatum"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Asserted date"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Datum der Erstdiagnose gemäß oBDS 5.6: der Zeitpunkt, an dem der Tumor erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde. Nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs. Ab wann eine Diagnose hinreichend klinisch gesichert ist, liegt im Ermessen der Behandelnden; das Datum fällt daher nicht zwingend mit der histologischen Sicherung zusammen. Verdachtsdiagnosen werden nicht gemeldet. Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der ENCR-Empfehlung zum Inzidenzdatum von 2022 bestimmt (Manual der Tumordokumentation, Plattform §65c, Tumorzuordnung).",
       "min" : 1,
       "mapping" : [{
         "identity" : "oBDS",
@@ -696,8 +733,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
       "constraint" : [{
         "key" : "onko-icd-meldepflicht",
         "severity" : "warning",
-        "human" : "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für eine onkologische Primärdiagnose.",
-        "expression" : "$this.memberOf('https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icd10-meldepflichtige-tumoren')",
+        "human" : "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für die Diagnose eines Primärtumors.",
+        "expression" : "code.matches('^(C[0-8][0-9]|C9[0-7]|D0[0-9]|D3[23]|D35[.][2-4]|D3[7-9]|D4[0-8])')",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
       }]
     },
@@ -866,7 +903,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
     {
       "id" : "Condition.evidence",
       "path" : "Condition.evidence",
-      "max" : "1",
       "mustSupport" : true
     },
     {
@@ -886,7 +922,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen",
+      "definition" : "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -895,14 +931,16 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-diagn
           },
           {
             "url" : "content",
-            "valueString" : "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen"
+            "valueString" : "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose"]
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Observation",
+        "http://hl7.org/fhir/StructureDefinition/DiagnosticReport",
+        "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose"]
       }],
       "mustSupport" : true
     }]

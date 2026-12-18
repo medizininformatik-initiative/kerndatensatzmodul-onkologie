@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"13"}
     h3,h4,h5,h6{--heading-prefix:"13"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -249,18 +252,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -271,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
@@ -301,6 +306,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -312,88 +325,42 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht" id="markdown-toc-änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</a>    <ul>
-      <li><a href="#weitere-verbesserungen" id="markdown-toc-weitere-verbesserungen">Weitere Verbesserungen</a></li>
-    </ul>
-  </li>
+  <li><a href="#änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht" id="markdown-toc-änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</a></li>
   <li><a href="#änderungen-v202700-ballot1-ballot-dependency-patch" id="markdown-toc-änderungen-v202700-ballot1-ballot-dependency-patch">Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)</a></li>
   <li><a href="#änderungen-v202700-ballot-ballot" id="markdown-toc-änderungen-v202700-ballot-ballot">Änderungen v2027.0.0-ballot (Ballot)</a></li>
-  <li><a href="#änderungen-v202700-ballotrc2-ballot-kandidat" id="markdown-toc-änderungen-v202700-ballotrc2-ballot-kandidat">Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)</a>    <ul>
-      <li><a href="#️-breaking-changes" id="markdown-toc-️-breaking-changes">⚠️ Breaking Changes</a></li>
-      <li><a href="#neue-profile-und-funktionalität" id="markdown-toc-neue-profile-und-funktionalität">Neue Profile und Funktionalität</a></li>
-      <li><a href="#refaktorierungen" id="markdown-toc-refaktorierungen">Refaktorierungen</a></li>
-      <li><a href="#weitere-verbesserungen-1" id="markdown-toc-weitere-verbesserungen-1">Weitere Verbesserungen</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-v202603-veröffentlicht-27032026" id="markdown-toc-änderungen-v202603-veröffentlicht-27032026">Änderungen v2026.0.3 (veröffentlicht 27.03.2026)</a>    <ul>
-      <li><a href="#technische-verbesserungen" id="markdown-toc-technische-verbesserungen">Technische Verbesserungen</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-v202602-veröffentlicht-10032026" id="markdown-toc-änderungen-v202602-veröffentlicht-10032026">Änderungen v2026.0.2 (veröffentlicht 10.03.2026)</a>    <ul>
-      <li><a href="#terminologie" id="markdown-toc-terminologie">Terminologie</a></li>
-      <li><a href="#technische-verbesserungen-1" id="markdown-toc-technische-verbesserungen-1">Technische Verbesserungen</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-v202601-veröffentlicht-05022026" id="markdown-toc-änderungen-v202601-veröffentlicht-05022026">Änderungen v2026.0.1 (veröffentlicht 05.02.2026)</a>    <ul>
-      <li><a href="#abhängigkeiten" id="markdown-toc-abhängigkeiten">Abhängigkeiten</a></li>
-      <li><a href="#technische-verbesserungen-2" id="markdown-toc-technische-verbesserungen-2">Technische Verbesserungen</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-v202600-veröffentlicht-03012026" id="markdown-toc-änderungen-v202600-veröffentlicht-03012026">Änderungen v2026.0.0 (veröffentlicht 03.01.2026)</a>    <ul>
-      <li><a href="#️-breaking-changes-1" id="markdown-toc-️-breaking-changes-1">⚠️ Breaking Changes</a></li>
-      <li><a href="#neue-profile-und-funktionalität-1" id="markdown-toc-neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</a></li>
-      <li><a href="#refaktorierungen-1" id="markdown-toc-refaktorierungen-1">Refaktorierungen</a></li>
-      <li><a href="#validierung-und-qualitätsverbesserungen" id="markdown-toc-validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</a></li>
-      <li><a href="#display-namen-und-terminologie-korrekturen" id="markdown-toc-display-namen-und-terminologie-korrekturen">Display-Namen und Terminologie-Korrekturen</a></li>
-      <li><a href="#obds-mapping-verbesserungen" id="markdown-toc-obds-mapping-verbesserungen">oBDS-Mapping Verbesserungen</a></li>
-      <li><a href="#beispieldaten-korrekturen" id="markdown-toc-beispieldaten-korrekturen">Beispieldaten-Korrekturen</a></li>
-      <li><a href="#atc-code-transitionen" id="markdown-toc-atc-code-transitionen">ATC-Code Transitionen</a></li>
-      <li><a href="#therapieempfehlung-medikation-erweiterung" id="markdown-toc-therapieempfehlung-medikation-erweiterung">Therapieempfehlung Medikation Erweiterung</a></li>
-      <li><a href="#technische-verbesserungen-3" id="markdown-toc-technische-verbesserungen-3">Technische Verbesserungen</a></li>
-      <li><a href="#weitere-verbesserungen-2" id="markdown-toc-weitere-verbesserungen-2">Weitere Verbesserungen</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-kommentierungs-version-2026-veröffentlicht-21082025" id="markdown-toc-änderungen-kommentierungs-version-2026-veröffentlicht-21082025">Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)</a>    <ul>
-      <li><a href="#weitere-klassifikationen-und-molekulare-tumorboards" id="markdown-toc-weitere-klassifikationen-und-molekulare-tumorboards">Weitere Klassifikationen und Molekulare Tumorboards</a></li>
-      <li><a href="#tumorkonferenz-erweiterung" id="markdown-toc-tumorkonferenz-erweiterung">Tumorkonferenz-Erweiterung</a></li>
-      <li><a href="#systemische-therapie-erweiterungen" id="markdown-toc-systemische-therapie-erweiterungen">Systemische Therapie Erweiterungen</a></li>
-      <li><a href="#operationprocedure-erweiterungen" id="markdown-toc-operationprocedure-erweiterungen">OperationProcedure Erweiterungen</a></li>
-      <li><a href="#verlauf-profil-anpassungen" id="markdown-toc-verlauf-profil-anpassungen">Verlauf-Profil Anpassungen</a></li>
-      <li><a href="#strahlentherapie-zielgebiet---obds-20142021-kompatibilität" id="markdown-toc-strahlentherapie-zielgebiet---obds-20142021-kompatibilität">Strahlentherapie Zielgebiet - oBDS 2014/2021 Kompatibilität</a></li>
-      <li><a href="#neue-profile-zur-abdeckung-der-organspezifischen-module" id="markdown-toc-neue-profile-zur-abdeckung-der-organspezifischen-module">Neue Profile zur Abdeckung der organspezifischen Module</a></li>
-    </ul>
-  </li>
+  <li><a href="#änderungen-v202700-ballotrc2-ballot-kandidat" id="markdown-toc-änderungen-v202700-ballotrc2-ballot-kandidat">Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)</a></li>
+  <li><a href="#änderungen-v202603-veröffentlicht-27032026" id="markdown-toc-änderungen-v202603-veröffentlicht-27032026">Änderungen v2026.0.3 (veröffentlicht 27.03.2026)</a></li>
+  <li><a href="#änderungen-v202602-veröffentlicht-10032026" id="markdown-toc-änderungen-v202602-veröffentlicht-10032026">Änderungen v2026.0.2 (veröffentlicht 10.03.2026)</a></li>
+  <li><a href="#änderungen-v202601-veröffentlicht-05022026" id="markdown-toc-änderungen-v202601-veröffentlicht-05022026">Änderungen v2026.0.1 (veröffentlicht 05.02.2026)</a></li>
+  <li><a href="#änderungen-v202600-veröffentlicht-03012026" id="markdown-toc-änderungen-v202600-veröffentlicht-03012026">Änderungen v2026.0.0 (veröffentlicht 03.01.2026)</a></li>
+  <li><a href="#änderungen-kommentierungs-version-2026-veröffentlicht-21082025" id="markdown-toc-änderungen-kommentierungs-version-2026-veröffentlicht-21082025">Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)</a></li>
   <li><a href="#änderungen-in-202510-veröffentlicht-12062025" id="markdown-toc-änderungen-in-202510-veröffentlicht-12062025">Änderungen in 2025.1.0 (veröffentlicht 12.06.2025)</a></li>
   <li><a href="#änderungen-in-202504-veröffentlicht-28032025" id="markdown-toc-änderungen-in-202504-veröffentlicht-28032025">Änderungen in 2025.0.4 (veröffentlicht 28.03.2025)</a></li>
   <li><a href="#änderungen-in-202503" id="markdown-toc-änderungen-in-202503">Änderungen in 2025.0.3</a></li>
-  <li><a href="#änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot" id="markdown-toc-änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot">Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot</a>    <ul>
-      <li><a href="#fhir-profile" id="markdown-toc-fhir-profile">FHIR-Profile</a></li>
-      <li><a href="#dokumentation-und-implementation-guide" id="markdown-toc-dokumentation-und-implementation-guide">Dokumentation und Implementation Guide</a></li>
-      <li><a href="#snomed-ct-mappings" id="markdown-toc-snomed-ct-mappings">SNOMED-CT Mappings</a></li>
-    </ul>
-  </li>
+  <li><a href="#änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot" id="markdown-toc-änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot">Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot</a></li>
 </ul>
 
 </div>
 
 <p>Hier sind alle Änderungen aufgelistet.</p>
 
-<h2 id="änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</h2>
+<h3 id="änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</h3>
 
-<h3 id="weitere-verbesserungen">Weitere Verbesserungen</h3>
+<h4 id="weitere-verbesserungen">Weitere Verbesserungen</h4>
 <ul>
+  <li><strong>Abhängigkeiten auf das veröffentlichte Meta-Package gehoben</strong>: <code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0 und, im Gleichschritt mit dessen eigenen Pins, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1. Die generierten Profile, Extensions und Terminologie-Ressourcen sind unverändert; nur die Abhängigkeitsliste der ImplementationGuide-Ressource unterscheidet sich. Die übrigen KDS-Module, von denen dieses Modul abhängt, liegen weiterhin auf ihren Ballot-Packages.</li>
   <li><strong>oBDS→SNOMED-CT-ConceptMaps gegen SNOMED CT International 20261001 nachkuratiert (5 Maps)</strong>: TNM klinisch und pathologisch, OP-Komplikation, Strahlentherapie-Applikationsart, Therapieende. Alle 318 Zielkonzepte auf Aktivität geprüft; 51 bisher unbesetzte Werte haben jetzt ein Ziel: 28 über seit 2024 veröffentlichte Konzepte (UICC L0–LX und V0–VX seit 20251101, Pn0–PnX seit 20260201, c-/p-Präfix seit 20260601, cN1mi seit 20250101; Bronchusstumpfinsuffizienz 1366730005 seit 20250601; PRRT und PSMA-Radioligandentherapie als Lu-177-Konzepte seit 20241001) und 23 über ältere Ober-/Unterkonzepte mit <code class="language-plaintext highlighter-rouge">wider</code>/<code class="language-plaintext highlighter-rouge">narrower</code> (Serummarker S0–SX als Finding-Konzepte, Anastomosen- und Nahtinsuffizienz, Stomakomplikation, periphere Parese, kombinierte perkutane Applikationsarten, SIRT, Substanzwechsel, Abbruch wegen Nebenwirkungen). Weiterhin <code class="language-plaintext highlighter-rouge">unmatched</code>, jeweils mit Begründung im <code class="language-plaintext highlighter-rouge">comment</code>: die Zählwerte 2–10 zum Suffix m (kein terminologisches Konzept, gehört in ein numerisches Element), die Marker i±/mol±/sn (in SNOMED CT nur präkoordiniert als Kategoriewert wie pN0(i+)), u-Präfix, Tis(pu)/Tis(pd), MX, pM0, pT3e, Stadium X, Tb-161, Involved Node/Field, R1(is)/R1(cy+) und die registerspezifischen Therapieende-Gründe. Provenienz der fünf Maps jetzt in <code class="language-plaintext highlighter-rouge">group.targetVersion</code> (20261001) statt als versionierte URI in <code class="language-plaintext highlighter-rouge">group.target</code>; <code class="language-plaintext highlighter-rouge">description</code> und <code class="language-plaintext highlighter-rouge">date</code> aktualisiert.</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Zwei inaktivierte SNOMED-CT-Ziele in der OP-Komplikations-Map ersetzt</strong>: 19220005 „Complication of implant“ → 1354666001 „Disorder associated with implant“ (SAME AS; Werte KIM, SKI) und 1162567000 „Postoperative paralytic ileus“ → 235833007 „Postoperative ileus“ (REPLACED BY, <code class="language-plaintext highlighter-rouge">wider</code>; Wert PDA). In der Applikationsart-Map das Display von 113120007 auf die FSN „Interstitial brachytherapy“ korrigiert (Code war richtig, Anzeige nannte „Intracavitary“).</li>
   <li><code class="language-plaintext highlighter-rouge">documentation</code> <strong>ICD-O-4 auf der Seite <a href="icd-o-terminologie.html">ICD-O-Terminologie</a> beschrieben</strong>: Auswertung der IARC-Tabellen vom 16.07.2026 — fünfstellige, alphanumerische Morphologie-Codes (<code class="language-plaintext highlighter-rouge">XXXXY/B</code>, fünfte Stelle <code class="language-plaintext highlighter-rouge">0</code>–<code class="language-plaintext highlighter-rouge">9</code> und <code class="language-plaintext highlighter-rouge">A</code>–<code class="language-plaintext highlighter-rouge">K</code>), Änderungstabelle gegenüber ICD-O-3.2 (109 neue Stamm-Dignitäts-Kombinationen, 1.175 neue Subcodes, 29 gestrichene Codes, 19 Stammwechsel, 24 Dignitätswechsel, 935 Termänderungen), Überleitungsregel 3.2 → 4 mit den 38 nicht per angehängter <code class="language-plaintext highlighter-rouge">0</code> überleitbaren Codes, optionale vierstellige Topographie, Folgen für oBDS-XSD und FHIR-Artefakte. Keine ICD-O-4-Artefakte, da die deutsche BfArM-Ausgabe aussteht; Aufnahme in das oBDS voraussichtlich erst mit oBDS 4.0.</li>
 </ul>
 
-<h2 id="änderungen-v202700-ballot1-ballot-dependency-patch">Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)</h2>
+<h3 id="änderungen-v202700-ballot1-ballot-dependency-patch">Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)</h3>
 
 <ul>
   <li><strong><code class="language-plaintext highlighter-rouge">kerndatensatz.molgen</code> auf <code class="language-plaintext highlighter-rouge">2027.0.0-ballot.1</code> gehoben</strong>: molgens eigener Dependency-Hygiene-Patch (dessen ballot zog transitiv noch meta rc3 / base rc1 / biobank rc2; keine strukturellen Änderungen — alle StructureDefinitions als identisch verifiziert). Der Abhängigkeitsbaum dieses Moduls liegt damit einheitlich auf der plain-Ballot-Linie. Keine inhaltlichen Änderungen in diesem Modul.</li>
 </ul>
 
-<h2 id="änderungen-v202700-ballot-ballot">Änderungen v2027.0.0-ballot (Ballot)</h2>
+<h3 id="änderungen-v202700-ballot-ballot">Änderungen v2027.0.0-ballot (Ballot)</h3>
 
 <ul>
   <li><strong><code class="language-plaintext highlighter-rouge">kerndatensatz.studie</code> als harte Dependency entfernt</strong>: Kein Artefakt dieses Moduls referenziert einen studie-Canonical — das Studienteilnahme-Profil bindet <code class="language-plaintext highlighter-rouge">focus[studie]</code> auf schlichtes <code class="language-plaintext highlighter-rouge">Reference(ResearchStudy)</code>, die SOLL-Empfehlung auf <code class="language-plaintext highlighter-rouge">MII_PR_Studie_Studie</code> steht in der Elementdefinition. studie ist das letzte Modul auf einer rc; ohne den Pin blockiert es diese Ballot-Linie nicht mehr.</li>
@@ -407,9 +374,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">chore</code> IG-Ressourcen-id umbenannt <code class="language-plaintext highlighter-rouge">mii-ig-onko-de-v2026</code> → <code class="language-plaintext highlighter-rouge">mii-ig-onko-de</code> (die Version lebt im version-Feld); Package-id und Modul-Canonical unverändert.</li>
 </ul>
 
-<h2 id="änderungen-v202700-ballotrc2-ballot-kandidat">Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)</h2>
+<h3 id="änderungen-v202700-ballotrc2-ballot-kandidat">Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)</h3>
 
-<h3 id="️-breaking-changes">⚠️ Breaking Changes</h3>
+<h4 id="️-breaking-changes">⚠️ Breaking Changes</h4>
 
 <p>Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implementierungen.
 Jeder Eintrag ist auf der Seite <a href="migration-v2026.html">Migration von v2026</a> einzeln
@@ -433,7 +400,7 @@ konkretem Migrationsweg:</p>
   <li><strong><code class="language-plaintext highlighter-rouge">BREAKING</code></strong> <strong>Abhängigkeiten auf die 2027-Ballot-Linie</strong>: <code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> 2027.0.0-ballot.rc3, <code class="language-plaintext highlighter-rouge">kerndatensatz.base</code> 2027.0.0-ballot.rc1, <code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0, <code class="language-plaintext highlighter-rouge">kerndatensatz.biobank</code> und <code class="language-plaintext highlighter-rouge">kerndatensatz.molgen</code> je 2027.0.0-ballot.rc2, <code class="language-plaintext highlighter-rouge">kerndatensatz.studie</code> 2027.0.0-ballot.rc1, <code class="language-plaintext highlighter-rouge">kerndatensatz.medikation</code> 2027.0.0-ballot.rc5. Neu hinzugekommen: <code class="language-plaintext highlighter-rouge">kerndatensatz.laborbefund</code> 2027.0.0-ballot.rc3 (für das Tumormarker-Profil) und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code> 3.0.0.</li>
 </ul>
 
-<h3 id="neue-profile-und-funktionalität">Neue Profile und Funktionalität</h3>
+<h4 id="neue-profile-und-funktionalität">Neue Profile und Funktionalität</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> <strong>Synthetisierte TNM-Klassifikation finalisiert</strong> (<code class="language-plaintext highlighter-rouge">mii-pr-onko-tnm-klassifikation-synthetisiert</code>): Zusammenführung mehrerer Meldungs-bezogener TNM-Klassifikationen zu einem kohärenten Stand zum Entscheidungszeitpunkt (z. B. Tumorkonferenz).
@@ -465,13 +432,13 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">feat</code> <strong>oBDS-Mapping am Logical Model</strong>: Das Haupt-LM <code class="language-plaintext highlighter-rouge">mii-lm-onko</code> trägt neben dem FHIR-Mapping jetzt ein zweites mit <code class="language-plaintext highlighter-rouge">Id: oBDS</code> — alle 16 Bereiche und 85 Unterelemente sind auf ihre oBDS-Feldnummern abgebildet.</li>
 </ul>
 
-<h3 id="refaktorierungen">Refaktorierungen</h3>
+<h4 id="refaktorierungen">Refaktorierungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">refactor</code> <strong>SearchParameter für das c/p/u-Präfix konsolidiert</strong>: Die drei defekten SearchParameter <code class="language-plaintext highlighter-rouge">tnm-t-cppraefix</code>, <code class="language-plaintext highlighter-rouge">tnm-n-cppraefix</code> und <code class="language-plaintext highlighter-rouge">tnm-m-cppraefix</code> wurden durch den gemeinsamen SearchParameter <code class="language-plaintext highlighter-rouge">mii-sp-onko-observation-tnm-cp-praefix</code> (Code <code class="language-plaintext highlighter-rouge">tnm-cp-praefix</code>) ersetzt. Die Extension existiert genau einmal auf <code class="language-plaintext highlighter-rouge">Observation.code</code>; die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter <code class="language-plaintext highlighter-rouge">code</code>).</li>
 </ul>
 
-<h3 id="weitere-verbesserungen-1">Weitere Verbesserungen</h3>
+<h4 id="weitere-verbesserungen-1">Weitere Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">note</code> <strong>Known Issue — ~4.100 ATC-QA-Meldungen sind ein Publisher-Bug, keine ungültigen Codes</strong>: Der IG Publisher validiert enumerierte ValueSet-Codes über einen <code class="language-plaintext highlighter-rouge">$batch-validate-code</code>-Dialekt ohne <code class="language-plaintext highlighter-rouge">url</code>-Parameter je Validierung; der MII-Terminologieserver lehnt jede Anfrage korrekt ab („must specify either valueSet or url"), was der Publisher als „code not valid in the value set 'null'" meldet. Die Codes sind serverseitig als gültig verifiziert (z. B. <code class="language-plaintext highlighter-rouge">L01XE01@2020</code> → Imatinib). Betrifft die Jahres-Substanzen-ValueSets und ATC-Übergangs-Maps; unverändert reproduziert mit Publisher 2.3.2 und 2.3.4, Upstream-Issue folgt.</li>
@@ -499,9 +466,9 @@ konkretem Migrationsweg:</p>
 
 <hr />
 
-<h2 id="änderungen-v202603-veröffentlicht-27032026">Änderungen v2026.0.3 (veröffentlicht 27.03.2026)</h2>
+<h3 id="änderungen-v202603-veröffentlicht-27032026">Änderungen v2026.0.3 (veröffentlicht 27.03.2026)</h3>
 
-<h3 id="technische-verbesserungen">Technische Verbesserungen</h3>
+<h4 id="technische-verbesserungen">Technische Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Package-Erstellung auf macOS korrigiert: <code class="language-plaintext highlighter-rouge">COPYFILE_DISABLE=1</code> beim tar-Aufruf verhindert AppleDouble (<code class="language-plaintext highlighter-rouge">._</code>)-Datei-Kontamination (v2026.0.2 enthielt 490 solcher Dateien)</li>
@@ -511,9 +478,9 @@ konkretem Migrationsweg:</p>
 
 <hr />
 
-<h2 id="änderungen-v202602-veröffentlicht-10032026">Änderungen v2026.0.2 (veröffentlicht 10.03.2026)</h2>
+<h3 id="änderungen-v202602-veröffentlicht-10032026">Änderungen v2026.0.2 (veröffentlicht 10.03.2026)</h3>
 
-<h3 id="terminologie">Terminologie</h3>
+<h4 id="terminologie">Terminologie</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> ATC-DE 2026 ValueSet aktualisiert: 23 neue Codes hinzugefügt, neue Substanzklasse L01EP (c-MET-Inhibitoren)</li>
@@ -521,7 +488,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">feat</code> ATC-Code Transitions-ConceptMap für 2026 aktualisiert</li>
 </ul>
 
-<h3 id="technische-verbesserungen-1">Technische Verbesserungen</h3>
+<h4 id="technische-verbesserungen-1">Technische Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> advisor.json Suppressionen für externe TX-Server Fehler erweitert</li>
@@ -529,16 +496,16 @@ konkretem Migrationsweg:</p>
 
 <hr />
 
-<h2 id="änderungen-v202601-veröffentlicht-05022026">Änderungen v2026.0.1 (veröffentlicht 05.02.2026)</h2>
+<h3 id="änderungen-v202601-veröffentlicht-05022026">Änderungen v2026.0.1 (veröffentlicht 05.02.2026)</h3>
 
-<h3 id="abhängigkeiten">Abhängigkeiten</h3>
+<h4 id="abhängigkeiten">Abhängigkeiten</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Modul-Studie Abhängigkeit auf 2026.0.2 aktualisiert</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> ResearchStudy Beispiel wiederhergestellt</li>
 </ul>
 
-<h3 id="technische-verbesserungen-2">Technische Verbesserungen</h3>
+<h4 id="technische-verbesserungen-2">Technische Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> ig.ini an umbenannte IG-Ressource angepasst (v2025→v2026)</li>
@@ -548,9 +515,9 @@ konkretem Migrationsweg:</p>
 
 <hr />
 
-<h2 id="änderungen-v202600-veröffentlicht-03012026">Änderungen v2026.0.0 (veröffentlicht 03.01.2026)</h2>
+<h3 id="änderungen-v202600-veröffentlicht-03012026">Änderungen v2026.0.0 (veröffentlicht 03.01.2026)</h3>
 
-<h3 id="️-breaking-changes-1">⚠️ Breaking Changes</h3>
+<h4 id="️-breaking-changes-1">⚠️ Breaking Changes</h4>
 
 <p>Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implementierungen:</p>
 
@@ -559,7 +526,7 @@ konkretem Migrationsweg:</p>
   <li><strong><code class="language-plaintext highlighter-rouge">BREAKING</code></strong> CodeSystem-URLs für therapie-ende-grund und therapie-stellungzurop korrigiert. Bestehende Referenzen müssen aktualisiert werden.</li>
 </ul>
 
-<h3 id="neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</h3>
+<h4 id="neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> <strong>Frühere Tumorerkrankungen Profil</strong>: Neues <a href="StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.html">FruehereTumorerkrankungCondition</a> Profil zur Erfassung anamnestischer Tumorerkrankungen mit Mapping zu oBDS 5.9
@@ -575,13 +542,13 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">feat</code> QA Validierungsseite zur Dokumentation der Qualitätssicherungsprozesse hinzugefügt</li>
 </ul>
 
-<h3 id="refaktorierungen-1">Refaktorierungen</h3>
+<h4 id="refaktorierungen-1">Refaktorierungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">refactor</code> <strong>ASA-Klassifikation</strong>: Vom KRK-Modul in das Allgemeiner Leistungszustand Profil verschoben für breitere Anwendbarkeit über verschiedene Tumorentitäten hinweg</li>
 </ul>
 
-<h3 id="validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</h3>
+<h4 id="validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Package-Abhängigkeiten auf 2026.0.0-ballot Versionen aktualisiert (studie, biobank, molgen) um fehlende Snapshots zu beheben</li>
@@ -593,7 +560,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">fix</code> capabilitystatement-expectation Extension aus Profile RuleSet entfernt (verursachte Validierungsfehler)</li>
 </ul>
 
-<h3 id="display-namen-und-terminologie-korrekturen">Display-Namen und Terminologie-Korrekturen</h3>
+<h4 id="display-namen-und-terminologie-korrekturen">Display-Namen und Terminologie-Korrekturen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> OPS- und SNOMED-CT Display-Namen in diversen Beispielen korrigiert (Sigmoidresektion, Right-Hemikolektomie, KRK-Operation, etc.)</li>
@@ -604,7 +571,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">fix</code> FUFOL durch LV5FU2 ersetzt mit korrektem OPS Display-Namen</li>
 </ul>
 
-<h3 id="obds-mapping-verbesserungen">oBDS-Mapping Verbesserungen</h3>
+<h4 id="obds-mapping-verbesserungen">oBDS-Mapping Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> oBDS-Mapping zur Operation Urgency Extension und Dokumentation hinzugefügt</li>
@@ -612,7 +579,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">fix</code> oBDS-Mapping zum Prostata PSA-Profil hinzugefügt</li>
 </ul>
 
-<h3 id="beispieldaten-korrekturen">Beispieldaten-Korrekturen</h3>
+<h4 id="beispieldaten-korrekturen">Beispieldaten-Korrekturen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Fehlende OPS-Versionen zu diversen Procedure-Instanzen hinzugefügt (palbociclib-therapie, pertuzumab-therapie, Strahlentherapie-Beispiele, etc.)</li>
@@ -629,7 +596,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Systemische Therapie Beispiel-Kategorie korrigiert</li>
 </ul>
 
-<h3 id="atc-code-transitionen">ATC-Code Transitionen</h3>
+<h4 id="atc-code-transitionen">ATC-Code Transitionen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> ATC-Code Transitionsbeispiele hinzugefügt und Display-Namen korrigiert zur Demonstration temporaler ATC-Änderungen (z.B. Imatinib, Quizartinib)</li>
@@ -637,13 +604,13 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">feat</code> Protokoll- und Medikations-Tracking für Kombinationstherapie-Empfehlungen ergänzt</li>
 </ul>
 
-<h3 id="therapieempfehlung-medikation-erweiterung">Therapieempfehlung Medikation Erweiterung</h3>
+<h4 id="therapieempfehlung-medikation-erweiterung">Therapieempfehlung Medikation Erweiterung</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">improve</code> <strong>reasonReference erweitert</strong>: <code class="language-plaintext highlighter-rouge">MII_PR_Onko_Therapieempfehlung_Medikation</code> (MedicationRequest) erlaubt nun neben der Pflicht-Referenz auf <code class="language-plaintext highlighter-rouge">MII_PR_Onko_Diagnose_Primaertumor</code> auch Referenzen auf <code class="language-plaintext highlighter-rouge">Condition</code> und <code class="language-plaintext highlighter-rouge">Observation</code> zur Unterstützung zusätzlicher klinischer Begründungen für Therapieempfehlungen</li>
 </ul>
 
-<h3 id="technische-verbesserungen-3">Technische Verbesserungen</h3>
+<h4 id="technische-verbesserungen-3">Technische Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Version auf 2026.0.0-rc.1 aktualisiert</li>
@@ -655,7 +622,7 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Simplifier Build-Skript hinzugefügt und molgen Dependency aktualisiert</li>
 </ul>
 
-<h3 id="weitere-verbesserungen-2">Weitere Verbesserungen</h3>
+<h4 id="weitere-verbesserungen-2">Weitere Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">improve</code> Dinatriumfolinat/Natriumfolinat zu Systemische Therapie Substanzen ValueSets hinzugefügt: UNII-Code für Leucovorin Sodium (4MXU9LJS4Q) und ATC-Code V03AF06 (Natriumfolinat). Dokumentation auf Terminologie-Seite aktualisiert. [<a href="https://hl7germany.atlassian.net/browse/HDB-628">HDB-628</a>]</li>
@@ -678,9 +645,9 @@ konkretem Migrationsweg:</p>
   <li><code class="language-plaintext highlighter-rouge">improve</code> Her2neu Status Profil für Mamma-Modul mit dualer Kodierungsstrategie implementiert: oBDS-Spezifikation (P/N/U) und S3-Leitlinie/ASCO-CAP Guidelines (positiv/low/ultralow/negativ/equivocal) mit IHC Score und ISH Result Komponenten für moderne HER2-low Therapieansätze.</li>
 </ul>
 
-<h2 id="änderungen-kommentierungs-version-2026-veröffentlicht-21082025">Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)</h2>
+<h3 id="änderungen-kommentierungs-version-2026-veröffentlicht-21082025">Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)</h3>
 
-<h3 id="weitere-klassifikationen-und-molekulare-tumorboards">Weitere Klassifikationen und Molekulare Tumorboards</h3>
+<h4 id="weitere-klassifikationen-und-molekulare-tumorboards">Weitere Klassifikationen und Molekulare Tumorboards</h4>
 <ul>
   <li><strong>Hierarchische Klassifikationssysteme</strong>: Implementierung weiterer Klassifikationssysteme (BINET, Ann Arbor, ISS, WHO-Grad, etc.) als hierarchisches CodeSystem
     <ul>
@@ -691,7 +658,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h3 id="tumorkonferenz-erweiterung">Tumorkonferenz-Erweiterung</h3>
+<h4 id="tumorkonferenz-erweiterung">Tumorkonferenz-Erweiterung</h4>
 <ul>
   <li><strong>Erweiterte <a href="StructureDefinition-mii-pr-onko-tumorkonferenz.html">CarePlan</a></strong> zur Unterstützung sowohl bisheriger oBDS-Darstellung der Tumorkonferenzen als auch komplexere Darstellung von Therapieempfehlungen wie im Modul Molekulares Tumorboard</li>
   <li><strong>Grund</strong>: FHIR R4 Invariant cpl-3 verhindert gleichzeitige Nutzung von <code class="language-plaintext highlighter-rouge">activity.detail.code</code> und <code class="language-plaintext highlighter-rouge">activity.reference</code></li>
@@ -699,9 +666,9 @@ konkretem Migrationsweg:</p>
   <li><strong>Rückwärtskompatibilität</strong>: Bestehende oBDS-Implementierungen werden unverändert unterstützt</li>
 </ul>
 
-<h3 id="systemische-therapie-erweiterungen">Systemische Therapie Erweiterungen</h3>
+<h4 id="systemische-therapie-erweiterungen">Systemische Therapie Erweiterungen</h4>
 
-<h4 id="protokoll-implementierung">Protokoll-Implementierung</h4>
+<h5 id="protokoll-implementierung">Protokoll-Implementierung</h5>
 <ul>
   <li><strong>usedCode-Implementierung</strong>: Strukturierte Dokumentation von Therapieprotokollen in <a href="StructureDefinition-mii-pr-onko-systemische-therapie.html">SystemischeTherapieProcedure</a>
     <ul>
@@ -714,7 +681,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h4 id="unii-kodierung-für-experimentelle-substanzen">UNII-Kodierung für experimentelle Substanzen</h4>
+<h5 id="unii-kodierung-für-experimentelle-substanzen">UNII-Kodierung für experimentelle Substanzen</h5>
 <ul>
   <li><strong>Dual-Coding-Support</strong>: <a href="StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html">SystemischeTherapieMedicationStatement</a> erweitert um UNII-Slice zusätzlich zum bestehenden ATC-Slice
     <ul>
@@ -730,7 +697,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h4 id="atc-code-transitionen-und-post-hoc-mapping">ATC-Code Transitionen und Post-hoc Mapping</h4>
+<h5 id="atc-code-transitionen-und-post-hoc-mapping">ATC-Code Transitionen und Post-hoc Mapping</h5>
 <ul>
   <li><strong>Dokumentation temporaler ATC-Änderungen</strong>: Neue Dokumentation für Terminologie-Besonderheiten
     <ul>
@@ -747,9 +714,9 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h3 id="operationprocedure-erweiterungen"><a href="StructureDefinition-mii-pr-onko-operation.html">OperationProcedure</a> Erweiterungen</h3>
+<h4 id="operationprocedure-erweiterungen"><a href="StructureDefinition-mii-pr-onko-operation.html">OperationProcedure</a> Erweiterungen</h4>
 
-<h4 id="mehrteilige-eingriffe-unterstützung">Mehrteilige Eingriffe Unterstützung</h4>
+<h5 id="mehrteilige-eingriffe-unterstützung">Mehrteilige Eingriffe Unterstützung</h5>
 <ul>
   <li><strong>OPS-Code Kardinalität</strong>: Änderung von <code class="language-plaintext highlighter-rouge">code.coding[ops] 1..1</code> zu <code class="language-plaintext highlighter-rouge">code.coding[ops] 0..1</code>
     <ul>
@@ -768,7 +735,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h4 id="urgency-extension-art-des-eingriffs">Urgency Extension (Art des Eingriffs)</h4>
+<h5 id="urgency-extension-art-des-eingriffs">Urgency Extension (Art des Eingriffs)</h5>
 <ul>
   <li><strong>Neue Extension</strong>: <a href="StructureDefinition-mii-ex-onko-operation-urgency.html">ExtensionUrgencyOperation</a> zur Erfassung der Eingriffsmodalität
     <ul>
@@ -780,7 +747,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h3 id="verlauf-profil-anpassungen">Verlauf-Profil Anpassungen</h3>
+<h4 id="verlauf-profil-anpassungen">Verlauf-Profil Anpassungen</h4>
 <ul>
   <li><strong>Component-Kardinalität</strong>: Änderung von <code class="language-plaintext highlighter-rouge">component 1..*</code> zu <code class="language-plaintext highlighter-rouge">component 0..*</code> im <strong>AllgemeinerObservation</strong>
     <ul>
@@ -790,7 +757,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h3 id="strahlentherapie-zielgebiet---obds-20142021-kompatibilität">Strahlentherapie Zielgebiet - oBDS 2014/2021 Kompatibilität</h3>
+<h4 id="strahlentherapie-zielgebiet---obds-20142021-kompatibilität">Strahlentherapie Zielgebiet - oBDS 2014/2021 Kompatibilität</h4>
 <ul>
   <li><strong>oBDS 2014 CodeSystem Integration</strong>: Unterstützung für oBDS 2014 Zielgebiet-Definitionen zur Abwärtskompatibilität in <a href="StructureDefinition-mii-pr-onko-strahlentherapie.html">StrahlentherapieProcedure</a>
     <ul>
@@ -804,7 +771,7 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h3 id="neue-profile-zur-abdeckung-der-organspezifischen-module">Neue Profile zur Abdeckung der organspezifischen Module</h3>
+<h4 id="neue-profile-zur-abdeckung-der-organspezifischen-module">Neue Profile zur Abdeckung der organspezifischen Module</h4>
 <ul>
   <li><strong>Mamma</strong>: Vollständige Implementierung des <a href="profiles.html">MammaModule</a>
     <ul>
@@ -856,7 +823,7 @@ konkretem Migrationsweg:</p>
 
 <hr />
 
-<h2 id="änderungen-in-202510-veröffentlicht-12062025">Änderungen in 2025.1.0 (veröffentlicht 12.06.2025)</h2>
+<h3 id="änderungen-in-202510-veröffentlicht-12062025">Änderungen in 2025.1.0 (veröffentlicht 12.06.2025)</h3>
 <ul>
   <li>Umprofilierung des Strahlentherapie-Profils (BREAKING CHANGE!)
     <ul>
@@ -917,14 +884,14 @@ konkretem Migrationsweg:</p>
   </li>
 </ul>
 
-<h2 id="änderungen-in-202504-veröffentlicht-28032025">Änderungen in 2025.0.4 (veröffentlicht 28.03.2025)</h2>
+<h3 id="änderungen-in-202504-veröffentlicht-28032025">Änderungen in 2025.0.4 (veröffentlicht 28.03.2025)</h3>
 <ul>
   <li>Nebenwirkung: Kardinalität des Elements AdverseEvent.event von 1..1 auf 0..1 gesenkt, da in den Krebsregisterdaten keine näheren Informationen zu CTCAE 0-2 gegeben werden.</li>
   <li>Studienteilnahme: Korrektur eines falschen SNOMED-Codes auf der IG-Seite von 70709491003 auf 709491003(Code im Profil war korrekt)</li>
   <li>Strahlentherapie-Bestrahlung: ValueSet-Binding von Strahlenart, Applikationsart und Lokalisation von required auf extensible gesenkt. Hintergrund war, dass auch experimentelle Strahlentherapien kodierbar sein sollen, und dass historische Werte teilweise auf der alten Werteliste Zielgebiet_2014 basieren (siehe https://plattform65c.atlassian.net/wiki/spaces/UMK/pages/15532594/oBDS_Zielgebiet2014_Typ)</li>
 </ul>
 
-<h2 id="änderungen-in-202503">Änderungen in 2025.0.3</h2>
+<h3 id="änderungen-in-202503">Änderungen in 2025.0.3</h3>
 <ul>
   <li>Hinzufügen von ValueSets für ICD-O-3 Morphologie und Topologie, sowie required-binding bei den Profilen "Diagnose" und "Verlaufshistologie"</li>
   <li>Einfügen von fehlender SNOMED-Categories bei Operations-Beispielen</li>
@@ -932,9 +899,9 @@ konkretem Migrationsweg:</p>
   <li>Aktualisierung von externen Links</li>
 </ul>
 
-<h2 id="änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot">Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot</h2>
+<h3 id="änderungen-in-der-profilierung-seit-der-kommentierungsversion-202400-ballot">Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot</h3>
 
-<h3 id="fhir-profile">FHIR-Profile</h3>
+<h4 id="fhir-profile">FHIR-Profile</h4>
 <ul>
   <li>SystemicTherapyMedication(MedicationStatement): Lockerung der Einschränkung von <code class="language-plaintext highlighter-rouge">MedicationStatement.basedOn</code>, so dass ein MedicationStatement andere MedicationStatements referenzieren kann</li>
   <li>Diagnose (Condition): Auslagerung des morphologischen ICD-O-3-Codes in die Extension <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3</code> (vgl. bei mCODE), da ICD-O-3 Morphologie-Codes nicht das gleiche klinische Konzept wie ein ICD-10 Code oder ein Orpha-Code beschreiben.</li>
@@ -949,14 +916,14 @@ konkretem Migrationsweg:</p>
   <li>Nebenwirkungen (AdverseEvent): Ändern des CTCAE-Grads von <code class="language-plaintext highlighter-rouge">AdverseEvent.severity</code> zu <code class="language-plaintext highlighter-rouge">AdverseEvent.seriousness</code></li>
 </ul>
 
-<h3 id="dokumentation-und-implementation-guide">Dokumentation und Implementation Guide</h3>
+<h4 id="dokumentation-und-implementation-guide">Dokumentation und Implementation Guide</h4>
 <ul>
   <li>Erarbeitung und Dokumentation von Kodierempfehlungen für <code class="language-plaintext highlighter-rouge">category</code> und <code class="language-plaintext highlighter-rouge">code</code> der Strahlentherapie und Systemischen / Abwartenden Therapie</li>
   <li>Aktualisierung der UML-Diagramme</li>
   <li>Anpassen der Beispieldateien</li>
 </ul>
 
-<h3 id="snomed-ct-mappings">SNOMED-CT Mappings</h3>
+<h4 id="snomed-ct-mappings">SNOMED-CT Mappings</h4>
 <ul>
   <li>IDs der ConceptMaps auf MII-Naming convention angepasst (mii-cm-*); Vereinheitlichen der ids, urls und Dateinamen</li>
   <li>Beheben inhaltlicher Fehler</li>
@@ -977,9 +944,11 @@ konkretem Migrationsweg:</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -988,7 +957,11 @@ konkretem Migrationsweg:</p>
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Nov 17, 2026 13:37+0000">2026-11-17</span>
+          Erstellt 
+  <span title="2026-12-18 15:08:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -998,9 +971,8 @@ konkretem Migrationsweg:</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1011,10 +983,25 @@ konkretem Migrationsweg:</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

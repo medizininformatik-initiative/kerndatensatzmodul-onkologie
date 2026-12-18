@@ -1,18 +1,6 @@
 # MII PR Onkologie Genetische Variante - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Genetische Variante**
-
 ## Resource Profile: MII PR Onkologie Genetische Variante 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-genetische-variante | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Genetische_Variante |
-
- 
-Genetische Variante wie im oBDS beschrieben 
 
 ### Context
 
@@ -81,13 +69,13 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 
 * Refer to this Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
 * Examples for this Profile: [Observation/mii-exa-onko-genetische-variante-braf](Observation-mii-exa-onko-genetische-variante-braf.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-genetische-variante.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -244,7 +232,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
   "title" : "MII PR Onkologie Genetische Variante",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -253,7 +241,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Genetische Variante wie im oBDS beschrieben",
+  "description" : "This profile describes a genetic variant as defined in the oBDS.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt eine genetische Variante, wie sie im oBDS beschrieben ist."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -316,6 +317,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
       "mustSupport" : true
     },
     {
+      "id" : "Observation.category:labCategory",
+      "path" : "Observation.category",
+      "sliceName" : "labCategory",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:geCategory",
+      "path" : "Observation.category",
+      "sliceName" : "geCategory",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.subject",
       "path" : "Observation.subject",
       "type" : [{
@@ -348,6 +361,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
       "id" : "Observation.value[x]:valueCodeableConcept",
       "path" : "Observation.value[x]",
       "sliceName" : "valueCodeableConcept",
+      "comment" : "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance.",
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -386,6 +400,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
       "sliceName" : "oBDS",
       "min" : 0,
       "max" : "1",
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-genetische-variante-auspraegung"
@@ -513,6 +528,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-genet
         "strength" : "extensible",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-marker-gene-hgnc"
       }
+    },
+    {
+      "id" : "Observation.component:allelic-read-depth",
+      "path" : "Observation.component",
+      "sliceName" : "allelic-read-depth",
+      "comment" : "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
+    },
+    {
+      "id" : "Observation.component:variant-confidence-status",
+      "path" : "Observation.component",
+      "sliceName" : "variant-confidence-status",
+      "comment" : "See [here](https://hl7.org/fhir/uv/genomics-reporting/STU3/sequencing.html#variantassessment) for usage guidance."
     }]
   }
 }

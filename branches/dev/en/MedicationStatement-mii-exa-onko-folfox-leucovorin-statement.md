@@ -1,9 +1,5 @@
 # FOLFOX - Folinsäure tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX - Folinsäure tatsächlich verabreicht**
-
 ## Example MedicationStatement: FOLFOX - Folinsäure tatsächlich verabreicht
 
 -------
@@ -54,6 +50,7 @@ FOLFOX4
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "V03AF03",
       "display" : "Calciumfolinat"
     }],

@@ -1,9 +1,5 @@
 # PatientKimMusterperson-SystemicTherapyMedication-3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapyMedication-3**
-
 ## Beispiel MedicationStatement: PatientKimMusterperson-SystemicTherapyMedication-3
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
+Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
 
-**partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-3.md)
+**partOf**: [Procedure Nicht komplexe Chemotherapie](Procedure-PatientKimMusterperson-SystemicTherapy-3.md)
 
 **status**: Completed
 
@@ -49,6 +45,7 @@ Niraparib
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XK02",
       "display" : "Niraparib"
     }]

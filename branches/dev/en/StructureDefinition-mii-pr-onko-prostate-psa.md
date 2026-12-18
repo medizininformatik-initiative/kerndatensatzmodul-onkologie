@@ -1,18 +1,6 @@
-# MII PR Onkologie PSA-Wert - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Prostata PSA-Wert - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie PSA-Wert**
-
-## Resource Profile: MII PR Onkologie PSA-Wert 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-psa | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Prostata_PSA |
-
- 
-Dieses Profil beschreibt den PSA-Wert sowohl beim Monitoring als auch in der Verlaufskontrolle in der Onkologie 
+## Resource Profile: MII PR Onkologie Prostata PSA-Wert 
 
 ### Content
 
@@ -26,7 +14,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for coding th
 
 The PSA value is an important tumor-specific observation:
 
-* references the primary diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
+* references the primary tumour diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
 * references the patient via `Observation.subject` (Patient resource)
 * can be linked to a specific treatment case via `Observation.encounter`
 
@@ -54,7 +42,7 @@ Mapping of dataset to FHIR
 
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md).
 
 **Examples**
 
@@ -65,13 +53,13 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-prostata-psa-diagnose-1](Observation-mii-exa-onko-prostata-psa-diagnose-1.md) and [Observation/mii-exa-onko-prostata-psa-verlauf-1](Observation-mii-exa-onko-prostata-psa-verlauf-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-prostate-psa.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -125,6 +113,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -215,10 +204,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-psa",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Prostata_PSA",
-  "title" : "MII PR Onkologie PSA-Wert",
+  "title" : "MII PR Onkologie Prostata PSA-Wert",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -227,7 +216,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt den PSA-Wert sowohl beim Monitoring als auch in der Verlaufskontrolle in der Onkologie",
+  "description" : "This profile describes the PSA value, both in monitoring and in follow-up of prostate carcinoma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt den PSA-Wert sowohl beim Monitoring als auch in der Verlaufskontrolle des Prostatakarzinoms."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -289,7 +291,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
       "id" : "Observation.code",
       "path" : "Observation.code",
       "short" : "PSA-Wert",
-      "definition" : "PSA-Wert wie im oBDS definiert. Der PSA-Wert ist ein Tumormarker, der bei der Diagnostik und Verlaufskontrolle von Prostatakrebs verwendet wird. Er wird in ng/ml gemessen. Bei Vorliegen kann dieser Datenpunkt auch durch eine Observation aus dem Labormodul abgebildet werden. ",
+      "definition" : "PSA-Wert wie im oBDS definiert. Der PSA-Wert ist ein Tumormarker, der bei der Diagnostik und Verlaufskontrolle von Prostatakrebs verwendet wird. Er wird in ng/ml gemessen. Bei Vorliegen kann dieser Datenpunkt auch durch eine Observation aus dem Labormodul abgebildet werden.",
       "mustSupport" : true
     },
     {

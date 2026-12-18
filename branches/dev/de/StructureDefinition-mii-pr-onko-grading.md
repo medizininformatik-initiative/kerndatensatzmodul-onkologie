@@ -1,18 +1,6 @@
 # MII PR Onkologie Grading - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Grading**
-
 ## Ressourcenprofil: MII PR Onkologie Grading 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-grading | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Grading |
-
- 
-Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an. 
 
 Dieses Profil beschreibt eine Histologie-Grading im Rahmen in der Onkologie. Dabei wird insbesondere die morphologische Dedifferenzierung des Gewebes bewertet.
 
@@ -24,8 +12,8 @@ Dieses Profil beschreibt eine Histologie-Grading im Rahmen in der Onkologie. Dab
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-onko-grading-1](Observation-mii-exa-onko-grading-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-onko-grading-1](Observation-mii-exa-onko-grading-1.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-grading.json)
 
@@ -53,24 +41,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 9 elements(4 nested mandatory elements)
- Must-Support: 15 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -90,24 +60,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 9 elements(4 nested mandatory elements)
- Must-Support: 15 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
 
  
 
@@ -161,6 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -254,7 +207,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Grading",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -263,7 +216,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an.",
+  "description" : "Histology: tumor grading. States the degree of differentiation of the tumor according to the current TNM edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Histologie: Tumor Grading. Gibt den Differenzierungsgrad des Tumors entsprechend der aktuellen TNM-Auflage an."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -394,7 +360,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
         "code" : "371469007"
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code.coding:snomed.system",

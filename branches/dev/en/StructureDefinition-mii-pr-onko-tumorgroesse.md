@@ -1,18 +1,6 @@
 # MII PR Onkologie Tumorgröße - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Tumorgröße**
-
 ## Resource Profile: MII PR Onkologie Tumorgröße 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorgroesse | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Tumorgroesse |
-
- 
-Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma. 
 
 This profile describes the tumour size in oncology, in particular in the context of breast carcinoma. In the breast module of the oBDS the tumour size is given as the maximum diameter of the tumour in its largest dimension, in millimetres. The profile covers the oBDS breast fields **M7** (tumour size of the invasive carcinoma) and **M8** (tumour size of the DCIS). The distinction between invasive and DCIS results from the linked Condition resource.
 
@@ -36,13 +24,13 @@ This profile is primarily designed for the **breast module** and maps to:
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-mamma-tumorgroesse-1](Observation-mii-exa-onko-mamma-tumorgroesse-1.md) and [Observation/mii-exa-onko-tumorgroesse](Observation-mii-exa-onko-tumorgroesse.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tumorgroesse.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -96,6 +84,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -189,7 +178,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
   "title" : "MII PR Onkologie Tumorgröße",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -198,7 +187,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma. ",
+  "description" : "Tumor size in mm. States the size of the tumor in its largest dimension. Based on the oBDS module Mamma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Tumorgröße in mm. Gibt die Größe des Tumors in der größten Dimension an. Basierend auf dem oBDS-Modul Mamma."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -314,7 +316,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
         "system" : "http://snomed.info/sct",
         "code" : "371479009",
         "display" : "Tumor size, largest dimension (observable entity)"
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code.coding:snomed.system",

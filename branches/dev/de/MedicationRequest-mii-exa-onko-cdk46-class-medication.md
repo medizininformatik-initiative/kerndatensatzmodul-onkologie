@@ -1,9 +1,5 @@
 # mii-exa-onko-cdk46-class-medication - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-cdk46-class-medication**
-
 ## Beispiel MedicationRequest: mii-exa-onko-cdk46-class-medication
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -49,6 +45,7 @@ Molekulares Tumorboard empfiehlt beliebigen CDK4/6 Inhibitor basierend auf HR+/H
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01EF",
       "display" : "Cyclin-abhängige Kinasen (CDK)-Inhibitoren"
     }],

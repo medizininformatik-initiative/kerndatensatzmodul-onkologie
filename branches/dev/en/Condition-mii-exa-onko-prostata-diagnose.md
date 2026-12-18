@@ -1,9 +1,5 @@
 # mii-exa-onko-prostata-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-prostata-diagnose**
-
 ## Example Condition: mii-exa-onko-prostata-diagnose
 
 -------

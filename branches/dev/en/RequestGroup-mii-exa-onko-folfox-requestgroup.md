@@ -1,9 +1,5 @@
 # FOLFOX Therapieempfehlung (RequestGroup) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX Therapieempfehlung (RequestGroup)**
-
 ## Example RequestGroup: FOLFOX Therapieempfehlung (RequestGroup)
 
 -------
@@ -33,8 +29,8 @@ Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDef
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Title** | **Description** | **Resource** |
-| * | Fluorouracil (5-FU) | 5-Fluorouracil - pyrimidine analog, antineoplastic | [MedicationRequest: status = active; intent = proposal; medication[x] = Fluorouracil; authoredOn = 2024-03-10](MedicationRequest-mii-exa-onko-folfox-5fu-request.md) |
-| * | Folinsäure (Leucovorin) | Folinic acid - enhances 5-FU efficacy | [MedicationRequest: status = active; intent = proposal; medication[x] = Calciumfolinat; authoredOn = 2024-03-10](MedicationRequest-mii-exa-onko-folfox-leucovorin-request.md) |
+| * | Fluorouracil (5-FU) | 5-Fluorouracil - pyrimidine analog, antineoplastic | [MedicationRequest: status = active; intent = proposal; medication[x] = 5-Fluorouracil (5-FU); authoredOn = 2024-03-10](MedicationRequest-mii-exa-onko-folfox-5fu-request.md) |
+| * | Folinsäure (Leucovorin) | Folinic acid - enhances 5-FU efficacy | [MedicationRequest: status = active; intent = proposal; medication[x] = Leucovorin (Folinsäure); authoredOn = 2024-03-10](MedicationRequest-mii-exa-onko-folfox-leucovorin-request.md) |
 | * | Oxaliplatin | Platinum-based chemotherapy agent | [MedicationRequest: status = active; intent = proposal; medication[x] = Oxaliplatin; authoredOn = 2024-03-10](MedicationRequest-mii-exa-onko-folfox-oxaliplatin-request.md) |
 
 

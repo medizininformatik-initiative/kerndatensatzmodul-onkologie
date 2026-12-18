@@ -1,18 +1,6 @@
-# MII CM Onko ATC Code Changes 2021 to 2022 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie ATC Code Changes 2021 to 2022 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Onko ATC Code Changes 2021 to 2022**
-
-## ConceptMap: MII CM Onko ATC Code Changes 2021 to 2022 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2022 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-08-25 | *Computable Name*:MII_CM_Onko_ATC_Transitions_2022 |
-
- 
-Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In diesem Jahr erfolgte die größte Reklassifikation der onkologischen ATC-Systematik: die monoklonalen Antikörper wurden aus der Sammelgruppe L01XC in die neue, nach Zielstruktur gegliederte Gruppe L01F überführt. 
+## ConceptMap: MII CM Onkologie ATC Code Changes 2021 to 2022 
 
 
 
@@ -58,14 +46,11 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In dies
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In dies
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -148,7 +137,7 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In dies
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2022",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CM_Onko_ATC_Transitions_2022",
-  "title" : "MII CM Onko ATC Code Changes 2021 to 2022",
+  "title" : "MII CM Onkologie ATC Code Changes 2021 to 2022",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-08-25",
@@ -160,7 +149,20 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In dies
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In diesem Jahr erfolgte die größte Reklassifikation der onkologischen ATC-Systematik: die monoklonalen Antikörper wurden aus der Sammelgruppe L01XC in die neue, nach Zielstruktur gegliederte Gruppe L01F überführt.",
+  "description" : "This ConceptMap documents the ATC code changes from 2021 to 2022. This year saw the largest reclassification of the oncological ATC scheme: the monoclonal antibodies were moved from the collective group L01XC to the new group L01F, which is structured by target.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2021 zu 2022. In diesem Jahr erfolgte die größte Reklassifikation der onkologischen ATC-Systematik: die monoklonalen Antikörper wurden aus der Sammelgruppe L01XC in die neue, nach Zielstruktur gegliederte Gruppe L01F überführt."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

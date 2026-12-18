@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-n-kategorie-rcN1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-n-kategorie-rcN1**
-
 ## Beispiel Observation: mii-exa-onko-tnm-n-kategorie-rcN1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md)
+Profil: [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md)
 
 **MII EX Onkologie TNM r-Präfix**: r
 

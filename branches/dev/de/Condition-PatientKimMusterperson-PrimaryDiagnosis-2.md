@@ -1,9 +1,5 @@
 # PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-PrimaryDiagnosis-2**
-
 ## Beispiel Condition: PatientKimMusterperson-PrimaryDiagnosis-2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 
 **Condition Asserted Date**: 2021-06-10
 

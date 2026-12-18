@@ -1,8 +1,5 @@
 # Migration from v2026 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* **Migration from v2026**
-
 ## Migration from v2026
 
 This page explains every breaking change of version **v2027.0.0** against **v2026.0.3** — one by one, with impact and migration path. It complements the [changelog](changes.md), which lists all changes chronologically.
@@ -18,7 +15,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 -------
 
-#### 1. UICC prefixes y, r, a as modifierExtension
+### 1. UICC prefixes y, r, a as modifierExtension
 
 **What changed.** The prefixes y (during/after multimodal therapy), r (recurrence) and a (autopsy) are no longer carried in the category value and no longer represented through separate symbol observations, but as `modifierExtension` directly on the respective T, N or M category: [`mii-ex-onko-tnm-y-praefix`](StructureDefinition-mii-ex-onko-tnm-y-praefix.md), [`mii-ex-onko-tnm-r-praefix`](StructureDefinition-mii-ex-onko-tnm-r-praefix.md), [`mii-ex-onko-tnm-a-praefix`](StructureDefinition-mii-ex-onko-tnm-a-praefix.md). The c/p/u prefix remains a regular extension on `Observation.code` — it names the method of determination, not a divergent interpretation.
 
@@ -26,9 +23,9 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Implementations.** This is the actual break: `ypT2` is **not** `pT2`. Processing systems MUST know the modifierExtensions; a category must not be interpreted without evaluating the prefix. A system ignoring the extension reads neoadjuvantly pre-treated findings as untreated ones.
 
-**Migration.** For each existing y/r/a symbol observation, set the corresponding modifierExtension on the referenced category; the m symbol becomes `component[multipleTumoren]` on the T category (component code LOINC `42030-7`, value still from the UICC code system). The step is mechanical and scriptable, since the symbol observations reference their target category unambiguously.
+**Migration.** For each existing y/r/a symbol observation, set the corresponding modifierExtension on the referenced category; the m symbol becomes a component on the T category: `(m)` becomes `component[multipleTumoren]` (component code LOINC `42030-7`, value `m` from the UICC code system), a count `(2)`, `(3)` … becomes `component[anzahlTumoren]` (SNOMED CT `443748007`, `valueInteger`). The step is mechanical and scriptable, since the symbol observations reference their target category unambiguously.
 
-#### 2. Karnofsky/ECOG LOINC concept maps corrected
+### 2. Karnofsky/ECOG LOINC concept maps corrected
 
 **What changed** (GH #269). The previous LOINC answer codes in the concept maps were systematically wrong: Karnofsky shifted by ten LA numbers, ECOG with wrong check digits. In addition, the performance-status profiles now bind `valueCodeableConcept.coding[loinc]` **required** to new enumerated answer value sets (matching LL4986-7 and LL529-9 respectively, GH #236).
 
@@ -38,7 +35,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Re-code existing values via the corrected concept maps ([Karnofsky](ConceptMap-mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc.md), [ECOG](ConceptMap-mii-cm-onko-allgemeiner-leistungszustand-ecog-loinc.md)). The mapping is 1:1 and lossless — every old code has exactly one corrected successor.
 
-#### 3. Oncology categorisation on the diagnosis now mandatory
+### 3. Oncology categorisation on the diagnosis now mandatory
 
 **What changed.** `Condition.category` carries a new mandatory slice `onkologie` (`1..1`) with SNOMED CT `55342001` "Neoplastic disease" on the primary tumour and prior tumour disease profiles. Oncological diagnoses are thereby findable via `Condition?category=http://snomed.info/sct|55342001`. The extensible core binding (problem-list-item / encounter-diagnosis) is unaffected.
 
@@ -48,7 +45,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Add the coding `http://snomed.info/sct|55342001` to `category` on every existing instance — mechanical, lossless, scriptable; existing category entries remain in place.
 
-#### 4. Gleason profiles: code.coding sliced
+### 4. Gleason profiles: code.coding sliced
 
 **What changed** (GH #259). `code.coding` used to be unsliced; SNOMED CT is now mandatory (`1..1`) with LOINC as optional secondary coding (`0..1`) — for grade group, overall score and pattern. Verified LOINC codes: `94734-1` (grade group), `35266-6` (score), `44641-9`/`44642-7`/`44643-5` (pattern).
 
@@ -58,7 +55,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Add the SNOMED code belonging to the respective profile (it is stated as a pattern on the profile's artifact page); an existing LOINC code remains as secondary coding.
 
-#### 5. CTCAE catalogue version moved out of the MedDRA coding
+### 5. CTCAE catalogue version moved out of the MedDRA coding
 
 **What changed** (oBDS 15.3). The CTCAE catalogue version no longer lives in `AdverseEvent.event.coding[meddra].version` but in the new extension [`mii-ex-onko-nebenwirkung-ctcae-version`](StructureDefinition-mii-ex-onko-nebenwirkung-ctcae-version.md) with a required binding to the oBDS enumeration (`4`, `4.03`, `5.0`, `Sonstige`). Reason: `coding.version` denotes the version of the code system the code is taken from — that is MedDRA (CTCAE v4.03 builds on MedDRA v12.0), not CTCAE. The conflation made codes unresolvable against the value set.
 
@@ -68,7 +65,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Move the value from `event.coding[meddra].version` into the extension and remove `coding.version`. Registry-typical spellings such as "Version 4" are mapped to the code of the oBDS XSD enumeration in the process (here: `4`, display "CTCAE Version 4") — a format alignment, not a substantive correction.
 
-#### 6. Reference types tightened
+### 6. Reference types tightened
 
 **What changed.** Previously generic references are now restricted to the professionally admissible profiles: `Verlauf.hasMember` (only the seven defined members instead of any Observation), `AdverseEvent.suspectEntity.instance` (radiotherapy / systemic therapy / medication), `Condition.extension:dueTo.valueReference`, `Residualstatus.partOf` (operation), `TNM-synthetisiert.device` (Device) and `Tumorkonferenz.activity[extended].reference` (the three therapy recommendation profiles).
 
@@ -78,7 +75,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Review reference targets; professionally appropriate targets generally satisfy the profiles already, in which case the `meta.profile` declaration on the target suffices. References to out-of-domain targets were already wrong in substance — **deliberately, no migration path is provided for those.**
 
-#### 7. TNM symbol profiles deprecated
+### 7. TNM symbol profiles deprecated
 
 **What changed.** `mii-pr-onko-tnm-y-symbol`, `-r-symbol`, `-a-symbol` and `-m-symbol` are set to `retired`. Their successors are the modifierExtensions (entry 1) and the `component[multipleTumoren]` on the T category.
 
@@ -88,13 +85,13 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** No forced re-migration of stored data; the rewrite is mechanical (see entry 1) and recommended for data stocks under active maintenance.
 
-#### 8. Legacy artifacts removed
+### 8. Legacy artifacts removed
 
 **What changed.** Removed were the commented-out legacy radiotherapy family (profile, extension, example) and the never-activated Quantity profiles for ECOG and Karnofsky.
 
 **Stored data and implementations.** No effect — these artifacts were never effective in any published version (commented out or never activated); no conforming stored data can exist. **Deliberately, no migration path is provided.**
 
-#### 9. Dependencies moved to the 2027 ballot line
+### 9. Dependencies moved to the 2027 ballot line
 
 **What changed.** `kerndatensatz.meta` 2027.0.0-ballot.rc3, `kerndatensatz.base` 2027.0.0-ballot.rc1, `de.basisprofil.r4` 1.6.0, `kerndatensatz.biobank` and `kerndatensatz.molgen` 2027.0.0-ballot.rc2 each, `kerndatensatz.studie` 2027.0.0-ballot.rc1, `kerndatensatz.medikation` 2027.0.0-ballot.rc5, `kerndatensatz.laborbefund` 2027.0.0-ballot.rc3 (new, for the tumour marker profile) and `hl7.fhir.uv.genomics-reporting` 3.0.0 (new).
 
@@ -104,7 +101,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 **Migration.** Raise dependencies together with the module; no data migration step.
 
-#### 10. Canonical URLs aligned with the naming convention (10 artefacts)
+### 10. Canonical URLs aligned with the naming convention (10 artefacts)
 
 **What changed.** Seven therapy ValueSets carried canonicals without the `onko-` segment, three logical models the Simplifier-era path `…/StructureDefinition/LogicalModel/<Name>`. All ten now follow the module convention `…/modul-onko/<Type>/<id>`:
 

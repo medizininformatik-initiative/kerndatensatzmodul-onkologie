@@ -1,19 +1,6 @@
-# MII CM Onko Verlauf Primaertumor SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Verlauf Primärtumor SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CM Onko Verlauf Primaertumor SNOMED Mapping**
-
-## ConceptMap: MII CM Onko Verlauf Primaertumor SNOMED Mapping (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-verlauf-primaertumor-sct | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-04-10 | *Maschinenlesbarer Name*:MII CM Onko Verlauf Primaertumor SCT Mapping |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Mapping Verlauf-Primaertumor Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich. 
+## ConceptMap: MII CM Onkologie Verlauf Primärtumor SNOMED Mapping (Experimentell) 
 
 Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschrieben. Insgesamt ist es durch SNOMED-CT gut abbildbar.
 
@@ -63,14 +50,11 @@ Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschriebe
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -145,6 +129,10 @@ Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschriebe
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -152,8 +140,8 @@ Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschriebe
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-verlauf-primaertumor-sct",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII CM Onko Verlauf Primaertumor SCT Mapping",
-  "title" : "MII CM Onko Verlauf Primaertumor SNOMED Mapping",
+  "name" : "MII_CM_Onko_Verlauf_Primaertumor_SCT",
+  "title" : "MII CM Onkologie Verlauf Primärtumor SNOMED Mapping",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-10",
@@ -165,7 +153,20 @@ Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschriebe
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping Verlauf-Primaertumor Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "description" : "Mapping of the codes for the assessment of the primary tumor in the course of treatment to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping Verlauf-Primaertumor Codes zu SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -175,10 +176,11 @@ Der Zustand des Primärtumors im Verlauf wird über dieses CodeSystem beschriebe
   }],
   "purpose" : "Technical mapping to transform oBDS-Data into SNOMED",
   "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
-  "sourceUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/",
-  "targetUri" : "http://snomed.info/sct/900000000000207008/version/20240401",
+  "sourceCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-verlauf-primaertumor",
+  "targetUri" : "http://snomed.info/sct?fhir_vs",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-primaertumor",
+    "sourceVersion" : "2027.0.0-ballot.1",
     "target" : "http://snomed.info/sct/900000000000207008/version/20240401",
     "element" : [{
       "code" : "K",

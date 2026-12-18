@@ -1,9 +1,5 @@
 # MII EXA Onko KRK Specimen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko KRK Specimen**
-
 ## Beispiel Specimen: MII EXA Onko KRK Specimen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md)
+Profil: [MII PR Onkologie KRK Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md)
 
 **accessionIdentifier**: KRK-2024-001234
 

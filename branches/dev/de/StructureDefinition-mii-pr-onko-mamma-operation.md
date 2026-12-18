@@ -1,18 +1,6 @@
 # MII PR Onkologie Mamma Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Mamma Operation**
-
 ## Ressourcenprofil: MII PR Onkologie Mamma Operation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-operation | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Mamma_Operation |
-
- 
-Das vorliegende Profil beschreibt operative Eingriffe an der Brust im Rahmen der Mammakarzinom-Behandlung. Es erweitert das allgemeine Operationsprofil um Mamma-spezifische Aspekte und ermöglicht die detaillierte Erfassung von brustchirurgischen Verfahren. 
 
 ### Inhalt
 
@@ -28,7 +16,7 @@ Das Profil unterstützt sowohl brusterhaltende Therapien als auch Mastektomien s
 
 Das Profil ist eng mit anderen onkologischen Ressourcen verknüpft:
 
-* verweist über `Procedure.reasonReference` auf die Primärdiagnose (MII_PR_Onko_Diagnose_Primaertumor)
+* verweist über `Procedure.reasonReference` auf die Diagnose Primärtumor (MII_PR_Onko_Diagnose_Primaertumor)
 * verweist über `Procedure.subject` auf die Patientin (Patient-Ressource)
 * kann über `Procedure.partOf` mit übergeordneten Operationen verknüpft werden
 * kann über `Procedure.encounter` mit einem spezifischen Behandlungsfall verknüpft werden
@@ -87,8 +75,8 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-mamma-operation.json)
 
@@ -116,23 +104,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mi
 
 Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mii-pr-onko-operation.md) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Operation (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation)](StructureDefinition-mii-pr-onko-operation.md)
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Procedure.usedCode
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -152,23 +123,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mi
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mii-pr-onko-operation.md) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Operation (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation)](StructureDefinition-mii-pr-onko-operation.md)
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Procedure.usedCode
 
  
 
@@ -316,7 +270,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Mamma Operation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -325,7 +279,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das vorliegende Profil beschreibt operative Eingriffe an der Brust im Rahmen der Mammakarzinom-Behandlung. Es erweitert das allgemeine Operationsprofil um Mamma-spezifische Aspekte und ermöglicht die detaillierte Erfassung von brustchirurgischen Verfahren.",
+  "description" : "This profile describes surgical procedures on the breast in the treatment of breast carcinoma. It extends the general surgery profile with breast-specific aspects and allows breast surgery procedures to be recorded in detail.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das vorliegende Profil beschreibt operative Eingriffe an der Brust im Rahmen der Mammakarzinom-Behandlung. Es erweitert das allgemeine Operationsprofil um Mamma-spezifische Aspekte und ermöglicht die detaillierte Erfassung von brustchirurgischen Verfahren."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

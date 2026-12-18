@@ -1,18 +1,6 @@
 # MII LM Onkologie Organspezifische Zusatzmodule - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Onkologie Organspezifische Zusatzmodule**
-
 ## Logical Model: MII LM Onkologie Organspezifische Zusatzmodule 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-lm-onko-organspezifische-zusatzmodule | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_LM_Onko_Organspezifische_Zusatzmodule |
-
- 
-Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de. 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -76,6 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko-organ
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -169,7 +158,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko-organ
   "title" : "MII LM Onkologie Organspezifische Zusatzmodule",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -178,7 +167,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko-organ
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de.",
+  "description" : "Logical model for the organ-specific supplementary modules of the oBDS. Field numbers and structure follow the official oBDS XML schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) and the field catalogue on basisdatensatz.de.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,7 +207,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko-organ
       "id" : "mii-lm-onko-organspezifische-zusatzmodule",
       "path" : "mii-lm-onko-organspezifische-zusatzmodule",
       "short" : "MII LM Onkologie Organspezifische Zusatzmodule",
-      "definition" : "Logisches Modell für die organspezifischen Zusatzmodule des oBDS. Feldnummern und Struktur folgen dem amtlichen oBDS-XML-Schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) sowie dem Feldkatalog auf basisdatensatz.de."
+      "definition" : "Logical model for the organ-specific supplementary modules of the oBDS. Field numbers and structure follow the official oBDS XML schema (oBDS v3.0.5, Modul_Mamma/Darm/Prostata/Malignes_Melanom/Allgemein) and the field catalogue on basisdatensatz.de."
     },
     {
       "id" : "mii-lm-onko-organspezifische-zusatzmodule.Mamma",

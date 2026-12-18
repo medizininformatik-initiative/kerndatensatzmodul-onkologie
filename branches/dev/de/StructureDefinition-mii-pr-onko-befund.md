@@ -1,18 +1,6 @@
 # MII PR Onkologie Befund - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Befund**
-
 ## Ressourcenprofil: MII PR Onkologie Befund 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Befund |
-
- 
-Histologie: Befund. Vollständiger Befundbericht des Pathologen. 
 
 Dieses Profil beschreibt einen Pathologie-Befund im Rahmen der Onkologie.
 
@@ -38,8 +26,9 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 
 **Usages:**
 
-* Examples for this Profile: [DiagnosticReport/mii-exa-onko-befund-1](DiagnosticReport-mii-exa-onko-befund-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Refer to this Profil: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-onko-befund-1](DiagnosticReport-mii-exa-onko-befund-1.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-befund.json)
 
@@ -65,25 +54,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 6 elements
- Must-Support: 12 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Tumorkonferenz (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz)](StructureDefinition-mii-pr-onko-tumorkonferenz.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.basedOn
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -101,25 +71,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
-
-** Summary **
-
-Mandatory: 6 elements
- Must-Support: 12 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Tumorkonferenz (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz)](StructureDefinition-mii-pr-onko-tumorkonferenz.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.basedOn
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
 
  
 
@@ -173,6 +124,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -266,7 +218,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Befund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -275,7 +227,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Histologie: Befund. Vollständiger Befundbericht des Pathologen.",
+  "description" : "Histology: report. Complete diagnostic report of the pathologist.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Histologie: Befund. Vollständiger Befundbericht des Pathologen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

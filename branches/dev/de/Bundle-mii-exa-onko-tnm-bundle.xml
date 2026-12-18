@@ -147,10 +147,10 @@
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"/>
     <resource>
       <Observation>
-        <id value="mii-exa-onko-tnm-bundle-n-kategorie-cN3"/>
+        <id value="mii-exa-onko-tnm-bundle-n-kategorie-cN2"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0-ballot.1"/>
         </meta>
@@ -182,13 +182,13 @@
         <valueCodeableConcept>
           <coding>
             <system value="https://www.uicc.org/resources/tnm"/>
-            <code value="N3"/>
-            <display value="N3"/>
+            <code value="N2"/>
+            <display value="N2"/>
           </coding>
           <coding>
             <system value="http://snomed.info/sct"/>
-            <code value="1353045000"/>
-            <display value="Union for International Cancer Control cN3 (qualifier value)"/>
+            <code value="1353047008"/>
+            <display value="Union for International Cancer Control cN2 (qualifier value)"/>
           </coding>
         </valueCodeableConcept>
         <method>
@@ -265,10 +265,10 @@
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0"/>
     <resource>
       <Observation>
-        <id value="mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0"/>
+        <id value="mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"/>
         </meta>
@@ -309,7 +309,7 @@
           <reference value="Observation/mii-exa-onko-tnm-bundle-t-kategorie-cT2"/>
         </hasMember>
         <hasMember>
-          <reference value="Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3"/>
+          <reference value="Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"/>
         </hasMember>
         <hasMember>
           <reference value="Observation/mii-exa-onko-tnm-bundle-m-kategorie-cM0"/>

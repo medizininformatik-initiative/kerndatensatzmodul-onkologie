@@ -1,9 +1,5 @@
 # Beispiel-Kontakt Chemotherapie Phase 2 (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel-Kontakt Chemotherapie Phase 2 (Anker)**
-
 ## Beispiel Encounter: Beispiel-Kontakt Chemotherapie Phase 2 (Anker)
 
 -------
@@ -14,7 +10,7 @@
 
 **status**: Finished
 
-**class**: [ActCode: AMB](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
+**class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
 **subject**: [Martin Beispiel Male, DoB: 1958-11-03](Patient-example-modification.md)
 

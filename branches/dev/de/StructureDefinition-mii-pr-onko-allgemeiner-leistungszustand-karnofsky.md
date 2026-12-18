@@ -1,18 +1,6 @@
 # MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky**
-
 ## Ressourcenprofil: MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Allgemeiner_Leistungszustand_Karnofsky |
-
- 
-OBDS Beschreibung des allgemeines Leistungszustandes nach Karnofsky 
 
 ### Kontext
 
@@ -49,6 +37,10 @@ Die oBDS-Mappings sind gegenüber der klinischen Literatur um ca. 10-20% nach un
 
 Implementierer sollten sich dieser Unterschiede bewusst sein, insbesondere bei der Konversion zwischen Karnofsky und ECOG oder beim Austausch mit internationalen Systemen, die möglicherweise andere Konversionstabellen verwenden.
 
+### Fehlende Werte
+
+Analog zum ECOG-Profil (Ballot HDB-1001): `value[x]` ist 0..1, `dataAbsentReason` Must-Support, genau eines von beiden muss vorhanden sein (Invariante `onko-leistungszustand-wert-oder-grund`). Ein unbekannter Leistungszustand ist als oBDS-Wert `U` zu kodieren; `dataAbsentReason = not-applicable` ist für den Fall vorgesehen, dass die Karnofsky-Skala nicht anwendbar ist.
+
 ### LOINC-Unterstützung für internationale Interoperabilität
 
 Das Profil unterstützt optionale LOINC-Kodierung zusätzlich zur verpflichtenden oBDS-Kodierung:
@@ -68,8 +60,8 @@ Zur Übersetzung zwischen oBDS- und LOINC-Codes steht folgende ConceptMap zur Ve
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-onko-allgemeiner-leistungszustand-karnofsky](Observation-mii-exa-onko-allgemeiner-leistungszustand-karnofsky.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-onko-allgemeiner-leistungszustand-karnofsky](Observation-mii-exa-onko-allgemeiner-leistungszustand-karnofsky.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.json)
 
@@ -91,30 +83,13 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 #### Terminology Bindings (Differential)
 
+#### Constraints
+
 #### Terminology Bindings
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 10 elements(4 nested mandatory elements)
- Must-Support: 15 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x].coding
 
  **Schlüsselelemente-Ansicht** 
 
@@ -128,6 +103,8 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 #### Terminology Bindings (Differential)
 
+#### Constraints
+
  **Snapshot-AnsichtView** 
 
 #### Terminology Bindings
@@ -135,25 +112,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 10 elements(4 nested mandatory elements)
- Must-Support: 15 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x].coding
 
  
 
@@ -207,6 +165,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -300,7 +259,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -309,7 +268,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "OBDS Beschreibung des allgemeines Leistungszustandes nach Karnofsky",
+  "description" : "Description of the general performance status according to Karnofsky, as defined in oBDS.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Beschreibung des allgemeinen Leistungszustands nach Karnofsky gemäß oBDS."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -356,6 +328,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "element" : [{
       "id" : "Observation",
       "path" : "Observation",
+      "constraint" : [{
+        "key" : "onko-leistungszustand-wert-oder-grund",
+        "severity" : "error",
+        "human" : "Entweder valueCodeableConcept oder dataAbsentReason muss angegeben sein (genau eines von beiden). Ein unbekannter Leistungszustand ist als Wert 'U' zu kodieren, dataAbsentReason=not-applicable ist für den Fall vorgesehen, dass die Skala nicht anwendbar ist.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky"
+      }],
       "mapping" : [{
         "identity" : "oBDS",
         "map" : "12",
@@ -458,7 +437,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "min" : 1,
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -560,6 +538,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "id" : "Observation.value[x].coding:loinc.code",
       "path" : "Observation.value[x].coding.code",
       "min" : 1
+    },
+    {
+      "id" : "Observation.dataAbsentReason",
+      "path" : "Observation.dataAbsentReason",
+      "short" : "Grund für fehlenden Wert",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Grund für fehlenden Wert"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Nur wenn kein Wert angegeben ist. Code not-applicable bedeutet: die Karnofsky-Skala ist für diesen Patienten nicht anwendbar. Ein unbekannter Leistungszustand ist dagegen als oBDS-Wert U zu kodieren",
+      "mustSupport" : true
     }]
   }
 }

@@ -1,18 +1,6 @@
-# MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CS Onkologie Nebenwirkung MedDRA Deutsch (Supplement) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement)**
-
-## CodeSystem: MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-meddra-de | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_CS_Onko_Nebenwirkung_MedDRA_DE |
-
- 
-Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4). 
+## CodeSystem: MII CS Onkologie Nebenwirkung MedDRA Deutsch (Supplement) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -66,14 +54,11 @@ This Code system is referenced in the definition of the following value sets:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -148,6 +133,10 @@ This Code system is referenced in the definition of the following value sets:
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -156,10 +145,10 @@ This Code system is referenced in the definition of the following value sets:
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-meddra-de",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CS_Onko_Nebenwirkung_MedDRA_DE",
-  "title" : "MII CS Onko Nebenwirkung MedDRA Deutsch (Supplement)",
+  "title" : "MII CS Onkologie Nebenwirkung MedDRA Deutsch (Supplement)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -168,7 +157,20 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4).",
+  "description" : "German-language code system supplement for the MedDRA codes of the CTCAE v4.03 adverse events. Source: section 65c platform / cancer registry list (German translation of CTCAE version 4). The additional designations (designation, use = synonym) are the search terms of that list; some are broader than the MedDRA term (e.g. „Gerinnungsstörung“ for 10013442 Disseminated intravascular coagulation) and should not be interpreted as equivalent.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Deutschsprachiges CodeSystem-Supplement für MedDRA-Codes der CTCAE v4.03 Nebenwirkungen. Quelle: §65c-Plattform / Krebsregister-Liste (Deutsche Übersetzung CTCAE Version 4). Die zusätzlichen Bezeichnungen (designation, use = Synonym) sind die Suchbegriffe dieser Liste; einzelne sind breiter als der MedDRA-Term (z. B. „Gerinnungsstörung“ zu 10013442 Disseminierte intravaskuläre Koagulation) und sollten nicht als gleichbedeutend interpretiert werden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -199,6 +201,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine Verminderung der Menge des Hämoglobins in 100 ml Blut gekennzeichnet ist. Zeichen und Symptome der Anämie können Blässe der Haut und der Schleimhäute, Kurzatmigkeit, Herzklopfen, weiche systolische Geräusche, Trägheit und Ermüdbarkeit einschließen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutarmut"
     }],
     "property" : [{
@@ -220,14 +226,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine systemische krankhafte Aktivierung der Blutgerinnungsmechanismen gekennzeichnet ist und Gerinnselbildung im ganzen Körper zur Folge hat. Es existiert ein erhöhtes Blutungsrisikos, da der Körper an Blutplättchen und Gerinnungsfaktoren verarmt ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gerinnungsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "disseminierte intravasale Koagulopathie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ausgedehnte intravaskuläre Koagulation"
     }],
     "property" : [{
@@ -266,10 +284,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die als Ergebnis einer Laboruntersuchung durch eine verbreitete Membranzerstörung von Erythrozyten gekennzeichnet ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutauflösung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Transfusionszwischenfall"
     }],
     "property" : [{
@@ -291,6 +317,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine Form der thrombotischen Mikroangiopathie mit Nierenversagen, hämolytischer Anämie und schwerer Thrombozytopenie gekennzeichnet ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Transfusionszwischenfall"
     }],
     "property" : [{
@@ -312,10 +342,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine Verminderung der Menge des Hämoglobins in 100 ml Blut gekennzeichnet ist. Zeichen und Symptome der Anämie können Blässe der Haut und der Schleimhäute, Kurzatmigkeit, Herzklopfen, weiche systolische Geräusche, Trägheit und Ermüdbarkeit einschließen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zellarmes Knochenmark"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Knochenmarkhypozellularität"
     }],
     "property" : [{
@@ -337,6 +375,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Laboruntersuchungen, die eine erhöhte Anzahl weißer Zellen im Blut anzeigen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erhöhung der weißen Blutkörperchen"
     }],
     "property" : [{
@@ -358,6 +400,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch das Gefühl deutlicher Beschwerden in einem Lymphknoten gekennzeichnet ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -379,10 +425,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung der Milz.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung der Milzfunktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erkrankung der Milz"
     }],
     "property" : [{
@@ -404,14 +458,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Vorhandensein einer mikroangiopathischen hämolytischen Anämie, thrombozytopenischen Purpura, Fieber, renaler Abnormitäten und neurologischer Abnormitäten wie Krämpfe, Halbseitenlähmung und Sehstörungen. Es handelt sich um eine akute oder subakute Situation.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thrombotischthrombozytopenische Purpura"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Moschcowitz Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "TTP"
     }],
     "property" : [{
@@ -433,6 +499,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige zu spezifizierende Störungen des hämatopoietischen und/oder lymphoiden Gewebes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störungen des hämatopoietischen und lymphoiden Systems"
     }],
     "property" : [{
@@ -454,6 +524,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Zeichen und Symptome, verbunden mit einer akuten Ischämie des Herzmuskels als Folge einer koronaren Herzerkrankung. Die klinische Präsentation deckt ein Spektrum von Herzerkrankungen von der instabilen Angina pectoris bis zum Myokardinfarkt ab",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akute Herzstörung"
     }],
     "property" : [{
@@ -475,10 +549,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Defekt der Aortenklappenfunktion oder Struktur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aortenklappenstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aortenklappeninsuffizienz"
     }],
     "property" : [{
@@ -500,10 +582,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie ohne kardiale elektrische Aktivität. Typischerweise ist dies begleitet von einer Beendigung der Pumpfunktion des Herzens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzstillstand"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -525,6 +615,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit einer Zeitverzögerung die für Leitung eines elektrischen Impulses durch den atrioventrikulären (AV)-Knoten über 0.2 Sekunden benötigt wird; Verlängerung des PR-Intervalls größer als 200 Millisekunden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -546,6 +640,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit relativ konstanten PR Intervallen vor dem Block eines atrialen Impulses. Dies ist das Ergebnis eines intermittierenden Versagens des atrialen elektrischen Impulses durch den AV-Knoten zu den Kammern.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -567,10 +665,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit komplettem Versagen der atrialen elektrischen Impulsleitung durch den AV-Knoten zu den Kammern.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kompletter AV'-Block"
     }],
     "property" : [{
@@ -592,6 +698,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Anstieg des intraperikardialen Drucks aufgrund der Ansammlung von Blut oder Flüssigkeit im Perikard (genauer: Herzbeutel).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -613,6 +723,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Reizung der Schichten des Perikards (dem schützenden Beutel um das Herz).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Perikarditis"
     }],
     "property" : [{
@@ -634,6 +748,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Flüssigkeitsansammlung im Herzbeutel, in der Regel aufgrund einer Entzündung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Perikarderguss"
     }],
     "property" : [{
@@ -655,14 +773,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine unangenehme Empfindung von irregulärem und/oder kräftigem Klopfen des Herzens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Palpitationen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrasen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -684,10 +814,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Stillstand der Pumpfunktion des Herzens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kardialer Stillstand"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -709,14 +847,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Unvermögen des Herzens, Blut in einem angemessenen Volumen zu pumpen, um die Gewebestoffwechselbedürfnisse zu gewährleisten, oder die Fähigkeit, dies lediglich durch eine Anhebung des Fülldrucks zu erreichen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzinsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzfehler"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kardiogener Schock"
     }],
     "property" : [{
@@ -738,10 +888,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie ohne erkennbare QRS Komplexe aufgrund schneller repetitiver Erregung der Muskelfasern ohne koordinierte Kontraktion der Kammern.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ventrikuläres Flimmern"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -763,10 +921,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch substernales Missempfinden aufgrund unzureichender myokardialer Sauerstoffversorgung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Angiona pectoris Schmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kardialer Thoraxschmerz"
     }],
     "property" : [{
@@ -788,6 +954,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Versagen des linken Ventrikels, genügenden Auswurf zu erzeugen, trotz eines Anstiegs des Ausdehnungsdrucks und des enddiastolischen Volumens. Klinische Manifestationen können Atemnot, Atemnot im Liegen und andere Zeichen pulmonaler Stauung und Ödeme.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Systolische Dysfunktion linke Herzkammer"
     }],
     "property" : [{
@@ -809,14 +979,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Defekt der Mitralklappenfunktion- oder struktur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mitralklappeninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mitralklappenstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mitralklappenkrankheit"
     }],
     "property" : [{
@@ -838,6 +1020,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit relativ konstanten PR Intervallen vor dem Block eines atrialen Impulses. Dies ist das Ergebnis eines intermittierenden Versagens des atrialen elektrischen Impulses durch den AV-Knoten zu den Kammern.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -859,6 +1045,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine schwerwiegende Nekrose des Myokards; dies liegt an einer Unterbrechung der Blutversorgung zu diesem Bereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzinfarkt"
     }],
     "property" : [{
@@ -880,6 +1070,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung des Herzmuskelgewebes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzentzündung"
     }],
     "property" : [{
@@ -901,6 +1095,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit abrupten Beginn und plötzlichem Ende von atrialen Kontraktionen mit einer Rate von 150-250 Schlägen pro Minute. Die rhythmische Störung entsteht in den Vorhöfen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anfallsweise Vorhoftachykardie"
     }],
     "property" : [{
@@ -922,6 +1120,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Verdickung und einem fibrotischen perikardialen Herzbeutel; diese fibrotischen Veränderungen behindern die normale myokardiale Funktion durch Einschränkung der myokardialen Funktion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -943,10 +1145,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Defekt der Pulmonaklappenfunktion- oder struktur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalklappenstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalklappeninsuffizienz"
     }],
     "property" : [{
@@ -968,6 +1178,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Unfähigkeit der Kammern, sich mit Blut zu füllen, weil das Myokard versteift und seine Flexibilität verliert.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "RCM"
     }],
     "property" : [{
@@ -989,6 +1203,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Versagen der Funktion der rechten Kammer, assoziiert mit einer niedrigen Ejektionsfraktion und einer Verringerung in der Motilität der rechten Kammerwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rechtsherzdysfunktion"
     }],
     "property" : [{
@@ -1010,10 +1228,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit alternierenden Perioden von Bradykardie und atrialer Tachykardie, begleitet von Synkopen, Müdigkeit und Schwindel.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Syndrom des kranken Sinusknotens"
     }],
     "property" : [{
@@ -1035,6 +1261,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit einer Herzfrequenz von weniger als 60 Schlägen pro Minute, die vom Sinusknoten stammen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1056,6 +1286,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit einer Herzfrequenz  von mehr als 100 Schlägen pro Minute, die vom Sinusknoten stammen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1077,6 +1311,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit einer Herzfrequenz  von mehr als 100 Schlägen pro Minute, die oberhalb der Kammern entstehen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1098,10 +1336,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Defekt der Pulmonalklappenfunktion- oder struktur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Trikuspidalklappenstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Trikuspidalklappeninsuffizienz"
     }],
     "property" : [{
@@ -1123,6 +1369,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch pathologische Irregularitäten im kardialen Leitungssystem",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1144,10 +1394,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie, die in den Kammern entsteht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kammerarhythmie"
     }],
     "property" : [{
@@ -1169,10 +1427,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit einer Herzfrequenz  von mehr als 100 Schlägen pro Minute, die distel des His'schen Bündels entsteht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kammertachykardie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1194,6 +1460,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie mit organisierten rhythmischen Vorhofkontraktionen einer Rate von 200-300 Schlägen pro Minute, Die rhythmische Störung entsteht in den Vorhöfen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1215,6 +1485,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysrhythmie ohne erkennbare P-Wellen und einer irreguläre ventrikuläre Antwort aufgrund multipler wiedereintretender Stromkreise.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1236,10 +1510,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Vorhandensein eines akzessorischen Leitungsweges zwischen den Vorhöfen und den Kammern, was vorzeitige ventrikuläre Aktivierungen bewirkt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "WPW'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herzrhythmusstörung"
     }],
     "property" : [{
@@ -1261,6 +1543,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Herzstörungen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -1282,6 +1568,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende angeborene, familiäre und genetische Störungen, die unerwünschte Ereignisse im Rahmen einer Behandlung darstellen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kongenitale, familiäre und vererbbare Krankheiten-Sonstige, zu spezifizieren"
     }],
     "property" : [{
@@ -1303,18 +1593,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch teilweisen oder kompletten Verlust der Fähigkeit, Schall (Töne, Geräusche) wahrzunehmen oder zu verstehen, hervorgerufen durch Verletzung/Schädigung von Ohrstrukturen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hörbehinderung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypakusis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwerhörigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hörminderung"
     }],
     "property" : [{
@@ -1336,14 +1642,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch Entzündung (physiologische Reaktion auf Reizung), Schwellung und Rötung des Mittelohres.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Otitis media"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Paukendrainage"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Paukenröhrchen"
     }],
     "property" : [{
@@ -1365,6 +1683,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch ein Gefühl ausgeprägter Beschwerden im Ohr.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -1386,10 +1708,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch Entzündung, Schwellung und Rötung am äußeren Ohr und dem Ohrkanal.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzündung des äußeren Ohres"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ohrkanalentzündung"
     }],
     "property" : [{
@@ -1411,6 +1741,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden der äußeren Ohrregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Äußere Ohrenschmerzen"
     }],
     "property" : [{
@@ -1432,6 +1766,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Geräusch in den Ohren, wie Klingeln, Summen, Brausen oder Klicken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ohrgeräusch"
     }],
     "property" : [{
@@ -1453,14 +1791,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Empfinden, als ob die äußere Welt sich um den Patienten drehen würde (objektiver Schwindel) oder als ob er selbst sich im Raum drehen würde (subjektiver Schwindel).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwindel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Drehschwindel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Labyrithschwindel"
     }],
     "property" : [{
@@ -1482,10 +1832,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Schwindelgefühl, Gleichgewichtsstörungen, Übelkeit, und Sehstörungen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vestibulumerkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gleichgewichtsstörung"
     }],
     "property" : [{
@@ -1507,6 +1865,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Erkrankungen des Ohrorgans, die unerwünschte Ereignisse im Rahmen einer Behandlung darstellen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ohr-, Ohrgangs- und Labyrintherkrankungen Sonstige zu spezifizieren Labyrinth"
     }],
     "property" : [{
@@ -1528,6 +1890,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Zeichen und Symptome, die der Cushing'schen Erkrankung oder dem Cushing-Syndrom ähneln: Büffelnackenfett, Striae, Adipositas, Hochdruck, Diabetes und Osteoporose, normalerweise durch exogen zugeführte Kortikosteroide.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cushingoid"
     }],
     "property" : [{
@@ -1549,6 +1915,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine erhöhte Erzeugung des Parat-Hormons durch die Nebenschilddrüsen. Dies resultiert in Hyperkalzämie (abnorm hohe Kalziumspiegel im Blut).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Überfunktion der Nebenschilddrüsen"
     }],
     "property" : [{
@@ -1570,6 +1940,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine erniedrigte Erzeugung des Parathormons durch die Nebenschilddrüsen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unterfunktion der Nebenschilddrüsen"
     }],
     "property" : [{
@@ -1591,10 +1965,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch nicht angemessene Maskulinisierung bei einer Frau oder einem präpubertären Knaben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vermännlichung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Virilisierung"
     }],
     "property" : [{
@@ -1616,10 +1998,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, die auftritt, wenn die Nebennierenrinde nicht genügende Mengen des Hormons Kortisol und in einigen Fällen des Hormons Aldosteron erzeugt. Dies kann durch eine Störung des Nebennierenkortex bedingt sein wie bei der Addison'schen Erkrankung oder durch eine primäre Nebenniereninsuffizienz.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nebennierenschwäche"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "adrenale Insuffizienz"
     }],
     "property" : [{
@@ -1641,6 +2031,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch exzessive Spiegel von Schilddrüsenhormonen im Körper. Gewöhnliche Ursachen schließen eine überaktive Schilddrüse oder Schilddrüsenhormonüberdosierung ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hyperthyreoidismus"
     }],
     "property" : [{
@@ -1662,6 +2056,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine erniedrigte Erzeugung von Schilddrüsenhormonen durch die Schilddrüse.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypothyreoidismus"
     }],
     "property" : [{
@@ -1683,6 +2081,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, in der Regel gekennzeichnet durch frühe Entwicklung der sekundären Geschlechtsmerkmale; der Beginn der geschlechtlichen Reifung beginnt in der Regel vor dem 8. LJ bei Mädchen und vor dem 9. LJ bei Jungen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pubertas präcox"
     }],
     "property" : [{
@@ -1704,10 +2106,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ungewöhnlich späte sexuelle Reife.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Retardierte Pubertät"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verspätete Pubertät"
     }],
     "property" : [{
@@ -1729,6 +2139,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein stärkeres Wachstum als für das Alter erwartet.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wachstums akzeleration"
     }],
     "property" : [{
@@ -1750,6 +2164,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige endokrine Störungen, die als unerwünschte Ereignisse bei einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -1771,6 +2189,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch inkomplette Lähmung eines extraokulären Muskels.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Extraokuläre Muskelparese"
     }],
     "property" : [{
@@ -1792,10 +2214,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Beteiligung des Augennerven (Nervus opticus; 2. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus opticus Erkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     }],
     "property" : [{
@@ -1817,10 +2247,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Trockenheit der Hornhaut und Konjunktiven.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Xerophthalmie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "trockenes Auge"
     }],
     "property" : [{
@@ -1842,6 +2280,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch beeinträchtigte Augenlidfunktion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -1863,6 +2305,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden im Auge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -1884,6 +2330,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Blutaustritt in die Glaskörperflüssigkeit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutige Glaskörperextravasation"
     }],
     "property" : [{
@@ -1905,6 +2355,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Augeninnendruckerhöhung aufgrund einer Verlegung des Abflusses der Augenflüssigkeit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Grüner Star"
     }],
     "property" : [{
@@ -1926,10 +2380,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch partielle oder vollständige Trübung der kristallenen Linse eines oder beider Augen. Dies hat eine Verminderung der Sehschärfe und, wenn unbehandelt, letztendliche Blindheit zur Folge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Katarakt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Augenlinsentrübung"
     }],
     "property" : [{
@@ -1951,6 +2413,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Hornhaut des Auges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Keratitis"
     }],
     "property" : [{
@@ -1972,10 +2438,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch den Verlust epithelialen Gewebes in einem Bereich der Oberfläche der Hornhaut. Das ist mit Entzündungszellen in der Kornea und der vorderen Kammer verbunden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ulkus der Hornhaut"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "koroneales Ulcus"
     }],
     "property" : [{
@@ -1997,6 +2471,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, in dämmrigem Licht klar zu sehen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -2018,6 +2496,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Entzündung, Schwellung und Rötung der Bindehäute des Auges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bindehautentzündung"
     }],
     "property" : [{
@@ -2039,6 +2521,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine plötzliche oder kurze Salve von Licht(blitzen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -2060,6 +2546,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Trennung der inneren Netzhautschichten von dem darunter liegenden Pigmentepithel.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Retinaablösung"
     }],
     "property" : [{
@@ -2081,6 +2571,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen kleinen Einriss der Retina, der auftreten kann, wenn der Glaskörper sich von der Retina trennt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Retinaeinriss"
     }],
     "property" : [{
@@ -2102,10 +2596,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Scheu vor und Vermeidung von Licht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lichtscheu"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lichtüberempfindlichkeit"
     }],
     "property" : [{
@@ -2127,6 +2629,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine die Netzhaut betreffende Erkrankung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Netzhauterkrankung"
     }],
     "property" : [{
@@ -2148,10 +2654,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine die Lederhaut (Sklera) betreffende Störung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sklera Erkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lederhaut Erkrankung"
     }],
     "property" : [{
@@ -2173,14 +2687,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Schwellung der Papille (Sehnervenscheibe).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Papillenödem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sehscheibenschwellung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Papillenschwellung"
     }],
     "property" : [{
@@ -2202,6 +2728,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch exzessives Tränen der Augen; dies kann durch eine Überproduktion von Tränen oder eine behinderte Drainage des Tränengangs verursacht sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wässernde Augen"
     }],
     "property" : [{
@@ -2223,6 +2753,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Regenbogenhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Regenbogenhautentzündung"
     }],
     "property" : [{
@@ -2244,6 +2778,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch krankhafte Netzhautblutgefäße, die die Sehfähigkeit nachteilig beeinflussen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -2265,6 +2803,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch visuelle Wahrnehmung unklarer oder unscharfer Bilder.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unscharfes Sehen"
     }],
     "property" : [{
@@ -2286,6 +2828,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Augenerkrankungen, die unerwünschte Ereignisse im Rahmen einer Behandlung darstellen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -2307,14 +2853,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Aufblähung des Abdomens",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aufgetriebener Bauch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abdominale Aufblähung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchblähung"
     }],
     "property" : [{
@@ -2336,14 +2894,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Bauchraum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchschmerzen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchkrämpfe"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "abdominale Schmerzen"
     }],
     "property" : [{
@@ -2365,10 +2935,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung aus der Analregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Afterblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Analhämorrhagie"
     }],
     "property" : [{
@@ -2407,10 +2985,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotische erosive Läsion der Schleimhautoberfläche des Analkanals.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Analulkus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Analulcus"
     }],
     "property" : [{
@@ -2432,6 +3018,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Anusschleimhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anale Schleimhautentzündung"
     }],
     "property" : [{
@@ -2453,6 +3043,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess im Analbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Afternekrose"
     }],
     "property" : [{
@@ -2474,6 +3068,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Analbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Afterschmerz"
     }],
     "property" : [{
@@ -2495,10 +3093,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Analkanals.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Analverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Afterstenose"
     }],
     "property" : [{
@@ -2520,10 +3126,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Ansammlung von seröser oder blutiger Flüssigkeit im Peritonealraum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchwassersucht"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "abdominelle Flüssigkeitsansammlung"
     }],
     "property" : [{
@@ -2545,10 +3159,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Zustand exzessiven Gases im Ernährungstrakt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Flatulenz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Winde"
     }],
     "property" : [{
@@ -2570,14 +3192,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem unteren GI-Trakt (Dünndarm, Dickdarm und Anus).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Untere GI- Trakt- Blutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung distaler GI'-Trakt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Peranale Blutung"
     }],
     "property" : [{
@@ -2599,6 +3233,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Lippen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lippenentzündung"
     }],
     "property" : [{
@@ -2620,14 +3258,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Dünn- und Dickdarmes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enteritis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enterokolitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enterocolitis"
     }],
     "property" : [{
@@ -2649,6 +3299,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen dem Dickdarm und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonfistel"
     }],
     "property" : [{
@@ -2670,10 +3324,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung aus dem Dickdarm.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonhämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonblutung"
     }],
     "property" : [{
@@ -2695,18 +3357,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Verhinderung (Obstruktion) des normalen Flusses der Inhalte des Dickdarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonobstruktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Darmpassagestörungen (z. B. protrahierte Atonie, Subileus, Ileus)"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmileus"
     }],
     "property" : [{
@@ -2728,10 +3406,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Dickdarmwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonperforation"
     }],
     "property" : [{
@@ -2753,6 +3439,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Dickdarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmverengung"
     }],
     "property" : [{
@@ -2774,14 +3464,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Dickdarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonulcus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonulkus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmgeschwür"
     }],
     "property" : [{
@@ -2803,10 +3505,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte (des Dünndarms).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmmileus"
     }],
     "property" : [{
@@ -2828,6 +3538,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Dünndarmwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmdurchbruch"
     }],
     "property" : [{
@@ -2849,10 +3563,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Dünndarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmmukositis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmentzündung"
     }],
     "property" : [{
@@ -2874,6 +3596,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Dünndarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmverengung"
     }],
     "property" : [{
@@ -2895,6 +3621,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Dünndarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmulkus"
     }],
     "property" : [{
@@ -2916,6 +3646,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem Duodenum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmblutung"
     }],
     "property" : [{
@@ -2937,10 +3671,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen dem Zwölffingerdarm und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmfistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Duodenalblutung"
     }],
     "property" : [{
@@ -2962,6 +3704,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Mageninhalte durch das Duodenum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmverschluss"
     }],
     "property" : [{
@@ -2983,14 +3729,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Zwölffingerdarmwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Duodenaldurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmperforation"
     }],
     "property" : [{
@@ -3012,18 +3770,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Zwölffingerdarmes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Duodenalulcus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ulcus duodeni"
     }],
     "property" : [{
@@ -3045,6 +3819,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Zwölffingerdarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarmgeschwür"
     }],
     "property" : [{
@@ -3066,10 +3844,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch häufige und wässrige Stuhlentleerungen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Diarrhö"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Diarrhoe"
     }],
     "property" : [{
@@ -3091,6 +3877,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den reflexiven Akt des Auswerfens des Mageninhaltes durch den Mund.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Emesis"
     }],
     "property" : [{
@@ -3112,6 +3902,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen irgendeinem Teil des GI-Systems und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enterale Fistel"
     }],
     "property" : [{
@@ -3133,10 +3927,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im GI Bereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchschmerzen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "abdominelle Schmerzen"
     }],
     "property" : [{
@@ -3158,22 +3960,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Rückfluss gastrischer und/oder duodenaler Inhalte in den unteren Ösophagus. Sie ist ihrer Natur nach chronisch und in der Regel durch die Inkompetenz des unteren Speiseröhrenschließmuskels bedingt und kann zu einer Läsion der Speiseröhrenschleimhaut führen. Symptome schließen Sodbrennen und saure Magenverstimmungen / Verdauungsstörungen ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sodbrennen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenbrennen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pyrosis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Refluxösophagitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "gastroesophageal reflux disease, GERD"
     }],
     "property" : [{
@@ -3195,14 +4017,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die unvollständige Lähmung der Muskeln der Magenwand mit der Folge einer verzögerten Entleerung des Mageninhaltes in den Dünndarm.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenlähmung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenatonie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenentleerungsstörung"
     }],
     "property" : [{
@@ -3224,10 +4058,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus den Hämorrhoiden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Afterblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Analhämorrhagie"
     }],
     "property" : [{
@@ -3249,6 +4091,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Vorhandensein erweiterter Venen im Rektum und dem umgebenden Bereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -3270,6 +4116,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Harnblase und Darm.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enterovesikale Fistel"
     }],
     "property" : [{
@@ -3291,10 +4141,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem Ileum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumhämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileum Blutung"
     }],
     "property" : [{
@@ -3316,6 +4174,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen dem Ileum und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileum Fistel"
     }],
     "property" : [{
@@ -3337,10 +4199,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte des Ileums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumileus"
     }],
     "property" : [{
@@ -3362,10 +4232,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) des Ileums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unterer Dünndarmdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumdurchbruch"
     }],
     "property" : [{
@@ -3387,10 +4265,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des unteren Dünndarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Untere Dünndarmstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumverengung"
     }],
     "property" : [{
@@ -3412,6 +4298,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Ileums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumgeschwür"
     }],
     "property" : [{
@@ -3433,6 +4323,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Unfähigkeit des Ileums (des Darmes allgemein), die Inhalte zu transportieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Darmverschluss"
     }],
     "property" : [{
@@ -3454,6 +4348,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung innerhalb der Bauchhöhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraabdominale Blutung"
     }],
     "property" : [{
@@ -3475,6 +4373,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen dem Jejunum und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Obere Dünndarmfistel"
     }],
     "property" : [{
@@ -3496,6 +4398,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem Ileum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunumhämorrhagie"
     }],
     "property" : [{
@@ -3517,14 +4423,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte des Jejunums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "JejunumiIeus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunumverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileus des Jejunums"
     }],
     "property" : [{
@@ -3546,10 +4464,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) des Jejunums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunale Perforation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "oberer Dünndarmdurchbruch"
     }],
     "property" : [{
@@ -3571,6 +4497,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Jejunums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunumverengung"
     }],
     "property" : [{
@@ -3592,10 +4522,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Jejunums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunumgeschwür"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmulkus"
     }],
     "property" : [{
@@ -3617,6 +4555,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Dickdarms.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmentzündung"
     }],
     "property" : [{
@@ -3638,6 +4580,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden der Lippen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Labialer Schmerz"
     }],
     "property" : [{
@@ -3659,6 +4605,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung gekennzeichnet durch eine Blutung aus der Magenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastrische Hämorrhagie"
     }],
     "property" : [{
@@ -3680,6 +4630,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Magen und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastrische Fistel"
     }],
     "property" : [{
@@ -3718,6 +4672,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Magenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magendurchbruch"
     }],
     "property" : [{
@@ -3739,6 +4697,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Magens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenverengung"
     }],
     "property" : [{
@@ -3760,6 +4722,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Magens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastritis"
     }],
     "property" : [{
@@ -3781,10 +4747,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Magen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastrischer Schmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Oberbauchschmerz"
     }],
     "property" : [{
@@ -3806,6 +4780,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Magens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magengeschwür"
     }],
     "property" : [{
@@ -3827,10 +4805,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch unzulängliche Aufnahme von Nahrungsstoffen im Dünndarm. Symptome schließen deutliche Beschwerden, Völlegefühl und Durchfall ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Resorptionsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kurzarmsyndrom"
     }],
     "property" : [{
@@ -3852,6 +4838,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen der Mundhöhle und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -3873,6 +4863,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch verringerten Speichelfluss in der Mundhöhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Xerostomie"
     }],
     "property" : [{
@@ -3894,10 +4888,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein mulmiges Gefühl und / oder den Drang zu erbrechen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Übelkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Brechreiz"
     }],
     "property" : [{
@@ -3919,10 +4921,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung aus ösophagealen Varizen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Krampfaderblutung der Speiseröhre"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhren- Varizen- Blutung"
     }],
     "property" : [{
@@ -3944,6 +4954,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Speiseröhrenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ösophagitis"
     }],
     "property" : [{
@@ -3965,10 +4979,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung aus der Speisröhre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ösophagushämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ösophagusblutung"
     }],
     "property" : [{
@@ -3990,6 +5012,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Speiseröhre und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenfistel"
     }],
     "property" : [{
@@ -4011,6 +5037,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in der Speiseröhrenwand auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrennekrose"
     }],
     "property" : [{
@@ -4032,10 +5062,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte der Speiseröhre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenobstruktion"
     }],
     "property" : [{
@@ -4057,6 +5095,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Speiseröhrenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenperforation"
     }],
     "property" : [{
@@ -4078,6 +5120,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Speiseröhrenbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenschmerz"
     }],
     "property" : [{
@@ -4099,6 +5145,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite der Speiseröhre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenverengung"
     }],
     "property" : [{
@@ -4120,6 +5170,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche der Speiseröhrenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrengeschwür"
     }],
     "property" : [{
@@ -4141,6 +5195,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Mundschleimhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mundschleimhautentzündung"
     }],
     "property" : [{
@@ -4162,10 +5220,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses des Mageninhalts.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenileus"
     }],
     "property" : [{
@@ -4187,14 +5253,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem oberen GI-Trakt (Mundhöhle, Pharynx, Speiseröhre, und Magen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hämorrhagie des oberen GI'-Traktes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung, obere gastrointestinale (z. B. \"Streßulkus\")"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung oberer Gastro'-Intestinal'-Trakt"
     }],
     "property" : [{
@@ -4216,6 +5294,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine irreguläre und seltene oder schwierige Entleerung des Darmes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verstopfung"
     }],
     "property" : [{
@@ -4237,10 +5319,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein brennendes oder kribbelndes Empfinden der Lippen, Zunge oder dem gesamten Mund.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mundempfindungsstörungen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Geschmacksstörungen"
     }],
     "property" : [{
@@ -4262,6 +5352,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem Mund.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mundblutung"
     }],
     "property" : [{
@@ -4283,6 +5377,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Mund, an der Zunge oder den Lippen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mundschmerz"
     }],
     "property" : [{
@@ -4304,10 +5402,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verengung der lichten Weite des Pankreasganges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchspeicheldrüsenverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreasgangstenose"
     }],
     "property" : [{
@@ -4329,6 +5435,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus dem Pankreas.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchspeicheldrüsenblutung"
     }],
     "property" : [{
@@ -4367,6 +5477,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der im Pankreas auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchspeicheldrüsennekrose"
     }],
     "property" : [{
@@ -4388,6 +5502,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Pankreas.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchspeicheldrüsenentzündung"
     }],
     "property" : [{
@@ -4409,6 +5527,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung des periodontalen Zahnfleischgewebes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Periodontale Zahnfleischerkrankung"
     }],
     "property" : [{
@@ -4430,6 +5552,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess des Bauchfells.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchfellnekrose"
     }],
     "property" : [{
@@ -4451,10 +5577,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Rektums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektumentzündung"
     }],
     "property" : [{
@@ -4476,14 +5610,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Schleimhaut des Rektums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmschleimhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektumentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektale Mukositis"
     }],
     "property" : [{
@@ -4505,10 +5651,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Bluten aus der Rektumwand und Ausfluss aus dem Anus.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektale Blutung"
     }],
     "property" : [{
@@ -4530,6 +5684,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Rektum und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmfistel"
     }],
     "property" : [{
@@ -4551,10 +5709,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in der Rektumwand auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmnekrose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Reaktale Nekrose"
     }],
     "property" : [{
@@ -4576,10 +5742,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte im Rektum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektumverschluss"
     }],
     "property" : [{
@@ -4601,6 +5775,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Rektum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmschmerz"
     }],
     "property" : [{
@@ -4622,14 +5800,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Rektumwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmperforation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "rektale Perforation"
     }],
     "property" : [{
@@ -4651,14 +5841,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Rektums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektumstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektaleverengung"
     }],
     "property" : [{
@@ -4680,10 +5882,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotisch erosive Läsion der Schleimhautoberfläche des Rektums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumulkus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Enddarmgeschwür"
     }],
     "property" : [{
@@ -4705,6 +5915,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung im retroperitonealen Bereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Retroperitoneale Hämorrhagie"
     }],
     "property" : [{
@@ -4726,6 +5940,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Schwierigkeit beim Schlucken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dysphagie"
     }],
     "property" : [{
@@ -4764,6 +5982,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Speicheldrüsenganges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzündung des Speichelganges"
     }],
     "property" : [{
@@ -4785,6 +6007,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Unfähigkeit, den Austritt von Stuhl aus dem Rektum zu kontrollieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fäkalinkontinenz"
     }],
     "property" : [{
@@ -4806,6 +6032,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch ein subjektiv-berichtetes unangenehmes Völlegefühl im Bauchraum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gefühl des Aufgeblähtsein"
     }],
     "property" : [{
@@ -4827,14 +6057,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung des Zökums.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzündung des Blinddarms"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzündung des Zökums"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akute Zökumentzündung"
     }],
     "property" : [{
@@ -4856,6 +6098,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein unangenehmes, oft schmerzhaftes Gefühl im Magen, das von einer Verdauungsbehinderung herrührt; Symptome schließen Brennen im Magen, Völlegefühl, Sodbrennen, Übelkeit und Erbrechen ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dyspepsie"
     }],
     "property" : [{
@@ -4877,6 +6123,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen krankhaften Prozess, der Zähne (Zahnentwicklung), auftretend während der Zahnentwicklung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zahnbildungsstöhrung"
     }],
     "property" : [{
@@ -4898,6 +6148,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Zahnfleischbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gingivaschmerz"
     }],
     "property" : [{
@@ -4919,6 +6173,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den Zerfall eines Zahnes, bei dem er aufweicht, sich verfärbt und / oder porös wird.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -4940,6 +6198,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden in einem Zahn.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -4961,6 +6223,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Veränderung des Tones oder der Farbe des Zahnes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -4982,14 +6248,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Blutung aus dem Zökum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blinddarmblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zäckumblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Caecumblutung"
     }],
     "property" : [{
@@ -5011,6 +6289,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende GI-Störungen oder Erkrankungen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -5032,6 +6314,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Brustkorb, ohne Bezug zu einer Herzkrankheit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Brustschmerz nicht herzbedingt"
     }],
     "property" : [{
@@ -5053,10 +6339,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine anormale Reaktionsbereitschaft auf Reize oder eine physiologische Erregung; kann in Reaktion auf Schmerz, Angst, einem Medikament, einer emotionalen Situation oder einem medizinischen Umstand auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Irritabilität"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erregung"
     }],
     "property" : [{
@@ -5078,18 +6372,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Auslaufen einer pharmakologischen oder biologischen Substanz vom Infusionsort in das umgebende Gewebe. Zeichen und Symptome schließen Induration, Rötung, Schwellung, Brennen und deutliche Beschwerden am Infusionsort ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infusionsflüssigkeitsaustritt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutaustritt aus Gefäß am Infusionsort"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Paravasation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Paravasat am Infusionsort"
     }],
     "property" : [{
@@ -5111,10 +6421,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßiger Flüssigkeitsansammlung in den oberen oder unteren Extremitäten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gliederödem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ödem Extremitäten"
     }],
     "property" : [{
@@ -5136,22 +6454,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Zustand allgemeiner Schwäche mit betonter Unfähigkeit, genügend Energie für die Verrichtungen des täglichen Lebens zu sammeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erschöpfung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abgeschlagenheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Müdigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Energielosigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwäche"
     }],
     "property" : [{
@@ -5173,6 +6511,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Erhöhung der Körpertemperatur über die obere Grenze des Normalen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erhöhte Körpertemperatur"
     }],
     "property" : [{
@@ -5194,6 +6536,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Schwierigkeiten beim Gehen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gangstörung"
     }],
     "property" : [{
@@ -5215,10 +6561,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßiger Flüssigkeitsansammlung in Gesichtsgewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Faziales Ödem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gesichtsschwellung"
     }],
     "property" : [{
@@ -5240,14 +6594,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden im Gesicht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fazialisschmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus facialis Schmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Facialischmerz"
     }],
     "property" : [{
@@ -5269,6 +6635,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Gruppe von Symptomen ähnlich wie sie bei Patienten mit Grippe beobachtet werden. Dies schließt Fieber, Frösteln, Körperschmerzen, Krankheitsgefühl; Appetitverlust und trockenen Husten ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Grippesymptome"
     }],
     "property" : [{
@@ -5290,6 +6660,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßiger Flüssigkeitsansammlung am Hals.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Halsschwellung"
     }],
     "property" : [{
@@ -5311,6 +6685,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine heftige unerwünschte Reaktion gegenüber Infusion mit einer pharmakologischen oder biologischen Substanz.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infusionsbedingte Reaktion"
     }],
     "property" : [{
@@ -5332,10 +6710,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch allgemeines Unwohlsein und Unbehagen, Gefühl der Indisponiertheit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Malaise"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unwohlsein"
     }],
     "property" : [{
@@ -5357,6 +6743,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine fortschreitende Verschlechterung der Lungen-, Leber-, Nieren- und Gerinnungsvorgänge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Versagen mehrerer Organe"
     }],
     "property" : [{
@@ -5378,6 +6768,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beendigung des Lebens während der ersten 28 Tage des Lebens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "SIDS"
     }],
     "property" : [{
@@ -5399,6 +6793,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßiger Flüssigkeitsansammlung an einem spezifischen anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ödem, örtliches"
     }],
     "property" : [{
@@ -5420,10 +6818,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßiger Flüssigkeitsansammlung im Bereich des Körperstammes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Flüssigkeitseinlagerung im Körperstamm"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wassereinlagerung"
     }],
     "property" : [{
@@ -5445,10 +6851,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine unerwartete Beendigung des Lebens, die keinem CTCAE-Begriff mit dem Grad 5 zugeordnet werden kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unerwarteter Tod"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "plötzliches Ableben/ Sterben"
     }],
     "property" : [{
@@ -5470,6 +6884,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine heftige Reaktion (in der Regel immunologisch) am Injektionsort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -5491,14 +6909,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden, Pein oder Qual.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Qual"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pein"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Algesie"
     }],
     "property" : [{
@@ -5520,6 +6950,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Gefühl von Kälte, die oft eine physiologische Reaktion auf Schwitzen nach Fieber kennzeichnet.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Frösteln mit Muskelzitten"
     }],
     "property" : [{
@@ -5541,10 +6975,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Beendigung des Lebens,  welche nicht zu einem CTCAE-Begriff, assoziiert mit Grad 5, zugeordnet werden kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ableben, n.n.b."
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sterben, n.n.b."
     }],
     "property" : [{
@@ -5566,6 +7008,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine anormal niedrige Körpertemperatur. Intervention ist erforderlich, wenn Körpertemperatur 35°C oder darunter.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypothermie"
     }],
     "property" : [{
@@ -5587,6 +7033,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende allgemeine Störungen oder Erkrankungen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -5608,10 +7058,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen den Gallengängen und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenfistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallengangfistel"
     }],
     "property" : [{
@@ -5633,6 +7091,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung, die die Gallenblase betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cholezystitis"
     }],
     "property" : [{
@@ -5654,6 +7116,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen der Gallenblase und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cholezystische Fistel"
     }],
     "property" : [{
@@ -5692,6 +7158,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte der Gallenblase.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenblasenverschluss"
     }],
     "property" : [{
@@ -5713,6 +7183,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Gallenblasenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenblasendurchbruch"
     }],
     "property" : [{
@@ -5734,6 +7208,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl deutlicher Beschwerden in der Gallenblasenregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenblasenkoliken"
     }],
     "property" : [{
@@ -5755,6 +7233,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Perforation (Ruptur) der Wand des extra oder intrahepatischen Gallengangs.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallengangdruchbruch"
     }],
     "property" : [{
@@ -5776,6 +7258,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der lichten Weite des Gallenganges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallengangverengung"
     }],
     "property" : [{
@@ -5797,6 +7283,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Blutung aus der Leber.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hepatische Hämorrhagie"
     }],
     "property" : [{
@@ -5818,6 +7308,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der im Leberparenchym auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hepatische nekrose"
     }],
     "property" : [{
@@ -5839,6 +7333,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch das Gefühl deutlicher Beschwerden in der Leberregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hepatischer Schmerz"
     }],
     "property" : [{
@@ -5860,6 +7358,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Unfähigkeit der Leber, die chemischen Substanzen des Körpers zu verstoffwechseln. Laborergebnisse zeigen anormale Ammoniak-, Bilirubin-, Milchsäure-, Dehydrogenase- und alkalische Phosphatasewert.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hepatisches Versagen"
     }],
     "property" : [{
@@ -5881,6 +7383,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Bildung eines Thrombus (Blutgerinnsels) in der Pfortader.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pfortadergerinnsel"
     }],
     "property" : [{
@@ -5902,6 +7408,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Erhöhung des Blutdrucks im portalen venösen System.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pfortaderhochdruck"
     }],
     "property" : [{
@@ -5923,6 +7433,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende hepatobiliäre Störung oder Erkrankung, die als unerwünschtes Ereignis im Rahmen einer Behandlung auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -5944,14 +7458,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine unerwünschte lokale oder allgemeine Reaktion durch Exposition gegenüber einem Allergen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Überempfindlichkeitsreaktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Allergische Reaktion ohne Schocksymptomatik"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Transfusionszwischenfall"
     }],
     "property" : [{
@@ -5973,10 +7499,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine akute entzündliche Reaktion aufgrund der Freisetzung von Histamin und Histaminähnlichen Substanzen aus Mastzellen, die eine immunologische Überempfindlichkeitsreaktion verursacht. Klinisch präsentiert sie sich mit Atemschwierigkeiten, Schwindel, Hypotension, Zyanose und Bewußtlosigkeit; kann zum Tode führen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anaphylaktischer Schock"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Transfusionszwischenfall"
     }],
     "property" : [{
@@ -5998,14 +7532,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Funktionsverlust oder Gewebezerstörung eines Organs oder mehrerer Organe, entstehend durch humorale oder zelluläre Immunreaktionen eines Individuums zu seinen eigenen Gewebebestandteilen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Autoimmunerkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Autoimmunreaktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "AIR"
     }],
     "property" : [{
@@ -6027,6 +7573,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Überempfindlichkeit verzögerten Typs gegenüber fremden Eiweissen aus tierischen Seren. Sie tritt ca. sechs bis 21 Tage nach der Anwendung des fremden Antigens auf. Symptome schließen Fieber, Gelenkschmerzen, Muskelschmerzen, Hautausschläge, Lymphadenopathien, deutliche Thoraxbeschwerden und Luftnot ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Überempfindlichkeit vom verzögerter Typ"
     }],
     "property" : [{
@@ -6048,6 +7598,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Übelkeit, Kopfschmerz, Tachykardie, Hypotonie, Hautausschlag und Kurzatmigkeit, verursacht durch Freisetzung von Zytokinen aus den Zellen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zytokinfreisetzungssyndrom"
     }],
     "property" : [{
@@ -6069,6 +7623,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen oder Erkrankungen des Immunsystems, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -6090,10 +7648,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die abdominelle Höhle betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchinfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraabdomineller Abszess"
     }],
     "property" : [{
@@ -6115,6 +7681,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Analbereich und das Rektum betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektoanale Infektion"
     }],
     "property" : [{
@@ -6136,10 +7706,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine akute Entzündung, die die Appendix  vermiformen betrifft, verursacht durch ein pathogenes Agens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wurmfortsatzentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blinddarmentzündung"
     }],
     "property" : [{
@@ -6161,10 +7739,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine akute Entzündung der  Appendix vermiformen, verursacht durch ein pathogenes Agens, mit gangränösen Veränderungen, die in einer Ruptur der Appendixwand resultieren. Die Appendixwandruptur verursacht die Freisetzung der entzündlichen und bakteriellen Inhalte aus dem Wurmfortsatzlumen in die abdominelle Höhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wurmfortsatzperforation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Perforierte Wurmfortsatzentzündung"
     }],
     "property" : [{
@@ -6186,10 +7772,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der eine Arterie betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Arterienentzündung, infektiös"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Arterienentzündung"
     }],
     "property" : [{
@@ -6211,6 +7805,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Augen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Augenentzündung"
     }],
     "property" : [{
@@ -6232,14 +7830,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Beckenhöhle umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Beckenentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess, intraabdominaler"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "pelvine Infektion"
     }],
     "property" : [{
@@ -6261,10 +7871,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Harnblase betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zystitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cystitis"
     }],
     "property" : [{
@@ -6286,10 +7904,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Mamma betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mammaentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mastitis"
     }],
     "property" : [{
@@ -6311,6 +7937,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Bronchien betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchitis, infektiöse"
     }],
     "property" : [{
@@ -6332,6 +7962,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Dünndarm betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmentzündung, infektiös"
     }],
     "property" : [{
@@ -6353,10 +7987,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Duodenum betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zwölffingerdarminfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Duodenalinfektion"
     }],
     "property" : [{
@@ -6378,6 +8020,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Eierstöcke betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterentzündung"
     }],
     "property" : [{
@@ -6399,6 +8045,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Innenstruktur des Auges umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Endophthalmitis"
     }],
     "property" : [{
@@ -6420,14 +8070,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Gehirngewebe betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Enzephalitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirninfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnentzündung"
     }],
     "property" : [{
@@ -6449,10 +8111,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Gallenblase betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion der Gallenblase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenblasenentzündung"
     }],
     "property" : [{
@@ -6474,10 +8144,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Gallengangstrakt umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion des biliären Traktes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Cholangitis"
     }],
     "property" : [{
@@ -6499,14 +8177,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die uterine Zervix betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Cervicitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zervixinfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zervizitis"
     }],
     "property" : [{
@@ -6528,6 +8218,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das äußere Ohr und den Ohrkanal umfasst. Beitragende Faktoren schließen übermäßige Wasserexposition (Badeotitis) und Schnitte im Ohrkanal ein. Symptome schließen Völlegefühl, Jucken, Schwellung und deutliche Beschwerden im Ohr und Ohrausfluss ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Außenohrentzündung"
     }],
     "property" : [{
@@ -6549,6 +8243,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Gebrauch eines medizinischen Gerätes betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -6570,6 +8268,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Harnröhre betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Urethritis"
     }],
     "property" : [{
@@ -6591,14 +8293,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Urintrakt, am häufigsten die Blase und die Urethra, umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnwegsinfekt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion der ableitenden Harnwege"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnröhrenentzündung"
     }],
     "property" : [{
@@ -6620,14 +8334,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Haut betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Dermatitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "HautInfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Herpes Zoster"
     }],
     "property" : [{
@@ -6649,10 +8375,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der einen Kopfnerven betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kopfnerventzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     }],
     "property" : [{
@@ -6674,14 +8408,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Gehirn und Rückenmarkgewebe umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Encephalomyelitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ZNS Infektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion des zentralen Nervensystems"
     }],
     "property" : [{
@@ -6703,6 +8449,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Augenhornhaut betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Korneale Infektion"
     }],
     "property" : [{
@@ -6724,6 +8474,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die oberen Luftwege betrifft (Nase, Nebenhöhlen, Pharynx, Larynx oder Trachea).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion der oberen Luftwege"
     }],
     "property" : [{
@@ -6745,10 +8499,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die endokardiale Schicht (Innenhaut) des Herzens betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Herzinnenhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Endocarditis"
     }],
     "property" : [{
@@ -6770,6 +8532,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine Entzündung des Dünn- und Dickdarms gekennzeichnet ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Darmentzündung"
     }],
     "property" : [{
@@ -6791,10 +8557,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der sekundär durch Kathetergebrauch entsteht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess in einem Drainagekanal"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess in einem Katheterkanal"
     }],
     "property" : [{
@@ -6816,14 +8590,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Knochen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ostitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Osteitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Osteomyelitis"
     }],
     "property" : [{
@@ -6845,6 +8631,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Konjunktiven betrifft. Klinische Manifestationen umfassen rosa oder rote Farbe in den Augen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Augenbindehautentzündung"
     }],
     "property" : [{
@@ -6866,10 +8656,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Leber betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hepatische Infektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leber Infektion"
     }],
     "property" : [{
@@ -6891,14 +8689,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Skelettmuskeln betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion Skelettmuskulatur"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Skelettmuskelinfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Skelettmuskulaturentzündung"
     }],
     "property" : [{
@@ -6920,10 +8730,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der ein Gelenk betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Arthritis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gelenkentzündung"
     }],
     "property" : [{
@@ -6945,6 +8763,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Kehlkopf betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Laryngitis"
     }],
     "property" : [{
@@ -6966,6 +8788,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Lippen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Labiale Infektion"
     }],
     "property" : [{
@@ -6987,18 +8813,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Lungen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Pneumonie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Lungenentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pneumonie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess, intrathorakaler"
     }],
     "property" : [{
@@ -7020,6 +8862,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Lymphknoten betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Lymphdrüsenentzündung"
     }],
     "property" : [{
@@ -7041,18 +8887,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Mediastinum umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mediastinale Infektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mediastinalinfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mediastinitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess intraabdominaler oder intrathorakaler"
     }],
     "property" : [{
@@ -7091,6 +8953,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Milz betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Splenitis"
     }],
     "property" : [{
@@ -7112,6 +8978,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der einen Nagel betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Nagelentzündung"
     }],
     "property" : [{
@@ -7133,6 +9003,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Mittelohr betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Otitis media"
     }],
     "property" : [{
@@ -7154,6 +9028,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der eine Schleimhautoberfläche betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schleimhautinfektion"
     }],
     "property" : [{
@@ -7192,10 +9070,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Speiseröhre betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhreninfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "infektiöse Speiseröhrenentzündung"
     }],
     "property" : [{
@@ -7217,10 +9103,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Pankreas betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreatitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreasentzündung"
     }],
     "property" : [{
@@ -7242,10 +9136,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen Ausschlag, bestehend aus Papeln (kleine, erhabene Pickeln) und Pusteln (mit Eiter gefüllte Pusteln), typischerweise im Gesicht, Haarbereich und oberen Brustkorb und Rücken. Anders als Akne, zeigt dieser Ausschlag sich nicht mit Mittessern und kann mit juckenden oder empfindlichen Läsionen symptomatisch sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eitriger Hautausschlag"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eitriger Ausschlag"
     }],
     "property" : [{
@@ -7267,10 +9169,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Weichgewebe um den Nagel herum umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nagelbettentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nagelfalzentzündung"
     }],
     "property" : [{
@@ -7292,6 +9202,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Penis betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Penisentzündung, infektiös"
     }],
     "property" : [{
@@ -7313,6 +9227,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der periphere Nerven betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion eines peripheren Nerven"
     }],
     "property" : [{
@@ -7334,6 +9252,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung gekennzeichnet durch einen infektiösen Prozess, der die Augenhöhle betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Augenhöhleninfektion"
     }],
     "property" : [{
@@ -7355,14 +9277,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung gekennzeichnet durch einen infektiösen Prozess, der das Bauchfell betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Peritonitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "peritonealer Abszess"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Peritonitis"
     }],
     "property" : [{
@@ -7384,6 +9318,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der den Rachen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenentzündung"
     }],
     "property" : [{
@@ -7405,14 +9343,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Pleura involviert.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Pleuritis (einschließlich Rip'-penfell, Brustfell, Lungenfell, Pleurahöhle)"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pleuraempyem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "pleuraler Abszess"
     }],
     "property" : [{
@@ -7519,14 +9469,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, die durch das Vorhandensein pathogener Mikroorganismen im Blutstrom gekennzeichnet ist, was eine schnell fortschreitende systemische Reaktion verursacht, die zu einem Schock führen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutvergiftung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "septischer Schock"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöser Transfusionszwischenfall"
     }],
     "property" : [{
@@ -7548,6 +9510,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Schleimhäute der Nasennebenhöhlen betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nasennebenhöhlenentzündung"
     }],
     "property" : [{
@@ -7569,14 +9535,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Skrotum betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Skrotumentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hodensackinfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "skrotale Infektion"
     }],
     "property" : [{
@@ -7598,14 +9576,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der ein Stoma (chirurgisch erzeugte Öffnung an der Körperoberfläche) betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stomainfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion Stomaregion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektion im Stomabereich"
     }],
     "property" : [{
@@ -7627,10 +9617,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Luftröhre betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhreninfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhrenentzündung"
     }],
     "property" : [{
@@ -7652,6 +9650,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen viralen pathologischen Prozess, der das Leberparenchym betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Virale Hepatitis"
     }],
     "property" : [{
@@ -7673,6 +9675,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Endometrium betrifft. Er kann sich auf das Myometrium und parametriale Gewebe ausdehnen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gebärmutterinfektion"
     }],
     "property" : [{
@@ -7694,18 +9700,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Vagina betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Vaginitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginaentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginalentzündung"
     }],
     "property" : [{
@@ -7727,14 +9749,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der die Vulva betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Vulvitis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vulvaentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "infektiöse Schamlippenentzündung"
     }],
     "property" : [{
@@ -7756,6 +9790,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der Weichgewebe betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichteilgewebeinfektion"
     }],
     "property" : [{
@@ -7777,6 +9815,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen infektiösen Prozess, der eine Wunde betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess, subfaszialer"
     }],
     "property" : [{
@@ -7798,6 +9840,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Zahnfleisch betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Infektiöse Zahnfleischentzündung"
     }],
     "property" : [{
@@ -7819,6 +9865,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der einen Zahn betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulpitis"
     }],
     "property" : [{
@@ -7840,14 +9890,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen infektiösen Prozess, der das Zökum betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blinddarminfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zökuminfektion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Coecalinfektion"
     }],
     "property" : [{
@@ -7869,6 +9931,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige zu spezifizierende Infektionen oder Infestationen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -7890,10 +9956,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Aortenverletzung/Schädigung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aortenschädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verletzung der Aorta"
     }],
     "property" : [{
@@ -7915,14 +9989,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Arterien Verletzung/Schädigung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aortenschaden"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verletzung einer Arterie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Arterienschädigung"
     }],
     "property" : [{
@@ -7944,10 +10030,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer akuten Hautentzündung, verursacht durch Medikamente, speziell Chemotherapeutika, Wochen oder Monate nach Radiotherapie. Die Entzündungsreaktion ist auf die vorher bestrahlte Haut begrenzt und die Symptome verschwinden nach dem Absetzen des pharmazeutischen Agens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "dermatitische Recall'-Reaktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Radiologische Recall'-Reaktion"
     }],
     "property" : [{
@@ -7969,10 +10063,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund von Gallenflüssigkeitsaustritt aufgrund des Versagens der Gallenanastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Biliäres Anastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gallenanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -7994,14 +10096,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dickdarmanastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonanastomoseninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kolonleck"
     }],
     "property" : [{
@@ -8023,18 +10137,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen) im Dünndarm.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dünndarmanastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Duodenalstumpf"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jejunumstumpf"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileumstumpfinsuffizienz"
     }],
     "property" : [{
@@ -8056,10 +10186,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer Eileiteranastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tuba uterina / fallopiiinsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiteranastomosenleck"
     }],
     "property" : [{
@@ -8081,14 +10219,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Eileiterwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterruptur"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tuba uterina/fallopiiperforation"
     }],
     "property" : [{
@@ -8110,6 +10260,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der traumatischen Verletzung eines Knochens, durch den die Kontinuität des Knochens unterbrochen ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Knochenbruch"
     }],
     "property" : [{
@@ -8131,10 +10285,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer Magenanastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenanastomoseninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magenanastomosenleck"
     }],
     "property" : [{
@@ -8156,10 +10318,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer gastrointestinalen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastrointestinales"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anastomosenleck"
     }],
     "property" : [{
@@ -8181,10 +10351,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund eines nekrotischen Prozesses, der in (an) einem gastrointestinalen Stoma auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Komplikation GI- Stomaanlage"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "GI- satomakomplikation"
     }],
     "property" : [{
@@ -8206,10 +10384,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verengung des gastrointestinalen Stoma (chirurgisch hergestellte Öffnung an der Körperoberfläche).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verengung gastrointestinales Stoma"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "GI- Stomaanlagenverengung"
     }],
     "property" : [{
@@ -8231,6 +10417,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund eines vorher nicht dokumentierten Problems in Bezug auf den vaskulären Zugangsort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Komplikation beim Gefäßzugang"
     }],
     "property" : [{
@@ -8252,10 +10442,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund von Urinaustritt aufgrund des Versagens einer Harnblasenanastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen.)",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnblasenanastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anastomoseninsuffizienz ableitende Harnwege"
     }],
     "property" : [{
@@ -8277,6 +10475,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer traumatischen Verletzung des Handgelenks, bei dem die Kontinuität eines Handgelenkknochens unterbrochen ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Handgelenksbruch"
     }],
     "property" : [{
@@ -8298,10 +10500,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer ureteralen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnleiteranastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ureteranastomoseninsuffizien"
     }],
     "property" : [{
@@ -8323,10 +10533,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer urethralen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urethrales Anastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urethraanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -8348,10 +10566,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer traumatischen Verletzung der Hüfte, durch den die Kontinuität entweder des Hüftkopfes, des Hüfthalses, des intertrochantären oder subtrochantären Bereiches gebrochen ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hüftbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schenkelhalsfraktur"
     }],
     "property" : [{
@@ -8373,10 +10599,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund des Austritts von Inhalt an einem intestinalen Stoma (chirurgische hergestellte Öffnung an der Körperoberfläche).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anastomoseninsuffizienz Enterostomie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Komplikation einer intestinalen Stomaanlage"
     }],
     "property" : [{
@@ -8398,10 +10632,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund eines intestinalen Stomavorfalls (chirurgisch hergestellte Öffnung an der Körperoberfläche) über das Niveau der Bauchoberfläche.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vorfall des künstlichen Darmausganges"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vorfall / Prolaps intestinale Stomaanlage"
     }],
     "property" : [{
@@ -8423,10 +10665,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte eines intestinalen Stoma.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ausflussbehinderung / Verschluss intestinales Stoma"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stomaausflussbehinderung"
     }],
     "property" : [{
@@ -8448,10 +10698,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund eines Blutaustritts aus einem intestinalen Stoma.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intestinale Stomahämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stomablutungskomplikation"
     }],
     "property" : [{
@@ -8473,10 +10731,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung einer Arterie während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schlagaderverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Arterienschädigung, intraoperativ"
     }],
     "property" : [{
@@ -8498,6 +10764,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer unkontrollierten Blutung während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Hämorrhagie"
     }],
     "property" : [{
@@ -8519,10 +10789,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verletzung/Schädigung des Herzens während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative kardiale Verletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Herzschädigung"
     }],
     "property" : [{
@@ -8544,10 +10822,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung / Schädigung einer endokrinen Drüse während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Drüsenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Drüsenschädigung"
     }],
     "property" : [{
@@ -8569,10 +10855,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des gastrointestinalen Systems während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Darmverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Darmschädigung"
     }],
     "property" : [{
@@ -8594,10 +10888,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Mammaparenchyms während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Brustverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Mammaschädigung"
     }],
     "property" : [{
@@ -8619,10 +10921,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Ohres während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Ohrschädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative aurikuläre Verletzung"
     }],
     "property" : [{
@@ -8644,10 +10954,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des hepatischen Parenchyms und/oder der Gallengänge während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Verletzung der Leber und/oder Gallenwege"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "i. o. hepatobiliäre Schädigung"
     }],
     "property" : [{
@@ -8669,6 +10987,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Kopfes und Halses während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schädigung im Bereich des Kopfes / Halses"
     }],
     "property" : [{
@@ -8690,6 +11012,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des muskuloskelettären Systems während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Muskel- / Skelettschädigung"
     }],
     "property" : [{
@@ -8711,10 +11037,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Nervensystems während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Nervenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Nervenschädigung"
     }],
     "property" : [{
@@ -8736,10 +11070,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung / Schädigung des Auges während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Augenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "i. o. Augenschädigung"
     }],
     "property" : [{
@@ -8761,10 +11103,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung der Niere während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Nierenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Nierenschädigung"
     }],
     "property" : [{
@@ -8786,10 +11136,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung der Reproduktionsorgane während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schädigung im Bereich des Reproduktionstraktes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Genitalverletzung"
     }],
     "property" : [{
@@ -8811,10 +11169,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Atemsystems während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schädigung der Respirationsorgane"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Atemwegsverletzung"
     }],
     "property" : [{
@@ -8836,18 +11202,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung der Haut während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Hautschädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kutane Verletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kutisverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kutisschädigung"
     }],
     "property" : [{
@@ -8869,6 +11251,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung der Milz während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Milzverletzung"
     }],
     "property" : [{
@@ -8890,10 +11276,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung des Harnsystems während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schädigung der ableitenden Harnwege"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "i. o. Schädigung des Harntraktes"
     }],
     "property" : [{
@@ -8915,10 +11309,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung einer Vene während einer chirurgischen Prozedur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Intraoperative Schädigung einer Vene"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "intraoperative Schädigung venöses System"
     }],
     "property" : [{
@@ -8940,14 +11342,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verletzung/Schädigung der Jugularvene (Drosselvene).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Drosselvenenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "V. jugularisVerletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Jugularvenenschädigung"
     }],
     "property" : [{
@@ -8969,14 +11383,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verletzung/Schädigung der Karotisarterie (A. carotis).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Halsschlagaderverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Halsschlagader schädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Carotisverletzung"
     }],
     "property" : [{
@@ -8998,6 +11424,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund eines Knöchelgelenksschadens, gekennzeichnet durch einen Bruch des ununterbrochenen Zusammenhangs (Kontinuität) der Knöchelbeine. Symptome schließen deutliche Beschwerden, Schwellung und Bewegungsschwierigkeiten des betroffenen Beines und Fußes ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Knöchelbruch"
     }],
     "property" : [{
@@ -9019,6 +11449,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Blutung aus der Luftröhre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Trachealblutung"
     }],
     "property" : [{
@@ -9040,10 +11474,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Blockierung des Lumens der Trachea.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tracheale Obstruktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhrenverschluss"
     }],
     "property" : [{
@@ -9065,10 +11507,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer pankreatischen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreasanastomoseninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreasanastomosenleck"
     }],
     "property" : [{
@@ -9090,6 +11540,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer pharyngealen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pharynxanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -9111,10 +11565,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Blutung, die nach einer chirurgischen Prozedur auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Postoperative Hämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nachblutung, a. n. e."
     }],
     "property" : [{
@@ -9136,6 +11598,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer vorher nicht dokumentierten Problems, das nach einer Thoraxprozedur auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "p. o. Komplikation bei Thoraxprozedur"
     }],
     "property" : [{
@@ -9157,10 +11623,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Weichgewebe oder Knochenverletzung, gekennzeichnet durch Einsickern von Blut in das umgebende Gewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Prellung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kontusion"
     }],
     "property" : [{
@@ -9182,10 +11656,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund des Austritts von Urin aufgrund des Versagens einer Nierenanastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Renales Anastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nierenanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -9207,10 +11689,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer rektalen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektales Anastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rektumanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -9232,6 +11722,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer Samenleiteranastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vas deferens Anastomoseninsuffizienz/leck"
     }],
     "property" : [{
@@ -9253,10 +11747,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund Versagens einer Samenstranganastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Samenstranganastomosenleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Funiculus spermaticusinsuffizienz"
     }],
     "property" : [{
@@ -9278,6 +11780,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer tumorähnlichen Ansammlung von Serum in Geweben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -9299,14 +11805,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer kutanen Entzündungsreaktion, die aufgrund einer Exposition gegenüber einem biologisch effektiven Niveau ionisierender Strahlung auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Epitheliolyse"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kontaktblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erythem"
     }],
     "property" : [{
@@ -9328,10 +11846,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens der Ösophagusanastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ösophageale Anastomoseninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Speiseröhrenanastomosenleck"
     }],
     "property" : [{
@@ -9353,10 +11879,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene, entzündliche und nekrotischerosive Läsion der jejunalen Schleimhautoberfläche in der Nähe der Anastomosenlokalisation nach Anlage einer Gastroenterostomie.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stomageschwür"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gastroenterostomieulcus"
     }],
     "property" : [{
@@ -9378,6 +11912,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer plötzlichen Bewegung nach unten, gewöhnlich mit dem Resultat einer Verletzung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fall"
     }],
     "property" : [{
@@ -9399,10 +11937,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Blutung am Ort der Tracheostomie.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tracheostomahämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung im Bereich des Tracheostoma"
     }],
     "property" : [{
@@ -9424,10 +11970,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Urostomaverlagerung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomavorfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vorfall künstlicher Harnausgang"
     }],
     "property" : [{
@@ -9449,10 +12003,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Blutung am Ort des Urostomas.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomahämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung im Bereich des  Urostomas"
     }],
     "property" : [{
@@ -9474,14 +12036,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund des Austritts von Inhalt aus einem Urostoma.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnausgangsinsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomakomplikation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomabehinderung"
     }],
     "property" : [{
@@ -9503,14 +12077,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Obstruktion eines Urostomas.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomabehinderung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomaverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomablockade"
     }],
     "property" : [{
@@ -9532,14 +12118,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verengung des Urostomas.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnausgangsinsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomaverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urostomaabflusskomplikation"
     }],
     "property" : [{
@@ -9561,10 +12159,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer uterinen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anastomosenleck des Uterus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterusanastomoseninsuffizienz"
     }],
     "property" : [{
@@ -9586,14 +12192,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Uteruswand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterusdurchbruch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterusruptur"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterusperforation"
     }],
     "property" : [{
@@ -9615,10 +12233,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Undichtigkeit aufgrund des Versagens einer vaginalen Anastomose (chirurgische Verbindung zweier getrennter anatomischer Strukturen).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginaanastomoseninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginales Anastomosenleck"
     }],
     "property" : [{
@@ -9640,10 +12266,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verletzung/Schädigung der Vena cava superior (obere Hohlvene).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Oberen Hohlvenenschädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vena cavasuperior Verletzung"
     }],
     "property" : [{
@@ -9665,10 +12299,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Verletzung/Schädigung einer Vene.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Venenschädigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Venenschaden"
     }],
     "property" : [{
@@ -9690,6 +12332,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer beschädigten Integrität einer anatomischen Lokalisation durch eine unerwünschte thermische Einwirkung. Verbrennungen können durch Exposition gegenüber chemischen Substanzen, direkter Hitze, Elektrizität, Flammen und Strahlung verursacht werden. Das Ausmaß der Schädigung hängt von der Dauer und Intensität der Exposition und der Zeit bis zur Verfügungstellung der Intervention ab.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thermische Schädigung"
     }],
     "property" : [{
@@ -9711,10 +12357,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer Verletzung/Schädigung der Vena cava inferior (untere Hohlvene).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Untere Hohlvenenverletzung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vena Cava inferior Schädigung"
     }],
     "property" : [{
@@ -9736,6 +12390,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer traumatischen Verletzung der Wirbelsäule, bei der die Kontinuität eines Wirbelknochens unterbrochen ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Spinale Fraktur"
     }],
     "property" : [{
@@ -9757,10 +12415,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Entwicklung eines neuen Problems am Ort einer bestehenden Wunde.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wundheilungsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abszess, subfaszial"
     }],
     "property" : [{
@@ -9782,18 +12448,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund des Auseinanderweichens der angenäherten (zusammengehörigen) Ränder einer chirurgischen Wunde.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Auseinanderweichen der Wundränder"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Platzbauch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nahtinsuffizienz, a. n. e."
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wundheilungsstörung, s. c."
     }],
     "property" : [{
@@ -9815,6 +12497,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Verletzungen, Vergiftungen und/oder prozedurale Komplikationen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -9836,18 +12522,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen erniedrigten Spiegel von ACTH (Corticotropin) in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Corticotropin"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Adrenocorticotropin"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Adrenocorticotropes Hormon"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ACTH erniedrigt"
     }],
     "property" : [{
@@ -9869,10 +12571,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine anormales Labortestergebnis, bei dem die partielle Thromboplastinzeit größer als der Kontrollwert gefunden wird. Als ein möglicher Indikator einer Koagulopathie kann eine verlängerte partielle Thromboplastinzeit (PTT) bei verschiedenen Störungen und Krankheiten auftreten, sowohl primär als auch verbunden mit einer Intervention.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "PTT"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Partielle Thromboplastinzeit verlängert"
     }],
     "property" : [{
@@ -9894,14 +12604,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erhöhung des Spiegels der Alanin-Aminotransferase in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ALAT"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ALT"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "GPT erhöht"
     }],
     "property" : [{
@@ -9923,6 +12645,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erhöhung des Spiegels der Alkalischen Phosphatase in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "AP erhöht"
     }],
     "property" : [{
@@ -9944,6 +12670,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erhöhung des Spiegels der Aspartat-Aminotransferase in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "AST, GOT erhöht"
     }],
     "property" : [{
@@ -9965,10 +12695,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erhöhung des Spiegels von Antidiuretischem Hormon in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ADH Vasopression VP"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Arginin Vasopressin  AVP erhöht"
     }],
     "property" : [{
@@ -9990,6 +12728,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen anormal hohen Spiegel von Bilirubin in einer Blutprobe anzeigt. Übermäßiges Bilirubin ist mit Ikterus assoziiert.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hyperbilirubinämie"
     }],
     "property" : [{
@@ -10011,6 +12753,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erniedrigte Spiegel von CD4-Lympophozyten in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10032,6 +12778,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der höhere als normale Spiegel von Cholesterin in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cholesterin erhöht"
     }],
     "property" : [{
@@ -10053,10 +12803,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von CPK in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "CPK hoch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Creatinkinase erhöht"
     }],
     "property" : [{
@@ -10078,6 +12836,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Prozentsatz wird errechnet, wenn die Blutmenge, ausgeworfen während einer Kammerkontraktion des Herzens, verglichen wird mit der Menge, die vor der Kontraktion vorhanden war.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ejektionsfraktion verringert"
     }],
     "property" : [{
@@ -10099,6 +12861,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund einer kardialen Dysrhythmie, gekennzeichnet durch ein anormal langes korrigiertes QT-Intervall.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "EKG: QT Dauer verlängert"
     }],
     "property" : [{
@@ -10120,6 +12886,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Testergebnis, der eine relative Erniedrigung im Anteil der forcierten Vitalkapazität, die während einer spezifischen Zahl von Sekunden ausgeatmet wird, anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Forcierte Vitalkapazität verringert"
     }],
     "property" : [{
@@ -10141,6 +12911,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung des Fibrinogenspiegels in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10162,26 +12936,50 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der höhere als normale Spiegel von Gamma-Glutamyltransferase in einer Blutprobe anzeigt. GGT katalysiert den Transfer einer Gammaglutamyl-Gruppe von einem Gammaglutamyl-Peptid zu einem anderen Peptid, einer Aminosäure oder Wasser.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "GGT"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "γ-Glutamyltransferase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gamma-GT"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "γ-Glutamyltranspeptidase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "γ-GTP erhöht"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "γ-GTP"
     }],
     "property" : [{
@@ -10203,18 +13001,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung der Zahl der weißen Blutkörperchen in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukozytopenie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weiße Blutkörperchenverringerung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukopenie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukozytenabfall"
     }],
     "property" : [{
@@ -10236,6 +13050,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, gekennzeichnet durch eine Erniedrigung des Gesamtkörpergewichts; in der Pädiatrie, weniger als die Grundlinienkurve.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Körpergewichterniedrigung"
     }],
     "property" : [{
@@ -10257,6 +13075,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, gekennzeichnet durch ein Ansteigen des Gesamtkörpergewichts; in der Pädiatrie, größer als die Grundlinienkurve.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Körpergewichtserhöhung"
     }],
     "property" : [{
@@ -10278,14 +13100,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen anormalen Spiegel eines Gonadotropins (FSK, LH, hCG) in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luteinisierendes Hormon LH"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Follikelstimulierendes Hormon FSH"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Humanes Choriongonadotropin hCG"
     }],
     "property" : [{
@@ -10307,6 +13141,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung des Haptoglobinspiegels in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10328,6 +13166,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von Hämoglobin in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hb erhöht"
     }],
     "property" : [{
@@ -10349,6 +13191,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von kardialem Troponin I in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10370,6 +13216,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel kardialen Troponin T‘s in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10391,6 +13241,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von Kreatinin in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Creatinin erhöht"
     }],
     "property" : [{
@@ -10412,14 +13266,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von Lipase in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lipoproteinlipase LPL, LP"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreaslipase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Steapsin erhöht"
     }],
     "property" : [{
@@ -10441,6 +13307,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung der Lymphozytenzahl in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10462,6 +13332,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine anormale Erhöhung der Lymphozytenzahl im Blut, in Ergüssen oder im Knochenmark anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10483,10 +13357,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung der Zahl der neutrophilen Granulozyten in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukozytopenie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukopenie"
     }],
     "property" : [{
@@ -10508,10 +13390,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung der Pankreasenzyme in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreas Amylase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pankreaslipase herabgesetzt"
     }],
     "property" : [{
@@ -10533,18 +13423,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen anormalen Spiegel von Prolaktin in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Prolaktin"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "PRL Laktotropes Hormon"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "LTH Lactotropin"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Laktotropin außerhalb der Norm"
     }],
     "property" : [{
@@ -10566,6 +13472,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Lungenfunktionstestergebnis, der eine Erniedrigung der Lungenkapazität anzeigt, Kohlenstoffmonoxyd zu absorbieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10587,6 +13497,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen anormalen Spiegel von Prolaktin in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "INR erhöht"
     }],
     "property" : [{
@@ -10608,14 +13522,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von Amylas in einer Serumprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "α'-Amylase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "β'-Amylase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "γ'-Amylase erhöht"
     }],
     "property" : [{
@@ -10637,14 +13563,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der eine Erniedrigung der Zahl der Blutplättchen in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thrombopenie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutplättchen erniedrigt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thrombozytenabfall"
     }],
     "property" : [{
@@ -10666,6 +13604,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf Testergebnissen, der anzeigt, dass die Urinproduktion verringert ist, verglichen mit der vorherigen Menge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10687,10 +13629,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Lungenfunktionstestergebnis, der eine anormale Vitalkapazität (Menge ausgeatmet nach maximaler Einatmung) anzeigt, wenn mit dem prognostizierten Wert verglichen wird.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Maximales Atemvolumen außerhalb der Norm"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vitalkapazität außerhalb der Norm"
     }],
     "property" : [{
@@ -10712,10 +13662,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der einen anormalen Spiegel von Wachstumshormon in einer Blutprobe anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "growth hormone außerhalb der Norm"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "GH"
     }],
     "property" : [{
@@ -10737,6 +13695,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Untersuchungen, die unerwünschte Ereignisse im Rahmen einer Behandlung anzeigen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sonstige Laborwerte"
     }],
     "property" : [{
@@ -10758,14 +13720,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Vorhandensein eines hohen Anteils von Körperfett.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fettleibigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Übergewicht"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Obesitas"
     }],
     "property" : [{
@@ -10787,6 +13761,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Erhöhung der Empfindlichkeit gegenüber den unerwünschten Wirkungen von Alkohol, was Nasenverstopfung, Hautrötungen, Herzdysrhythmien, Übelkeit, Erbrechen, Verdauungsstörungen und Kopfschmerzen einschließen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Alkoholunverträglichkeit"
     }],
     "property" : [{
@@ -10808,10 +13786,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormal hohe Alkalinität (niedrige Wasserionenkonzentration) des Blutes und anderen Körpergewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blut pH Erhöhung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits, Elektrolyt und Säurebasenhaushaltes"
     }],
     "property" : [{
@@ -10833,6 +13819,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Verlust des Appetites.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magersuch"
     }],
     "property" : [{
@@ -10854,6 +13844,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormal hohe Azidität (hohe Wasserionenkonzentration) des Blutes und anderen Körpergeweben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes"
     }],
     "property" : [{
@@ -10875,10 +13869,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßigen Verlust an Wasser aus dem Körper. Dies ist in der Regel durch schweren Durchfall, Erbrechen oder Diaphoresis (Schwitzen) verursacht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Exsikkose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes, Exsiccose"
     }],
     "property" : [{
@@ -10900,14 +13902,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Anreicherung von Eisen in den Geweben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erhöhter Eisengehalt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypersiderinämie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gewebeeisenerhöhung"
     }],
     "property" : [{
@@ -10929,10 +13943,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, Glukose richtig zu verstoffwechseln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Glukosestoffwechselstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zuckerintoleranz"
     }],
     "property" : [{
@@ -10954,6 +13976,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Befund, basierend auf einem Labortestergebnis, der erhöhte Spiegel von Kalzium (korrigiert für Albumin) im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes Hypercalcämie"
     }],
     "property" : [{
@@ -10975,6 +14001,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine erhöhte Konzentration von Blutzucker anzeigt. Es ist normalerweise ein Hinweis auf einen Diabetes mellitus oder eine Glukoseintoleranz.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -10996,6 +14026,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das erhöhte Spiegel von Kalium im Blut anzeigt; assoziiert mit Nierenversagen oder manchmal mit der Anwendung von Diuretika.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kaliumerhöhung"
     }],
     "property" : [{
@@ -11017,6 +14051,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das erhöhte Spiegel von Magnesium im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Magnesiumerhöhung"
     }],
     "property" : [{
@@ -11038,6 +14076,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das erhöhte Spiegel von Natrium im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Natriumerhöhung"
     }],
     "property" : [{
@@ -11059,14 +14101,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine erhöhte Konzentration von Triglyzeriden im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Neutralblutfetterhöhung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Triglyzeriderhöhung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Triacylglycerol-, TAG-, Tri- Oacylglycerol Erhöhung"
     }],
     "property" : [{
@@ -11088,6 +14142,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine erhöhte Konzentration von Harnsäure im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnsäureerhöhung"
     }],
     "property" : [{
@@ -11109,10 +14167,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Albumin im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Albuminerniedrigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Albuminmangel"
     }],
     "property" : [{
@@ -11134,14 +14200,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Kalzium (Calcium) im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kalziumerniedrigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "niedriges Calcium"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Calciummangel"
     }],
     "property" : [{
@@ -11163,14 +14241,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Glukose im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutzuckererniedrigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unterzuckerrung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Niedriger Blutzucker"
     }],
     "property" : [{
@@ -11192,10 +14282,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Kalium im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Niedriges Kalium"
     }],
     "property" : [{
@@ -11217,10 +14315,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Magnesium im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Niedriges Magnesium"
     }],
     "property" : [{
@@ -11242,10 +14348,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Natrium im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Niedriges Natrium"
     }],
     "property" : [{
@@ -11267,10 +14381,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine niedrige Konzentration von Phosphaten im Blut anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Flüssigkeits-, Elektrolyt- und Säurebasenhaushaltes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Niedrige Blutphosphate"
     }],
     "property" : [{
@@ -11292,6 +14414,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch metabolische Abnormalität, die von einer spontanen oder therapieassoziierten Zytolyse von Tumorzellen resultieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "tumor lysis syndrome (engl.)"
     }],
     "property" : [{
@@ -11313,6 +14439,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Stoffwechsel- und Ernährungsstörungen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -11334,10 +14464,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben der Bauchwand auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abdominale Weichteilnekrose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Absterben von Bauchweichgewebe"
     }],
     "property" : [{
@@ -11359,6 +14497,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Gefühl deutlicher Beschwerden in einem Gelenk.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gelenkschmerz"
     }],
     "property" : [{
@@ -11380,6 +14522,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung, die ein Gelenk einbezieht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gelenkentzündung"
     }],
     "property" : [{
@@ -11401,6 +14547,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch nekrotische Veränderungen im Knochen aufgrund der Unterbrechung der Blutzufuhr. Am häufigsten die Epiphyse der langen Knochen betreffend führen die nekrotischen Veränderungen zum Zusammenbruch und zur Zerstörung der Knochenstrukturen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Avaskuläre Knochennekrose"
     }],
     "property" : [{
@@ -11422,10 +14572,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch fibrotische Degeneration der tiefen Bindegewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fibrose des tiefen Bindegewebes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tiefe Bindegewebsnekrose"
     }],
     "property" : [{
@@ -11447,6 +14605,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl im Bereich der Brustkorbwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thoraxwandschmerzen"
     }],
     "property" : [{
@@ -11468,6 +14630,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine nichtneoplastische Wucherung von Knochen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -11489,6 +14655,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl des seitlichen Körpers im Bereich unterhalb der Rippen und oberhalb der Hüfte.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -11510,6 +14680,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Muskelstärke an mehreren anatomischen Orten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Allgemeine Muskelparese"
     }],
     "property" : [{
@@ -11531,10 +14705,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Flüssigkeit in einem Gelenk, in der Regel als Ergebnis einer Gelenkentzündung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Flüssigkeitserguss eines Gelenkes"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Übermäßige Gelenkflüssigkeit"
     }],
     "property" : [{
@@ -11556,6 +14738,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl in den Gesäßbacken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -11577,6 +14763,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden im Halsbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -11598,6 +14788,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben des Halses auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bindegewebenekrose im Nackenbereich"
     }],
     "property" : [{
@@ -11619,6 +14813,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl in den Knochen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ossäre Schmerzen"
     }],
     "property" : [{
@@ -11640,6 +14838,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine anormale Steigerung der Kurvatur des thorakalen Anteils der Wirbelsäule.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dorsal konvexe Wirbelsäulenverkrümmung"
     }],
     "property" : [{
@@ -11661,6 +14863,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine anormale Steigerung der Kurvatur des lumbalen Anteils der Wirbelsäule.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ventral konvexe Wirbelsäulenverkrümmung"
     }],
     "property" : [{
@@ -11682,6 +14888,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Muskelstärke auf der linken Körperseite.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hemiparese linksseitig"
     }],
     "property" : [{
@@ -11703,6 +14913,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Stärke der unteren Gliedmaßenmuskulatur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Muskelschwäche untere Gliedmaßen"
     }],
     "property" : [{
@@ -11724,6 +14938,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Muskelstärke auf der rechten Körperseite.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hemiparese rechtsseitig"
     }],
     "property" : [{
@@ -11745,6 +14963,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Stärke der Körperstammmuskulatur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Muskelschwäche Körperstamm"
     }],
     "property" : [{
@@ -11766,6 +14988,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Stärke der oberen Gliedmaßenmuskulatur.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Muskelschwäche obere Gliedmaßen"
     }],
     "property" : [{
@@ -11787,6 +15013,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Malformation des muskuloskelettären Systems.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Deformierung Bewegungsapparat"
     }],
     "property" : [{
@@ -11808,6 +15038,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden, hervorgerufen durch einen Muskel oder eine Muskelgruppe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Muskelschmerz"
     }],
     "property" : [{
@@ -11829,6 +15063,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung der Skelettmuskeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Muskelentzündung"
     }],
     "property" : [{
@@ -11850,10 +15088,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben des Unterkiefers auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kieferknochennekrose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kiefernekrose"
     }],
     "property" : [{
@@ -11875,6 +15121,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine verringerte Knochenmasse, mit einer Verminderung der kortikalen Dicke und der Zahl und Größe der Knochenbälkchen der Spongiosa (aber normaler chemischer Zusammensetzung), mit dem Ergebnis einer erhöhten Frakturinzidenz.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Knochenschwund"
     }],
     "property" : [{
@@ -11896,14 +15146,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben des Beckens auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichgewebenekrose des Beckens"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichgewebenekrose Becken"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichteilgewebenekrose des Beckens"
     }],
     "property" : [{
@@ -11925,14 +15187,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl im Rückenbereich.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "low back pain"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lumbago"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hexenschuss"
     }],
     "property" : [{
@@ -11954,6 +15228,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliches Beschwerdegefühl in den oberen oder unteren Extremitäten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gliederschmerz"
     }],
     "property" : [{
@@ -11975,6 +15253,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verformung der seitlichen Kurvatur der WS.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Seitliche Rückgratverkrümmung"
     }],
     "property" : [{
@@ -11996,14 +15278,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, den Mund aufgrund einer Herabsetzung des Bewegungsumfanges der Kaumuskulatur vollständig zu öffnen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eingeschränkte Mundöffnung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kieferklemme"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kiefersperre"
     }],
     "property" : [{
@@ -12025,6 +15319,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Beweglichkeit irgendeines Gelenkes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eingeschränkter Bewegungsbereich im Gelenk"
     }],
     "property" : [{
@@ -12046,6 +15344,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Beweglichkeit der Halswirbelsäulengelenke.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eingeschränkter Bewegungsbereich der Halswirbelsäule"
     }],
     "property" : [{
@@ -12067,6 +15369,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Beweglichkeit der Lendenwirbelsäulengelenke.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eingeschränkter Bewegungsbereich in Lendenwirbelsäule"
     }],
     "property" : [{
@@ -12088,10 +15394,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung gekennzeichnet durch eine Statur, die für das Alter kleiner als normal ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wachstumsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wachstumsunterdrückung"
     }],
     "property" : [{
@@ -12113,6 +15427,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben des Kopfes auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kopf- Weichgewebenekrose"
     }],
     "property" : [{
@@ -12134,10 +15452,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben der unteren Gliedmaßen auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichgewebenekrose untere Gliedmaße"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichteilnekrose der unteren Extremität"
     }],
     "property" : [{
@@ -12159,10 +15485,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der in den Weichgeweben der oberen Gliedmaßen auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichgewebenekrose obere Gliedmaßen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weichteilnekrose der oberen Extremität"
     }],
     "property" : [{
@@ -12184,6 +15518,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch fibrotische Degeneration des oberflächlichen Bindegewebes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Oberflächliche Weichgewebsnekrose"
     }],
     "property" : [{
@@ -12205,6 +15543,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Unterschied (Diskrepanz) zwischen den Längen der oberen oder unteren Extremitäten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12226,6 +15568,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen des Bewegungsapparates und Bindegewebes, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12247,6 +15593,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, charakterisiert als Leukämie, entstanden als Ergebnis mutagener Wirkungen chemotherapeutischer Agentien.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leukämie, verursacht durch onkologische Chemotherapie"
     }],
     "property" : [{
@@ -12285,10 +15635,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch die Entwicklung einer Malignität, aller Wahrscheinlichkeit nach als Ergebnis der Behandlung einer vorher existierenden Malignität.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Therapiebedingte maligne Zweiterkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bösartige Zweiterkrankung aufgrund Intervention"
     }],
     "property" : [{
@@ -12310,6 +15668,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden aufgrund einer Neoplasie, die auf einen Nerven drücken, Blutgefäße blockiert, sich entzündet haben oder Frakturen durch Metastasen erzeugen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12331,6 +15693,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen bei gut und bösartigen oder unspezifischen und unsicheren Neoplasien, bei denen unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12352,14 +15718,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Beteiligung des Nervus abducens (6. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus abducens Erkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erkrankung im Nervus abducens"
     }],
     "property" : [{
@@ -12381,14 +15759,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Beteiligung des Nervus accessorius (11. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus accessorius Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Accessorius Krankheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "XI. Kopfnervausfall"
     }],
     "property" : [{
@@ -12410,22 +15800,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Beteiligung des Nervus acusticus (8. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hörnerverkrankung, o. n. A."
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akustikus'-Nerv'-Erkrankung,"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "8. Hirnnervenausfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erkrankung des Gehörnerv"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "N. acusticus Erkrankung"
     }],
     "property" : [{
@@ -12447,6 +15857,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein unangenehmes Gefühl innerer Ruhelosigkeit und Unfähigkeit, still zu sein; dies ist eine Nebenwirkung einiger psychotroper Medikamente.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Psychomotorische Unruhe"
     }],
     "property" : [{
@@ -12468,10 +15882,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch systematischen und weitgehenden Verlust des Gedächtnisses.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gedächtnisverlust"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erinnerungsstörung"
     }],
     "property" : [{
@@ -12493,14 +15915,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch plötzliche, unwillkürliche Skelettmuskelkontraktionen mit Ursprung im Gehirn oder Hirnstamm.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Epilepsie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "epileptischer Anfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Anfall"
     }],
     "property" : [{
@@ -12522,6 +15956,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit zu sprechen. Dies kann durch Verletzungen der Stimmlippen oder funktional (psychogen) bedingt sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stimmverlust"
     }],
     "property" : [{
@@ -12543,6 +15981,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Entzündung der Arachnoidalmembran (Spinnwebenmembran) und des angrenzenden subarachnoidalen Raumes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzündung der Spinnenhaut des ZNS"
     }],
     "property" : [{
@@ -12564,18 +16006,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Fehlen der Koordination der Muskelbewegungen, hervorgerufen durch eine Beeinträchtigung oder Unfähigkeit, willentliche Aktivitäten zu vollziehen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gangunsicherheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fallneigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Koordinationsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung der Bewegungskoordination"
     }],
     "property" : [{
@@ -12597,6 +16055,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine regionale Missempfindung des Armplexus, deutliche Beschwerden, Muskelschwäche und begrenzter Bewegung von Arm und Hand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Funktionsbeeinträchtigung des Armplexus"
     }],
     "property" : [{
@@ -12618,10 +16080,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch langsames und undeutliches Sprechen, hervorgerufen durch die Unfähigkeit, die beim Sprechen benutzten Muskeln zu koordinieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sprechstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sprachstörung"
     }],
     "property" : [{
@@ -12643,14 +16113,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verfälschung der sensorischen Empfindung, mit dem Ergebnis einer anormalen und unangenehmen Empfindung .",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Berührungsmissempfindung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung Sensibilität"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "sensorische Störung"
     }],
     "property" : [{
@@ -12672,10 +16154,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Beeinträchtigung der (meist kognitiv bedingten) verbalen Kommunikationsfähigkeiten, oft als Ergebnis einer Gehirnschädigung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Minderung der Sprachausdrucksfähigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Minderung der Sprachfähigkeit"
     }],
     "property" : [{
@@ -12697,6 +16187,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen das Gehirn betreffenden, pathologischen Prozess.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12718,6 +16212,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormale, sich wiederholende, unwillkürliche Muskelbewegungen, hektische Sprechweise und extreme Unruhe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Extrapyramidale Erkrankung"
     }],
     "property" : [{
@@ -12739,6 +16237,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Verschlechterung der Gedächtnisfunktion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -12760,14 +16262,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormale sensorische Erfahrung mit Nahrungsmitteln; dies kann mit einer Verminderung des Geruchssinnes verbunden sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dygeusie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ageusie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schmekstörung"
     }],
     "property" : [{
@@ -12789,10 +16303,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Kraft der Gesichtsmuskeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fazialisparese"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gesichtsnervausfall"
     }],
     "property" : [{
@@ -12814,14 +16336,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Gesichtsnerven, Nervus facialis (7. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fazialisparese"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gesichtsnervausfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fazialislähmung"
     }],
     "property" : [{
@@ -12843,10 +16377,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des N glossopharyngeus  (9. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus glossopharyngeussstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     }],
     "property" : [{
@@ -12868,6 +16410,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Anschwellen des Gehirns aufgrund einer übermäßigen Ansammlung von Flüssigkeit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirndruck"
     }],
     "property" : [{
@@ -12889,6 +16435,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen anormalen Anstieg zerebrospinaler Flüssigkeit in den Hirnventrikeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wasserkopf"
     }],
     "property" : [{
@@ -12910,10 +16460,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Schläfrigkeit während des Tages.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Exzessives Schlafbedürfnis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tagesschlafbedürfnis"
     }],
     "property" : [{
@@ -12935,10 +16493,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Nervus hypoglossus. Unterzungennerven (12. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus hypoglossus Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des Unterzungennerven"
     }],
     "property" : [{
@@ -12960,14 +16526,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Bluten im Schädel (innerhalb des Schädels).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zerebrale Blutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schädelblutung"
     }],
     "property" : [{
@@ -12989,14 +16567,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine auffällige Veränderung der kognitiven Funktion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kognitive Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Desorientiertheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wahrnehmungsstörung"
     }],
     "property" : [{
@@ -13018,6 +16608,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verschlechterung der Konzentrationsfähigkeit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13039,6 +16633,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden in verschiedenen Teilen des Kopfes, nicht begrenzt auf den Bereich irgendeines Nerven.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cephalgie"
     }],
     "property" : [{
@@ -13060,6 +16658,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung des Bewusstseins, charakterisiert durch geistige und körperliche Trägheit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13081,10 +16683,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch diffuse reaktive Astrozytose mit multiplen Bereichen nekrotischer Herde ohne Entzündung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Krankhafte Veränderung der weißen Hirnsubstanz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nichtentzündliche nekrotische Herde in der weißen Hirnsubstanz"
     }],
     "property" : [{
@@ -13106,6 +16716,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Halssteifheit, Kopfschmerzen und Lichtscheu, hervorgerufen durch Reizung der zerebralen Meningen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13127,6 +16741,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung des Rückenmarks. Symptome schließen Schwäche, Parästhesien, Sensibilitätsverlust, deutliche Beschwerden und Inkontinenz ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rückenmarksentzündung"
     }],
     "property" : [{
@@ -13148,10 +16766,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden im Gesicht, zwischen den Augen oder an den oberen Zähnen, die ihren Ursprung in den Nebenhöhlen haben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sinusschmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stirnhöhlenschmerz"
     }],
     "property" : [{
@@ -13173,10 +16799,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der im Gehirn und/oder Rückenmark auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nekrose im Zentralnervensystem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ZNS- Nekrose"
     }],
     "property" : [{
@@ -13198,6 +16832,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine intensive schmerzhafte Empfindung entlang eines Nerven oder einer Gruppe von Nerven.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervenschmerz"
     }],
     "property" : [{
@@ -13219,6 +16857,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch unwillkürliche Bewegungen der Augäpfel.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unkontrollierte Augenbewegungen"
     }],
     "property" : [{
@@ -13240,10 +16882,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Nervus oculomotorius (3. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus oculomotorius Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall, Okulomotoriuserkrankung"
     }],
     "property" : [{
@@ -13265,14 +16915,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Nervus olfactorius (1. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus olfactorius Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Okulomotoriuserkrankung"
     }],
     "property" : [{
@@ -13294,10 +16956,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung oder Degeneration eines peripheren motorischen Nerven.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Motorische Neuropathie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Periphere Parese"
     }],
     "property" : [{
@@ -13319,10 +16989,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung oder Degeneration eines peripheren sensorischen Nerven.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Empfindungsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sensibilitätsstörung"
     }],
     "property" : [{
@@ -13344,6 +17022,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch deutliche Beschwerden, mit Bezug zu einem Gliedmaß oder Organ, das vom Körper entfernt oder physikalisch nicht Teil des Körpers ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13365,6 +17047,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Episode von Benommenheit und Schwindel, die einer Synkope vorausgehen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zustand von Ohnmacht"
     }],
     "property" : [{
@@ -13386,6 +17072,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Dysfunktion der corticospinalen (pyramidalen) Bahnen des Rückenmarks. Symptome schließen einen Anstieg des Muskeltonus der unteren Extremitäten, Hyperreflexie, einen positiven Babinski und die Herabsetzung der feinmotorischen Koordination ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13407,10 +17097,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung, die eine Nervenwurzel betrifft. Patienten erfahren deutliche Beschwerden, die aufgrund des spinalen Drucks auf die damit verbundene Nervenwurzel entlang des Nervenverlaufs ausstrahlen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Radikulopathie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wurzelsyndrom"
     }],
     "property" : [{
@@ -13432,14 +17130,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Lähmung des Nervus recurrens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rekurrenslähmung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lähmung des Nervus laryngeusrecur"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rekurrensparese"
     }],
     "property" : [{
@@ -13461,6 +17171,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Kopfschmerzen, Veränderungen des Geisteszustandes, visuelle Störungen und Krämpfe, assoziiert mit bildgebenden Befunden einer posterioren Leukenzephalopathie. Diese wurde in Assoziation mit hypertensiver Enzephalopathie, Eklampsie und Immunsuppressiver und zytotoxischer Medikamententherapie beobachtet. Es handelt sich um einen akuten oder subakuten, reversiblen Zustand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Posteriores reversibles enzephalopathie-Syndrom"
     }],
     "property" : [{
@@ -13482,6 +17196,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Schläfrigkeit und Benommenheit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Somnolenz"
     }],
     "property" : [{
@@ -13503,26 +17221,50 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Krankheitsbild, gekennzeichnet durch einen plötzlichen Verlust der sensorischen Funktionen, aufgrund eines intrakraniellen Ereignisses.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Apoplex"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zerebrovaskulären Insult"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "apoplexie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hinrnschlag"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Cerebrovaskuläres Ereignis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Apoplektischer Insult"
     }],
     "property" : [{
@@ -13544,6 +17286,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine verstörende Empfindung von Benommenheit, Unruhe, Schwindelgefühl, Drehen oder Schaukeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Benommenheit"
     }],
     "property" : [{
@@ -13565,6 +17311,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch funktionelle Störungen sensibler Neuronen, mit dem Ergebnis anormaler kutaner Empfindungen von Kribbeln, Taubheit, Druck, Kälte und Wärme, die in Abwesenheit eines Reizes erfahren werden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Parästhesie"
     }],
     "property" : [{
@@ -13586,6 +17336,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen erhöhten unwillkürlichen Muskeltonus, der die Bereiche befällt, die mit willkürlichen Bewegungen interferieren. Dies verursacht Gang-, Bewegungs- und Sprachstörungen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Spastizität"
     }],
     "property" : [{
@@ -13607,10 +17361,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen spontanen Verlust des Bewusstseins, verursacht durch ungenügende Blutversorgung des Gehirns.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ohnmacht"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kollaps"
     }],
     "property" : [{
@@ -13632,22 +17394,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch eine kurze Attacke (weniger als 24 h) einer zerebralen Dysfunktion vaskulären Ursprungs, ohne anhaltenden neurologischen Ausfall.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vorübergehende Durchblutungsstörung des Gehirns"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "TIA"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "transitorische ischämische Attacke"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "RIND"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "reversibles ischämisches neurologisches Defizit"
     }],
     "property" : [{
@@ -13669,6 +17451,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch unkontrolliertes Schütteln des ganzen Körpers oder individueller Teile.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13690,10 +17476,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Krankheit, gekennzeichnet durch eine Beteiligung des Nervus trigeminus (5. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Trigeminuserkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus trigeminus Störung"
     }],
     "property" : [{
@@ -13715,10 +17509,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Nervus trochlearis (4. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus trochlearis Störung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung des schrägen, oberen Augenmuskels"
     }],
     "property" : [{
@@ -13740,6 +17542,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch unkontrollierte und ziellose Bewegungen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -13761,14 +17567,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Nervus vagus (10. Kopfnerv).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vagusnerv Erkrankung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnnervenausfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nervus vagus Störung"
     }],
     "property" : [{
@@ -13790,14 +17608,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen plötzlichen Blutdruckabfall, Bradykardie und periphere Vasodilation, die zum Bewusstseinsverlust führen kann. Dies resultiert aus einem Anstieg der Stimulation des Nervus vagus.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kurze Bewusstlosigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Boygroup'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vasovagale Reaktion"
     }],
     "property" : [{
@@ -13819,14 +17649,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Herabsetzung der Fähigkeit wahrzunehmen und zu antworten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verringerter Bewusstseinszustand"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "reduzierter Bewusstseinszustand"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "erniedrigter Bewusstseinszustand"
     }],
     "property" : [{
@@ -13848,6 +17690,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Verlust zerebrospinaler Flüssigkeit in das umgebende Gewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verlust von Hirn'-/ Rückenmarksflüssigkeit"
     }],
     "property" : [{
@@ -13869,10 +17715,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung oder das Fehlen der Blutversorgung des Gehirns, verursacht durch Obstruktion (Thrombose oder Embolie) einer Arterie, mit der Folge neurologischer Schädigung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Zerebrovaskuläre Mangeldurchblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnminderdurchblutung"
     }],
     "property" : [{
@@ -13894,6 +17748,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen des Nervensystems, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hemiparese"
     }],
     "property" : [{
@@ -13915,14 +17773,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Tod in utero; Unvermögen des Konzeptionsproduktes (Fetus), Zeichen einer Atmung, eines Herzschlags oder einer definitiven Bewegung willkürlicher Muskulatur nach Ausstoß aus der Gebärmutter zu zeigen, ohne Möglichkeit einer Wiederbelebung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fetaltod"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Todgeburt"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fötaler Tod"
     }],
     "property" : [{
@@ -13944,10 +17814,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Hemmung des fetalen Wachstums, die in der Unfähigkeit des Fetus resultiert, sein potentielles Gewicht zu erreichen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fetale Retardation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "fetale Verzögerung"
     }],
     "property" : [{
@@ -13969,6 +17847,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Entbindung eines lebensfähigen Kindes vor dem Ende der Schwangerschaft. Typischerweise ist die Lebensfähigkeit zwischen der 20. und 37. Schwangerschaftswoche erreichbar.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Prämature Geburt"
     }],
     "property" : [{
@@ -13990,6 +17872,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine unerwartete Schwangerschaft zur Zeit der Empfängnis.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ungewollte Schwangerschaft"
     }],
     "property" : [{
@@ -14011,6 +17897,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störung der Schwangerschaft, des Wochenbettes und der Perinatalzeit, die als unerwünschtes Ereignis im Rahmen einer Behandlung auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14032,10 +17922,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Zustand der Gemütserregung mit unangenehmen Empfindungen der Reizbarkeit und Anspannung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Unruhe"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Aufgeregtheit"
     }],
     "property" : [{
@@ -14057,14 +17955,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Befürchtung einer Gefahr und eines Schreckens, begleitet von Unruhe, Anspannung, Tachykardie und Atemnot, unabhängig von einem klar identifizierbaren Auslöseimpuls.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Innere Unruhe"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Andauernde Furcht"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Beklemmung"
     }],
     "property" : [{
@@ -14086,6 +17996,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, einen Orgasmus zu erlangen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Orgasmusunfähigkeit"
     }],
     "property" : [{
@@ -14107,30 +18021,58 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine akute und plötzliche Entwicklung von Konfusion, Sinnestäuschungen, Bewegungswechseln, Agitiertheit und Halluzinationen. Gewöhnlich ist dies ein umkehrbarer Zustand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wahn"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Alkoholentzugspsychose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Entzugspsychosen, andere"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Drogenentzugspsychose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hirnorganisches Psychosyndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "HOP (z.B. \"Durchgangssyndrom\")"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "kurzzeitiges Delir"
     }],
     "property" : [{
@@ -14152,14 +18094,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch melancholische Gefühle von Trauer oder Elend.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwere Niedergeschlagenheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "tiefe Verstimmung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwermut"
     }],
     "property" : [{
@@ -14181,6 +18135,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein übertriebenes Gefühl von Wohlsein, das zu Ereignissen oder Reizen unverhältnismäßig erscheint.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hochstimmung"
     }],
     "property" : [{
@@ -14202,6 +18160,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch abwegige sinnliche Empfindungen in der Abwesenheit eines äußerlichen Reizes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wahnvorstellungen"
     }],
     "property" : [{
@@ -14223,6 +18185,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Verringerung sexuellen Verlangens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14244,6 +18210,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Steigerung sexuellen Verlangens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14265,10 +18235,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Erregung psychotischen Ausmaßes, die sich durch mentale und körperliche Hyperaktivität, Desorganisation des Verhaltens und erhöhte Stimmungslage zeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wahnsinn"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "manische Episode"
     }],
     "property" : [{
@@ -14290,6 +18268,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die sexuelle Dysfunktion einer Verzögerung der Klimax.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verzögerter Höhepunkt"
     }],
     "property" : [{
@@ -14311,14 +18293,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine auffällige Veränderung im Verhalten und Denken einer Person.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "personality change"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "verzögerter Klimax"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Persönlichkeitswechsel"
     }],
     "property" : [{
@@ -14340,10 +18334,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Persönlichkeitsveränderung, beeinträchtigtes Funktionieren und Realitätsverlust. Dies kann die Manifestation einer Schizophrenie, bipolaren Störung oder eines Hirntumors sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bewusstseinsspaltung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Psychotische Störung"
     }],
     "property" : [{
@@ -14365,10 +18367,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Schwierigkeit einzuschlafen und/oder schlafen zu bleiben.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schlafstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Insomnia"
     }],
     "property" : [{
@@ -14390,6 +18400,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Gedanken, sich selbst das Leben zu nehmen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Suizidvorstellungen"
     }],
     "property" : [{
@@ -14411,14 +18425,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen sich selbst zugefügten Schaden beim Versuch, das eigene Leben zu beenden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Selbstmordversuch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Selbsttötungsversuch"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Freitodversuch"
     }],
     "property" : [{
@@ -14440,6 +18466,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, sich auszuruhen, zu entspannen oder still zu sein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ruhelosigkeit"
     }],
     "property" : [{
@@ -14461,10 +18491,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Fehlen klaren geordneten Denkens und Verhaltens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Desorientiertheit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Konfusion"
     }],
     "property" : [{
@@ -14486,6 +18524,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch abwegige persönliche Glaubensvorstellungen, trotz gegenteiliger Belege und gesundem Menschenverstand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Drogenentzugspsychose"
     }],
     "property" : [{
@@ -14507,6 +18549,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende psychiatrische Störungen, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14528,14 +18574,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen akuten Verlust der Nierenfunktion, der traditionell als prärenal (niedriger Blutzufluss in die Niere), renal (Nierenschaden) und postrenal (Harnleiter- oder Blasenabflussbehinderung) klassifiziert wird.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akutes renales Versagen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akute Niereninsufizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akuter Nierenfunktionsverlust"
     }],
     "property" : [{
@@ -14557,10 +18615,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung der Blase, die nicht durch eine Infektion der ableitenden Harnwege verursacht ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Abakterielle Harnblasenentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "abakterielle Zystitis"
     }],
     "property" : [{
@@ -14582,10 +18648,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine plötzliche und unwillkürliche Kontraktion der Blasenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnblasenspassmus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schmerzhafter Harndrang"
     }],
     "property" : [{
@@ -14607,6 +18681,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Blasenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14628,10 +18706,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den graduellen und normalerweise permanenten Verlust der Nierenfunktion mit dem Resultat eines Nierenversagens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Chronische Niereninsuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "chronisches Nierenversagen"
     }],
     "property" : [{
@@ -14653,14 +18739,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Laborergebnisse, die Blut im Urin anzeigen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutiger Urin"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutharnen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blut im Urin"
     }],
     "property" : [{
@@ -14682,6 +18780,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Laborergebnisse, die das Vorhandensein von freiem Hämoglobin im Urin anzeigen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14703,22 +18805,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch eine plötzlichen unwiderstehlichen Drang zu urinieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urindrang"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Miktionsdran"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pollakisurie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Polyurie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nykturei"
     }],
     "property" : [{
@@ -14740,14 +18862,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Farbveränderung des Urins.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urindiskoloration"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urinverfärbung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Veränderung der Harnfarbe"
     }],
     "property" : [{
@@ -14769,10 +18903,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Ansammlung von Urin in der Blase aufgrund der Unfähigkeit zu urinieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnretention"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Urinretention"
     }],
     "property" : [{
@@ -14794,6 +18936,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Befindlichkeitsstörung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden im Harntrakt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Algurie"
     }],
     "property" : [{
@@ -14815,10 +18961,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Obstruktion des normalen Flusses der Inhalte des Harntraktes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blasenverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnwegsobstruktion"
     }],
     "property" : [{
@@ -14840,6 +18994,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Unfähigkeit, den Harnfluss der Blase zu kontrollieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnblasenschwäche"
     }],
     "property" : [{
@@ -14861,6 +19019,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus der Niere.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Renale Hämorrhagie"
     }],
     "property" : [{
@@ -14882,6 +19044,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anfallsweise und ernsthafte Beschwerden im Bereich der Flanke mit Ausstrahlung in die Leistengegend. Oft ist der Grund ein Abgang von Nierensteinen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14903,14 +19069,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Bildung von Kristallen im Nierenbecken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Calculus renalis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnstein"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nierenbeckenstein"
     }],
     "property" : [{
@@ -14932,6 +19110,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch kurze zeitliche Intervalle des Wasserlassens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "häufiges Wasser lassen"
     }],
     "property" : [{
@@ -14953,6 +19135,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Laborergebnisse, die das Vorhandensein von übermäßigem Eiweiß im Urin anzeigen. Es handelt sich überwiegend um Albumin, aber auch Globulin.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -14974,10 +19160,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen irgendeinem Teil des Harnsystems und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Harnfistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blasenfistel"
     }],
     "property" : [{
@@ -14999,6 +19193,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen der Nieren und Harnorgane, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15020,6 +19218,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Labortestergebnis, das eine vollständige Abwesenheit von Spermatozoen in der Samenflüssigkeit anzeigt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15041,6 +19243,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung der Muskelstärke des Beckenbodens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15062,6 +19268,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden im Becken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15083,14 +19293,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Unterentwicklung der Brust (Mamma).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mammaatrophie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Brustschwund"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Atrophie der Mamma"
     }],
     "property" : [{
@@ -15112,6 +19334,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Brustregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mammaschmerz"
     }],
     "property" : [{
@@ -15150,10 +19376,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Region zwischen den Geschlechtsorganen und dem Anus.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Perinealer Schmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Perineumschmerz"
     }],
     "property" : [{
@@ -15175,10 +19409,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormale schmerzhafte abdominelle Krämpfe während der Menstruation.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Menstruationsbeschwerden"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dysmenorrhö"
     }],
     "property" : [{
@@ -15200,10 +19442,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch schmerzhaften oder schwierigen Koitus.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Beschwerden beim Geschlechtsverkehr"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schmerzen beim Geschlechtsverkehr"
     }],
     "property" : [{
@@ -15225,14 +19475,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Zerreißung oder Ruptur des ovariellem Gewebe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eierstockeinriss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ovarielle Ruptur"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ovarrptur"
     }],
     "property" : [{
@@ -15254,10 +19516,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus den Eierstöcken.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ovarialblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ovarielle Blutung"
     }],
     "property" : [{
@@ -15279,6 +19549,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Behinderung (Obstruktion) des normalen Flusses der Inhalte im Eileiter.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterverschluss"
     }],
     "property" : [{
@@ -15300,6 +19574,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verengung des Eileiterlumens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterverenung"
     }],
     "property" : [{
@@ -15321,6 +19599,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Probleme bezogen auf die Ejakulation. Diese Kategorie schließt vorzeitige, verzögerte, retrograde und schmerzhafte Ejakulation ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Samenergusssstörung"
     }],
     "property" : [{
@@ -15342,14 +19624,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch persistierende oder rekurrierende Unfähigkeit, während sexueller Aktivität eine Erektion zu erreichen oder aufrechtzuerhalten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erektile Dysfunktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erektionsschwierigkeiten"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Potenzstörungen"
     }],
     "property" : [{
@@ -15371,6 +19665,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Entwicklung sekundärer weiblicher Kennzeichen bei Männern aufgrund äußerer Faktoren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erworbene Verweiblichung"
     }],
     "property" : [{
@@ -15392,6 +19690,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund einer übermäßigen Ansammlung von Flüssigkeit in den Genitalien.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Genitale Schwellung"
     }],
     "property" : [{
@@ -15413,6 +19715,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen dem weiblichen Reproduktionssystem und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Weibliche Genitalfistel"
     }],
     "property" : [{
@@ -15434,6 +19740,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die übermäßige Entwicklung der Brüste beim Mann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vergrößerung der männlichen Brustdrüsen"
     }],
     "property" : [{
@@ -15455,10 +19765,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Vorhandensein von Blut im Eileiter.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Eileiterblutstau"
     }],
     "property" : [{
@@ -15480,18 +19798,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus dem Samenstrang.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Testeshämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hodenhämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "testikuläre Blutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "testikuläre Hämorrhagie"
     }],
     "property" : [{
@@ -15513,6 +19847,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Beteiligung des Hodens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hodenfunktionsstörung"
     }],
     "property" : [{
@@ -15534,10 +19872,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden im Hoden.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Testesschmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "testikulärer Schmerz"
     }],
     "property" : [{
@@ -15559,6 +19905,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Störungen der Milchsekretion. Diese muss nicht notwendigerweise schwangerschaftsbezogen sein, wie bei Frauen beobachtet, sie wird auch bei Männern gesehen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Störung der Milchproduktion"
     }],
     "property" : [{
@@ -15580,14 +19930,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ovarielles Versagen vor dem 40. Lebensjahr. Symptome schließen Hitzewallungen, Nachtschweiß, Stimmungsschwankungen und eine Verminderung des Geschlechtstriebes ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verfrühtes Klimakterium"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Climacterium präcox"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "vorzeitige Wechseljahre"
     }],
     "property" : [{
@@ -15609,14 +19971,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch anormal starke vaginale Blutungen während der Menses.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schwere Menstruationsblutungen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Andauernde Menstruation"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "abnormale uterine Blutung (AUB)"
     }],
     "property" : [{
@@ -15638,6 +20012,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch irreguläre Zyklen oder Dauer der Menses.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15659,6 +20037,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verminderung in der Zahl der Spermatozoen in der Samenflüssigkeit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verminderte Spermienzahl"
     }],
     "property" : [{
@@ -15680,6 +20062,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden auf einer Seite des Abdomens zwischen menstruellen Zyklen, um die Zeit des Austritts des Eies aus dem ovariellen Follikel.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mittelschmerz"
     }],
     "property" : [{
@@ -15701,6 +20087,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden im Penis.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Peniler Schmerz"
     }],
     "property" : [{
@@ -15722,10 +20112,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus der Prostatadrüse.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutung der Vorsteherdrüse"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Prostatahämorrhagie"
     }],
     "property" : [{
@@ -15747,10 +20145,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Kompression der Harnröhre, aufgrund der Vergrößerung der Prostatadrüse. Daraus ergeben sich Schwierigkeiten beim Wasserlassen (Anstrengung bei der Entleerung, langsamer Urinfluss und inkomplette Entleerung der Blase).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Prostataverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Behinderung (des Wasserlassens durch die Prostata)"
     }],
     "property" : [{
@@ -15772,6 +20178,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Prostatadrüse.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -15793,10 +20203,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus dem Samenstrang.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Corda spermatica Blutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Samenstranghämorrhagie"
     }],
     "property" : [{
@@ -15818,6 +20236,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des normalen Flusses der Inhalte des Samenstranges.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Samenstrangverschluss"
     }],
     "property" : [{
@@ -15839,6 +20261,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Skrotalregion.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hodensackschermz"
     }],
     "property" : [{
@@ -15860,10 +20286,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen der Gebärmutter und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gebärmutterfistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "uterinale Fistel"
     }],
     "property" : [{
@@ -15885,14 +20319,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus der Gebärmutter.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterushämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "uterine Blutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "uterine Hämorrhagie"
     }],
     "property" : [{
@@ -15914,10 +20360,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung (Obstruktion) des Uterusausgangs.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gebärmutterverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Uterus Verschluss"
     }],
     "property" : [{
@@ -15939,10 +20393,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Gebärmutter.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gebärmutterschmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "uteriner Schmerz"
     }],
     "property" : [{
@@ -15964,14 +20426,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch vaginale Sekretionen. Schleim, erzeugt durch die Gebärmutterhalsdrüsen, wird natürlicherweise von der Vagina abgeführt, insbesondere während der fruchtbaren Jahre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginale Sekretion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidensekretion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenausfluss"
     }],
     "property" : [{
@@ -16010,10 +20484,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Blutung aus der Vagina.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginalhämorrhagie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenblutung"
     }],
     "property" : [{
@@ -16035,6 +20517,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung, die die Vagina umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenentzündung"
     }],
     "property" : [{
@@ -16056,10 +20542,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen der Vagina und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginale Fistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenfistel"
     }],
     "property" : [{
@@ -16081,6 +20575,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Perforation (Ruptur) der Vaginalwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenperforation"
     }],
     "property" : [{
@@ -16102,10 +20600,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Scheide.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenschmerz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "vaginaler Schmerz"
     }],
     "property" : [{
@@ -16127,10 +20633,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Verengung des Scheidenkanals.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginalverenung"
     }],
     "property" : [{
@@ -16152,6 +20666,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Behinderung im (Obstruktion des) Scheidenkanal(s).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenverschlusss"
     }],
     "property" : [{
@@ -16173,14 +20691,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch unwillkürliche Verkrampfungen (Spasmen) der Beckenbodenmuskulatur, sodass eine krankhafte Anspannung der Scheidenwand während der Penetration wie beim Geschlechtsverkehr entsteht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenkrampf"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Scheidenspasmen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vaginalspasmen"
     }],
     "property" : [{
@@ -16202,6 +20732,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen der Fortpflanzungsorgane und der Brust, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -16223,6 +20757,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung der nasalen Schleimhäute, hervorgerufen durch eine IgE-vermittelte Antwort auf externe Allergene. Die Entzündung kann auch die Schleimhäute der Nasennebenhöhlen, der Augen, des Mittelohres und des Rachens umfassen. Symptome können Niesen, Nasenverstopfung, Nasenlaufen und Jucken einschließen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -16244,6 +20782,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch die Inhalation (Einatmung) fester oder flüssiger Stoffe in die Lunge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -16265,10 +20807,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch den Kollaps von Teilen oder der ganzen Lunge.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sekundäre Atelektase"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lungenkollaps"
     }],
     "property" : [{
@@ -16290,22 +20840,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch zunehmende und lebensbedrohliche pulmonale Atemnot in Abwesenheit eines zugrundeliegenden pulmonalen Leidens, gewöhnlich als Folge einer schwerwiegenden Gewalteinwirkung / Wunde oder chirurgischen Intervention.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akutes respiratorisches Distress Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ARDS"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "respiratorisches Distress Syndrom RDS"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schocklunge"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "adultes respiratorisches Distress Syndrom"
     }],
     "property" : [{
@@ -16327,6 +20897,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch Stillstand des Atmens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Apnoe"
     }],
     "property" : [{
@@ -16348,10 +20922,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Entzündung, fokal oder diffus, die das Lungenparenchym betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Interstielle Pneumonie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Atypische Lungenentzündung"
     }],
     "property" : [{
@@ -16373,6 +20955,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Bronchus und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchusstumpfinsuffizienz"
     }],
     "property" : [{
@@ -16394,6 +20980,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Der Befund der Behinderung (Obstruktion) eines Bronchusdurchgangs, am häufigsten durch bronchiale Sekretionen oder Exsudate.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchialverschluss"
     }],
     "property" : [{
@@ -16415,6 +21005,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Verengung der Bronchialröhre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchialverengung"
     }],
     "property" : [{
@@ -16436,6 +21030,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Bronchus und der Pleurahöhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchus- Pleura- Fistel"
     }],
     "property" : [{
@@ -16457,10 +21055,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch Blutung aus der Bronchialwand und/oder dem Lungenparenchym.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchialblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchialhämorrhagie"
     }],
     "property" : [{
@@ -16482,6 +21088,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch plötzliche Kontraktion der glatten Muskulatur der Bronchialwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bronchialkrampf"
     }],
     "property" : [{
@@ -16503,14 +21113,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch einen milchigen pleuralen Erguss (anormale Ansammlung von Flüssigkeit), der durch die Ansammlung von Lymphflüssigkeit in der Pleurahöhle hervorgerufen wird.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lymphe in der Pleurahöhle"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "pleurale Lymphansammlung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "pleuraler Lympherguss"
     }],
     "property" : [{
@@ -16532,10 +21154,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die unangenehme Empfindung von Atemschwierigkeiten (Atemnot).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kurzatmigkeit"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Atemnot"
     }],
     "property" : [{
@@ -16557,6 +21187,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus der Nase.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nasenbluten"
     }],
     "property" : [{
@@ -16578,6 +21212,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein hellklingendes, pfeifendes Geräusch während des Atmens.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pfeifen"
     }],
     "property" : [{
@@ -16599,22 +21237,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ausgeprägte Beschwerden im Hals.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Haslschmerzen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Halsentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Halsbeschwerden"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenbeschwerden"
     }],
     "property" : [{
@@ -16636,6 +21294,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine harsche und kratzende Stimme, die vom Kehlkopf herkommt oder zu diesem sich ausbreitet.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -16657,6 +21319,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch plötzliche, oft sich wiederholende, krampfartige Kontraktionen der Brusthöhle (des Brustkorbes), mit der Folge einer gewaltsamen Freigabe von Luft aus den Lungen und gewöhnlich begleitet von einem charakteristischen Geräusch.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -16678,6 +21344,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verringerung der Sauerstoffkonzentration im Körper.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Sauerstoffmangel"
     }],
     "property" : [{
@@ -16699,10 +21369,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung, die den Kehlkopf umfasst.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfentzündung"
     }],
     "property" : [{
@@ -16724,10 +21402,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine unangenehme, persistierende Empfindung im Bereich des Laryngopharynx.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynx'-Pharynx'-Dysästhesie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxdysästhesie"
     }],
     "property" : [{
@@ -16749,6 +21435,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch anfallsweise krampfartige Kontraktion der Stimmlippen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Stimmlippenkrampf"
     }],
     "property" : [{
@@ -16770,6 +21460,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus dem Kehlkopf.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfblutung"
     }],
     "property" : [{
@@ -16791,6 +21485,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Kehlkopf und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopffistel"
     }],
     "property" : [{
@@ -16812,6 +21510,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Ein Krankheitsbild, gekennzeichnet durch Anschwellung (hauptsächlich der Kehlkopfschleimhaut) aufgrund einer übermäßigen Ansammlung von Flüssigkeit im Kehlkopf.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfödem"
     }],
     "property" : [{
@@ -16833,22 +21535,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Behinderung (Obstruktion) der Atemwege des Kehlkopfes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Laryngeale Obstruktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfhindernis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfobstruktion"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxverschluss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfverschluss"
     }],
     "property" : [{
@@ -16870,18 +21592,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Kehlkopfschleimhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxhindernis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfschleimhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "laryngeale Mukositis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxmukositis"
     }],
     "property" : [{
@@ -16903,10 +21641,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Verengung im Bereich des Pharyngolarynx.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kehlkopfverenugung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Larynxverenungung"
     }],
     "property" : [{
@@ -16928,10 +21674,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch den Ersatz von Lungengewebe durch Bindegewebe, das zu fortschreitender Atemnot, Atemversagen oder Rechtherzversagen führt, Störungen des Gasaustausches verursacht und zum Atemversagen führen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalfibrose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "interstitielle Lungenerkrankung"
     }],
     "property" : [{
@@ -16953,6 +21707,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Lunge und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalfistel"
     }],
     "property" : [{
@@ -16974,10 +21732,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Ansammlung von Flüssigkeit in den Lungengeweben, das Störungen des Gasaustausches verursacht und zum Atemversagen führen kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonales Ödem"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wasserlunge"
     }],
     "property" : [{
@@ -16999,10 +21765,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus dem Mediastinum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mittelfellblutung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "mediastinale Thoraxblutung"
     }],
     "property" : [{
@@ -17024,6 +21798,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Beteiligung der Nasennebenhöhlen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Paranasale Sinuserkrankung"
     }],
     "property" : [{
@@ -17045,6 +21823,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Behinderung der nasalen Passage aufgrund eines Schleimhautödems.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nasenkongestion"
     }],
     "property" : [{
@@ -17066,6 +21848,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Auffälligkeit, gekennzeichnet durch unwillkürliche Ausstoß von Luft aus der Nase.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17087,14 +21873,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Entzündung der Rachenschleimhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenschleimhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pharynxschleimhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pharynxmukositis"
     }],
     "property" : [{
@@ -17116,6 +21914,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus dem Pharynx.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenblutung"
     }],
     "property" : [{
@@ -17137,10 +21939,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Pharynx und einem anderen Organ oder einer anderen anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenfistel"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypopharynsfistel"
     }],
     "property" : [{
@@ -17162,10 +21972,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Rachen-Kehlkopf-Region.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachen- Kehlkopf- Schmerzen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachen- Hals- Schmerzen"
     }],
     "property" : [{
@@ -17187,6 +22005,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen nekrotischen Prozess, der im Pharynx auftritt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachennekrose"
     }],
     "property" : [{
@@ -17208,10 +22030,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Verengung im Bereich der pharyngealen Atemwege.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rachenverengung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pharynxverengung"
     }],
     "property" : [{
@@ -17233,6 +22063,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Blutung aus der Pleurahöhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pleurahämorrhagie"
     }],
     "property" : [{
@@ -17254,10 +22088,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Erhöhung der Flüssigkeitsmenge innerhalb der Pleurahöhle. Symptome schließen Kurzatmigkeit, Husten und ausgeprägte Brustbeschwerden ein.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Brustfellerguss"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pleuraeffusion"
     }],
     "property" : [{
@@ -17279,6 +22121,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Pleura.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17300,6 +22146,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das anormale Vorhandensein von Luft in der Brustfellhöhle mit der Folge eines Lungenkollaps.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pneu"
     }],
     "property" : [{
@@ -17321,10 +22171,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Auswurf von Absonderungen bei Husten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Husten mit Auswurf"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Husten mit Expektoration"
     }],
     "property" : [{
@@ -17346,18 +22204,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen Druckanstieg im Lungenkreislauf aufgrund einer Lungen- oder Herzerkrankung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lungenhochdruck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalhypertonie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypertonie des kleinen Kreislaufs"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lungenkreislaufhypertonus"
     }],
     "property" : [{
@@ -17379,14 +22253,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen behinderten Gasaustausch im Atemsystem mit der Folge einer Hypoxämie und Verminderung der Sauerstoffversorgung der Gewebe, was mit einem Anstieg der arteriellen Konzentration von Kohlendioxid assoziiert sein kann.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Atemversagen"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Respiratorische Insuffizienz"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Respiratorisches Versagen"
     }],
     "property" : [{
@@ -17408,10 +22294,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Gewichtszunahme, Atemnot, pleurale und perikardiale Ergüsse, Leukozytose und oder Nierenversagen, ursprünglich beschrieben bei mit alltrans Retinsäure behandelten Patienten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "ATRA'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Retinolsäuresyndrom"
     }],
     "property" : [{
@@ -17433,6 +22327,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Aufhören der Atmung für kurze Perioden während des Schlafes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17454,6 +22352,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch wiederholte Schluckgeräusche, die aus der unwillkürlichen Öffnung und Schließung der Stimmritze resultieren.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hicksen"
     }],
     "property" : [{
@@ -17475,18 +22377,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Schleimhautsekretion an der Rückwand der Nasenhöhle oder des Rachens, die Halsschmerzen und/oder Husten herruft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Airway Cough Syndrome"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "UACS"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Postnasal'-Drip'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "PNDS"
     }],
     "property" : [{
@@ -17508,6 +22426,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Veränderung in dem Klang und/oder der Geschwindigkeit der Stimme.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17529,6 +22451,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein hellklingendes Atemgeräusch aufgrund Kehlkopf- oder oberer Luftwegsbehinderung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Atemgeräusch"
     }],
     "property" : [{
@@ -17550,6 +22476,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine anormale Verbindung zwischen Trachea und einem anderen Organ oder anatomischen Ort.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhrenfistel"
     }],
     "property" : [{
@@ -17571,10 +22501,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Verengung der Trachea.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhrenstenose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftföhrenversagung"
     }],
     "property" : [{
@@ -17596,10 +22534,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Luftröhrenschleimhaut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Luftröhrenschleimhautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Tracheale Mukositis"
     }],
     "property" : [{
@@ -17621,6 +22567,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen der Atmungsorgane, des Thorax und Mediastinums, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17642,6 +22592,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen Ausschlag von Papeln und Pusteln, die typischerweise im Gesicht, der Kopfschwarte, dem oberen Brustkorb und dem Rücken auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Akneähnlicher Ausschlag"
     }],
     "property" : [{
@@ -17663,10 +22617,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Haut, charakterisiert durch das Vorhandensein von flüssigkeitsgefüllten Blasen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blasige Hautentzündung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dermatitis mit Blausenbildung"
     }],
     "property" : [{
@@ -17688,6 +22650,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Schießscheibenläsionen (rosaroter Ring um ein blasses Zentrum).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erythema multiforme"
     }],
     "property" : [{
@@ -17709,6 +22675,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein generalisiertes entzündliches Erythem und Exfoliation.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautrötung"
     }],
     "property" : [{
@@ -17730,6 +22700,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Schrumpfen des Fettgewebes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fettschwund"
     }],
     "property" : [{
@@ -17751,10 +22725,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Abnahme der Haardichte im Vergleich zum Normalen für ein gegebenes Individuum eines bestimmten Alters und der Körperlokalisation.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Alopezie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Alopecia"
     }],
     "property" : [{
@@ -17776,10 +22758,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Rötung, ausgeprägte Beschwerden, Schwellung und Kribbeln der Handflächen und Fußsohlen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Palmarplantare"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erythrodyästhesie PPE"
     }],
     "property" : [{
@@ -17801,6 +22791,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Degeneration und Verdünnung der Epidermis und der Dermis.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautschwund"
     }],
     "property" : [{
@@ -17822,10 +22816,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Dunkelwerden der Haut aufgrund übermäßiger Melaninablagerung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Chloasma"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Melasma"
     }],
     "property" : [{
@@ -17847,6 +22849,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Verlust von Hautpigment.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Depigemtierung"
     }],
     "property" : [{
@@ -17868,6 +22874,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Haut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -17889,10 +22899,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein Areal der Verhärtung in der Haut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautinduration"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "kutane Induration"
     }],
     "property" : [{
@@ -17914,6 +22932,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch das Vorhandensein von überschüssigem Haarwachstum bei Frauen an anatomischen Stellen gekennzeichnet ist, an denen Wachstum als ein sekundäres männliches Merkmal und unter androgener Kontrolle stehend gilt (Bart, Moustache, Brust, Bauch).",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vermehrte Behaarung"
     }],
     "property" : [{
@@ -17935,6 +22957,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Perspiration.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vermehrte Schweißbildung"
     }],
     "property" : [{
@@ -17956,10 +22982,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, die durch eine Haardichte oder -länge gekennzeichnet ist, die über die akzeptierte Grenze des Normalen in einer bestimmten Körperregion für ein(e) besondere(s) Alter oder Rasse hinausgeht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verstärkte Behaarung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "starke Behaarung"
     }],
     "property" : [{
@@ -17981,6 +23015,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch vermindertes Schwitzen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Verminderte Schweißbildung"
     }],
     "property" : [{
@@ -18002,6 +23040,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen anormalen Körpergeruch, als Folge von Bakterienwachstum auf dem Körper.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Schweißgeruch Ketose"
     }],
     "property" : [{
@@ -18023,6 +23065,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch das Gefühl ausgeprägter Beschwerden in der Haut, die den oberen und den hinteren Teil des Kopfes bedeckt.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18044,14 +23090,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch erhöhte Empfindlichkeit der Haut auf Licht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Photosensibilität"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Photohypersensibilität"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lichtüberempfindlichkeit"
     }],
     "property" : [{
@@ -18073,6 +23131,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Hypertrophy des subkutanen Fettgewebes am Ort mehrfacher subkutaner Insulininjektionen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vermehrung von Fettgewebe"
     }],
     "property" : [{
@@ -18094,14 +23156,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Ablösung von mehr als 30% der Gesamtkörperhaut. Das Syndrom wird einem Hypersensitivitätskomplex zugeschrieben, der Haut und Schleimhäute betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Medikamentöse bedingte toxische Nekrolyse der Epidermis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "toxic epidermal necrolysis"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "TEN"
     }],
     "property" : [{
@@ -18123,10 +23197,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch einen Ausschlag von Papeln und Pusteln, die typischerweise im Gesicht, der Kopfschwarte, dem oberen Brustkorb und dem Rücken auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Knotigfleckiger Hautausschlag"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "makulopapulöses Exanthem"
     }],
     "property" : [{
@@ -18148,6 +23230,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Farbveränderung der Nagelplatte.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nageldiskoloration"
     }],
     "property" : [{
@@ -18169,6 +23255,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den Verlust des ganzen oder eines Teils des Nagels.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nagelausfall"
     }],
     "property" : [{
@@ -18190,6 +23280,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch vertikale oder horizontale Rinnen auf den Nägeln.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nagelfurchen"
     }],
     "property" : [{
@@ -18211,14 +23305,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine Schwellung aufgrund übermäßige Ansammlung von Flüssigkeit um die Augenhöhle herum.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Periorbitale Schwelllung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Augenhöhlenschwellung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Augenödem"
     }],
     "property" : [{
@@ -18240,6 +23346,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine intensive Juckempfindung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Juckreiz"
     }],
     "property" : [{
@@ -18261,14 +23371,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch hämorrhagische Bereiche der Haut und Schleimhäute. Neuere Läsionen erscheinen rötlich in der Farbe.  Ältere Läsionen sind gewöhnlich von violetter Farbe und werden letztendlich bräunlich-gelblich in der Farbe.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Kapilarbutungen der Haut, Unterhaut oder Schleimhäuten"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Petichien"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Rötung"
     }],
     "property" : [{
@@ -18290,22 +23412,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch Ablösung von weniger als 10% der Gesamtkörperhaut. Das Syndrom wird einem Hypersensitivitätskomplex zugeschrieben, der Haut und Schleimhäute betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Dermatostomatitis Baader"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Fiessinger'-Rendu'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "bullöses Erythema exsudativum multiforme"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "kutane Arzneimittelhautallergie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "infektallergische Hautallergie"
     }],
     "property" : [{
@@ -18327,6 +23469,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine lokale Erweiterung von kleinen Gefäßen mit der Folge einer roten Verfärbung der Haut oder der Schleimhäute.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Erweiterung der (kapillären) Haut'-Blutgefäße"
     }],
     "property" : [{
@@ -18348,6 +23494,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch schuppenartige und schlaffe Haut; die Poren sind allgemein fein, die Textur ist von papierener Beschaffenheit.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18369,26 +23519,50 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine umschriebene entzündliche und nekrotische erosive Läsion der Haut.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautulzeration"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautulceration"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautgeschwürbildung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautulkus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hautulcus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Druck'- und Lagerungsschäden, z.B. Dekubitalulzera"
     }],
     "property" : [{
@@ -18410,10 +23584,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch einen juckenden Hautausschlag, charakterisiert durch Quaddeln mit blassem Innenhof und gut definierten roten Rändern.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nesselfiber"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Nesselsucht"
     }],
     "property" : [{
@@ -18435,6 +23617,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen der Haut und des Unterhautgewebes, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18456,10 +23642,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch ein andauerndes Aufhören der Menstruationsblutung, gewöhnlich definiert durch 12 aufeinander folgende Monate der Amenorrhoe einer Frau über 45 Jahre.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Klimakterium"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wechseljahre"
     }],
     "property" : [{
@@ -18481,6 +23675,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen der sozialen Umstände, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18502,6 +23700,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen chirurgischer oder medizinischer Prozeduren, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18523,10 +23725,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine episodische Rötung des Gesichtes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Flush"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Errötung"
     }],
     "property" : [{
@@ -18548,6 +23758,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine lokalisierte Ansammlung von normalerweise geronnenem Blut in einem Organ, Raum oder Gewebe, als Folge einer Zerreissung der Wand eines Blutgefäßes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Wundhämatom (konservativ therapiert)"
     }],
     "property" : [{
@@ -18569,6 +23783,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine unangenehme und vorübergehende Empfindung intensiver Körperwärme, Erröten, manchmal begleitet von Schwitzen bei Abkühlung.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{
@@ -18590,14 +23808,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine krankhafte Erhöhung des Blutdrucks; eine wiederholte Erhöhung des Blutdrucks, 140 zu 90 mmHg übersteigend.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bluthochdruck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypertonus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hochdruck"
     }],
     "property" : [{
@@ -18619,18 +23849,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung gekennzeichnet durch einen Blutdruck, der unterhalb des Normalen liegt und für ein Individuum in einer gegebenen Umgebung erwartet wird.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blutdruckerniedrigung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Hypotonus"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Blultdruckabfall"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "niedriger Blutdruck"
     }],
     "property" : [{
@@ -18652,14 +23898,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch das Austreten (Leckage) intravaskulärer Flüssigkeit in den extravaskulären Raum. Das Syndrom wird bei Patienten beobachtet, die einen Zustand generalisiert undichter Kapillaren zeigen, in der Folge eines Schocksyndroms, niedriger Perfusionszustände, Ischämie-Reperfusions Schädigung, Toxämien (Sepsis, Blutvergiftung), Medikationen oder Vergiftung. Es kann zu einem generalisierten Ödem oder Multiorganversagen führen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Clarkson'-Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "capillary leakage syndrome, CLS"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "systemic capillary leak syndrome, SCLS"
     }],
     "property" : [{
@@ -18681,10 +23939,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den Verlust von Lymphflüssigkeit in die umgebenden Gewebe oder in eine Körperhöhle.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lymphleck"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lymphleckage"
     }],
     "property" : [{
@@ -18706,6 +23972,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch übermäßige Flüssigkeitsansammlung in Geweben, die eine Schwellung verursacht.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lymphschwellung"
     }],
     "property" : [{
@@ -18727,6 +23997,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch eine zystenartige Läsion, die Lymphe enthält.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Lymphansammlung"
     }],
     "property" : [{
@@ -18748,14 +24022,26 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch beeinträchtigte Zirkulation in einer Extremität.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Periphere Durchblutungsstörung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "peripherer arterieller Verschluß"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "arterielle Embolie/Thrombose"
     }],
     "property" : [{
@@ -18777,6 +24063,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch eine Entzündung der Venenwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Venenentzündung"
     }],
     "property" : [{
@@ -18798,22 +24088,42 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch den Verschluss eines Gefäßes durch einen Thrombus, der von einem entfernten Ort über den Blutstrom gewandert ist.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Thromboembolie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Ileofemorale Venenthrombose"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Pulmonalarterienembolie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Embolie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "thrombotischer Gefäßverschluss"
     }],
     "property" : [{
@@ -18835,6 +24145,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Erkrankung, gekennzeichnet durch ein Blutgerinnsel und eine Entzündung, die eine oberflächliche Vene der Extremitäten betrifft.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Oberflächen'-Thrombophlebitis"
     }],
     "property" : [{
@@ -18856,6 +24170,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch die Entzündung einer Blutgefäßwand.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Gefäßwandentzündung"
     }],
     "property" : [{
@@ -18877,10 +24195,18 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Behinderung des Blutflusses in der oberen Vena cava. Zeichen und Symptome umfassen Schwellung und Zyanose des Gesichts, des Halses und der oberen Arme, Husten, Atemnot im Liegen und Kopfschmerzen.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Syndrom der oberen Einflussstauung"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Vena Cava Syndrom"
     }],
     "property" : [{
@@ -18902,18 +24228,34 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Eine Störung, gekennzeichnet durch Verminderung der Blutversorgung aufgrund einer Verengung oder Obstruktion eines viszeralen (mesenterischen) Gefäßes.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Viszerale Ischämie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Leriche- Syndrom"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Bauchschlagaderischämie"
     },
     {
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "Mesesenterialarterien- oder venenthrombose"
     }],
     "property" : [{
@@ -18935,6 +24277,10 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Sonstige, zu spezifizierende Störungen des Gefäßsystems, die als unerwünschte Ereignisse im Rahmen einer Behandlung auftreten.",
     "designation" : [{
       "language" : "de-DE",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
       "value" : "-"
     }],
     "property" : [{

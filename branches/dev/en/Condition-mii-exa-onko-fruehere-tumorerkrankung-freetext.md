@@ -1,9 +1,5 @@
 # Frühere Tumorerkrankung nur Freitext - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Frühere Tumorerkrankung nur Freitext**
-
 ## Example Condition: Frühere Tumorerkrankung nur Freitext
 
 -------
@@ -18,7 +14,7 @@ Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-
 
 **clinicalStatus**: Resolved
 
-**category**: Medical oncology (qualifier value), Neoplastic disease
+**category**: Neoplastic disease
 
 **code**: Hautkrebs am Rücken, ca. 2010
 
@@ -55,13 +51,6 @@ Patient berichtet von operativ entferntem Hautkrebs vor ca. 14 Jahren, keine wei
     }]
   },
   "category" : [{
-    "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "394593009",
-      "display" : "Medical oncology (qualifier value)"
-    }]
-  },
-  {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "55342001",

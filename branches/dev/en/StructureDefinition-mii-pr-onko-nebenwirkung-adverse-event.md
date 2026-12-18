@@ -1,18 +1,6 @@
 # MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische Therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische Therapie**
-
 ## Resource Profile: MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische Therapie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-nebenwirkung-adverse-event | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Nebenwirkung_Adverse_Event |
-
- 
-Dieses Profil beschreibt die Nebenwirkung von Strahlentherapie und systemische Therapie in der Onkologie. 
 
 This profile describes the adverse event of radiotherapy and systemic therapy in oncology.
 
@@ -43,13 +31,13 @@ Adverse event without MedDRA coding:
 **Usages:**
 
 * Examples for this Profile: [AdverseEvent/mii-exa-onko-nebenwirkung-anaemie-grad3](AdverseEvent-mii-exa-onko-nebenwirkung-anaemie-grad3.md), [AdverseEvent/mii-exa-onko-nebenwirkung-crs-grad4](AdverseEvent-mii-exa-onko-nebenwirkung-crs-grad4.md), [AdverseEvent/mii-exa-onko-nebenwirkung-rektale-mukositis-grad2](AdverseEvent-mii-exa-onko-nebenwirkung-rektale-mukositis-grad2.md), [AdverseEvent/mii-pr-onko-nebenwirkung-0](AdverseEvent-mii-pr-onko-nebenwirkung-0.md) and [AdverseEvent/mii-pr-onko-nebenwirkung-text](AdverseEvent-mii-pr-onko-nebenwirkung-text.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-nebenwirkung-adverse-event.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -103,6 +91,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-neben
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -196,7 +185,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-neben
   "title" : "MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische Therapie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -205,7 +194,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-neben
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Nebenwirkung von Strahlentherapie und systemische Therapie in der Onkologie.",
+  "description" : "This profile describes an adverse event of radiotherapy or systemic therapy in oncology.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Nebenwirkung von Strahlentherapie und systemischer Therapie in der Onkologie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

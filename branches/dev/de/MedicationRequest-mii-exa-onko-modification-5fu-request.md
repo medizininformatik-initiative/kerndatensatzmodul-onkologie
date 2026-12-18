@@ -1,9 +1,5 @@
 # MedicationRequest - Fluorouracil (vollständig verabreicht) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MedicationRequest - Fluorouracil (vollständig verabreicht)**
-
 ## Beispiel MedicationRequest: MedicationRequest - Fluorouracil (vollständig verabreicht)
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
 
 **status**: Completed
 
@@ -49,6 +45,7 @@ Completed as planned for all 12 cycles
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01BC02",
       "display" : "Fluorouracil"
     }],

@@ -1,19 +1,6 @@
 # MII VS Onkologie Prostata Gleason Primary Secondary Tertiary - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie Prostata Gleason Primary Secondary Tertiary**
-
 ## ValueSet: MII VS Onkologie Prostata Gleason Primary Secondary Tertiary 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-gleason-primary-secondary-tertiary | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_Prostata_Gleason_PrimarySecondaryTertiary |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkologie Prostata. Der häufigste Gleason Pattern wird als primär, der zweithäufigste als sekundär und (seltener, meistens bei Gleason Pattern 5) der dritthäufigste als tertiär bezeichnet. Diese Value Set wird verwendet, um die verschiedenen Gleason Patterns zu kodieren, die bei der Beurteilung von Prostatakarzinomen auftreten können. 
 
  **References** 
 
@@ -79,14 +66,11 @@ Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkolog
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -161,6 +145,10 @@ Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkolog
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -172,7 +160,7 @@ Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkolog
   "title" : "MII VS Onkologie Prostata Gleason Primary Secondary Tertiary",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,7 +169,20 @@ Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkolog
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für Primär-, Sekundär- und Tertiär-Gleason Patterns in der Onkologie Prostata. Der häufigste Gleason Pattern wird als primär, der zweithäufigste als sekundär und (seltener, meistens bei Gleason Pattern 5) der dritthäufigste als tertiär bezeichnet. Diese Value Set wird verwendet, um die verschiedenen Gleason Patterns zu kodieren, die bei der Beurteilung von Prostatakarzinomen auftreten können.",
+  "description" : "Value set for primary, secondary and tertiary Gleason patterns in prostate oncology. The most frequent Gleason pattern is called primary, the second most frequent secondary and (more rarely, mostly with Gleason pattern 5) the third most frequent tertiary. This value set is used to code which of these patterns an observation refers to.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für Primär-, Sekundär- und Tertiär-Gleason-Patterns in der Onkologie Prostata. Das häufigste Gleason Pattern wird als primär, das zweithäufigste als sekundär und (seltener, meistens bei Gleason Pattern 5) das dritthäufigste als tertiär bezeichnet. Dieses Value Set wird verwendet, um zu kodieren, auf welches dieser Patterns sich eine Beobachtung bezieht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

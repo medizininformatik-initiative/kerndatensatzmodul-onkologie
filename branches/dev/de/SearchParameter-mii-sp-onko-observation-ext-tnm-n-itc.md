@@ -1,18 +1,6 @@
 # mii-sp-onko-observation-ext-tnm-n-itc - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-observation-ext-tnm-n-itc**
-
 ## SearchParameter: mii-sp-onko-observation-ext-tnm-n-itc (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-ext-tnm-n-itc | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-04-15 | *Maschinenlesbarer Name*:MII_SP_Observation_Extension_TNM_N_ITC |
-
- 
-SearchParameter for Observation.extension[itc] 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Observation.extension[itc]
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Observation.extension[itc]
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-ext-tnm-n-itc",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Observation_Extension_TNM_N_ITC",
+  "name" : "MII_SP_Onko_Observation_Extension_TNM_N_ITC",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-15",
@@ -159,7 +148,20 @@ SearchParameter for Observation.extension[itc]
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Observation.extension[itc]",
+  "description" : "SearchParameter for Observation.extension[itc]: search for TNM N and M categories by their isolated tumor cells (ITC) suffix.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Observation.extension[itc]: Suche nach TNM N- und M-Kategorien über das Suffix für isolierte Tumorzellen (ITC)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

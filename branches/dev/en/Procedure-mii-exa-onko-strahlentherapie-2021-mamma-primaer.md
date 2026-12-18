@@ -1,9 +1,5 @@
 # Beispiel Strahlentherapie oBDS 2021 - Mamma Primärzielgebiet - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Strahlentherapie oBDS 2021 - Mamma Primärzielgebiet**
-
 ## Example Procedure: Beispiel Strahlentherapie oBDS 2021 - Mamma Primärzielgebiet
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 50 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 50 Gy (Details: UCUM codeGy = 'Gy')
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
 
 **status**: Completed
 

@@ -1,9 +1,5 @@
 # Hauptprocedure: Komplexe abdominale Tumorchirurgie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Hauptprocedure: Komplexe abdominale Tumorchirurgie**
-
 ## Beispiel Procedure: Hauptprocedure: Komplexe abdominale Tumorchirurgie
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
+Profil: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **status**: Completed
 

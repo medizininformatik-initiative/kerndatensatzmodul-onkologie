@@ -1,9 +1,5 @@
 # Use Cases and Information Model - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Use Cases and Information Model**
-
 ## Use Cases and Information Model
 
 > The source page of this chapter was intentionally left empty in the previous guide. The content of the chapter **Use Cases / Information Model** can be found on the following pages:

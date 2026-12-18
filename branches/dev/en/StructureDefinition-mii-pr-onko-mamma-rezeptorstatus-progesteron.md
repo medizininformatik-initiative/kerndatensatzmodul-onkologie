@@ -1,18 +1,6 @@
-# MII PR Onkologie Rezeptorstatus Progesteron - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Mamma Rezeptorstatus Progesteron - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Rezeptorstatus Progesteron**
-
-## Resource Profile: MII PR Onkologie Rezeptorstatus Progesteron 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-progesteron | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Mamma_Rezeptorstatus_Progesteron |
-
- 
-Dieses Profil beschreibt den diagnostischen Progesteron-Rezeptorstatus eines pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie 
+## Resource Profile: MII PR Onkologie Mamma Rezeptorstatus Progesteron 
 
 ### Content
 
@@ -26,7 +14,7 @@ Progesterone receptor status is an important prognostic and predictive biomarker
 
 The profile is closely linked to other oncological resources:
 
-* refers via `Observation.focus` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+* refers via `Observation.focus` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 * refers via `Observation.subject` to the patient (Patient resource)
 * can be linked via `Observation.encounter` to a specific treatment case
 
@@ -72,7 +60,7 @@ Mapping dataset to FHIR
 
 Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Mamma Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md).
 
 **Examples**
 
@@ -81,13 +69,13 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-mamma-rezeptorstatus-progesteron-1](Observation-mii-exa-onko-mamma-rezeptorstatus-progesteron-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -141,6 +129,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -231,10 +220,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-progesteron",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Mamma_Rezeptorstatus_Progesteron",
-  "title" : "MII PR Onkologie Rezeptorstatus Progesteron",
+  "title" : "MII PR Onkologie Mamma Rezeptorstatus Progesteron",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -243,7 +232,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt den diagnostischen Progesteron-Rezeptorstatus eines pathologisch untersuchten Probe beim Mamma-Karzinom in der Onkologie",
+  "description" : "This profile describes the diagnostic progesterone receptor status of a pathologically examined specimen in breast carcinoma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt den diagnostischen Progesteron-Rezeptorstatus einer pathologisch untersuchten Probe beim Mammakarzinom."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,19 +1,6 @@
-# MII CM Onko Operation Komplikation SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Operation Komplikation SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CM Onko Operation Komplikation SNOMED Mapping**
-
-## ConceptMap: MII CM Onko Operation Komplikation SNOMED Mapping (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-operation-komplikation-sct | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-04 | *Maschinenlesbarer Name*:MII CM Onko Operation Komplikation SCT Mapping |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Mapping Operation Komplikation Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich. 
+## ConceptMap: MII CM Onkologie Operation Komplikation SNOMED Mapping (Experimentell) 
 
 Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nicht mit dieser Liste abgebildet werden kann, soll die Komplikation mittels ICD-10 kodiert werden.
 
@@ -63,14 +50,11 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -145,6 +129,10 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -152,8 +140,8 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-operation-komplikation-sct",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII CM Onko Operation Komplikation SCT Mapping",
-  "title" : "MII CM Onko Operation Komplikation SNOMED Mapping",
+  "name" : "MII_CM_Onko_Operation_Komplikation_SCT",
+  "title" : "MII CM Onkologie Operation Komplikation SNOMED Mapping",
   "status" : "active",
   "experimental" : true,
   "date" : "2026-11-04",
@@ -165,7 +153,20 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping Operation Komplikation Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "description" : "Mapping of the codes for complications of surgery to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping Operation Komplikation Codes zu SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -175,10 +176,11 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
   }],
   "purpose" : "Technical mapping to transform oBDS-Data into SNOMED",
   "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
-  "sourceUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/",
-  "targetUri" : "http://snomed.info/sct/900000000000207008/version/20261001",
+  "sourceCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-operation-komplikation",
+  "targetUri" : "http://snomed.info/sct?fhir_vs",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation",
+    "sourceVersion" : "2027.0.0-ballot.1",
     "target" : "http://snomed.info/sct",
     "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20261001",
     "element" : [{
@@ -218,18 +220,14 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
         "display" : "Abdominal abscess (disorder)",
         "equivalence" : "narrower",
         "comment" : "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-      }]
-    },
-    {
-      "target" : [{
+      },
+      {
         "code" : "405950009",
         "display" : "Abscess of thorax (disorder)",
         "equivalence" : "narrower",
         "comment" : "kein spezifischer Code für diese 'oder'-Konstruktion, daher spezifisch entweder Abdominal oder thorarical Abzess"
-      }]
-    },
-    {
-      "target" : [{
+      },
+      {
         "code" : "128477000",
         "display" : "Abscess (disorder)",
         "equivalence" : "wider",
@@ -342,7 +340,7 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
       "display" : "Cholangitis",
       "target" : [{
         "code" : "82403002",
-        "display" : "Cholangitis (disorder) ",
+        "display" : "Cholangitis (disorder)",
         "equivalence" : "equivalent"
       }]
     },
@@ -354,10 +352,8 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
         "display" : "Large intestine anastomotic leak (disorder)",
         "equivalence" : "narrower",
         "comment" : "kein SNOMED-Term für Gesamtdarm-Anastomoseninsuffizienz"
-      }]
-    },
-    {
-      "target" : [{
+      },
+      {
         "code" : "236090001",
         "display" : "Small intestine anastomotic leak (disorder)",
         "equivalence" : "equivalent",
@@ -720,10 +716,8 @@ Die Komplikationen werden direkt bei der Operation vergeben. Falls ein Code nich
         "display" : "Bone inflammatory disease (disorder)",
         "equivalence" : "narrower",
         "comment" : "Spezifische Kodierung für Knochenentzündung"
-      }]
-    },
-    {
-      "target" : [{
+      },
+      {
         "code" : "60168000",
         "display" : "Osteomyelitis (disorder)",
         "equivalence" : "narrower",

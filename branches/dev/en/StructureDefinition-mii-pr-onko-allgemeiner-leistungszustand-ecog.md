@@ -1,18 +1,6 @@
 # MII PR Onkologie Allgemeiner Leistungszustand ECOG - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Allgemeiner Leistungszustand ECOG**
-
 ## Resource Profile: MII PR Onkologie Allgemeiner Leistungszustand ECOG 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Allgemeiner_Leistungszustand_ECOG |
-
- 
-OBDS Beschreibung des allgemeines Leistungszustandes nach ECOG 
 
 ### Context
 
@@ -48,6 +36,19 @@ Compared with the clinical literature, the oBDS mappings are shifted downwards b
 
 Implementers should be aware of these differences, in particular when converting between ECOG and Karnofsky or when exchanging data with international systems that may use other conversion tables.
 
+### Missing values: ECOG 5 (dead) and "not applicable"
+
+The oBDS knows the ECOG grades 0–4 and `U` (unknown). Two cases from the Model Project Genome Sequencing (KDK oncology, enum `0 | 1 | 2 | 3 | 4 | 5 | unknown | notApplicable`) are not covered by that (ballot HDB-1001). Rule:
+
+| | |
+| :--- | :--- |
+| ECOG 0–4 | `valueCodeableConcept.coding[obds]`(mandatory), optionally`coding[loinc]`in addition |
+| unknown (`U`, KDK`unknown`) | `valueCodeableConcept.coding[obds] = U`— a value,**no**`dataAbsentReason` |
+| ECOG 5, dead (KDK`5`) | only`valueCodeableConcept.coding[loinc] = LA9627-6 "Dead"`; the oBDS slice is omitted because the oBDS has no such value (invariant`onko-ecog-obds-oder-verstorben`). Death itself additionally belongs in the profile Tod (oBDS 20) |
+| scale not applicable (KDK`notApplicable`) | no`value`,`dataAbsentReason = not-applicable`(invariant`onko-leistungszustand-wert-oder-grund`: exactly one of the two) |
+
+`value[x]` is therefore 0..1 (up to v2027.0.0-ballot.1: 1..1) and `dataAbsentReason` is must-support. The mapping is unambiguous in both directions; the KDK schema (BfArM, as of 1.7.1) does not define `notApplicable` any further.
+
 ### LOINC support for international interoperability
 
 The profile supports optional LOINC coding in addition to the mandatory oBDS coding:
@@ -67,14 +68,14 @@ The following ConceptMap is available for translating between oBDS and LOINC cod
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Examples for this Profile: [Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog-nicht-anwendbar](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog-nicht-anwendbar.md), [Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog-verstorben](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog-verstorben.md) and [Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -128,6 +129,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -221,7 +223,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
   "title" : "MII PR Onkologie Allgemeiner Leistungszustand ECOG",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -230,7 +232,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "OBDS Beschreibung des allgemeines Leistungszustandes nach ECOG",
+  "description" : "Description of the general performance status according to ECOG, as defined in oBDS.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Beschreibung des allgemeinen Leistungszustands nach ECOG gemäß oBDS."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -277,6 +292,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
     "element" : [{
       "id" : "Observation",
       "path" : "Observation",
+      "constraint" : [{
+        "key" : "onko-leistungszustand-wert-oder-grund",
+        "severity" : "error",
+        "human" : "Entweder valueCodeableConcept oder dataAbsentReason muss angegeben sein (genau eines von beiden). Ein unbekannter Leistungszustand ist als Wert 'U' zu kodieren, dataAbsentReason=not-applicable ist für den Fall vorgesehen, dass die Skala nicht anwendbar ist.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
+      },
+      {
+        "key" : "onko-ecog-obds-oder-verstorben",
+        "severity" : "error",
+        "human" : "Der oBDS-ECOG-Code (0-4, U) ist Pflicht; er darf nur fehlen, wenn der LOINC-Wert LA9627-6 'Dead' (ECOG 5, verstorben) angegeben ist, den das oBDS nicht kennt.",
+        "expression" : "valueCodeableConcept.exists() implies (valueCodeableConcept.coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or valueCodeableConcept.coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
+      }],
       "mapping" : [{
         "identity" : "oBDS",
         "map" : "12",
@@ -379,7 +408,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
-      "min" : 1,
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -409,7 +437,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Leistungszustand nach ECOG Stufen 0-4 gemäß 12.1 oBDS 2021",
+      "definition" : "Leistungszustand nach ECOG Stufen 0-4 und U gemäß 12.1 oBDS; ECOG 5 verstorben nur als LOINC LA9627-6",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -418,12 +446,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
           },
           {
             "url" : "content",
-            "valueString" : "Leistungszustand nach ECOG Stufen 0-4 gemäß 12.1 oBDS 2021"
+            "valueString" : "Leistungszustand nach ECOG Stufen 0-4 und U gemäß 12.1 oBDS; ECOG 5 verstorben nur als LOINC LA9627-6"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -439,7 +466,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
       "id" : "Observation.value[x].coding:obds",
       "path" : "Observation.value[x].coding",
       "sliceName" : "obds",
-      "min" : 1,
+      "min" : 0,
       "max" : "1",
       "mustSupport" : true,
       "binding" : {
@@ -482,6 +509,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-allge
       "id" : "Observation.value[x].coding:loinc.code",
       "path" : "Observation.value[x].coding.code",
       "min" : 1
+    },
+    {
+      "id" : "Observation.dataAbsentReason",
+      "path" : "Observation.dataAbsentReason",
+      "short" : "Grund für fehlenden Wert",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Grund für fehlenden Wert"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Nur wenn kein Wert angegeben ist. Code not-applicable bedeutet: die ECOG-Skala ist für diesen Patienten nicht anwendbar; entspricht KDK notApplicable im Modellvorhaben Genomsequenzierung. Ein unbekannter Leistungszustand ist dagegen als oBDS-Wert U zu kodieren",
+      "mustSupport" : true
     }]
   }
 }

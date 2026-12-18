@@ -1,9 +1,5 @@
 # FOLFOX Systemische Therapie (tatsächlich durchgeführt) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **FOLFOX Systemische Therapie (tatsächlich durchgeführt)**
-
 ## Beispiel Procedure: FOLFOX Systemische Therapie (tatsächlich durchgeführt)
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
+Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
 
-**MII EX Onko Systemische Therapie Intention**: Kurativ
+**MII EX Onkologie Systemische Therapie Intention**: Kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: Adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: Adjuvant
 
 **basedOn**: [CarePlan: identifier = Tumorkonferenz_FOLFOX_001; status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-03-10](CarePlan-mii-exa-onko-tumorkonferenz-folfox.md)
 

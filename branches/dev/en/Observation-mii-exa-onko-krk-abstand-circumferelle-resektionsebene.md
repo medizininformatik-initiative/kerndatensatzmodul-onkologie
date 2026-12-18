@@ -1,9 +1,5 @@
 # MII EXA Onko KRK Abstand Circumferelle Resektionsebene - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onko KRK Abstand Circumferelle Resektionsebene**
-
 ## Example Observation: MII EXA Onko KRK Abstand Circumferelle Resektionsebene
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md)
+Profile: [MII PR Onkologie KRK Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md)
 
 **status**: Final
 

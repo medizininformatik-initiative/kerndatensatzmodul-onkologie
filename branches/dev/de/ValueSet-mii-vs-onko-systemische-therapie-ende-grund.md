@@ -1,18 +1,6 @@
 # MII VS Onkologie Systemische Therapie Ende Grund - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie Systemische Therapie Ende Grund**
-
 ## ValueSet: MII VS Onkologie Systemische Therapie Ende Grund 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-ende-grund | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Systemische_Therapie_Ende_Grund |
-
- 
-oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Systemischen Therapie 
 
  **References** 
 
@@ -78,14 +66,11 @@ oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Sy
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Sy
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Sy
   "title" : "MII VS Onkologie Systemische Therapie Ende Grund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Sy
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Systemischen Therapie",
+  "description" : "oBDS-specific value set for classifying the reason for ending systemic therapy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches ValueSet für die Klassifikation des Grundes der Beendigung der systemischen Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ oBDS-spezifisches ValueSet für Klassifikation des Grundes der Beendigung der Sy
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "E",
         "display" : "reguläres Ende"

@@ -1,9 +1,5 @@
 # MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo)**
-
 ## Example Condition: MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo)
 
 -------
@@ -16,7 +12,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **Condition Asserted Date**: 2026-03-18
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Therapiebedingte myeloische Neoplasie
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Therapiebedingte myeloische Neoplasie
 
 **Condition Due To**: [MedicationStatement: status = completed; medication[x] = Cyclophosphamid; effective[x] = 2021-12-04 --> 2022-04-06; note = AC](MedicationStatement-mii-exa-onko-systemische-therapie-medikation1.md)
 

@@ -1,9 +1,5 @@
 # mii-exa-onko-tdm1-option - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tdm1-option**
-
 ## Beispiel MedicationRequest: mii-exa-onko-tdm1-option
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -49,6 +45,7 @@ Zweitlinien-Option, empfohlen bei Progression unter Trastuzumab-basierter Therap
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01FD03",
       "display" : "Trastuzumab emtansin"
     }],

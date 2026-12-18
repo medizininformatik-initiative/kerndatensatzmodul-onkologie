@@ -1,9 +1,5 @@
 # mii-exa-onko-allgemeiner-leistungszustand-karnofsky - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-allgemeiner-leistungszustand-karnofsky**
-
 ## Example Observation: mii-exa-onko-allgemeiner-leistungszustand-karnofsky
 
 -------
@@ -19,6 +15,8 @@ Profile: [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](Structur
 **code**: KPS (Karnofsky Performance Status) score
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
+
+**effective**: 2021-05-10
 
 **value**: 30%
 
@@ -47,6 +45,7 @@ Profile: [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](Structur
   "subject" : {
     "reference" : "Patient/example"
   },
+  "effectiveDateTime" : "2021-05-10",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky",

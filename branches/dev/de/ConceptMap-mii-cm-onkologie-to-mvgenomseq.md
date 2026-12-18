@@ -1,18 +1,6 @@
-# MII Concept Map Modellvorhaben Genomsequenzierung Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Modellvorhaben Genomsequenzierung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Concept Map Modellvorhaben Genomsequenzierung Onkologie**
-
-## ConceptMap: MII Concept Map Modellvorhaben Genomsequenzierung Onkologie (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onkologie-to-mvgenomseq | *Version*:2027.0.0-ballot.1 |
-| Draft Stand: 2025-04-25 | *Maschinenlesbarer Name*:MII_CM_MVGenomSeq_Onkologie |
-
- 
-Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Modellvorhaben-Genomsequenzierung. ABGRENZUNG: Diese ConceptMap deckt bewusst nur OncologyCase.json ab — die klinischen Falldaten, die im KDS-Modul Onkologie gefuehrt werden. Die uebrigen Schemata des Datenkranzes (OncologyMolecular, OncologyPlan, OncologyFollowUp, Oncology) betreffen die molekulare Diagnostik und die Therapieplanung des Molekularen Tumorboards und werden im KDS-Modul MTB abgebildet, nicht hier. Zielfelder gegen mvgenomseq_schemas/2024-12/OncologyCase.json verifiziert. 
+## ConceptMap: MII CM Onkologie Modellvorhaben Genomsequenzierung (Experimentell) 
 
 
 
@@ -58,14 +46,11 @@ Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Mod
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Mod
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -147,8 +136,8 @@ Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Mod
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onkologie-to-mvgenomseq",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_CM_MVGenomSeq_Onkologie",
-  "title" : "MII Concept Map Modellvorhaben Genomsequenzierung Onkologie",
+  "name" : "MII_CM_Onko_Onkologie_To_MVGenomSeq",
+  "title" : "MII CM Onkologie Modellvorhaben Genomsequenzierung",
   "status" : "draft",
   "experimental" : true,
   "date" : "2025-04-25",
@@ -160,7 +149,20 @@ Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Mod
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Modellvorhaben-Genomsequenzierung. ABGRENZUNG: Diese ConceptMap deckt bewusst nur OncologyCase.json ab — die klinischen Falldaten, die im KDS-Modul Onkologie gefuehrt werden. Die uebrigen Schemata des Datenkranzes (OncologyMolecular, OncologyPlan, OncologyFollowUp, Oncology) betreffen die molekulare Diagnostik und die Therapieplanung des Molekularen Tumorboards und werden im KDS-Modul MTB abgebildet, nicht hier. Zielfelder gegen mvgenomseq_schemas/2024-12/OncologyCase.json verifiziert.",
+  "description" : "Mapping of the individual MII oncology profiles to the clinical data set (Klinischer Datenkranz) of the model project genome sequencing. SCOPE: this ConceptMap deliberately covers only OncologyCase.json - the clinical case data that are maintained in the core data set module Oncology. The other schemas of the data set (OncologyMolecular, OncologyPlan, OncologyFollowUp, Oncology) concern molecular diagnostics and the therapy planning of the molecular tumor board and are represented in the core data set module MTB, not here. Target fields verified against mvgenomseq_schemas/2024-12/OncologyCase.json.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Modellvorhaben-Genomsequenzierung. ABGRENZUNG: Diese ConceptMap deckt bewusst nur OncologyCase.json ab — die klinischen Falldaten, die im KDS-Modul Onkologie gefuehrt werden. Die uebrigen Schemata des Datenkranzes (OncologyMolecular, OncologyPlan, OncologyFollowUp, Oncology) betreffen die molekulare Diagnostik und die Therapieplanung des Molekularen Tumorboards und werden im KDS-Modul MTB abgebildet, nicht hier. Zielfelder gegen mvgenomseq_schemas/2024-12/OncologyCase.json verifiziert."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -252,6 +254,12 @@ Mapping der einzelnen MII-Onkologieprofile auf den Klinischen Datenkranz der Mod
       "display" : "Diagnosecode",
       "target" : [{
         "equivalence" : "unmatched"
+      },
+      {
+        "code" : "diagnosisOD.germlineDiagnosisCode",
+        "display" : "Diagnosecode",
+        "equivalence" : "narrower",
+        "comment" : "Nachgewiesene Keimbahnerkrankungen.Über ICD-10-GM und (OrphaCode und/oder AlphaID) jeweils mit Code/System/Version."
       }]
     }]
   },

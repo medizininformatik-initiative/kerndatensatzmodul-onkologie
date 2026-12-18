@@ -1,18 +1,6 @@
 # MII VS Onkologie Systemische Therapie Art - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie Systemische Therapie Art**
-
 ## ValueSet: MII VS Onkologie Systemische Therapie Art 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-art | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_Systemische_Therapie_Art |
-
- 
-oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abwartenden Therapie 
 
  **References** 
 
@@ -78,14 +66,11 @@ oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abw
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abw
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abw
   "title" : "MII VS Onkologie Systemische Therapie Art",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abw
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abwartenden Therapie",
+  "description" : "oBDS-specific value set for classifying the type of systemic therapy or watchful waiting.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches ValueSet für die Klassifikation der Art der systemischen oder abwartenden Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ oBDS-spezifisches ValueSet für Klassifikation der Art der systemischen oder abw
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "CH",
         "display" : "Chemotherapie"

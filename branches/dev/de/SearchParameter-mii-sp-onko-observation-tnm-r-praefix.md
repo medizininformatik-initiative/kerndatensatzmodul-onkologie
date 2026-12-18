@@ -1,18 +1,6 @@
 # mii-sp-onko-observation-tnm-r-praefix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-observation-tnm-r-praefix**
-
 ## SearchParameter: mii-sp-onko-observation-tnm-r-praefix 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-r-praefix | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-08-25 | *Maschinenlesbarer Name*:MII_SP_Observation_TNM_r_Praefix |
-
- 
-SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation. 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-K
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-K
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-r-praefix",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Observation_TNM_r_Praefix",
+  "name" : "MII_SP_Onko_Observation_TNM_r_Praefix",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-08-25",
@@ -159,7 +148,20 @@ SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-K
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation.",
+  "description" : "SearchParameter for Observation.modifierExtension[r-praefix]. Marks TNM categories that were determined to assess a recurrence (UICC r prefix). T, N and M category are distinguished by the category code of the Observation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

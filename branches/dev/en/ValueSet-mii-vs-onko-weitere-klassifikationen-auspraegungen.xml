@@ -23,7 +23,7 @@
   </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-onko-weitere-klassifikationen-auspraegungen</b></p><a name="mii-vs-onko-weitere-klassifikationen-auspraegungen"> </a><a name="hcmii-vs-onko-weitere-klassifikationen-auspraegungen"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html">CRMI Publishable ValueSet</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-computablevalueset.html">CRMI Computable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-binet">binet</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ann-arbor-stadium">ann-arbor-stadium</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-iss">iss</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-isswm">isswm</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-who-grad">who-grad</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-formen">formen</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-eln-klassifikation">eln-klassifikation</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-durie-salmon-stadium">durie-salmon-stadium</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-figo">figo</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-bismuth">bismuth</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-masaoka">masaoka</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-mitoserate-gist">mitoserate-gist</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-p16">p16</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-eutos-score">eutos-score</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-sanz-score">sanz-score</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ipi">ipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-flipi">flipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-mipi">mipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-risikogruppen-ghsg">risikogruppen-ghsg</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ipss">ipss</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-her2-neu">her2-neu</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/1290294004">1290294004</a></td><td>International Federation of Gynecology and Obstetrics grading system (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290302009">1290302009</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 1 (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290303004">1290303004</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 2 (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290304005">1290304005</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 3 (qualifier value)</td></tr></table></li></ul></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-onko-weitere-klassifikationen-auspraegungen</b></p><a name="mii-vs-onko-weitere-klassifikationen-auspraegungen"> </a><a name="hcmii-vs-onko-weitere-klassifikationen-auspraegungen"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablevalueset.html">CRMI Publishable ValueSet</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html">CRMI Computable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-binet">binet</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ann-arbor-stadium">ann-arbor-stadium</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-iss">iss</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-isswm">isswm</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-who-grad">who-grad</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-formen">formen</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-eln-klassifikation">eln-klassifikation</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-durie-salmon-stadium">durie-salmon-stadium</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-figo">figo</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-bismuth">bismuth</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-masaoka">masaoka</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-mitoserate-gist">mitoserate-gist</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-p16">p16</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-eutos-score">eutos-score</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-sanz-score">sanz-score</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ipi">ipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-flipi">flipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-mipi">mipi</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-risikogruppen-ghsg">risikogruppen-ghsg</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-ipss">ipss</a></li><li>Include codes from<a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html"><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</code></a><span title="Version is explicitly stated to be 2027.0.0-ballot.1"> version &#x1F4CD;2027.0.0-ballot.1</span> where concept  is-a <a href="CodeSystem-mii-cs-onko-weitere-klassifikationen-obds.html#mii-cs-onko-weitere-klassifikationen-obds-her2-neu">her2-neu</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/1290294004">1290294004</a></td><td>International Federation of Gynecology and Obstetrics grading system (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290302009">1290302009</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 1 (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290303004">1290303004</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 2 (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/1290304005">1290304005</a></td><td>International Federation of Gynecology and Obstetrics grading system grade 3 (qualifier value)</td></tr></table></li></ul></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -38,13 +38,11 @@
     <valueCodeableConcept>
       <coding>
         <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
         <code value="package"/>
         <display value="Package"/>
       </coding>
     </valueCodeableConcept>
-  </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-topic">
     <valueCodeableConcept>
@@ -110,6 +108,9 @@
       <display value="SemVer"/>
     </valueCoding>
   </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
+    <valueDate value="2026-09-15"/>
+  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
       <start value="2027"/>
@@ -118,10 +119,10 @@
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen-auspraegungen"/>
   <version value="2027.0.0-ballot.1"/>
   <name value="MII_VS_Onko_Weitere_Klassifikationen_Auspraegungen"/>
-  <title value="MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen"/>
+  <title value="MII VS Onkologie Weitere Klassifikationen Ausprägungen"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-11-17T13:37:18+00:00"/>
+  <date value="2026-09-15"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -130,7 +131,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors."/>
+  <description value="Value set of the result values (stages, risk groups, scores) of the further classifications used in oncology beyond TNM, e.g. Binet, Ann Arbor and ISS. The classification systems themselves are listed in MII_VS_Onko_Weitere_Klassifikationen."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -142,6 +143,7 @@
   <compose>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -150,6 +152,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -158,6 +161,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -166,6 +170,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -174,6 +179,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -182,6 +188,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -190,6 +197,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -198,6 +206,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -206,6 +215,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -214,6 +224,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -222,6 +233,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -230,6 +242,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -238,6 +251,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -246,6 +260,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -254,6 +269,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -262,6 +278,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -270,6 +287,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -278,6 +296,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -286,6 +305,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -294,6 +314,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -302,6 +323,7 @@
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds"/>
+      <version value="2027.0.0-ballot.1"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>

@@ -1,9 +1,5 @@
 # PatientKimMusterperson-Tumorkonferenz-3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Tumorkonferenz-3**
-
 ## Beispiel CarePlan: PatientKimMusterperson-Tumorkonferenz-3
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md)
+Profil: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md)
 
 **replaces**: [CarePlan: status = completed; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2021-09-16](CarePlan-PatientKimMusterperson-Tumorkonferenz-2.md)
 

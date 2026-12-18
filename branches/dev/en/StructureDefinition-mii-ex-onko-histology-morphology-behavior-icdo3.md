@@ -1,17 +1,6 @@
-# MII EX Onko Histology Morphology Behavior ICDO3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Histology Morphology Behavior ICDO3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Histology Morphology Behavior ICDO3**
-
-## Extension: MII EX Onko Histology Morphology Behavior ICDO3 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Histology_Morphology_Behavior_ICDO3 |
-
-Extension zur Erfassung von ICDO3 da Morphology nicht als Condition.code. Orientiert sich an mcode-stu3.0.
+## Extension: MII EX Onkologie Histology Morphology Behavior ICDO3 
 
 **Context of Use**
 
@@ -31,7 +20,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -85,6 +74,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-histo
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -175,10 +165,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-histo
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Histology_Morphology_Behavior_ICDO3",
-  "title" : "MII EX Onko Histology Morphology Behavior ICDO3",
+  "title" : "MII EX Onkologie Histology Morphology Behavior ICDO3",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -187,7 +177,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-histo
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Extension zur Erfassung von ICDO3 da Morphology nicht als Condition.code. Orientiert sich an mcode-stu3.0.",
+  "description" : "Extension for recording the ICD-O-3 morphology and behavior code, because the morphology is not carried in Condition.code. Modelled after mCODE STU3.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Extension zur Erfassung des ICD-O-3-Morphologie- und Verhaltenscodes, da die Morphologie nicht in Condition.code geführt wird. Orientiert sich an mCODE STU3."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -209,8 +212,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-histo
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Histology Morphology Behavior ICDO3",
-      "definition" : "Extension zur Erfassung von ICDO3 da Morphology nicht als Condition.code. Orientiert sich an mcode-stu3.0."
+      "short" : "MII EX Onkologie Histology Morphology Behavior ICDO3",
+      "definition" : "Extension for recording the ICD-O-3 morphology and behavior code, because the morphology is not carried in Condition.code. Modelled after mCODE STU3."
     },
     {
       "id" : "Extension.extension",

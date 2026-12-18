@@ -1,9 +1,5 @@
 # Example surgical therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Example surgical therapy**
-
 ## Beispiel Procedure: Example surgical therapy
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **basedOn**: [CarePlan: identifier = Tumorkonferenz_1; status = active; intent = plan; category = postoperative Tumorkonferenz (Planung der postoperativen Therapie, z. B. zur Frage adjuvante Therapie); created = 2024-01-11](CarePlan-mii-exa-onko-tumorkonferenz-01.md)
 

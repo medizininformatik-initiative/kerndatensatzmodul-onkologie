@@ -1,25 +1,13 @@
 # MII PR Onkologie Studienteilnahme - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Studienteilnahme**
-
 ## Resource Profile: MII PR Onkologie Studienteilnahme 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-studienteilnahme | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Studienteilnahme |
-
- 
-Dieses Profil beschreibt Studienteilnahmen in der Onkologie 
 
 This profile describes whether and when a patient participated in a study.
 
 It includes:
 
 * a reference to Patient
-* a reference to the primary diagnosis
+* a reference to the primary tumour diagnosis
 *  
 
 | | |
@@ -79,13 +67,13 @@ ResearchStudy resource:
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-studienteilnahme-prob](Observation-mii-exa-onko-studienteilnahme-prob.md) and [Observation/mii-exa-onko-studienteilnahme](Observation-mii-exa-onko-studienteilnahme.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-studienteilnahme.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -139,6 +127,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-studi
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -232,7 +221,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-studi
   "title" : "MII PR Onkologie Studienteilnahme",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -241,7 +230,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-studi
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt Studienteilnahmen in der Onkologie",
+  "description" : "This profile describes the participation of a patient in clinical studies in oncology.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt Studienteilnahmen in der Onkologie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

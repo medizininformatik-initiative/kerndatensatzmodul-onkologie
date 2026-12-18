@@ -1,8 +1,5 @@
 # Profiles - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
 The complete, automatically generated list of all profiles of this module can be found in the [artifact overview](artifacts.md); the domain documentation of each profile appears as an introduction directly on the respective profile page. This page provides the overview: the standards basis, the simplified structure views per oBDS chapter and the organ-specific modules.
@@ -139,7 +136,7 @@ The following shows the profiles in a simplified version, focusing on the inheri
 
 #### Diagnosis
 
-The diagnosis contains information on the primary diagnosis itself as well as on histology and localization of the primary tumor.
+The diagnosis contains information on the primary tumour diagnosis itself as well as on histology and localization of the primary tumor.
 
 ![](MII_Onko_05_Diagnosis.svg)
 

@@ -1,10 +1,6 @@
-# Kolonkarzinom Primärdiagnose - Colon ascendens - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Kolonkarzinom Diagnose Primärtumor - Colon ascendens - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kolonkarzinom Primärdiagnose - Colon ascendens**
-
-## Beispiel Condition: Kolonkarzinom Primärdiagnose - Colon ascendens
+## Beispiel Condition: Kolonkarzinom Diagnose Primärtumor - Colon ascendens
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 
 **Condition Asserted Date**: 2024-01-20
 
@@ -20,7 +16,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **verificationStatus**: Confirmed
 
-**category**: Neoplastic disease, Neoplastic disease
+**category**: Encounter Diagnosis, Neoplastic disease
 
 **code**: Bösartige Neubildung: Colon ascendens
 
@@ -70,7 +66,7 @@ Adenokarzinom des Colon ascendens, Stadium III (T3N1M0)
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/condition-category",
       "code" : "encounter-diagnosis",
-      "display" : "Neoplastic disease"
+      "display" : "Encounter Diagnosis"
     }]
   },
   {

@@ -1,9 +1,5 @@
 # MII EXA Onko KRK Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onko KRK Operation**
-
 ## Example Procedure: MII EXA Onko KRK Operation
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Präoperative Drahtmarkierung Mamma](StructureDefinition-mii-pr-onko-krk-operation.md)
+Profile: [MII PR Onkologie KRK Operation](StructureDefinition-mii-pr-onko-krk-operation.md)
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **status**: Completed
 

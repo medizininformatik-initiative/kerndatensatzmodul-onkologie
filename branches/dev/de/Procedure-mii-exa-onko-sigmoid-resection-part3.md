@@ -1,9 +1,5 @@
 # Sigmaresektion Teil 3 - Port-Anlage - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Sigmaresektion Teil 3 - Port-Anlage**
-
 ## Beispiel Procedure: Sigmaresektion Teil 3 - Port-Anlage
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
+Profil: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
 
-**MII EX Onko Operation Intention**: Kurativ
+**MII EX Onkologie Operation Intention**: Kurativ
 
-**partOf**: [Procedure Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion](Procedure-mii-exa-onko-sigmoid-resection.md)
+**partOf**: [Procedure Laparoskopische Sigmaresektion mit TME und Lymphknotendissektion](Procedure-mii-exa-onko-sigmoid-resection.md)
 
 **status**: Completed
 

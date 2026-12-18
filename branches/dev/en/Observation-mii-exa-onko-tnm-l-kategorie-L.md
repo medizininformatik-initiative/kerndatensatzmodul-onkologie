@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-l-kategorie-L - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-tnm-l-kategorie-L**
-
 ## Example Observation: mii-exa-onko-tnm-l-kategorie-L
 
 -------

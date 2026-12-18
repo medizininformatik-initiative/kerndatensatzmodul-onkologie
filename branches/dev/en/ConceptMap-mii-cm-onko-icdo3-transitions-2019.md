@@ -1,18 +1,6 @@
-# MII CM Onko ICD-O-3 Code Changes 2014 to 2019 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie ICD-O-3 Code Changes 2014 to 2019 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Onko ICD-O-3 Code Changes 2014 to 2019**
-
-## ConceptMap: MII CM Onko ICD-O-3 Code Changes 2014 to 2019 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-icdo3-transitions-2019 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-09 | *Computable Name*:MII_CM_Onko_ICDO3_Transitions_2019 |
-
- 
-Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von der Ersten Revision (deutsche Ausgabe 2014, ICD-O-3.1) zur Zweiten Revision (2019, ICD-O-3.2): Dignitäts-Neubewertungen (z. B. GIST, Phäochromozytom, Thymome, Paragangliome), Entitäts-Zusammenlegungen (z. B. Ewing-Sarkom, Hämangioperizytom in solitärer fibröser Tumor) und entfallene Konzepte. Werkzeug für die Migration von Krebsregister-Bestandsdaten. 
+## ConceptMap: MII CM Onkologie ICD-O-3 Code Changes 2014 to 2019 
 
 
 
@@ -58,14 +46,11 @@ Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von d
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von d
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -148,7 +137,7 @@ Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von d
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-icdo3-transitions-2019",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CM_Onko_ICDO3_Transitions_2019",
-  "title" : "MII CM Onko ICD-O-3 Code Changes 2014 to 2019",
+  "title" : "MII CM Onkologie ICD-O-3 Code Changes 2014 to 2019",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-11-09",
@@ -160,7 +149,20 @@ Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von d
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von der Ersten Revision (deutsche Ausgabe 2014, ICD-O-3.1) zur Zweiten Revision (2019, ICD-O-3.2): Dignitäts-Neubewertungen (z. B. GIST, Phäochromozytom, Thymome, Paragangliome), Entitäts-Zusammenlegungen (z. B. Ewing-Sarkom, Hämangioperizytom in solitärer fibröser Tumor) und entfallene Konzepte. Werkzeug für die Migration von Krebsregister-Bestandsdaten.",
+  "description" : "This ConceptMap documents the morphology code changes of ICD-O-3 from the First Revision (German edition 2014, ICD-O-3.1) to the Second Revision (2019, ICD-O-3.2): reassessments of behavior (e.g. GIST, pheochromocytoma, thymomas, paragangliomas), merged entities (e.g. Ewing sarcoma, hemangiopericytoma into solitary fibrous tumor) and removed concepts. A tool for migrating legacy cancer registry data.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Diese ConceptMap dokumentiert die Morphologie-Code-Änderungen der ICD-O-3 von der Ersten Revision (deutsche Ausgabe 2014, ICD-O-3.1) zur Zweiten Revision (2019, ICD-O-3.2): Dignitäts-Neubewertungen (z. B. GIST, Phäochromozytom, Thymome, Paragangliome), Entitäts-Zusammenlegungen (z. B. Ewing-Sarkom, Hämangioperizytom in solitärer fibröser Tumor) und entfallene Konzepte. Werkzeug für die Migration von Krebsregister-Bestandsdaten."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

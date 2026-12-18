@@ -1,9 +1,5 @@
 # FOLFOX - Folinsäure MedicationRequest - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **FOLFOX - Folinsäure MedicationRequest**
-
 ## Beispiel MedicationRequest: FOLFOX - Folinsäure MedicationRequest
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -42,6 +38,7 @@ Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mi
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "V03AF03",
       "display" : "Calciumfolinat"
     }],

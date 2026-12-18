@@ -1,22 +1,10 @@
-# MII VS Onkologie Systemische Therapie Stellung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Systemische Therapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie Systemische Therapie Stellung**
-
-## ValueSet: MII VS Onkologie Systemische Therapie Stellung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-stellungzurop | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Systemische_Therapie_StellungZurOp |
-
- 
-oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP 
+## ValueSet: MII VS Onkologie Systemische Therapie Stellung zur OP 
 
  **References** 
 
-* [MII EX Onko Systemische Therapie Stellung zur OP](StructureDefinition-mii-ex-onko-systemische-therapie-stellungzurop.md)
+* [MII EX Onkologie Systemische Therapie Stellung zur OP](StructureDefinition-mii-ex-onko-systemische-therapie-stellungzurop.md)
 
 ### Logical Definition (CLD)
 
@@ -78,14 +66,11 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -168,10 +157,10 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-stellungzurop",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_VS_Onko_Systemische_Therapie_StellungZurOp",
-  "title" : "MII VS Onkologie Systemische Therapie Stellung",
+  "title" : "MII VS Onkologie Systemische Therapie Stellung zur OP",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP",
+  "description" : "oBDS-specific value set for classifying the relation of systemic therapy to surgery (oBDS 16.3).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches ValueSet für die Klassifikation der Stellung der systemischen Therapie zur OP (oBDS 16.3)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "O",
         "display" : "ohne Bezug zur operativen Therapie"

@@ -1,9 +1,5 @@
 # MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)**
-
 ## Beispiel Condition: MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
 
 **Condition Asserted Date**: 2025-06-02
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Akute myeloische Leukämie mit myelodysplasieassoziierten Veränderungen
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Akute myeloische Leukämie mit Myelodysplasie-ähnlichen Veränderungen
 
 **MII EX Onkologie Transformation von**: [Condition Refraktäre Anämie mit Blastenüberschuss [RAEB]](Condition-mii-exa-onko-diagnose-mds.md)
 
@@ -58,7 +54,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
         "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
         "version" : "2019",
         "code" : "9895/3",
-        "display" : "Akute myeloische Leukämie mit myelodysplasieassoziierten Veränderungen"
+        "display" : "Akute myeloische Leukämie mit Myelodysplasie-ähnlichen Veränderungen"
       }]
     }
   },

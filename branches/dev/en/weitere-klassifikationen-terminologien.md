@@ -1,9 +1,5 @@
 # Further Classifications: Terminologies - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Code Systems**](code-systems.md)
-* **Further Classifications: Terminologies**
-
 ## Further Classifications: Terminologies
 
 This page documents the terminologies for other classifications in oncology, including haematological and organ-specific staging systems.

@@ -1,9 +1,5 @@
 # Sigmaresektion Teil 2 - Lymphknotendissektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Sigmaresektion Teil 2 - Lymphknotendissektion**
-
 ## Example Procedure: Sigmaresektion Teil 2 - Lymphknotendissektion
 
 -------
@@ -14,9 +10,9 @@
 
 Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
 
-**MII EX Onko Operation Intention**: Kurativ
+**MII EX Onkologie Operation Intention**: Kurativ
 
-**partOf**: [Procedure Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion](Procedure-mii-exa-onko-sigmoid-resection.md)
+**partOf**: [Procedure Laparoskopische Sigmaresektion mit TME und Lymphknotendissektion](Procedure-mii-exa-onko-sigmoid-resection.md)
 
 **status**: Completed
 

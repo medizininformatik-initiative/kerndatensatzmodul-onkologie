@@ -1,9 +1,5 @@
 # PatientKimMusterperson-SystemicTherapyMedication-1b - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapyMedication-1b**
-
 ## Example MedicationStatement: PatientKimMusterperson-SystemicTherapyMedication-1b
 
 -------
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
 
-**partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md)
+**partOf**: [Procedure Nicht komplexe Chemotherapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md)
 
 **status**: Completed
 
@@ -49,6 +45,7 @@ CarboTax
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XA02",
       "display" : "Carboplatin"
     }]

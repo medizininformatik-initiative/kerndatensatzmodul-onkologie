@@ -1,9 +1,5 @@
 # Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten**
-
 ## Beispiel Procedure: Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 46 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 46 Gy (Details: UCUM codeGy = 'Gy')
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
 
 **partOf**: [Procedure Hochvoltstrahlentherapie](Procedure-mii-exa-onko-strahlentherapie-2021-mamma-primaer.md)
 

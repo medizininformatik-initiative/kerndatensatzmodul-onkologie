@@ -1,9 +1,5 @@
 # TNM Klassifikation - pT3 pN1 cM0, UICC Stage IIIB - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TNM Klassifikation - pT3 pN1 cM0, UICC Stage IIIB**
-
 ## Beispiel Observation: TNM Klassifikation - pT3 pN1 cM0, UICC Stage IIIB
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
+Profil: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
 
 **status**: Final
 

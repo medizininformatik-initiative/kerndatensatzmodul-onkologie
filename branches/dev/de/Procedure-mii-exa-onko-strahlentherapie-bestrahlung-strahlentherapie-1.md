@@ -1,10 +1,6 @@
-# Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52**
-
-## Beispiel Procedure: Strahlentherapie: Beispiel einer Strahlentherapie mit allgemeinem OPS-Code 8-52
+## Beispiel Procedure: Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522
 
 -------
 
@@ -12,21 +8,21 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
 
 **Procedure Method**: perkutan mit Chemotherapie/Sensitizer
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 60 Gy
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 60 Gy
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 12 Gy
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 12 Gy
 
-**MII EX Onko Strahlentherapie Bestrahlung Boost**: simultan integrierter Boost
+**MII EX Onkologie Strahlentherapie Bestrahlung Boost**: simultan integrierter Boost
 
 **status**: Completed
 
 **category**: Radiotherapy (procedure)
 
-**code**: Strahlentherapie
+**code**: Hochvoltstrahlentherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -91,7 +87,8 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2019",
-      "code" : "8-52"
+      "code" : "8-522",
+      "display" : "Hochvoltstrahlentherapie"
     }]
   },
   "subject" : {

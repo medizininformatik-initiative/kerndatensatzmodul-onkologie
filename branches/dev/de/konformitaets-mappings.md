@@ -1,10 +1,8 @@
 # Concept Mappings: Overview and Review - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**CodeSystems**](code-systems.md)
-* **Concept Mappings: Overview and Review**
-
 ## Concept Mappings: Overview and Review
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Zweck dieser Seite
 
@@ -24,7 +22,7 @@ Jede einzelne ConceptMap rendert zusätzlich als eigene Seite unter [Artefakte](
 | oBDS-CS strahlentherapie-zielgebiet | `96` | `88` | `6` | `2` |
 | oBDS-CS verlauf-primaertumor | `8` | `8` | `0` | `0` |
 | oBDS-CS verlauf-lymphknoten | `8` | `8` | `0` | `0` |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | `8` | `4` | `4` | `0` |
+| oBDS-CS therapie-ende-grund | `8` | `4` | `4` | `0` |
 | oBDS-CS operation-komplikation | `82` | `65` | `8` | `9` |
 | oBDS-CS nebenwirkung-ctcae-grad | `7` | `7` | `0` | `0` |
 | oBDS-CS intention | `7` | `6` | `1` | `0` |
@@ -36,6 +34,7 @@ Jede einzelne ConceptMap rendert zusätzlich als eigene Seite unter [Artefakte](
 | oBDS-CS strahlentherapie-boost | `5` | `2` | `3` | `0` |
 | [MII PR Onkologie Diagnose Primärtumor](https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor) | `5` | `5` | `0` | `0` |
 | ICD-O-3 | `58` | `42` | `8` | `8` |
+| oBDS-CS residualstatus | `4` | `4` | `0` | `0` |
 | oBDS-CS krk-stoma-anzeichnung | `4` | `4` | `0` | `0` |
 | [MII PR Onkologie TNM-Klassifikation](https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation) | `4` | `4` | `0` | `0` |
 | [Unified Code for Units of Measure (UCUM)](http://unitsofmeasure.org) | `4` | `4` | `0` | `0` |
@@ -122,14 +121,6 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS grading | #2 | equivalent | SNOMED CT | #373377004 |
 | oBDS-CS grading | #3 | equivalent | SNOMED CT | #373373000 |
 | oBDS-CS grading | #4 | equivalent | SNOMED CT | #373374006 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #A | source-is-narrower-than-target | SNOMED CT | #274512008 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #E | equivalent | SNOMED CT | #385656004 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #P | source-is-narrower-than-target | SNOMED CT | #419835002 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #S | source-is-narrower-than-target | SNOMED CT | #74964007 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #T | equivalent | SNOMED CT | #419099009 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #U | equivalent | SNOMED CT | #261665006 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #V | equivalent | SNOMED CT | #183948000 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #W | source-is-narrower-than-target | SNOMED CT | #182838006 |
 | oBDS-CS intention | #D | equivalent | SNOMED CT | #261004008 |
 | oBDS-CS intention | #K | equivalent | SNOMED CT | #373808002 |
 | oBDS-CS intention | #O | source-is-narrower-than-target | SNOMED CT | #373808002 |
@@ -148,12 +139,10 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS nebenwirkung-ctcae-grad | #3 | equivalent | SNOMED CT | #24484000 |
 | oBDS-CS nebenwirkung-ctcae-grad | #4 | equivalent | SNOMED CT | #442452003 |
 | oBDS-CS nebenwirkung-ctcae-grad | #5 | equivalent | SNOMED CT | #399166001 |
-| oBDS-CS operation-komplikation |  | source-is-broader-than-target | SNOMED CT | #405950009 |
-| oBDS-CS operation-komplikation |  | source-is-narrower-than-target | SNOMED CT | #128477000 |
-| oBDS-CS operation-komplikation |  | equivalent | SNOMED CT | #236090001 |
-| oBDS-CS operation-komplikation |  | source-is-broader-than-target | SNOMED CT | #60168000 |
 | oBDS-CS operation-komplikation | #ABD | source-is-narrower-than-target | SNOMED CT | #128477000 |
 | oBDS-CS operation-komplikation | #ABS | source-is-broader-than-target | SNOMED CT | #75100008 |
+| oBDS-CS operation-komplikation | #ABS | source-is-broader-than-target | SNOMED CT | #405950009 |
+| oBDS-CS operation-komplikation | #ABS | source-is-narrower-than-target | SNOMED CT | #128477000 |
 | oBDS-CS operation-komplikation | #AEE | source-is-narrower-than-target | SNOMED CT | #446953001 |
 | oBDS-CS operation-komplikation | #AEP | equivalent | SNOMED CT | #8635005 |
 | oBDS-CS operation-komplikation | #ALR | equivalent | SNOMED CT | #419076005 |
@@ -166,6 +155,7 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS operation-komplikation | #BSI | source-is-broader-than-target | SNOMED CT | #1366730005 |
 | oBDS-CS operation-komplikation | #CHI | equivalent | SNOMED CT | #82403002 |
 | oBDS-CS operation-komplikation | #DAI | source-is-broader-than-target | SNOMED CT | #236091002 |
+| oBDS-CS operation-komplikation | #DAI | equivalent | SNOMED CT | #236090001 |
 | oBDS-CS operation-komplikation | #DEP | equivalent | SNOMED CT | #772133000 |
 | oBDS-CS operation-komplikation | #DIC | equivalent | SNOMED CT | #67406007 |
 | oBDS-CS operation-komplikation | #DLU | equivalent | SNOMED CT | #1163215007 |
@@ -204,6 +194,7 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS operation-komplikation | #NIN | source-is-broader-than-target | SNOMED CT | #446953001 |
 | oBDS-CS operation-komplikation | #OES | equivalent | SNOMED CT | #16761005 |
 | oBDS-CS operation-komplikation | #OSM | source-is-broader-than-target | SNOMED CT | #274144001 |
+| oBDS-CS operation-komplikation | #OSM | source-is-broader-than-target | SNOMED CT | #60168000 |
 | oBDS-CS operation-komplikation | #PAB | equivalent | SNOMED CT | #6072007 |
 | oBDS-CS operation-komplikation | #PAE | equivalent | SNOMED CT | #59282003 |
 | oBDS-CS operation-komplikation | #PAF | equivalent | SNOMED CT | #25803005 |
@@ -230,13 +221,13 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS operation-komplikation | #U | equivalent | SNOMED CT | #261665006 |
 | oBDS-CS operation-komplikation | #WSS | equivalent | SNOMED CT | #271618001 |
 | oBDS-CS operation-komplikation | #WUH | equivalent | SNOMED CT | #239160006 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #363680008 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #423827005 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #363679005 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #16310003 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #122458006 |
 | oBDS-CS primaertumor-diagnosesicherung | #1 | equivalent | SNOMED CT | #373795004 |
 | oBDS-CS primaertumor-diagnosesicherung | #2 | equivalent | SNOMED CT | #373796003 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #363680008 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #423827005 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #363679005 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #16310003 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #122458006 |
 | oBDS-CS primaertumor-diagnosesicherung | #4 | equivalent | SNOMED CT | #373797007 |
 | oBDS-CS primaertumor-diagnosesicherung | #5 | equivalent | SNOMED CT | #373798002 |
 | oBDS-CS primaertumor-diagnosesicherung | #6 | equivalent | SNOMED CT | #373799005 |
@@ -245,6 +236,10 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS primaertumor-diagnosesicherung | #7.2 | equivalent | SNOMED CT | #373799005 |
 | oBDS-CS primaertumor-diagnosesicherung | #8 | equivalent | SNOMED CT | #394804000 |
 | oBDS-CS primaertumor-diagnosesicherung | #9 | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS residualstatus | #R0 | equivalent | SNOMED CT | #1352526005 |
+| oBDS-CS residualstatus | #R1 | equivalent | SNOMED CT | #1352529003 |
+| oBDS-CS residualstatus | #R2 | equivalent | SNOMED CT | #1352528006 |
+| oBDS-CS residualstatus | #RX | equivalent | SNOMED CT | #1352527001 |
 | oBDS-CS seitenlokalisation | #B | equivalent | SNOMED CT | #51440002 |
 | oBDS-CS seitenlokalisation | #L | equivalent | SNOMED CT | #7771000 |
 | oBDS-CS seitenlokalisation | #M | equivalent | SNOMED CT | #260528009 |
@@ -398,21 +393,29 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS studienteilnahme | #J | equivalent | SNOMED CT | #373066001 |
 | oBDS-CS studienteilnahme | #N | equivalent | SNOMED CT | #373067005 |
 | oBDS-CS studienteilnahme | #U | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS therapie-ende-grund | #A | source-is-narrower-than-target | SNOMED CT | #274512008 |
+| oBDS-CS therapie-ende-grund | #E | equivalent | SNOMED CT | #385656004 |
+| oBDS-CS therapie-ende-grund | #P | source-is-narrower-than-target | SNOMED CT | #419835002 |
+| oBDS-CS therapie-ende-grund | #S | source-is-narrower-than-target | SNOMED CT | #74964007 |
+| oBDS-CS therapie-ende-grund | #T | equivalent | SNOMED CT | #419099009 |
+| oBDS-CS therapie-ende-grund | #U | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS therapie-ende-grund | #V | equivalent | SNOMED CT | #183948000 |
+| oBDS-CS therapie-ende-grund | #W | source-is-narrower-than-target | SNOMED CT | #182838006 |
 | oBDS-CS therapie-stellungzurop | #A | equivalent | SNOMED CT | #373846009 |
 | oBDS-CS therapie-stellungzurop | #I | equivalent | SNOMED CT | #277671009 |
 | oBDS-CS therapie-stellungzurop | #N | equivalent | SNOMED CT | #373847000 |
 | oBDS-CS therapie-stellungzurop | #S | equivalent | SNOMED CT | #74964007 |
 | oBDS-CS therapie-stellungzurop | #Z | equivalent | SNOMED CT | #260364009 |
-| oBDS-CS therapie-typ |  | source-is-broader-than-target | SNOMED CT | #1255831008 |
-| oBDS-CS therapie-typ |  | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #AS | equivalent | SNOMED CT | #424313000 |
 | oBDS-CS therapie-typ | #CH | equivalent | SNOMED CT | #367336001 |
 | oBDS-CS therapie-typ | #CI | equivalent | SNOMED CT | #897713009 |
 | oBDS-CS therapie-typ | #CIZ | source-is-broader-than-target | SNOMED CT | #897713009 |
+| oBDS-CS therapie-typ | #CIZ | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #CZ | equivalent | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #HO | equivalent | SNOMED CT | #169413002 |
 | oBDS-CS therapie-typ | #IM | equivalent | SNOMED CT | #76334006 |
 | oBDS-CS therapie-typ | #IZ | source-is-broader-than-target | SNOMED CT | #76334006 |
+| oBDS-CS therapie-typ | #IZ | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #KW | equivalent | SNOMED CT | #897016006 |
 | oBDS-CS therapie-typ | #OP | equivalent | SNOMED CT | #387713003 |
 | oBDS-CS therapie-typ | #SO | equivalent | SNOMED CT | #74964007 |
@@ -430,12 +433,12 @@ Die semantische Annotation der oBDS-Werteslisten. Quellcodes sind die modul-eige
 | oBDS-CS tod | #J | source-is-narrower-than-target | SNOMED CT | #373066001 |
 | oBDS-CS tod | #N | source-is-narrower-than-target | SNOMED CT | #373067005 |
 | oBDS-CS tod | #U | source-is-narrower-than-target | SNOMED CT | #261665006 |
-| oBDS-CS verlauf-fernmetastasen |  | source-is-broader-than-target | SNOMED CT | #263855007 |
 | oBDS-CS verlauf-fernmetastasen | #F | equivalent | SNOMED CT | #64957009 |
 | oBDS-CS verlauf-fernmetastasen | #K | equivalent | SNOMED CT | #261985008 |
 | oBDS-CS verlauf-fernmetastasen | #N | equivalent | SNOMED CT | #260388006 |
 | oBDS-CS verlauf-fernmetastasen | #P | equivalent | SNOMED CT | #255314001 |
 | oBDS-CS verlauf-fernmetastasen | #R | source-is-broader-than-target | SNOMED CT | #7147002 |
+| oBDS-CS verlauf-fernmetastasen | #R | source-is-broader-than-target | SNOMED CT | #263855007 |
 | oBDS-CS verlauf-fernmetastasen | #T | equivalent | SNOMED CT | #65320000 |
 | oBDS-CS verlauf-fernmetastasen | #U | equivalent | SNOMED CT | #261665006 |
 | oBDS-CS verlauf-fernmetastasen | #X | equivalent | SNOMED CT | #1287211007 |
@@ -1301,10 +1304,6 @@ Klinische und pathologische TNM-Kategorien als prä-koordinierte SNOMED-CT-Quali
 | #Pn1 | equivalent | #1386332005 |
 | #PnX | equivalent | #1386316007 |
 | #PnX | equivalent | #1386316007 |
-| #R0 | equivalent | #1352526005 |
-| #R1 | equivalent | #1352529003 |
-| #R2 | equivalent | #1352528006 |
-| #RX | equivalent | #1352527001 |
 | #S0 | equivalent | #313139000 |
 | #S0 | equivalent | #313139000 |
 | #S1 | equivalent | #313140003 |
@@ -1402,16 +1401,20 @@ Klinische und pathologische TNM-Kategorien als prä-koordinierte SNOMED-CT-Quali
 | #V2 | equivalent | #1380139002 |
 | #VX | equivalent | #1380136009 |
 | #VX | equivalent | #1380136009 |
-| #a | equivalent | #421426001 |
-| #a | equivalent | #421426001 |
+| #a | equivalent | #1380182001 |
+| #a | equivalent | #1380182001 |
 | #c | equivalent | #1397043001 |
 | #c | equivalent | #1397043001 |
+| #m | equivalent | #1380157001 |
+| #m | equivalent | #1380157001 |
 | #p | equivalent | #1397044007 |
 | #p | equivalent | #1397044007 |
-| #r | equivalent | #421188008 |
-| #r | equivalent | #421188008 |
-| #y | equivalent | #421755005 |
-| #y | equivalent | #421755005 |
+| #r | equivalent | #1380183006 |
+| #r | equivalent | #1380183006 |
+| #sn | equivalent | #1380160008 |
+| #sn | equivalent | #1380160008 |
+| #y | equivalent | #1380184000 |
+| #y | equivalent | #1380184000 |
 
 ### Versions-Umsteiger (ATC, ICD-O-3)
 

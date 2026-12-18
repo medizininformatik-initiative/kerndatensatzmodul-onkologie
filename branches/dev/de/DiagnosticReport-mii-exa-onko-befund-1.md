@@ -1,9 +1,5 @@
 # mii-exa-onko-befund-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-befund-1**
-
 ## Beispiel DiagnosticReport: mii-exa-onko-befund-1
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md) version: 2027.0.0-ballot.1
 
-## Pathology report Cancer Narrative 
+### Pathology report Cancer Narrative 
 
 | | |
 | :--- | :--- |

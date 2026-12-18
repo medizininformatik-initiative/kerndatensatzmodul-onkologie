@@ -1,9 +1,5 @@
 # mii-exa-onko-genetische-variante-braf - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-genetische-variante-braf**
-
 ## Beispiel Observation: mii-exa-onko-genetische-variante-braf
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

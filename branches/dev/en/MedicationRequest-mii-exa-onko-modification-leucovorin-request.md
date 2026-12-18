@@ -1,9 +1,5 @@
 # MedicationRequest - Folinsäure (vollständig verabreicht) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MedicationRequest - Folinsäure (vollständig verabreicht)**
-
 ## Example MedicationRequest: MedicationRequest - Folinsäure (vollständig verabreicht)
 
 -------
@@ -49,6 +45,7 @@ Completed as planned for all 12 cycles
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "V03AF03",
       "display" : "Calciumfolinat"
     }],

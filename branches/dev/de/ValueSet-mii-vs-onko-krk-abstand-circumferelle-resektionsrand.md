@@ -1,22 +1,10 @@
 # MII VS Onkologie KRK Abstand Circumferelle Resektionsrand - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie KRK Abstand Circumferelle Resektionsrand**
-
 ## ValueSet: MII VS Onkologie KRK Abstand Circumferelle Resektionsrand 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-abstand-circumferelle-resektionsrand | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_KRK_Abstand_Circumferelle_Resektionsrand |
-
- 
-Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circumferellen Resektionsrand im Kolorektalen Karzinom 
 
  **References** 
 
-* [MII PR Onkologie Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md)
+* [MII PR Onkologie KRK Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.md)
 
 ### Logical Definition (CLD)
 
@@ -78,14 +66,11 @@ Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circum
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circum
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circum
   "title" : "MII VS Onkologie KRK Abstand Circumferelle Resektionsrand",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circum
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circumferellen Resektionsrand im Kolorektalen Karzinom",
+  "description" : "Value set for the semantic coding of the oBDS distance of the tumor margin to the circumferential resection margin in colorectal carcinoma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für die semantische Kodierung des oBDS-Abstands des Tumorrandes zum circumferentiellen Resektionsrand beim kolorektalen Karzinom."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

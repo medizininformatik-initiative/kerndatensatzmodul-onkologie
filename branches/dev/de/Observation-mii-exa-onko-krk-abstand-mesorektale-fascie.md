@@ -1,9 +1,5 @@
 # MII EXA Onko KRK Abstand Mesorektale Fascie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko KRK Abstand Mesorektale Fascie**
-
 ## Beispiel Observation: MII EXA Onko KRK Abstand Mesorektale Fascie
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie](StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.md)
+Profil: [MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie](StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.md)
 
 **status**: Final
 

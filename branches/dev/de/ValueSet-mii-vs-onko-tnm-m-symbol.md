@@ -1,23 +1,10 @@
 # MII VS Onkologie TNM m-Symbol - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie TNM m-Symbol**
-
 ## ValueSet: MII VS Onkologie TNM m-Symbol 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_TNM_m_Symbol |
-
- 
-Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk. 
 
  **References** 
 
 * [MII PR Onkologie TNM m-Symbol](StructureDefinition-mii-pr-onko-tnm-m-symbol.md)
-* [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md)
 
 ### Logical Definition (CLD)
 
@@ -79,14 +66,11 @@ Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -161,6 +145,10 @@ Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -172,7 +160,7 @@ Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk
   "title" : "MII VS Onkologie TNM m-Symbol",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,7 +169,20 @@ Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk.",
+  "description" : "Value set for the TNM m symbol, which indicates the presence of multiple primary tumors in one anatomical site.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für das TNM m-Symbol, das das Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk kennzeichnet."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -192,6 +193,7 @@ Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk
   "compose" : {
     "include" : [{
       "system" : "https://www.uicc.org/resources/tnm",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "m",
         "display" : "(m)"

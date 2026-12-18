@@ -469,6 +469,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "L01BC02",
           "display" : "Fluorouracil"
         }],
@@ -500,6 +501,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "V03AF03",
           "display" : "Calciumfolinat"
         }],
@@ -531,6 +533,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "L01XA03",
           "display" : "Oxaliplatin"
         }],
@@ -884,6 +887,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "L01BC02",
           "display" : "Fluorouracil"
         }],
@@ -923,6 +927,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "V03AF03",
           "display" : "Calciumfolinat"
         }],
@@ -962,6 +967,7 @@
       "medicationCodeableConcept" : {
         "coding" : [{
           "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+          "version" : "2026",
           "code" : "L01XA03",
           "display" : "Oxaliplatin"
         }],

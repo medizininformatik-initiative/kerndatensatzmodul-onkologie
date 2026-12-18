@@ -1,9 +1,5 @@
 # PatientKimMusterperson-SystemicTherapyMedication-1a - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapyMedication-1a**
-
 ## Beispiel MedicationStatement: PatientKimMusterperson-SystemicTherapyMedication-1a
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
+Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
 
-**partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md)
+**partOf**: [Procedure Nicht komplexe Chemotherapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md)
 
 **status**: Completed
 
@@ -49,6 +45,7 @@ CarboTax
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01CD01",
       "display" : "Paclitaxel"
     }]

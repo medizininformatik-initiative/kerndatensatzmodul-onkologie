@@ -1,18 +1,6 @@
-# MII PR Onkologie Ca-Befall Stanze - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Prostata Ca-Befall Stanze - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Ca-Befall Stanze**
-
-## Resource Profile: MII PR Onkologie Ca-Befall Stanze 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-ca-befall-stanze | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Prostata_CA_Befall_Stanze |
-
- 
-Dieses Profil beschreibt den prozentualen Befall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates in der Onkologie 
+## Resource Profile: MII PR Onkologie Prostata Ca-Befall Stanze 
 
 ### Content
 
@@ -24,7 +12,7 @@ The profile is based on a FHIR Observation resource and uses LOINC to code the o
 
 The carcinoma involvement of the core is an important histopathological observation:
 
-* refers via `Observation.focus` to the primary diagnosis ([MII_PR_Onko_Diagnose_Primaertumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md))
+* refers via `Observation.focus` to the primary tumour diagnosis ([MII_PR_Onko_Diagnose_Primaertumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md))
 * refers via `Observation.subject` to the patient (Patient resource)
 * can be linked via `Observation.encounter` to a specific encounter
 * can be linked via `Observation.specimen` to the corresponding tissue sample
@@ -46,13 +34,13 @@ The profile uses a **required** LOINC code for the unique identification of the 
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-prostata-ca-befall-stanze-1](Observation-mii-exa-onko-prostata-ca-befall-stanze-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -106,6 +94,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -196,10 +185,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-ca-befall-stanze",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Prostata_CA_Befall_Stanze",
-  "title" : "MII PR Onkologie Ca-Befall Stanze",
+  "title" : "MII PR Onkologie Prostata Ca-Befall Stanze",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -208,7 +197,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt den prozentualen Befall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates in der Onkologie",
+  "description" : "This profile describes the percentage of carcinoma involvement of the most heavily involved core of a prostate biopsy or of a prostate excision specimen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt den prozentualen Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -270,7 +272,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
       "id" : "Observation.code",
       "path" : "Observation.code",
       "short" : "Prozentualer Karzinombefall",
-      "definition" : "Prozentualer Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates. ",
+      "definition" : "Prozentualer Karzinombefall der am stärksten befallenen Stanze einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates.",
       "mustSupport" : true
     },
     {

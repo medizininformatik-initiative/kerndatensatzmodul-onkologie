@@ -1,9 +1,5 @@
 # mii-exa-onko-molecular-her2-alternatives - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-molecular-her2-alternatives**
-
 ## Beispiel RequestGroup: mii-exa-onko-molecular-her2-alternatives
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -33,8 +29,8 @@ Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDef
 | | | |
 | :--- | :--- | :--- |
 | - | **Title** | **Resource** |
-| * | Zweite Linie: T-DM1 | [MedicationRequest: status = active; intent = option; medication[x] = Trastuzumab emtansin; authoredOn = 2024-01-16; note = Zweitlinien-Option, empfohlen bei Progression unter Trastuzumab-basierter Therapie](MedicationRequest-mii-exa-onko-tdm1-option.md) |
-| * | Dritte Linie: Tucatinib-Kombination | [MedicationRequest: status = active; intent = option; medication[x] = Tucatinib; authoredOn = 2024-01-16; note = Drittlinien-Kombination für Hirnmetastasen oder mehrfach resistente HER2+ Erkrankung](MedicationRequest-mii-exa-onko-tucatinib-option.md) |
+| * | Zweite Linie: T-DM1 | [MedicationRequest: status = active; intent = option; medication[x] = Trastuzumab Emtansine (T-DM1); authoredOn = 2024-01-16; note = Zweitlinien-Option, empfohlen bei Progression unter Trastuzumab-basierter Therapie](MedicationRequest-mii-exa-onko-tdm1-option.md) |
+| * | Dritte Linie: Tucatinib-Kombination | [MedicationRequest: status = active; intent = option; medication[x] = Tucatinib + Trastuzumab + Capecitabin; authoredOn = 2024-01-16; note = Drittlinien-Kombination für Hirnmetastasen oder mehrfach resistente HER2+ Erkrankung](MedicationRequest-mii-exa-onko-tucatinib-option.md) |
 
 
 

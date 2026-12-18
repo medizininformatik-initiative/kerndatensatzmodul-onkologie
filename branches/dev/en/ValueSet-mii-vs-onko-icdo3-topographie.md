@@ -1,18 +1,6 @@
 # MII VS Onkologie ICD-O-3 Topographie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie ICD-O-3 Topographie**
-
 ## ValueSet: MII VS Onkologie ICD-O-3 Topographie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-topographie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_ICDO3_Topographie |
-
- 
-Codes für Topographie einer neoplastischen Veränderung 
 
  **References** 
 
@@ -82,14 +70,11 @@ Codes für Topographie einer neoplastischen Veränderung
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -164,6 +149,10 @@ Codes für Topographie einer neoplastischen Veränderung
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -175,7 +164,7 @@ Codes für Topographie einer neoplastischen Veränderung
   "title" : "MII VS Onkologie ICD-O-3 Topographie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -184,7 +173,20 @@ Codes für Topographie einer neoplastischen Veränderung
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Codes für Topographie einer neoplastischen Veränderung",
+  "description" : "Codes for the topography of a neoplasm according to ICD-O-3, independent of the edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codes für die Topographie einer neoplastischen Veränderung gemäß ICD-O-3, unabhängig von der Ausgabe."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

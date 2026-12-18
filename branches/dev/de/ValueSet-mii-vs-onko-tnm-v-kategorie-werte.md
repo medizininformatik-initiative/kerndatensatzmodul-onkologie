@@ -1,18 +1,6 @@
 # MII VS Onkologie TNM V Kategorie Werte - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie TNM V Kategorie Werte**
-
 ## ValueSet: MII VS Onkologie TNM V Kategorie Werte 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-v-kategorie-werte | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_TNM_V_Kategorie_Werte |
-
- 
-Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage. 
 
  **References** 
 
@@ -78,14 +66,11 @@ Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus d
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus d
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus d
   "title" : "MII VS Onkologie TNM V Kategorie Werte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus d
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage.",
+  "description" : "The value set contains the TNM codes for the assessment of venous invasion from the UICC TNM Classification of Malignant Tumours, eighth edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ Das ValueSet enthält die TNM Codes für die Beurteilung der Veneninvasion aus d
   "compose" : {
     "include" : [{
       "system" : "https://www.uicc.org/resources/tnm",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "V0",
         "display" : "V0"

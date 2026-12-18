@@ -1,24 +1,11 @@
 # MII VS Onkologie Mamma Präoperative Markierung Modalität - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie Mamma Präoperative Markierung Modalität**
-
 ## ValueSet: MII VS Onkologie Mamma Präoperative Markierung Modalität 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-mamma-praeoperative-markierung-modalitaet | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_Mamma_Praeoperative_Markierung_Modalitaet |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzinom 
 
  **References** 
 
 * [MII PR Onkologie Mamma Operation](StructureDefinition-mii-pr-onko-mamma-operation.md)
-* [MII PR Onkologie Präoperative Markierung Mamma](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md)
+* [MII PR Onkologie Mamma Präoperative Markierung](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md)
 
 ### Logical Definition (CLD)
 
@@ -80,14 +67,11 @@ Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzino
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -162,6 +146,10 @@ Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzino
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -173,7 +161,7 @@ Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzino
   "title" : "MII VS Onkologie Mamma Präoperative Markierung Modalität",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -182,7 +170,20 @@ Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzino
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für Imagingmodalität der präoperativen Markierung bei Mamma-Karzinom",
+  "description" : "Value set for the imaging modality of the preoperative marking in breast carcinoma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für die Imagingmodalität der präoperativen Markierung beim Mammakarzinom."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,18 +1,6 @@
 # MII PR Onkologie TNM T-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie TNM T-Kategorie**
-
 ## Resource Profile: MII PR Onkologie TNM T-Kategorie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_TNM_T_Kategorie |
-
- 
-TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors, erfolgt gemäß Tumorentität nach TNM. 
 
 This profile describes the T category of the TNM classification. The T category codes the tumour size and is coded entity-specifically.
 
@@ -29,14 +17,14 @@ This profile describes the T category of the TNM classification. The T category 
 **Usages:**
 
 * Refer to this Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
-* Examples for this Profile: [Observation/TNM-T-Observation-2](Observation-TNM-T-Observation-2.md), [Observation/mii-exa-onko-ascending-colon-tnm-t](Observation-mii-exa-onko-ascending-colon-tnm-t.md), [Observation/mii-exa-onko-colorectal-tnm-t](Observation-mii-exa-onko-colorectal-tnm-t.md), [Observation/mii-exa-onko-cup-tnm-t-cTX](Observation-mii-exa-onko-cup-tnm-t-cTX.md)... Show 14 more, [Observation/mii-exa-onko-kim-klass1-cT3c](Observation-mii-exa-onko-kim-klass1-cT3c.md), [Observation/mii-exa-onko-kim-klass2-ycT3c](Observation-mii-exa-onko-kim-klass2-ycT3c.md), [Observation/mii-exa-onko-kim-klass3-ypT3c](Observation-mii-exa-onko-kim-klass3-ypT3c.md), [Observation/mii-exa-onko-tnm-bundle-legacy-t-cT2](Observation-mii-exa-onko-tnm-bundle-legacy-t-cT2.md), [Observation/mii-exa-onko-tnm-bundle-t-kategorie-cT2](Observation-mii-exa-onko-tnm-bundle-t-kategorie-cT2.md), [Observation/mii-exa-onko-tnm-synth-meldung1-t-cT3](Observation-mii-exa-onko-tnm-synth-meldung1-t-cT3.md), [Observation/mii-exa-onko-tnm-synth-meldung2-t-pT2](Observation-mii-exa-onko-tnm-synth-meldung2-t-pT2.md), [Observation/mii-exa-onko-tnm-t-kategorie-Tis](Observation-mii-exa-onko-tnm-t-kategorie-Tis.md), [Observation/mii-exa-onko-tnm-t-kategorie-cT3](Observation-mii-exa-onko-tnm-t-kategorie-cT3.md), [Observation/mii-exa-onko-tnm-t-kategorie-cT4](Observation-mii-exa-onko-tnm-t-kategorie-cT4.md), [Observation/mii-exa-onko-tnm-t-kategorie-rcT2](Observation-mii-exa-onko-tnm-t-kategorie-rcT2.md), [Observation/mii-exa-onko-tnm-t-kategorie-uT2a2](Observation-mii-exa-onko-tnm-t-kategorie-uT2a2.md), [Observation/mii-exa-onko-tnm-t-kategorie-ycT2](Observation-mii-exa-onko-tnm-t-kategorie-ycT2.md) and [Observation/mii-exa-onko-tnm-t-kategorie-ypT0](Observation-mii-exa-onko-tnm-t-kategorie-ypT0.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Examples for this Profile: [Observation/TNM-T-Observation-2](Observation-TNM-T-Observation-2.md), [Observation/mii-exa-onko-ascending-colon-tnm-t](Observation-mii-exa-onko-ascending-colon-tnm-t.md), [Observation/mii-exa-onko-colorectal-tnm-t](Observation-mii-exa-onko-colorectal-tnm-t.md), [Observation/mii-exa-onko-cup-tnm-t-cTX](Observation-mii-exa-onko-cup-tnm-t-cTX.md)... Show 16 more, [Observation/mii-exa-onko-kim-klass1-cT3c](Observation-mii-exa-onko-kim-klass1-cT3c.md), [Observation/mii-exa-onko-kim-klass2-ycT3c](Observation-mii-exa-onko-kim-klass2-ycT3c.md), [Observation/mii-exa-onko-kim-klass3-ypT3c](Observation-mii-exa-onko-kim-klass3-ypT3c.md), [Observation/mii-exa-onko-tnm-bundle-legacy-t-cT2](Observation-mii-exa-onko-tnm-bundle-legacy-t-cT2.md), [Observation/mii-exa-onko-tnm-bundle-t-kategorie-cT2](Observation-mii-exa-onko-tnm-bundle-t-kategorie-cT2.md), [Observation/mii-exa-onko-tnm-synth-meldung1-t-cT3](Observation-mii-exa-onko-tnm-synth-meldung1-t-cT3.md), [Observation/mii-exa-onko-tnm-synth-meldung2-t-pT2](Observation-mii-exa-onko-tnm-synth-meldung2-t-pT2.md), [Observation/mii-exa-onko-tnm-t-kategorie-Tis](Observation-mii-exa-onko-tnm-t-kategorie-Tis.md), [Observation/mii-exa-onko-tnm-t-kategorie-cT3](Observation-mii-exa-onko-tnm-t-kategorie-cT3.md), [Observation/mii-exa-onko-tnm-t-kategorie-cT4](Observation-mii-exa-onko-tnm-t-kategorie-cT4.md), [Observation/mii-exa-onko-tnm-t-kategorie-pT1-3-is](Observation-mii-exa-onko-tnm-t-kategorie-pT1-3-is.md), [Observation/mii-exa-onko-tnm-t-kategorie-pT2m-is](Observation-mii-exa-onko-tnm-t-kategorie-pT2m-is.md), [Observation/mii-exa-onko-tnm-t-kategorie-rcT2](Observation-mii-exa-onko-tnm-t-kategorie-rcT2.md), [Observation/mii-exa-onko-tnm-t-kategorie-uT2a2](Observation-mii-exa-onko-tnm-t-kategorie-uT2a2.md), [Observation/mii-exa-onko-tnm-t-kategorie-ycT2](Observation-mii-exa-onko-tnm-t-kategorie-ycT2.md) and [Observation/mii-exa-onko-tnm-t-kategorie-ypT0](Observation-mii-exa-onko-tnm-t-kategorie-ypT0.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tnm-t-kategorie.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -90,6 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-t
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -183,7 +172,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-t
   "title" : "MII PR Onkologie TNM T-Kategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -192,7 +181,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-t
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors, erfolgt gemäß Tumorentität nach TNM.",
+  "description" : "TNM classification: TNM T category. Extent of the primary tumor, according to the tumor entity as defined by TNM.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "TNM-Klassifikation: TNM T-Kategorie. Ausbreitung des Primärtumors, erfolgt gemäß Tumorentität nach TNM."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -650,14 +652,161 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-t
     {
       "id" : "Observation.component:multipleTumoren.value[x]",
       "path" : "Observation.component.value[x]",
-      "comment" : "(m) = multiple Tumoren ohne Angabe der Zahl; (2)/(3)/(4) = Anzahl der multiplen Tumoren; nicht angegeben = keine multiplen Tumoren. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|; fuer die Zaehlvarianten gibt es keine Entsprechung, daher hier kein Dual-Coding.",
+      "comment" : "(m) = multiple Tumoren ohne Angabe der Zahl; nicht angegeben = keine multiplen Tumoren oder Anzahl in der Component anzahlTumoren dokumentiert. Eine bekannte Anzahl gehoert in die Component anzahlTumoren - der oBDS-Zusatz is (zusaetzlicher In-situ-Anteil) in die Component inSituAnteil. Fuer die reine Mehrfachigkeit existiert in SNOMED CT das Qualifier-Konzept 369755005 |Multiple tumors|.",
+      "min" : 1,
       "type" : [{
         "code" : "CodeableConcept"
       }],
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-m-symbol"
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.uicc.org/resources/tnm",
+          "code" : "m"
+        }]
       }
+    },
+    {
+      "id" : "Observation.component:multipleTumoren.value[x].coding.code",
+      "path" : "Observation.component.value[x].coding.code",
+      "mapping" : [{
+        "identity" : "oBDS",
+        "map" : "8.10",
+        "comment" : "TNM m-Symbol (m)"
+      }]
+    },
+    {
+      "id" : "Observation.component:anzahlTumoren",
+      "path" : "Observation.component",
+      "sliceName" : "anzahlTumoren",
+      "short" : "Anzahl multipler Primaertumoren",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Anzahl multipler Primaertumoren"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk nach 8.10 oBDS 2021 - Zahl im UICC-m-Suffix der T-Kategorie",
+      "min" : 0,
+      "max" : "1",
+      "constraint" : [{
+        "key" : "onko-tnm-anzahl-wert-oder-grund",
+        "severity" : "error",
+        "human" : "Entweder valueInteger oder dataAbsentReason muss angegeben sein (genau eines von beiden). dataAbsentReason ist nur zulässig, wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt.",
+        "expression" : "(value.exists() xor dataAbsentReason.exists()) and (dataAbsentReason.exists() implies %resource.component.where(value.ofType(CodeableConcept).coding.where(system = 'https://www.uicc.org/resources/tnm' and code = 'm').exists()).exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:anzahlTumoren.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "443748007",
+          "display" : "Number of malignant neoplasm foci"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:anzahlTumoren.value[x]",
+      "path" : "Observation.component.value[x]",
+      "comment" : "Anzahl der multiplen Primaertumoren in einem anatomischen Bezirk (2-999) - UICC-Schreibweise z. B. T1(3). Ist die Anzahl nicht bekannt wird die Component multipleTumoren mit (m) angegeben - diese Component kann dann zusaetzlich mit dataAbsentReason statt Wert gefuehrt werden. oBDS-Mapping: m_Symbol '3' -> nur diese Component; '3,is' -> diese Component und inSituAnteil.",
+      "type" : [{
+        "code" : "integer"
+      }],
+      "minValueInteger" : 2,
+      "maxValueInteger" : 999,
+      "mustSupport" : true,
+      "mapping" : [{
+        "identity" : "oBDS",
+        "map" : "8.10",
+        "comment" : "TNM m-Symbol (Anzahl 2-999)"
+      }]
+    },
+    {
+      "id" : "Observation.component:anzahlTumoren.dataAbsentReason",
+      "path" : "Observation.component.dataAbsentReason",
+      "short" : "Grund fuer fehlende Anzahl",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Grund fuer fehlende Anzahl"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Nur wenn keine Anzahl angegeben ist. Nur zulaessig wenn die Component multipleTumoren mit dem UICC-Wert m vorliegt. Code unknown bedeutet: die Anzahl der multiplen Primaertumoren ist nicht bekannt",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:inSituAnteil",
+      "path" : "Observation.component",
+      "sliceName" : "inSituAnteil",
+      "short" : "Zusaetzlicher In-situ-Anteil als is-Zusatz",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Zusaetzlicher In-situ-Anteil - is-Zusatz"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Zusaetzlicher In-situ-Anteil eines invasiven Primaertumors nach 8.10 oBDS 2021 - UICC-Zusatz is der T-Kategorie",
+      "min" : 0,
+      "max" : "1",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:inSituAnteil.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-in-situ-anteil",
+          "code" : "in-situ-anteil",
+          "display" : "In-situ-Anteil"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:inSituAnteil.value[x]",
+      "path" : "Observation.component.value[x]",
+      "comment" : "Nicht angegeben = kein In-situ-Anteil dokumentiert; das Fehlen sagt nichts ueber die Invasivitaet des Tumors aus. oBDS-Mapping: m_Symbol 'is' -> nur diese Component; 'm,is' -> multipleTumoren und diese Component; '3,is' -> anzahlTumoren und diese Component.",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.uicc.org/resources/tnm",
+          "code" : "is"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:inSituAnteil.value[x].coding.code",
+      "path" : "Observation.component.value[x].coding.code",
+      "mapping" : [{
+        "identity" : "oBDS",
+        "map" : "8.10",
+        "comment" : "TNM m-Symbol (Zusatz is)"
+      }]
     }]
   }
 }

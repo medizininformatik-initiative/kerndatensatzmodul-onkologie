@@ -1,18 +1,6 @@
 # MII VS Onkologie Systemische Therapie Protokolle - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie Systemische Therapie Protokolle**
-
 ## ValueSet: MII VS Onkologie Systemische Therapie Protokolle 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-protokolle | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Systemische_Therapie_Protokolle |
-
- 
-oBDS-spezifisches ValueSet für Protokolle systemischer Therapien 
 
  **References** 
 
@@ -79,14 +67,11 @@ oBDS-spezifisches ValueSet für Protokolle systemischer Therapien
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -161,6 +146,10 @@ oBDS-spezifisches ValueSet für Protokolle systemischer Therapien
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -172,7 +161,7 @@ oBDS-spezifisches ValueSet für Protokolle systemischer Therapien
   "title" : "MII VS Onkologie Systemische Therapie Protokolle",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,7 +170,20 @@ oBDS-spezifisches ValueSet für Protokolle systemischer Therapien
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches ValueSet für Protokolle systemischer Therapien",
+  "description" : "oBDS-specific value set for protocols of systemic therapies.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches ValueSet für Protokolle systemischer Therapien."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,7 +193,8 @@ oBDS-spezifisches ValueSet für Protokolle systemischer Therapien
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle",
+      "version" : "2027.0.0-ballot.1"
     }]
   }
 }

@@ -1,9 +1,5 @@
 # Melanom Exzision Oberarm Beispiel - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Melanom Exzision Oberarm Beispiel**
-
 ## Beispiel Procedure: Melanom Exzision Oberarm Beispiel
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onko Melanom Exzision](StructureDefinition-mii-pr-onko-melanom-exzision.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Melanom Exzision](StructureDefinition-mii-pr-onko-melanom-exzision.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **status**: Completed
 

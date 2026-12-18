@@ -1,17 +1,6 @@
-# MII EX Onko Operation Urgency - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Operation Urgency - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX Onko Operation Urgency**
-
-## Extension: MII EX Onko Operation Urgency 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_EX_Onko_Operation_Urgency |
-
-Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)
+## Extension: MII EX Onkologie Operation Urgency 
 
 **Context of Use**
 
@@ -44,7 +33,7 @@ Dieses Extension mappt auf das **KRK-Modul** Feld:
 
 * **KR6**: Art des Eingriffs (Modalität der Eingriffsdurchführung)
 
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII EX Onko Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII EX Onkologie Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md).
 
 ### Verwandte Profile
 
@@ -66,7 +55,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -78,11 +67,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Simple Extension with the type CodeableConcept: Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -95,10 +80,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Simple Extension with the type CodeableConcept: Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)
 
  
 
@@ -152,6 +133,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -242,10 +224,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-onko-
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Operation_Urgency",
-  "title" : "MII EX Onko Operation Urgency",
+  "title" : "MII EX Onkologie Operation Urgency",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -254,7 +236,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)",
+  "description" : "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Modalität der Eingriffsdurchführung (Art des Eingriffs, z. B. elektiv oder Notfall) im Rahmen des oBDS (KR6)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -280,8 +275,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-onko-
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Operation Urgency",
-      "definition" : "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)"
+      "short" : "MII EX Onkologie Operation Urgency",
+      "definition" : "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6)."
     },
     {
       "id" : "Extension.extension",

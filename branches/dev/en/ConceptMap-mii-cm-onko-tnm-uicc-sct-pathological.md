@@ -1,19 +1,6 @@
-# MII CM Onko Pathological TNM UICC SNOMED - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Pathological TNM UICC SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Onko Pathological TNM UICC SNOMED**
-
-## ConceptMap: MII CM Onko Pathological TNM UICC SNOMED (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-tnm-uicc-sct-pathological | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-04 | *Computable Name*:MII CM Onko Pathological TNM UICC SCT Mapping |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich. 
+## ConceptMap: MII CM Onkologie Pathological TNM UICC SNOMED Mapping (Experimental) 
 
 The codings for the UICC TNM symbols are presented here. The UICC concepts have been part of the international SNOMED distribution since the beginning of 2025.
 
@@ -65,14 +52,11 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -147,6 +131,10 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -154,8 +142,8 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-tnm-uicc-sct-pathological",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII CM Onko Pathological TNM UICC SCT Mapping",
-  "title" : "MII CM Onko Pathological TNM UICC SNOMED",
+  "name" : "MII_CM_Onko_TNM_UICC_SCT_Pathological",
+  "title" : "MII CM Onkologie Pathological TNM UICC SNOMED Mapping",
   "status" : "active",
   "experimental" : true,
   "date" : "2026-11-04",
@@ -167,7 +155,20 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping pathological TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "description" : "Mapping of the pathological TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping pathological TNM UICC Codes zu SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -176,16 +177,19 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     }]
   }],
   "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
+  "sourceCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc",
+  "targetUri" : "http://snomed.info/sct?fhir_vs=isa/1352503003",
   "group" : [{
     "source" : "https://www.uicc.org/resources/tnm",
+    "sourceVersion" : "2027.0.0-ballot.1",
     "target" : "http://snomed.info/sct",
     "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20261001",
     "element" : [{
       "code" : "y",
       "display" : "y",
       "target" : [{
-        "code" : "421755005",
-        "display" : "Tumor staging descriptor y (tumor staging)",
+        "code" : "1380184000",
+        "display" : "y (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -193,8 +197,8 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
       "code" : "r",
       "display" : "r",
       "target" : [{
-        "code" : "421188008",
-        "display" : "Tumor staging descriptor r (tumor staging)",
+        "code" : "1380183006",
+        "display" : "r (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -202,8 +206,8 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
       "code" : "a",
       "display" : "a",
       "target" : [{
-        "code" : "421426001",
-        "display" : "Tumor staging descriptor a (tumor staging)",
+        "code" : "1380182001",
+        "display" : "a (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -487,7 +491,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "T2c",
-      "display" : "T2c2",
+      "display" : "T2c",
       "target" : [{
         "code" : "1352569002",
         "display" : "Union for International Cancer Control pT2c (qualifier value)",
@@ -541,7 +545,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "T3d",
-      "display" : "Td3",
+      "display" : "T3d",
       "target" : [{
         "code" : "1352531007",
         "display" : "Union for International Cancer Control pT3d (qualifier value)",
@@ -612,15 +616,16 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "m",
-      "display" : "m",
+      "display" : "(m)",
       "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
+        "code" : "1380157001",
+        "display" : "m (UICC)",
+        "equivalence" : "equivalent"
       }]
     },
     {
       "code" : "2",
-      "display" : "2",
+      "display" : "(2)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -628,7 +633,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "3",
-      "display" : "3",
+      "display" : "(3)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -636,7 +641,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "4",
-      "display" : "4",
+      "display" : "(4)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -644,7 +649,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "5",
-      "display" : "5",
+      "display" : "(5)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -652,7 +657,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "6",
-      "display" : "6",
+      "display" : "(6)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -660,7 +665,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "7",
-      "display" : "7",
+      "display" : "(7)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -668,7 +673,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "8",
-      "display" : "8",
+      "display" : "(8)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -676,7 +681,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "9",
-      "display" : "9",
+      "display" : "(9)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -684,7 +689,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "10",
-      "display" : "10",
+      "display" : "(10)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
@@ -888,7 +893,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "i+",
-      "display" : "i+",
+      "display" : "(i+)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
@@ -896,7 +901,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "i-",
-      "display" : "i-",
+      "display" : "(i-)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
@@ -904,7 +909,7 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "mol+",
-      "display" : "mol+",
+      "display" : "(mol+)",
       "target" : [{
         "equivalence" : "unmatched",
         "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
@@ -912,18 +917,19 @@ The table below represents one possible mapping to the pathological TNMs (cTNMs)
     },
     {
       "code" : "mol-",
-      "display" : "mol-",
+      "display" : "(mol-)",
       "target" : [{
         "equivalence" : "unmatched",
-        "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+        "comment" : "Nur präkoordiniert verfügbar (z. B. pN0(mol-) 1380146006), kein Einzelwert für das Suffix."
       }]
     },
     {
       "code" : "sn",
-      "display" : "sn",
+      "display" : "(sn)",
       "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
+        "code" : "1380160008",
+        "display" : "sn (UICC)",
+        "equivalence" : "equivalent"
       }]
     },
     {

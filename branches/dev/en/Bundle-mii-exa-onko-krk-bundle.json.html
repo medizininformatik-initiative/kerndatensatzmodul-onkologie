@@ -6,6 +6,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -23,9 +24,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -50,6 +51,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -65,13 +67,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"21.389"}
-    h3,h4,h5,h6{--heading-prefix:"21.389"}</style>
+    <style type="text/css">h2{--heading-prefix:"21.395"}
+    h3,h4,h5,h6{--heading-prefix:"21.395"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +144,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
 
 
 
@@ -157,7 +160,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -280,9 +283,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -295,6 +299,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -302,7 +307,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>MII EXA Onko KRK Bundle</b></li>
@@ -320,6 +325,7 @@
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
 <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Onkologie - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
 
 
 
@@ -373,13 +379,13 @@
 
   <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a>" : "mii-exa-onko-krk-bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.meta">meta</a>" : {
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-bundle",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-      <a href="http://hl7.org/fhir/R4/bundle.html" style="color: Maroon">&#x1F517;</a> "http://hl7.org/fhir/StructureDefinition/Bundle"
+      <a href="http://hl7.org/fhir/R4/bundle.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://hl7.org/fhir/StructureDefinition/Bundle"
     ]
   },
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a>" : "en",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.identifier">identifier</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko",
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "krk-example-bundle-2024-001"
@@ -391,9 +397,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Patient/mii-exa-onko-krk-bundle-patient",
       "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a>" : "mii-exa-onko-krk-bundle-patient",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-bundle-patient",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Patient_mii-exa-onko-krk-bundle-patient\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Patient mii-exa-onko-krk-bundle-patient&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-bundle-patient\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-bundle-patient\&quot;&gt; &lt;/a&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/p&gt;&lt;hr/&gt;&lt;/div&gt;"
         },
@@ -415,18 +421,18 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Condition/mii-exa-onko-krk-diagnose",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "mii-exa-onko-krk-diagnose",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-diagnose",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-diagnose-primaertumor.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
+            <a href="StructureDefinition-mii-pr-onko-diagnose-primaertumor.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Condition_mii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Condition mii-exa-onko-krk-diagnose&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-diagnose-primaertumor.html\&quot;&gt;MII PR Onkologie Diagnose Primärtumor&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;Condition Asserted Date&lt;/b&gt;: 2020-03-07&lt;/p&gt;&lt;p&gt;&lt;b&gt;clinicalStatus&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\&quot;&gt;Active&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;verificationStatus&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}\&quot;&gt;Confirmed&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 55342001}\&quot;&gt;Neoplastic disease&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://fhir.de/CodeSystem/bfarm/icd-10-gm C18}\&quot;&gt;Bösartige Neubildung des Kolons&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;recordedDate&lt;/b&gt;: 2024-01-02&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Condition_mii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Condition mii-exa-onko-krk-diagnose&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-diagnose\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-diagnose-primaertumor.html\&quot;&gt;MII PR Onkologie Diagnose Primärtumor&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;Condition Asserted Date&lt;/b&gt;: 2020-03-07&lt;/p&gt;&lt;p&gt;&lt;b&gt;clinicalStatus&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\&quot;&gt;Active&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;verificationStatus&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}\&quot;&gt;Confirmed&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 55342001}\&quot;&gt;Neoplastic disease&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://fhir.de/CodeSystem/bfarm/icd-10-gm C18}\&quot;&gt;Bösartige Neubildung des Kolons&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;recordedDate&lt;/b&gt;: 2024-01-02&lt;/p&gt;&lt;/div&gt;"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueDateTime</a>" : "2020-03-07"
@@ -470,7 +476,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recordedDate">recordedDate</a>" : "2024-01-02"
       },
@@ -483,11 +489,11 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Encounter/mii-exa-onko-krk-bundle-encounter",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "mii-exa-onko-krk-bundle-encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-bundle-encounter",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Encounter_mii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Encounter mii-exa-onko-krk-bundle-encounter&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Finished&lt;/p&gt;&lt;p&gt;&lt;b&gt;class&lt;/b&gt;: &lt;a href=\&quot;http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP\&quot;&gt;ActCode: IMP&lt;/a&gt; (inpatient encounter)&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Encounter_mii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Encounter mii-exa-onko-krk-bundle-encounter&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-bundle-encounter\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Finished&lt;/p&gt;&lt;p&gt;&lt;b&gt;class&lt;/b&gt;: &lt;a href=\&quot;http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP\&quot;&gt;ActCode: IMP&lt;/a&gt; (inpatient encounter)&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.class">class</a>" : {
@@ -496,7 +502,7 @@
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "inpatient encounter"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         }
       },
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request">request</a>" : {
@@ -508,16 +514,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-krk-abstand-tumor-anokutanlinie",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-krk-abstand-tumor-anokutanlinie",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-abstand-tumor-anokutanlinie",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-anokutan"
+            <a href="StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-anokutan"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-tumor-anokutanlinie&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html\&quot;&gt;MII PR Onkologie Abstand Anokutan&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 33748-5}\&quot;&gt;Distance from anal verge&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-10 14:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 8.5 cm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codecm = 'cm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-tumor-anokutanlinie&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-tumor-anokutanlinie\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html\&quot;&gt;MII PR Onkologie KRK Abstand Anokutan&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 33748-5}\&quot;&gt;Distance from anal verge&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-10 14:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 8.5 cm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codecm = 'cm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -530,15 +536,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-10T14:30:00+01:00",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -557,16 +563,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-krk-abstand-circumferelle-resektionsebene",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-krk-abstand-circumferelle-resektionsebene",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-abstand-circumferelle-resektionsebene",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-circumferelle-resektionsebene"
+            <a href="StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-circumferelle-resektionsebene"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-circumferelle-resektionsebene&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html\&quot;&gt;MII PR Onkologie Abstand Circumferelle Resektionsebene&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 81176-0}\&quot;&gt;Distance of tumor from circumferential resection margin [Length] in Specimen by Macroscopy&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-20 10:15:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 2.5 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-circumferelle-resektionsebene&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-circumferelle-resektionsebene\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html\&quot;&gt;MII PR Onkologie KRK Abstand Circumferelle Resektionsebene&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 81176-0}\&quot;&gt;Distance of tumor from circumferential resection margin [Length] in Specimen by Macroscopy&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-20 10:15:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 2.5 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -579,15 +585,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-20T10:15:00+01:00",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -606,16 +612,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-krk-abstand-resektionsrand-aboral",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-krk-abstand-resektionsrand-aboral",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-abstand-resektionsrand-aboral",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-abstand-aboral.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-aboral"
+            <a href="StructureDefinition-mii-pr-onko-krk-abstand-aboral.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-abstand-aboral"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-resektionsrand-aboral&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-aboral.html\&quot;&gt;MII PR Onkologie Abstand Aboral&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 81175-2}\&quot;&gt;Distance of tumor from closest margin [Length] in Specimen by Macroscopy&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-20 10:15:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 15 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-resektionsrand-aboral&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-resektionsrand-aboral\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-abstand-aboral.html\&quot;&gt;MII PR Onkologie KRK Abstand Aboral&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 81175-2}\&quot;&gt;Distance of tumor from closest margin [Length] in Specimen by Macroscopy&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-20 10:15:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 15 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -628,15 +634,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-20T10:15:00+01:00",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -655,16 +661,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-krk-abstand-mesorektale-fascie",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-krk-abstand-mesorektale-fascie",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-abstand-mesorektale-fascie",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-mrt-mesorektale-faszie"
+            <a href="StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-mrt-mesorektale-faszie"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-mesorektale-fascie&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.html\&quot;&gt;MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://radelement.org RDE96}\&quot;&gt;Distance to MRF&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-12 16:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 3.2 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-abstand-mesorektale-fascie&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-abstand-mesorektale-fascie\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie.html\&quot;&gt;MII PR Onkologie KRK MRT/CT Abstand Mesorektale Faszie&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://radelement.org RDE96}\&quot;&gt;Distance to MRF&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-12 16:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 3.2 mm&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Details: UCUM  codemm = 'mm')&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -677,15 +683,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-12T16:00:00+01:00",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -704,16 +710,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-krk-anastomoseninsuffizienz",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-krk-anastomoseninsuffizienz",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-anastomoseninsuffizienz",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-anastomoseninsuffizienz"
+            <a href="StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-anastomoseninsuffizienz"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-anastomoseninsuffizienz&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.html\&quot;&gt;MII PR Onkologie KRK Anastomoseninsuffizienz&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 236091002}\&quot;&gt;Large intestine anastomotic leak (disorder)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Procedure-mii-exa-onko-krk-operation.html\&quot;&gt;Procedure Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion: Laparoskopisch mit Anastomose&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-25 08:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz B}\&quot;&gt;Anastomoseninsuffizienz Grad B&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-krk-anastomoseninsuffizienz&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-anastomoseninsuffizienz\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.html\&quot;&gt;MII PR Onkologie KRK Anastomoseninsuffizienz&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 236091002}\&quot;&gt;Large intestine anastomotic leak (disorder)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Procedure-mii-exa-onko-krk-operation.html\&quot;&gt;Procedure Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion: Laparoskopisch mit Anastomose&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-25 08:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz B}\&quot;&gt;Anastomoseninsuffizienz Grad B&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -726,15 +732,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Procedure-mii-exa-onko-krk-operation.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/mii-exa-onko-krk-operation"
+            <a href="Procedure-mii-exa-onko-krk-operation.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Procedure/mii-exa-onko-krk-operation"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-25T08:00:00+01:00",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueCodeableConcept</a>" : {
@@ -756,16 +762,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-asa-klassifikation",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-onko-asa-klassifikation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-asa-klassifikation",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-asa-klassifikation.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-asa-klassifikation"
+            <a href="StructureDefinition-mii-pr-onko-asa-klassifikation.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-asa-klassifikation"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-asa-klassifikation&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-asa-klassifikation.html\&quot;&gt;MII PR Onkologie ASA-Klassifikation&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 97816-3}\&quot;&gt;American society of anesthesiologists morbidity state&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-15 08:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds 2}\&quot;&gt;ASA II&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Observation_mii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Observation mii-exa-onko-asa-klassifikation&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-asa-klassifikation\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-asa-klassifikation.html\&quot;&gt;MII PR Onkologie ASA-Klassifikation&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://loinc.org 97816-3}\&quot;&gt;American society of anesthesiologists morbidity state&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;effective&lt;/b&gt;: 2024-03-15 08:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds 2}\&quot;&gt;ASA II&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
@@ -778,11 +784,11 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.focus">focus</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-03-15T08:30:00+01:00",
@@ -805,16 +811,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Procedure/mii-exa-onko-krk-stoma-markierung",
       "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/procedure.html">resourceType</a>" : "Procedure",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a>" : "mii-exa-onko-krk-stoma-markierung",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-stoma-markierung",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-stoma-markierung.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-stoma-markierung"
+            <a href="StructureDefinition-mii-pr-onko-krk-stoma-markierung.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-stoma-markierung"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Procedure_mii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Procedure mii-exa-onko-krk-stoma-markierung&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-stoma-markierung.html\&quot;&gt;MII PR Onkologie KRK Stoma-Markierung&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Completed&lt;/p&gt;&lt;p&gt;&lt;b&gt;statusReason&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 262008008}\&quot;&gt;Not performed (qualifier value)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 387713003}\&quot;&gt;Surgical procedure&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 225134005}\&quot;&gt;Marking position of planned stoma site (procedure)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;performed&lt;/b&gt;: 2024-03-15 09:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;reasonReference&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Präoperative Markierung der geplanten Stoma-Position im rechten Hemiabdomen nach Rücksprache mit dem Patienten&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Procedure_mii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Procedure mii-exa-onko-krk-stoma-markierung&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-stoma-markierung\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-stoma-markierung.html\&quot;&gt;MII PR Onkologie KRK Stoma-Markierung&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Completed&lt;/p&gt;&lt;p&gt;&lt;b&gt;statusReason&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 262008008}\&quot;&gt;Not performed (qualifier value)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 387713003}\&quot;&gt;Surgical procedure&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 225134005}\&quot;&gt;Marking position of planned stoma site (procedure)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;performed&lt;/b&gt;: 2024-03-15 09:30:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;reasonReference&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Präoperative Markierung der geplanten Stoma-Position im rechten Hemiabdomen nach Rücksprache mit dem Patienten&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.statusReason">statusReason</a>" : {
@@ -845,15 +851,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.performed_x_">performedDateTime</a>" : "2024-03-15T09:30:00+01:00",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.reasonReference">reasonReference</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.note">note</a>" : [
@@ -871,18 +877,18 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Procedure/mii-exa-onko-krk-operation",
       "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/procedure.html">resourceType</a>" : "Procedure",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a>" : "mii-exa-onko-krk-operation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-operation",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-operation.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-operation"
+            <a href="StructureDefinition-mii-pr-onko-krk-operation.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-operation"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Procedure_mii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Procedure mii-exa-onko-krk-operation&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-operation.html\&quot;&gt;MII PR Onkologie Präoperative Drahtmarkierung Mamma&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;MII EX Onko Operation Intention&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention K}\&quot;&gt;kurativ&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Completed&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 387713003}\&quot;&gt;Surgical procedure&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://fhir.de/CodeSystem/bfarm/ops 5-484.55}\&quot;&gt;Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion: Laparoskopisch mit Anastomose&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;performed&lt;/b&gt;: 2024-03-22 08:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;reasonReference&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Laparoskopische Resektion beim kolorektalen Karzinom&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Procedure_mii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Procedure mii-exa-onko-krk-operation&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-operation\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-operation.html\&quot;&gt;MII PR Onkologie KRK Operation&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;MII EX Onkologie Operation Intention&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention K}\&quot;&gt;kurativ&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Completed&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 387713003}\&quot;&gt;Surgical procedure&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://fhir.de/CodeSystem/bfarm/ops 5-484.55}\&quot;&gt;Rektumresektion unter Sphinktererhaltung: Tiefe anteriore Resektion: Laparoskopisch mit Anastomose&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;encounter&lt;/b&gt;: &lt;a href=\&quot;Encounter-mii-exa-onko-krk-bundle-encounter.html\&quot;&gt;Encounter: status = finished; class = inpatient encounter (ActCode#IMP)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;performed&lt;/b&gt;: 2024-03-22 08:00:00+0100&lt;/p&gt;&lt;p&gt;&lt;b&gt;reasonReference&lt;/b&gt;: &lt;a href=\&quot;Condition-mii-exa-onko-krk-diagnose.html\&quot;&gt;Condition Bösartige Neubildung des Kolons&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Laparoskopische Resektion beim kolorektalen Karzinom&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-intention",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
@@ -917,15 +923,15 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
+          <a href="Encounter-mii-exa-onko-krk-bundle-encounter.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-onko-krk-bundle-encounter"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.performed_x_">performedDateTime</a>" : "2024-03-22T08:00:00+01:00",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.reasonReference">reasonReference</a>" : [
           {
-            <a href="Condition-mii-exa-onko-krk-diagnose.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
+            <a href="Condition-mii-exa-onko-krk-diagnose.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-onko-krk-diagnose"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.note">note</a>" : [
@@ -943,16 +949,16 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Specimen/mii-exa-onko-krk-specimen",
       "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/specimen.html">resourceType</a>" : "Specimen",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.id">id</a>" : "mii-exa-onko-krk-specimen",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-onko-krk-specimen",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-onko-krk-specimen.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-specimen"
+            <a href="StructureDefinition-mii-pr-onko-krk-specimen.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-specimen"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Specimen.language">language</a>" : "en",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Specimen.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "en",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Specimen_mii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Specimen mii-exa-onko-krk-specimen&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-specimen.html\&quot;&gt;MII PR Onkologie Specimen&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;accessionIdentifier&lt;/b&gt;: KRK-2024-001234&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Available&lt;/p&gt;&lt;p&gt;&lt;b&gt;type&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 122652004}\&quot;&gt;Specimen from colon obtained by rectal/rectosigmoid (low anterior) resection (specimen)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Collections&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Collected[x]&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;2024-03-22 08:30:00+0100&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;b&gt;condition&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet 1}\&quot;&gt;Grad 1 (gut)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Sigmaresekat mit Primärtumor und regionären Lymphknoten&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;en\&quot; lang=\&quot;en\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;English&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;a name=\&quot;Specimen_mii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Specimen mii-exa-onko-krk-specimen&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-onko-krk-specimen\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-onko-krk-specimen.html\&quot;&gt;MII PR Onkologie KRK Specimen&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;accessionIdentifier&lt;/b&gt;: KRK-2024-001234&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Available&lt;/p&gt;&lt;p&gt;&lt;b&gt;type&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://snomed.info/sct 122652004}\&quot;&gt;Specimen from colon obtained by rectal/rectosigmoid (low anterior) resection (specimen)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: &lt;a href=\&quot;Patient-mii-exa-onko-krk-bundle-patient.html\&quot;&gt;Klaus KolorektalCa  (no stated gender), DoB Unknown&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Collections&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Collected[x]&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;2024-03-22 08:30:00+0100&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;b&gt;condition&lt;/b&gt;: &lt;span title=\&quot;Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet 1}\&quot;&gt;Grad 1 (gut)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;note&lt;/b&gt;: &lt;/p&gt;&lt;blockquote&gt;&lt;div&gt;&lt;p&gt;Sigmaresekat mit Primärtumor und regionären Lymphknoten&lt;/p&gt;\n&lt;/div&gt;&lt;/blockquote&gt;&lt;/div&gt;"
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.accessionIdentifier">accessionIdentifier</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "KRK-2024-001234"
@@ -968,7 +974,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.subject">subject</a>" : {
-          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
+          <a href="Patient-mii-exa-onko-krk-bundle-patient.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-onko-krk-bundle-patient"
         },
         "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.collection">collection</a>" : {
           "<a href="http://hl7.org/fhir/R4/specimen.html#Specimen.collection.collected_x_">collectedDateTime</a>" : "2024-03-22T08:30:00+01:00"
@@ -1015,9 +1021,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -1026,7 +1034,11 @@
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Nov 17, 2026 13:37+0000">2026-11-17</span>
+          Generated 
+  <span title="2026-12-18 15:08:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1036,9 +1048,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1049,10 +1060,25 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

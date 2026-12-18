@@ -1,23 +1,10 @@
 # MII CS Onkologie TNM UICC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Onkologie TNM UICC**
-
 ## CodeSystem: MII CS Onkologie TNM UICC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.uicc.org/resources/tnm | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_CS_Onko_TNM_UICC |
-| **Copyright/Rechtliches**: Die TNM-Klassifikation maligner Tumoren ist urheberrechtlich geschuetzt: TNM Classification of Malignant Tumours © Union for International Cancer Control (UICC). Die hier gefuehrten Codes sind eine Zusammenstellung der im MII-Kerndatensatzmodul Onkologie verwendeten TNM-Kategorien und -Werte zum Zweck der FHIR-Validierung; sie ersetzen nicht die amtliche UICC-Ausgabe und begruenden keine eigenen Rechte an der Klassifikation. Nutzende benoetigen fuer den produktiven Einsatz die entsprechende UICC-Berechtigung. | |
-
- 
-Codes für TNM UICC Ausprägungen. HINWEIS zur Auflagen-Versionierung: Dieses CodeSystem ist bewusst eine auflagen-übergreifende Union (8. Auflage + Ergänzungen der 9. Auflage, z.B. T1b3/M1c1/M1c2); die verwendete Auflage wird als eigenes Datenelement (TNM-Version, oBDS 8.2) dokumentiert. Eine formal strengere, auflagen-versionierte Validierung (je Auflage ein CS-/VS-Stand nach dem Muster der ATC-/ICD-O-Jahresversionen) ist als spätere Ausbaustufe vorgesehen. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
-* [MII VS Onkologie TNM c/p/u Praefix](ValueSet-mii-vs-onko-tnm-cp-praefix.md)
+* [MII VS Onkologie TNM c/p/u Präfix](ValueSet-mii-vs-onko-tnm-cp-praefix.md)
 * [MII VS Onkologie TNM ITC Suffix](ValueSet-mii-vs-onko-tnm-itc-suffix.md)
 * [MII VS Onkologie TNM L Kategorie Werte](ValueSet-mii-vs-onko-tnm-l-kategorie-werte.md)
 * [MII VS Onkologie TNM M Kategorie Werte](ValueSet-mii-vs-onko-tnm-m-kategorie-werte.md)
@@ -27,6 +14,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 * [MII VS Onkologie TNM S Kategorie Werte](ValueSet-mii-vs-onko-tnm-s-kategorie-werte.md)
 * [MII VS Onkologie TNM SN Suffix](ValueSet-mii-vs-onko-tnm-sn-suffix.md)
 * [MII VS Onkologie TNM T Kategorie Werte](ValueSet-mii-vs-onko-tnm-t-kategorie-werte.md)
+* [MII VS Onkologie TNM UICC (gesamt)](ValueSet-mii-vs-onko-tnm-uicc.md)
 * [MII VS Onkologie TNM UICC Stadium](ValueSet-mii-vs-onko-tnm-uicc-stadium.md)
 * [MII VS Onkologie TNM V Kategorie Werte](ValueSet-mii-vs-onko-tnm-v-kategorie-werte.md)
 
@@ -60,14 +48,11 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -142,6 +127,10 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -153,7 +142,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Onkologie TNM UICC",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -162,7 +151,20 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Codes für TNM UICC Ausprägungen. HINWEIS zur Auflagen-Versionierung: Dieses CodeSystem ist bewusst eine auflagen-übergreifende Union (8. Auflage + Ergänzungen der 9. Auflage, z.B. T1b3/M1c1/M1c2); die verwendete Auflage wird als eigenes Datenelement (TNM-Version, oBDS 8.2) dokumentiert. Eine formal strengere, auflagen-versionierte Validierung (je Auflage ein CS-/VS-Stand nach dem Muster der ATC-/ICD-O-Jahresversionen) ist als spätere Ausbaustufe vorgesehen.",
+  "description" : "Codes for TNM UICC values. NOTE on edition versioning: this code system is deliberately a union across editions (8th edition plus additions of the 9th edition, e.g. T1b3/M1c1/M1c2); the edition used is documented as a separate data element (TNM version, oBDS 8.2). A formally stricter, edition-versioned validation (one CS/VS state per edition, following the pattern of the yearly ATC and ICD-O versions) is planned as a later stage.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codes für TNM UICC Ausprägungen. HINWEIS zur Auflagen-Versionierung: Dieses CodeSystem ist bewusst eine auflagen-übergreifende Union (8. Auflage + Ergänzungen der 9. Auflage, z.B. T1b3/M1c1/M1c2); die verwendete Auflage wird als eigenes Datenelement (TNM-Version, oBDS 8.2) dokumentiert. Eine formal strengere, auflagen-versionierte Validierung (je Auflage ein CS-/VS-Stand nach dem Muster der ATC-/ICD-O-Jahresversionen) ist als spätere Ausbaustufe vorgesehen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -173,7 +175,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "copyright" : "Die TNM-Klassifikation maligner Tumoren ist urheberrechtlich geschuetzt: TNM Classification of Malignant Tumours © Union for International Cancer Control (UICC). Die hier gefuehrten Codes sind eine Zusammenstellung der im MII-Kerndatensatzmodul Onkologie verwendeten TNM-Kategorien und -Werte zum Zweck der FHIR-Validierung; sie ersetzen nicht die amtliche UICC-Ausgabe und begruenden keine eigenen Rechte an der Klassifikation. Nutzende benoetigen fuer den produktiven Einsatz die entsprechende UICC-Berechtigung.",
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 138,
+  "count" : 139,
   "concept" : [{
     "code" : "y",
     "display" : "y",
@@ -415,6 +417,11 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "10",
     "display" : "(10)"
+  },
+  {
+    "code" : "is",
+    "display" : "(is)",
+    "definition" : "Zusätzlicher In-situ-Anteil eines invasiven Primärtumors"
   },
   {
     "code" : "NX",

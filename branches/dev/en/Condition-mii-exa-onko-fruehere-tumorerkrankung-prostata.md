@@ -1,9 +1,5 @@
 # Frühere Tumorerkrankung Prostata - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Frühere Tumorerkrankung Prostata**
-
 ## Example Condition: Frühere Tumorerkrankung Prostata
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-
 
 **verificationStatus**: Confirmed
 
-**category**: Medical oncology (qualifier value), Neoplastic disease
+**category**: Neoplastic disease
 
 **code**: Prostatakarzinom
 
@@ -65,13 +61,6 @@ Z.n. radikaler Prostatektomie 2018, PSA aktuell <0.1 ng/ml
     }]
   },
   "category" : [{
-    "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "394593009",
-      "display" : "Medical oncology (qualifier value)"
-    }]
-  },
-  {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "55342001",

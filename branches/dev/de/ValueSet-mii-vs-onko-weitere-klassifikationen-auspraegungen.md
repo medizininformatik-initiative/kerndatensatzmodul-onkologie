@@ -1,19 +1,6 @@
-# MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Weitere Klassifikationen Ausprägungen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen**
-
-## ValueSet: MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen-auspraegungen | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Weitere_Klassifikationen_Auspraegungen |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors. 
+## ValueSet: MII VS Onkologie Weitere Klassifikationen Ausprägungen 
 
  **References** 
 
@@ -78,14 +65,11 @@ Comprehensive collection of cancer staging systems and classification schemes us
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +144,10 @@ Comprehensive collection of cancer staging systems and classification schemes us
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -168,10 +156,10 @@ Comprehensive collection of cancer staging systems and classification schemes us
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen-auspraegungen",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_VS_Onko_Weitere_Klassifikationen_Auspraegungen",
-  "title" : "MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen",
+  "title" : "MII VS Onkologie Weitere Klassifikationen Ausprägungen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +168,20 @@ Comprehensive collection of cancer staging systems and classification schemes us
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors.",
+  "description" : "Value set of the result values (stages, risk groups, scores) of the further classifications used in oncology beyond TNM, e.g. Binet, Ann Arbor and ISS. The classification systems themselves are listed in MII_VS_Onko_Weitere_Klassifikationen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set der Ausprägungen (Stadien, Risikogruppen, Scores) der weiteren in der Onkologie verwendeten Klassifikationen neben TNM, z. B. Binet, Ann Arbor und ISS. Die Klassifikationssysteme selbst sind in MII_VS_Onko_Weitere_Klassifikationen aufgeführt."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -192,6 +193,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -200,6 +202,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -208,6 +211,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -216,6 +220,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -224,6 +229,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -232,6 +238,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -240,6 +247,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -248,6 +256,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -256,6 +265,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -264,6 +274,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -272,6 +283,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -280,6 +292,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -288,6 +301,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -296,6 +310,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -304,6 +319,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -312,6 +328,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -320,6 +337,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -328,6 +346,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -336,6 +355,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -344,6 +364,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -352,6 +373,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+      "version" : "2027.0.0-ballot.1",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

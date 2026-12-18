@@ -1,8 +1,5 @@
 # Code Systems - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 ### Code systems and terminologies
@@ -13,7 +10,7 @@ This page describes the terminologies and code systems used in the Oncology modu
 
 #### ICD-10-GM
 
-The International Statistical Classification of Diseases and Related Health Problems, 10th revision, German Modification (ICD-10-GM) is used to describe the primary diagnosis, pre-existing conditions and the cause of death. BfArM publishes the ICD-10-GM annually on behalf of the Federal Ministry of Health; the current version is available on the [BfArM page](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html).
+The International Statistical Classification of Diseases and Related Health Problems, 10th revision, German Modification (ICD-10-GM) is used to describe the primary tumour diagnosis, pre-existing conditions and the cause of death. BfArM publishes the ICD-10-GM annually on behalf of the Federal Ministry of Health; the current version is available on the [BfArM page](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html).
 
 Note: the oBDS specifies cause-of-death reporting via ICD-10-GM, whereas BfArM recommends coding causes of death with ICD-10-WHO. The CDS module Oncology follows the oBDS and codes with ICD-10-GM.
 

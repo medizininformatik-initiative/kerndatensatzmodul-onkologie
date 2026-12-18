@@ -1,9 +1,5 @@
 # Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie**
-
 ## Beispiel AdverseEvent: Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie
 
 -------
@@ -28,7 +24,7 @@
 
 **severity**: Severe
 
-> **suspectEntity****instance**: [MedicationStatement: status = stopped; statusReason = Adverse reaction (disorder); medication[x] = Oxaliplatin; effective[x] = 2024-03-15 --> 2024-06-10; note = FOLFOX4 - Cycles 1-6 only. Discontinued due to severe peripheral neuropathy. Patient experienced numbness and tingling in hands and feet (grade 3 CTCAE), interfering with daily activities.](MedicationStatement-mii-exa-onko-modification-oxaliplatin-phase1.md)
+> **suspectEntity****instance**: [MedicationStatement: status = stopped; statusReason = Grade 3 peripheral neuropathy (CTCAE) - cumulative neurotoxicity from oxaliplatin; medication[x] = Oxaliplatin; effective[x] = 2024-03-15 --> 2024-06-10; note = FOLFOX4 - Cycles 1-6 only. Discontinued due to severe peripheral neuropathy. Patient experienced numbness and tingling in hands and feet (grade 3 CTCAE), interfering with daily activities.](MedicationStatement-mii-exa-onko-modification-oxaliplatin-phase1.md)
 
 ### Causalities
 

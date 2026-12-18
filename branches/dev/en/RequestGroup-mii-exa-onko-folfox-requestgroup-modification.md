@@ -1,9 +1,5 @@
 # FOLFOX4 Therapieempfehlung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX4 Therapieempfehlung**
-
 ## Example RequestGroup: FOLFOX4 Therapieempfehlung
 
 -------
@@ -33,9 +29,9 @@ Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDef
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Title** | **Description** | **Resource** |
-| * | Fluorouracil (5-FU) | 5-Fluorouracil - pyrimidine analog | [MedicationRequest: status = completed; intent = proposal; medication[x] = Fluorouracil; authoredOn = 2024-03-05; note = Completed as planned for all 12 cycles](MedicationRequest-mii-exa-onko-modification-5fu-request.md) |
-| * | Folinsäure (Leucovorin) | Folinic acid - enhances 5-FU efficacy | [MedicationRequest: status = completed; intent = proposal; medication[x] = Calciumfolinat; authoredOn = 2024-03-05; note = Completed as planned for all 12 cycles](MedicationRequest-mii-exa-onko-modification-leucovorin-request.md) |
-| * | Oxaliplatin | Platinum-based chemotherapy agent | [MedicationRequest: status = stopped; statusReason = Adverse reaction (disorder); intent = proposal; medication[x] = Oxaliplatin; authoredOn = 2024-03-05; note = Administered for cycles 1-6 only. Stopped due to cumulative neurotoxicity.](MedicationRequest-mii-exa-onko-modification-oxaliplatin-request.md) |
+| * | Fluorouracil (5-FU) | 5-Fluorouracil - pyrimidine analog | [MedicationRequest: status = completed; intent = proposal; medication[x] = 5-Fluorouracil (5-FU); authoredOn = 2024-03-05; note = Completed as planned for all 12 cycles](MedicationRequest-mii-exa-onko-modification-5fu-request.md) |
+| * | Folinsäure (Leucovorin) | Folinic acid - enhances 5-FU efficacy | [MedicationRequest: status = completed; intent = proposal; medication[x] = Leucovorin (Folinsäure); authoredOn = 2024-03-05; note = Completed as planned for all 12 cycles](MedicationRequest-mii-exa-onko-modification-leucovorin-request.md) |
+| * | Oxaliplatin | Platinum-based chemotherapy agent | [MedicationRequest: status = stopped; statusReason = Oxaliplatin discontinued after cycle 6 due to grade 3 peripheral neuropathy (CTCAE). Patient continued with 5-FU + Leucovorin only for remaining 6 cycles.; intent = proposal; medication[x] = Oxaliplatin; authoredOn = 2024-03-05; note = Administered for cycles 1-6 only. Stopped due to cumulative neurotoxicity.](MedicationRequest-mii-exa-onko-modification-oxaliplatin-request.md) |
 
 
 

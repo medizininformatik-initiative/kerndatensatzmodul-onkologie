@@ -1,9 +1,5 @@
 # Example chemotherapy 1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Example chemotherapy 1**
-
 ## Beispiel MedicationStatement: Example chemotherapy 1
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) version: 2027.0.0-ballot.1
 
-**partOf**: [Procedure Chemotherapie](Procedure-mii-exa-onko-systemische-therapie-1.md)
+**partOf**: [Procedure Nicht komplexe Chemotherapie](Procedure-mii-exa-onko-systemische-therapie-1.md)
 
 **status**: Completed
 

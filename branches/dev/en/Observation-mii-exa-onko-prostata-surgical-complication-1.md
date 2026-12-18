@@ -1,9 +1,5 @@
 # mii-exa-onko-prostata-surgical-complication-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-prostata-surgical-complication-1**
-
 ## Example Observation: mii-exa-onko-prostata-surgical-complication-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

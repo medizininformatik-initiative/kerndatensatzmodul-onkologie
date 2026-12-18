@@ -1,9 +1,5 @@
 # mii-exa-onko-allgemeiner-leistungszustand-ecog - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-allgemeiner-leistungszustand-ecog**
-
 ## Beispiel Observation: mii-exa-onko-allgemeiner-leistungszustand-ecog
 
 -------
@@ -12,13 +8,15 @@
 
 -------
 
-Profile: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
 **code**: ECOG performance status
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
+
+**effective**: 2021-05-10
 
 **value**: Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)
 
@@ -47,6 +45,7 @@ Profile: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinitio
   "subject" : {
     "reference" : "Patient/example"
   },
+  "effectiveDateTime" : "2021-05-10",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog",

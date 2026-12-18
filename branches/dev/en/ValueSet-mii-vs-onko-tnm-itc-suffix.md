@@ -1,18 +1,6 @@
 # MII VS Onkologie TNM ITC Suffix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie TNM ITC Suffix**
-
 ## ValueSet: MII VS Onkologie TNM ITC Suffix 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-itc-suffix | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_TNM_ITC_Suffix |
-
- 
-Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M-Kategorien aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage. 
 
  **References** 
 
@@ -78,14 +66,11 @@ Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M
   "title" : "MII VS Onkologie TNM ITC Suffix",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M-Kategorien aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage.",
+  "description" : "The value set contains the isolated tumor cells (ITC) suffixes for the N and M categories from the UICC TNM Classification of Malignant Tumours, eighth edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M-Kategorien aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ Das ValueSet enthält die isolierten Tumorzellen (ITC) Suffixe für die N- und M
   "compose" : {
     "include" : [{
       "system" : "https://www.uicc.org/resources/tnm",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "i+",
         "display" : "(i+)"

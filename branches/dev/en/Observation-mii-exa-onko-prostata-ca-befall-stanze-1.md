@@ -1,9 +1,5 @@
 # mii-exa-onko-prostata-ca-befall-stanze-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-prostata-ca-befall-stanze-1**
-
 ## Example Observation: mii-exa-onko-prostata-ca-befall-stanze-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Ca-Befall Stanze](StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Prostata Ca-Befall Stanze](StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

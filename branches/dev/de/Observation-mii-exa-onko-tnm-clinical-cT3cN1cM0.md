@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-clinical-cT3cN1cM0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-clinical-cT3cN1cM0**
-
 ## Beispiel Observation: mii-exa-onko-tnm-clinical-cT3cN1cM0
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
+Profil: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
 
 **status**: Final
 

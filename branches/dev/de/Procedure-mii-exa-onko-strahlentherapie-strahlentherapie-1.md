@@ -1,9 +1,5 @@
 # Example radiation therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Example radiation therapy**
-
 ## Beispiel Procedure: Example radiation therapy
 
 -------
@@ -12,17 +8,17 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Strahlentherapie Intention**: palliativ
+**MII EX Onkologie Strahlentherapie Intention**: palliativ
 
-**MII EX Onko Strahlentherapie Stellung zur OP**: adjuvant
+**MII EX Onkologie Strahlentherapie Stellung zur OP**: adjuvant
 
 **status**: Completed
 
 **category**: Radiotherapy (procedure)
 
-**code**: Strahlentherapie
+**code**: Hochvoltstrahlentherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -69,7 +65,8 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2019",
-      "code" : "8-52"
+      "code" : "8-522",
+      "display" : "Hochvoltstrahlentherapie"
     }]
   },
   "subject" : {

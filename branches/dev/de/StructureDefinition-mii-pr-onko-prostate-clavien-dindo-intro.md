@@ -7,7 +7,7 @@ Das Profil basiert auf einer FHIR Observation-Ressource und verwendet SNOMED CT 
 
 ### Verknüpfungen zu anderen Ressourcen
 Der Clavien-Dindo-Score ist eine wichtige postoperative Beobachtung:
-- verweist über `Observation.focus[Diagnose]` auf die Primärdiagnose (MII_PR_Onko_Diagnose_Primaertumor)
+- verweist über `Observation.focus[Diagnose]` auf die Diagnose Primärtumor (MII_PR_Onko_Diagnose_Primaertumor)
 - verweist über `Observation.focus[Operation]` auf die durchgeführte Operation (MII_PR_Onko_Operation)
 - verweist über `Observation.subject` auf den Patienten (Patient-Ressource)
 - kann über `Observation.encounter` mit einem spezifischen Behandlungsfall verknüpft werden
@@ -54,7 +54,7 @@ Mapping Datensatz zu FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) zu FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Prostata/Prostata-Clavien-Dindo-Observation.page.md gate=B -->
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.html).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Beispiele**

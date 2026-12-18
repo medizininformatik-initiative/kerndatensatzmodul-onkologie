@@ -1,18 +1,6 @@
-# MII PR Onkologie Clavien Dindo - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Prostata Clavien Dindo - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Clavien Dindo**
-
-## Resource Profile: MII PR Onkologie Clavien Dindo 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-clavien-dindo | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Prostata_Clavien_Dindo |
-
- 
-Dieses Profil beschreibt den Clavien-Dindo-Score für die Prostatektomie in der Onkologie 
+## Resource Profile: MII PR Onkologie Prostata Clavien Dindo 
 
 ### Content
 
@@ -26,7 +14,7 @@ The profile is based on a FHIR Observation resource and uses SNOMED CT to code t
 
 The Clavien-Dindo score is an important postoperative observation:
 
-* refers via `Observation.focus[Diagnose]` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+* refers via `Observation.focus[Diagnose]` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 * refers via `Observation.focus[Operation]` to the procedure performed (MII_PR_Onko_Operation)
 * refers via `Observation.subject` to the patient (Patient resource)
 * can be linked via `Observation.encounter` to a specific treatment case
@@ -72,7 +60,7 @@ Mapping dataset to FHIR
 
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md).
 
 **Examples**
 
@@ -81,13 +69,13 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-prostata-surgical-complication-1](Observation-mii-exa-onko-prostata-surgical-complication-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-prostate-clavien-dindo.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -141,6 +129,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -231,10 +220,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-clavien-dindo",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Prostata_Clavien_Dindo",
-  "title" : "MII PR Onkologie Clavien Dindo",
+  "title" : "MII PR Onkologie Prostata Clavien Dindo",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -243,7 +232,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-prost
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt den Clavien-Dindo-Score für die Prostatektomie in der Onkologie",
+  "description" : "This profile describes the Clavien-Dindo grade of postoperative complications after prostatectomy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt den Clavien-Dindo-Grad postoperativer Komplikationen nach Prostatektomie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

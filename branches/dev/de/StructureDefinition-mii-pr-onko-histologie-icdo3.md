@@ -1,22 +1,10 @@
 # MII PR Onkologie Histologie ICD-O-3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Histologie ICD-O-3**
-
 ## Ressourcenprofil: MII PR Onkologie Histologie ICD-O-3 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3 | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Histologie_ICDO3 |
-
- 
-Histologie-Kodierung nach ICD-0 für die Verwendung von Folgediagnostik. Bei der histologischen Beurteilung des Primärtumors sind die histologischen Informationen direkt über die Condition-Ressource abzubilden. 
 
 Dieses Profil beschreibt eine Histologie-Untersuchung im Rahmen in der Onkologie.
 
-Für Histologien, die zum Stellen der Primärdiagnose herangezogen werden, SOLLEN die ICD-O-3-Kodierungen direkt in der Primärdiagnose hinterlegt werden. Das vorliegende Profil ist für den Fall reserviert, dass ein ICD-O-3 in einer Histologie im Verlauf durchgeführt wird. Mögliche Einsatzszenarien dafür sind die histologische Sicherung von Fernmetastasen oder eine histologische Verlaufskontrolle von bekannten Tumorherden. Untersuchungen, die zu neuen Krebsdiagnosen führen, SOLLEN direkt als Teil der neuen Diagnose kodiert werden.
+Für Histologien, die zum Stellen der Erstdiagnose herangezogen werden, SOLLEN die ICD-O-3-Kodierungen direkt in der Ressource Diagnose Primärtumor hinterlegt werden. Das vorliegende Profil ist für den Fall reserviert, dass ein ICD-O-3 in einer Histologie im Verlauf durchgeführt wird. Mögliche Einsatzszenarien dafür sind die histologische Sicherung von Fernmetastasen oder eine histologische Verlaufskontrolle von bekannten Tumorherden. Untersuchungen, die zu neuen Krebsdiagnosen führen, SOLLEN direkt als Teil der neuen Diagnose kodiert werden.
 
 -------
 
@@ -26,9 +14,9 @@ Für Histologien, die zum Stellen der Primärdiagnose herangezogen werden, SOLLE
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
-* Examples for this Profile: [Observation/mii-exa-onko-histologie-icdo3](Observation-mii-exa-onko-histologie-icdo3.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Refer to this Profil: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
+* Examples for this Profil: [Observation/mii-exa-onko-histologie-icdo3](Observation-mii-exa-onko-histologie-icdo3.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-histologie-icdo3.json)
 
@@ -56,24 +44,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 3 elements(6 nested mandatory elements)
- Must-Support: 20 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.bodySite.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -93,24 +63,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 3 elements(6 nested mandatory elements)
- Must-Support: 20 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.bodySite.coding
 
  
 
@@ -164,6 +116,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -257,7 +210,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Histologie ICD-O-3",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -266,7 +219,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Histologie-Kodierung nach ICD-0 für die Verwendung von Folgediagnostik. Bei der histologischen Beurteilung des Primärtumors sind die histologischen Informationen direkt über die Condition-Ressource abzubilden.",
+  "description" : "Histology coding according to ICD-O for use in follow-up diagnostics. For the histological assessment of the primary tumor, the histological information is to be represented directly in the Condition resource.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Histologie-Kodierung nach ICD-O für die Verwendung in der Folgediagnostik. Bei der histologischen Beurteilung des Primärtumors sind die histologischen Informationen direkt über die Condition-Ressource abzubilden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

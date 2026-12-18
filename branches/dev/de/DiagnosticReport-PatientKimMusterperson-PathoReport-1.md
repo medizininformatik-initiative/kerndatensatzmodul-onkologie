@@ -1,9 +1,5 @@
 # PatientKimMusterperson-PathoReport-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-PathoReport-1**
-
 ## Beispiel DiagnosticReport: PatientKimMusterperson-PathoReport-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-## Pathology report Cancer Narrative 
+### Pathology report Cancer Narrative 
 
 | | |
 | :--- | :--- |

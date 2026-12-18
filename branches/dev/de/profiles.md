@@ -1,9 +1,8 @@
 # Profile - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Profile**
-
 ## Profile
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die vollständige, automatisch generierte Liste aller Profile dieses Moduls findet sich auf der [Artefakt-Übersicht](artifacts.md); die fachliche Dokumentation jedes Profils steht als Einleitung direkt auf der jeweiligen Profilseite. Diese Seite gibt den Überblick: die Standards-Basis, die vereinfachten Strukturdarstellungen je oBDS-Kapitel und die organspezifischen Module.
 
@@ -17,7 +16,7 @@ oBDS-Basisdatensatz
 
 [Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 [Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md)
-[Evidenz Erstdiagnose](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.md)
+[Evidenz Erstdiagnose (retired)](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.md)
 
 ##### Histologie & Pathologie (oBDS 6)
 
@@ -139,7 +138,7 @@ Im Folgenden werden die Profile in vereinfachter Version dargestellt. Diese Dars
 
 #### Diagnose
 
-Die Diagnose enthält sowohl Informationen zur Primärdiagnose selbst als auch zur Histologie und Lokalisation des Primärtumors.
+Die Diagnose enthält sowohl Informationen zur Diagnose selbst als auch zur Histologie und Lokalisation des Primärtumors.
 
 ![](MII_Onko_05_Diagnosis.svg)
 

@@ -1,18 +1,6 @@
 # MII PR Onkologie Strahlentherapie Nuklearmedizin - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Strahlentherapie Nuklearmedizin**
-
 ## Resource Profile: MII PR Onkologie Strahlentherapie Nuklearmedizin 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Strahlentherapie_Bestrahlung_Nuklearmedizin |
-
- 
-Strahlentherapie. Dieses Profil beschreibt eine Nuklearmedizinische in der Onkologie. 
 
 This profile describes "individual irradiations" of nuclear medicine therapy in oncology. This profile is intended to cover both brachytherapies and the systemic administration of radioactive metabolites or similar. The profile for oncology is based on the procedure profile of the MII base module Procedure. Each brachytherapeutic procedure or systemic nuclear medicine therapy refers to a parent radiotherapy procedure, which contains overarching information such as intention and outcome.
 
@@ -52,13 +40,13 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Usages:**
 
 * Examples for this Profile: [Procedure/mii-exa-onko-strahlentherapie-bestrahlung-nuklearmedizin-1](Procedure-mii-exa-onko-strahlentherapie-bestrahlung-nuklearmedizin-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -206,7 +194,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-strah
   "title" : "MII PR Onkologie Strahlentherapie Nuklearmedizin",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -215,7 +203,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-strah
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Strahlentherapie. Dieses Profil beschreibt eine Nuklearmedizinische  in der Onkologie.",
+  "description" : "Radiotherapy: this profile describes a single nuclear medicine treatment (radionuclide therapy) that is part of a radiotherapy in oncology.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Strahlentherapie: Dieses Profil beschreibt eine einzelne nuklearmedizinische Therapie (Radionuklidtherapie) als Teil einer Strahlentherapie in der Onkologie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

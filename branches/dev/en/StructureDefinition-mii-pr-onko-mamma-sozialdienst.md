@@ -1,29 +1,17 @@
-# MII PR Onkologie Präoperative Drahtmarkierung Mamma - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Mamma Sozialdienstkontakt - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Präoperative Drahtmarkierung Mamma**
-
-## Resource Profile: MII PR Onkologie Präoperative Drahtmarkierung Mamma 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-sozialdienst | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Mamma_Sozialdienst |
-
- 
-Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels der Brust. Dabei können verschiedene Methoden gewählt werden. Die 
+## Resource Profile: MII PR Onkologie Mamma Sozialdienstkontakt 
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 * This Profile is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-mamma-sozialdienst.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -168,10 +156,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-sozialdienst",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Mamma_Sozialdienst",
-  "title" : "MII PR Onkologie Präoperative Drahtmarkierung Mamma",
+  "title" : "MII PR Onkologie Mamma Sozialdienstkontakt",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +168,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die  ",
+  "description" : "This profile describes a contact with the social service that supports the patient in coping with the disease, as defined in oBDS field M9. It records the date of the social service contact.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt einen Sozialdienstkontakt zur Unterstützung der Patientin oder des Patienten bei der Bewältigung der Erkrankung nach oBDS-Feld M9. Erfasst wird das Datum des Kontakts mit dem Sozialdienst."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

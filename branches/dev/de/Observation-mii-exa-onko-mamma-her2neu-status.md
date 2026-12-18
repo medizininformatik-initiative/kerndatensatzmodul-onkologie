@@ -1,9 +1,5 @@
 # MII EXA Onko Mamma Her2neu Status - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko Mamma Her2neu Status**
-
 ## Beispiel Observation: MII EXA Onko Mamma Her2neu Status
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

@@ -1,18 +1,6 @@
 # MII PR Onkologie TNM V-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie TNM V-Kategorie**
-
 ## Resource Profile: MII PR Onkologie TNM V-Kategorie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-v-kategorie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_TNM_V_Kategorie |
-
- 
-TNM-Klassifikation: TNM V-Kategorie. Veneninvasion. 
 
 This profile describes the V category of the TNM classification. The V category codes microscopic or macroscopic venous invasion.
 
@@ -26,13 +14,13 @@ This profile describes the V category of the TNM classification. The V category 
 
 * Refer to this Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
 * Examples for this Profile: [Observation/TNM-V-Observation-2](Observation-TNM-V-Observation-2.md), [Observation/mii-exa-onko-kim-klass3-V0](Observation-mii-exa-onko-kim-klass3-V0.md), [Observation/mii-exa-onko-tnm-journey-v-kategorie-V0](Observation-mii-exa-onko-tnm-journey-v-kategorie-V0.md) and [Observation/mii-exa-onko-tnm-v-kategorie-V1](Observation-mii-exa-onko-tnm-v-kategorie-V1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tnm-v-kategorie.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -86,6 +74,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -179,7 +168,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
   "title" : "MII PR Onkologie TNM V-Kategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -188,7 +177,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "TNM-Klassifikation: TNM V-Kategorie. Veneninvasion.",
+  "description" : "TNM classification: TNM V category. Venous invasion.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "TNM-Klassifikation: TNM V-Kategorie. Veneninvasion."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

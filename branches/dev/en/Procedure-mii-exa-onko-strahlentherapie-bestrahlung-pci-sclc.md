@@ -1,9 +1,5 @@
 # MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1)**
-
 ## Example Procedure: MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1)
 
 -------
@@ -12,21 +8,21 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
 
 **Procedure Method**: perkutan ohne Chemotherapie/Sensitizer
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 25 Gy
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 25 Gy
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 2.5 Gy
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 2.5 Gy
 
-**partOf**: [Procedure Strahlentherapie](Procedure-mii-exa-onko-strahlentherapie-pci-sclc.md)
+**partOf**: [Procedure Hochvoltstrahlentherapie](Procedure-mii-exa-onko-strahlentherapie-pci-sclc.md)
 
 **status**: Completed
 
 **category**: Radiotherapy (procedure)
 
-**code**: Strahlentherapie
+**code**: Hochvoltstrahlentherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -85,7 +81,8 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2026",
-      "code" : "8-52"
+      "code" : "8-522",
+      "display" : "Hochvoltstrahlentherapie"
     }]
   },
   "subject" : {

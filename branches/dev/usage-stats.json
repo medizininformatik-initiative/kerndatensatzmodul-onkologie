@@ -6,7 +6,7 @@
   "extensions": [
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3",
-      "title": "MII EX Onko Histology Morphology Behavior ICDO3",
+      "title": "MII EX Onkologie Histology Morphology Behavior ICDO3",
       "types": [
         "CodeableConcept",
         "string",
@@ -31,7 +31,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-intention",
-      "title": "MII EX Onko Operation Intention",
+      "title": "MII EX Onkologie Operation Intention",
       "types": [
         "CodeableConcept",
         "string",
@@ -49,7 +49,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency",
-      "title": "MII EX Onko Operation Urgency",
+      "title": "MII EX Onkologie Operation Urgency",
       "types": [
         "CodeableConcept",
         "string",
@@ -67,14 +67,14 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-boost",
-      "title": "MII EX Onko Strahlentherapie Bestrahlung Boost",
+      "title": "MII EX Onkologie Strahlentherapie Bestrahlung Boost",
       "types": [
         "CodeableConcept"
       ]
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-einzeldosis",
-      "title": "MII EX Onko Strahlentherapie Bestrahlung Einzeldosis",
+      "title": "MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis",
       "types": [
         "Quantity",
         "string",
@@ -88,7 +88,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis",
-      "title": "MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis",
+      "title": "MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis",
       "types": [
         "Quantity",
         "string",
@@ -102,14 +102,14 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation",
-      "title": "MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation",
+      "title": "MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation",
       "types": [
         "CodeableConcept"
       ]
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
-      "title": "MII EX Onko Strahlentherapie Intention",
+      "title": "MII EX Onkologie Strahlentherapie Intention",
       "types": [
         "CodeableConcept",
         "string",
@@ -127,7 +127,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-stellungzurop",
-      "title": "MII EX Onko Strahlentherapie Stellung zur OP",
+      "title": "MII EX Onkologie Strahlentherapie Stellung zur OP",
       "types": [
         "CodeableConcept",
         "string",
@@ -145,7 +145,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",
-      "title": "MII EX Onko Systemische Therapie Intention",
+      "title": "MII EX Onkologie Systemische Therapie Intention",
       "types": [
         "CodeableConcept",
         "string",
@@ -163,7 +163,7 @@
     },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-stellungzurop",
-      "title": "MII EX Onko Systemische Therapie Stellung zur OP",
+      "title": "MII EX Onkologie Systemische Therapie Stellung zur OP",
       "types": [
         "CodeableConcept",
         "string",
@@ -577,17 +577,23 @@
       "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CapabilityStatement.description",
+      "CodeSystem.description",
+      "ConceptMap.description",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
       "ImplementationGuide.title",
+      "Library.description",
+      "SearchParameter.description",
       "StructureDefinition.description",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
-      "StructureDefinition.snapshot.element.binding.description",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
-      "StructureDefinition.title"
+      "StructureDefinition.title",
+      "ValueSet.description"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
       "ImplementationGuide.definition"
@@ -595,19 +601,20 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
       "CodeSystem.meta",

@@ -1,18 +1,6 @@
 # mii-sp-onko-observation-tnm-cp-praefix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-observation-tnm-cp-praefix**
-
 ## SearchParameter: mii-sp-onko-observation-tnm-cp-praefix 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-cp-praefix | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-08-25 | *Maschinenlesbarer Name*:MII_SP_Observation_TNM_cp_Praefix |
-
- 
-SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`). 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-cp-praefix",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Observation_TNM_cp_Praefix",
+  "name" : "MII_SP_Onko_Observation_TNM_cp_Praefix",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-08-25",
@@ -159,7 +148,20 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`).",
+  "description" : "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

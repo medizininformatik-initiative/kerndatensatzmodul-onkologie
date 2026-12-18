@@ -1,9 +1,5 @@
 # mii-exa-onko-pertuzumab-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-pertuzumab-therapie**
-
 ## Beispiel Procedure: mii-exa-onko-pertuzumab-therapie
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**basedOn**: [CarePlan: status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
+**basedOn**: [CarePlan: status = active; intent = plan; category = Molekulares Tumorboard; created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
 
 **status**: Preparation
 

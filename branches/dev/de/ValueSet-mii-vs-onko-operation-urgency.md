@@ -1,22 +1,10 @@
 # MII VS Onkologie Operation Urgency - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie Operation Urgency**
-
 ## ValueSet: MII VS Onkologie Operation Urgency 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-operation-urgency | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Operation_Urgency |
-
- 
-Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführung (Art des Eingriffs KR6) 
 
  **References** 
 
-* [MII EX Onko Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md)
+* [MII EX Onkologie Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md)
 
 ### Logical Definition (CLD)
 
@@ -78,14 +66,11 @@ Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführ
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführ
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführ
   "title" : "MII VS Onkologie Operation Urgency",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführ
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführung (Art des Eingriffs KR6)",
+  "description" : "Value set for the semantic coding of the oBDS modality of performing the procedure (type of procedure, KR6).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für die semantische Kodierung der oBDS-Modalität der Eingriffsdurchführung (Art des Eingriffs, KR6)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +192,8 @@ Value Set für semantische Kodierung der oBDS-Modalität der Eingriffsdurchführ
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency",
+      "version" : "2027.0.0-ballot.1"
     }]
   }
 }

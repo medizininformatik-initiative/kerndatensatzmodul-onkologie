@@ -1,18 +1,6 @@
-# MII_VS Onkologie Genetische Variante Ausprägung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Genetische Variante Ausprägung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII_VS Onkologie Genetische Variante Ausprägung**
-
-## ValueSet: MII_VS Onkologie Genetische Variante Ausprägung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-genetische-variante-auspraegung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_VS_Onko_Genetische_Variante_Auspraegung |
-
- 
-Value Set für oBDS-Codes für Ausprägung der Genetischen Variante 
+## ValueSet: MII VS Onkologie Genetische Variante Ausprägung 
 
  **References** 
 
@@ -78,14 +66,11 @@ Value Set für oBDS-Codes für Ausprägung der Genetischen Variante
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Value Set für oBDS-Codes für Ausprägung der Genetischen Variante
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -168,10 +157,10 @@ Value Set für oBDS-Codes für Ausprägung der Genetischen Variante
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-genetische-variante-auspraegung",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_VS_Onko_Genetische_Variante_Auspraegung",
-  "title" : "MII_VS Onkologie Genetische Variante Ausprägung",
+  "title" : "MII VS Onkologie Genetische Variante Ausprägung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für oBDS-Codes für Ausprägung der Genetischen Variante
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für oBDS-Codes für Ausprägung der Genetischen Variante",
+  "description" : "Value set of oBDS codes for the expression of a genetic variant.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für oBDS-Codes für die Ausprägung der genetischen Variante."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +192,8 @@ Value Set für oBDS-Codes für Ausprägung der Genetischen Variante
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung",
+      "version" : "2027.0.0-ballot.1"
     }]
   }
 }

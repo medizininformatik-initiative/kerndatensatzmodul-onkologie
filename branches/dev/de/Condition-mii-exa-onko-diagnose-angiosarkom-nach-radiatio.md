@@ -1,9 +1,5 @@
 # MII EXA Onkologie Diagnose radiogenes Angiosarkom nach Strahlentherapie (dueTo) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onkologie Diagnose radiogenes Angiosarkom nach Strahlentherapie (dueTo)**
-
 ## Beispiel Condition: MII EXA Onkologie Diagnose radiogenes Angiosarkom nach Strahlentherapie (dueTo)
 
 -------
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
 
 **Condition Asserted Date**: 2026-07-01
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Hämangiosarkom
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Hämangiosarkom
 
-**Condition Due To**: [Procedure Strahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md)
+**Condition Due To**: [Procedure Hochvoltstrahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md)
 
 **clinicalStatus**: Active
 

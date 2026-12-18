@@ -1,9 +1,5 @@
 # MII EXA Onko KRK Abstand Resektionsrand Aboral - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onko KRK Abstand Resektionsrand Aboral**
-
 ## Example Observation: MII EXA Onko KRK Abstand Resektionsrand Aboral
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Abstand Aboral](StructureDefinition-mii-pr-onko-krk-abstand-aboral.md)
+Profile: [MII PR Onkologie KRK Abstand Aboral](StructureDefinition-mii-pr-onko-krk-abstand-aboral.md)
 
 **status**: Final
 

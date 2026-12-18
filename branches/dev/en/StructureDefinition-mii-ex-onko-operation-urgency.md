@@ -1,17 +1,6 @@
-# MII EX Onko Operation Urgency - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Operation Urgency - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Operation Urgency**
-
-## Extension: MII EX Onko Operation Urgency 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Operation_Urgency |
-
-Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)
+## Extension: MII EX Onkologie Operation Urgency 
 
 **Context of Use**
 
@@ -44,7 +33,7 @@ This extension maps to the **KRK module** field:
 
 * **KR6**: Type of procedure (modality of procedure performance)
 
-> The oBDS mappings are recorded in the artefact view of this profile: [MII EX Onko Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII EX Onkologie Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.md).
 
 ### Related profiles
 
@@ -61,7 +50,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -115,6 +104,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-opera
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -205,10 +195,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-opera
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Operation_Urgency",
-  "title" : "MII EX Onko Operation Urgency",
+  "title" : "MII EX Onkologie Operation Urgency",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -217,7 +207,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-opera
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)",
+  "description" : "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Modalität der Eingriffsdurchführung (Art des Eingriffs, z. B. elektiv oder Notfall) im Rahmen des oBDS (KR6)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -243,8 +246,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-opera
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Operation Urgency",
-      "definition" : "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)"
+      "short" : "MII EX Onkologie Operation Urgency",
+      "definition" : "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6)."
     },
     {
       "id" : "Extension.extension",

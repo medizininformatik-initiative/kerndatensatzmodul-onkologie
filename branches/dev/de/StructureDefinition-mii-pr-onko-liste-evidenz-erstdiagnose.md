@@ -1,18 +1,8 @@
 # MII PR Onkologie Evidenz Diagnose Primärtumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Evidenz Diagnose Primärtumor**
-
 ## Ressourcenprofil: MII PR Onkologie Evidenz Diagnose Primärtumor 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Liste_Evidenz_Erstdiagnose |
-
- 
-Dieses Profil beschreibt eine Liste, die alle Observationen und Berichte enthält, die für eine Erstdiagnostik relevant waren. (synchrone Observationen im Sinne der Krebsregister) 
+> **Retired seit v2027.0.0 (Ballot HDB-678).** Die Beobachtungen und Befunde der Erstdiagnose werden direkt in `Condition.evidence.detail` der [Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) referenziert; eine zusätzliche List-Ressource ist nicht mehr vorgesehen. Dieses Profil bleibt für Bestandsdaten lesbar und als Referenzziel zulässig.
 
 Die List-Ressource ist eine flache Sammlung von Ressourcen und bietet Funktionen für die Verwaltung der Sammlung. In diesem Fall dient die Ressource als Sammlung der Observationen und Befundberichte, die zum Zeitpunkt der onkologischen Erstdiagnose bekannt sind. Dazu gehören beispielsweise eine TNM-Klassifikation sowie weitere diagnostisch relevante Klassifikationen, Fernmetastasen, Histologien etc.
 
@@ -29,9 +19,9 @@ Die Evidenz-Liste selbst ist nicht Teil des oBDS, sondern soll den Stand zum Zei
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-* Examples for this Profile: [List/mii-exa-onko-liste-evidenz-erstdiagnose-1](List-mii-exa-onko-liste-evidenz-erstdiagnose-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Refer to this Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
+* Examples for this Profil: [List/mii-exa-onko-liste-evidenz-erstdiagnose-1](List-mii-exa-onko-liste-evidenz-erstdiagnose-1.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.json)
 
@@ -57,11 +47,6 @@ Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html)
 
 Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html) 
 
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 9 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -79,11 +64,6 @@ Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html) 
-
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 9 elements
 
  
 
@@ -137,6 +117,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -228,9 +209,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_Liste_Evidenz_Erstdiagnose",
   "title" : "MII PR Onkologie Evidenz Diagnose Primärtumor",
-  "status" : "active",
+  "status" : "retired",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -239,7 +220,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt eine Liste, die alle Observationen und Berichte enthält, die für eine Erstdiagnostik relevant waren.  (synchrone Observationen im Sinne der Krebsregister)",
+  "description" : "RETIRED since v2027.0.0 (ballot HDB-678): the observations and reports of the initial diagnosis are referenced directly in Condition.evidence.detail of the primary tumor diagnosis; an additional List resource is no longer needed. The profile remains readable for legacy data. - This profile describes a list containing all observations and reports that were relevant for the initial diagnostic work-up (synchronous observations in the sense of the cancer registries).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "RETIRED seit v2027.0.0 (Ballot HDB-678): Die Beobachtungen und Befunde der Erstdiagnose werden direkt in Condition.evidence.detail der Diagnose Primärtumor referenziert; eine zusätzliche List-Ressource entfällt. Das Profil bleibt für Bestandsdaten lesbar. - Dieses Profil beschreibt eine Liste, die alle Observationen und Berichte enthält, die für eine Erstdiagnostik relevant waren (synchrone Observationen im Sinne der Krebsregister)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

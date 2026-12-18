@@ -1,9 +1,5 @@
 # mii-exa-onko-kim-klass2-ycT3c - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-kim-klass2-ycT3c**
-
 ## Beispiel Observation: mii-exa-onko-kim-klass2-ycT3c
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0-ballot.1
 
 **MII EX Onkologie TNM y-Präfix**: y
 

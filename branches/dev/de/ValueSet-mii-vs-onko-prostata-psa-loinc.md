@@ -1,22 +1,10 @@
-# MII VS Onko Prostata PSA LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Prostata PSA LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onko Prostata PSA LOINC**
-
-## ValueSet: MII VS Onko Prostata PSA LOINC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-psa-loinc | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Prostata_PSA_LOINC |
-
- 
-Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC Codes für Total-PSA und freies PSA, exkludiert gebundenes PSA Messungen. 
+## ValueSet: MII VS Onkologie Prostata PSA LOINC 
 
  **References** 
 
-* [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md)
+* [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md)
 
 ### Logical Definition (CLD)
 
@@ -78,14 +66,11 @@ Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC C
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC C
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -168,10 +157,10 @@ Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC C
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-prostata-psa-loinc",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_VS_Onko_Prostata_PSA_LOINC",
-  "title" : "MII VS Onko Prostata PSA LOINC",
+  "title" : "MII VS Onkologie Prostata PSA LOINC",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC C
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für Prostata-spezifisches Antigen (PSA) LOINC Codes. Enthält LOINC Codes für Total-PSA und freies PSA, exkludiert gebundenes PSA Messungen.",
+  "description" : "Value set of LOINC codes for prostate-specific antigen (PSA). Contains LOINC codes for total PSA and free PSA and excludes measurements of bound PSA.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set der LOINC-Codes für das prostataspezifische Antigen (PSA). Enthält LOINC-Codes für Gesamt-PSA und freies PSA und schließt Messungen des gebundenen PSA aus."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

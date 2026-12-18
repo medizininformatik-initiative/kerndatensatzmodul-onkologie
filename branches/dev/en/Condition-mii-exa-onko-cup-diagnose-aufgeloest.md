@@ -1,9 +1,5 @@
 # MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource)**
-
 ## Example Condition: MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource)
 
 -------
@@ -16,9 +12,9 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **Condition Asserted Date**: 2026-02-11
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Adenokarzinom o.n.A.
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Adenokarzinom o.n.A.
 
-**identifier**: `https://dizmusterstadt.example.org/fhir/sid/tumor-id`/TUMOR-CUP-0815
+**identifier**: `https://www.medizininformatik-initiative.de/fhir/sid/tumor-id`/TUMOR-CUP-0815
 
 **clinicalStatus**: Active
 
@@ -61,7 +57,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
     }
   }],
   "identifier" : [{
-    "system" : "https://dizmusterstadt.example.org/fhir/sid/tumor-id",
+    "system" : "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id",
     "value" : "TUMOR-CUP-0815"
   }],
   "clinicalStatus" : {

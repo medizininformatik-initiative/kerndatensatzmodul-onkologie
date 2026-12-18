@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-synth-meldung1-n-cN2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-synth-meldung1-n-cN2**
-
 ## Beispiel Observation: mii-exa-onko-tnm-synth-meldung1-n-cN2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -67,7 +63,7 @@ Profile: [MII PR Onkologie TNM N-Kategorie](StructureDefinition-mii-pr-onko-tnm-
     },
     {
       "system" : "http://snomed.info/sct",
-      "code" : "1353044001",
+      "code" : "1353047008",
       "display" : "Union for International Cancer Control cN2 (qualifier value)"
     }]
   },

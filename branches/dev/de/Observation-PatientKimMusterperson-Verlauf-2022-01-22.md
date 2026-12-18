@@ -1,9 +1,5 @@
 # PatientKimMusterperson-Verlauf-2022-01-22 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Verlauf-2022-01-22**
-
 ## Beispiel Observation: PatientKimMusterperson-Verlauf-2022-01-22
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
+Profil: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
 
 **status**: Final
 

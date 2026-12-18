@@ -1,9 +1,5 @@
 # Beispiel-Patient FOLFOX-Modifikation (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel-Patient FOLFOX-Modifikation (Anker)**
-
 ## Beispiel Patient: Beispiel-Patient FOLFOX-Modifikation (Anker)
 
 -------

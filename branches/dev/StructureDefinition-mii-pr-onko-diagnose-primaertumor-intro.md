@@ -9,6 +9,20 @@ The oBDS requires the diagnosis to be coded via ICD-10, as well as the coding of
 
 Further histological examinations with deviating morphologies during the course of therapy SHOULD be recorded via the Histologie profile.
 
+### Terms
+
+The following terms are used consistently throughout the IG (ballot HDB-692):
+
+| Term | Meaning |
+|---|---|
+| **Primärtumor** (primary tumour) | The original tumour of an oncological disease from which metastases may arise. In the oBDS every primary tumour is documented as its own tumour disease with its own tumour ID; a second tumour is a primary tumour of its own. |
+| **Diagnose Primärtumor** | The profile `MII_PR_Onko_Diagnose_Primaertumor` or its Condition resource. It represents the oncological disease as a whole and is also used for haematological neoplasms without a solid tumour. All observations, procedures and tumour boards reference it. |
+| **Erstdiagnose** (initial diagnosis) | The point in time at which the disease was first established with sufficient certainty, clinically or histologically (oBDS 5.6, see section on the date of diagnosis). Not a profile of its own but a point in time in the course of the Diagnose Primärtumor. Observations from the diagnosis report are referenced via `evidence.detail`. |
+| **Frühere Tumorerkrankung** (previous tumour disease) | Tumour disease known from the patient history and not registered in the same system (oBDS 5.9), separate profile. |
+| **Verlaufshistologie** (follow-up histology) | Histological examination after the initial diagnosis from pathology or follow-up reports, modelled as an Observation attached to the course. The histology of the initial diagnosis is recorded directly in the Diagnose Primärtumor. |
+
+The term *Primärdiagnose* ("primary diagnosis") is no longer used: it derives from the mCODE term *primary diagnosis* (the diagnosis currently in focus) and was ambiguous.
+
 ### Relations to previous tumour diseases: two axes
 
 An oncological diagnosis can be related to a previous tumour disease in two
@@ -70,17 +84,26 @@ temporally "afterwards"); example: `mii-exa-onko-diagnose-aml-transformation`
 
 ### Links to other resources
 The oncological diagnosis is the central core element of the base data set. All case-related observations are linked to it directly or indirectly:
-- all observations reference the primary diagnosis via `Observation.focus`
-- the tumour board resource references the primary diagnosis via `CarePlan.addresses`
-- all procedures (surgery, radiotherapy, systemic therapy) reference the primary diagnosis via `reasonReference`
+- all observations reference the primary tumour diagnosis via `Observation.focus`
+- the tumour board resource references the primary tumour diagnosis via `CarePlan.addresses`
+- all procedures (surgery, radiotherapy, systemic therapy) reference the primary tumour diagnosis via `reasonReference`
 
 ---
+
+### Date of diagnosis (Feststellungsdatum)
+
+`extension[Feststellungsdatum]` (HL7 standard extension `condition-assertedDate`, inherited from the MII base profile Diagnose) carries the **date of initial diagnosis according to oBDS 5.6**. The tumour documentation manual ([Plattform §65c, Tumorzuordnung](https://plattform65c.atlassian.net/wiki/spaces/Dokumentat/pages/75366552/Tumorzuordnung)) defines it as the point in time at which the tumour was **first established with sufficient certainty, clinically or histologically**. Consequently (ballot HDB-694):
+
+* It is **not necessarily the date of histological confirmation**. A diagnosis that is sufficiently certain on clinical grounds carries the clinical date; when it counts as sufficiently certain is at the discretion of the treating physician. The kind of confirmation is recorded independently in `verificationStatus.coding[Diagnosesicherung]`.
+* It is neither the examination date during follow-up nor the date of diagnosis of a recurrence; suspected diagnoses are not reported.
+* If the date is not documented exactly, it is approximated according to the [ENCR recommendation on the date of incidence (2022)](https://encr.eu/sites/default/files/Recommendations/ENCR%20Recommendation%20DOI_Mar2022_DE_2022-11-29.pdf).
+* Because cancer registries merge reports from different reporters for the same tumour, reports may carry different dates of diagnosis. The profile does not model the diagnostic process as a chain of Conditions; the date consolidated by the registry is authoritative.
 
 ### Temporal assignment over the course of disease
 In the oBDS, the assignment of observations as relevant for establishing the initial diagnosis is given by the fact that they are part of the diagnosis report. Later reports can then be made, for example, as follow-up, pathology or death reports.
 
 Observations made after the initial diagnosis has been established reference, in the present profiling, a "Verlauf" (course) Observation resource with a date of its own.
-The observations that are known at the time the initial diagnosis is established are of particular interest for prognostic research questions. In order to identify these data points more easily, all observations from the oBDS diagnosis report **SHOULD** be referenced via `evidence.detail` in a FHIR list using the profile "[Evidenz Erstdiagnose](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.html)".
+The observations that are known at the time the initial diagnosis is established are of particular interest for prognostic research questions. In order to identify these data points more easily, all observations and reports from the oBDS diagnosis report **SHOULD** be referenced directly via `evidence.detail` (Observation or DiagnosticReport, 0..*). The intermediate List resource (profile "Evidenz Erstdiagnose") foreseen up to v2027.0.0-ballot.1 has been retired following ballot comment HDB-678: it added nothing over the direct references and was not used. For legacy data a List remains a permitted target of `evidence.detail`. Searching continues to work via the search parameter `evidence-detail`.
 
 ---
 

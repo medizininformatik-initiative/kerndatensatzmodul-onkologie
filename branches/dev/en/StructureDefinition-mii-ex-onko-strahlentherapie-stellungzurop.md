@@ -1,17 +1,6 @@
-# MII EX Onko Strahlentherapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Strahlentherapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Strahlentherapie Stellung zur OP**
-
-## Extension: MII EX Onko Strahlentherapie Stellung zur OP 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-stellungzurop | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Strahlentherapie_StellungZurOp |
-
-Strahlentherapie Stellung zur OP
+## Extension: MII EX Onkologie Strahlentherapie Stellung zur OP 
 
 **Context of Use**
 
@@ -28,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -82,6 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -172,10 +162,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-stellungzurop",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Strahlentherapie_StellungZurOp",
-  "title" : "MII EX Onko Strahlentherapie Stellung zur OP",
+  "title" : "MII EX Onkologie Strahlentherapie Stellung zur OP",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -184,7 +174,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Strahlentherapie Stellung zur OP",
+  "description" : "Relation of the radiotherapy to the surgical therapy (e.g. neoadjuvant, adjuvant, intraoperative) as defined in oBDS 14.3.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Stellung der Strahlentherapie zur operativen Therapie (z. B. neoadjuvant, adjuvant, intraoperativ) nach oBDS 14.3."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -206,8 +209,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Strahlentherapie Stellung zur OP",
-      "definition" : "Strahlentherapie Stellung zur OP"
+      "short" : "MII EX Onkologie Strahlentherapie Stellung zur OP",
+      "definition" : "Relation of the radiotherapy to the surgical therapy (e.g. neoadjuvant, adjuvant, intraoperative) as defined in oBDS 14.3."
     },
     {
       "id" : "Extension.extension",

@@ -1,9 +1,5 @@
 # Verlauf - 6 Monate nach FOLFOX - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Verlauf - 6 Monate nach FOLFOX**
-
 ## Beispiel Observation: Verlauf - 6 Monate nach FOLFOX
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
+Profil: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
 
 **status**: Final
 

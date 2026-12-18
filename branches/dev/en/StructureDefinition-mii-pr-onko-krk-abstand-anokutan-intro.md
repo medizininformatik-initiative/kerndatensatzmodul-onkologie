@@ -12,7 +12,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for the stand
 
 The distance measurement to the anal verge is an important diagnostic observation:
 
-- refers via `Observation.focus` to the primary diagnosis ([MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.html))
+- refers via `Observation.focus` to the primary tumour diagnosis ([MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.html))
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific episode of care
 
@@ -39,7 +39,7 @@ Mapping dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Abstand-Tumor-Anokutanlinie-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie KRK Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**

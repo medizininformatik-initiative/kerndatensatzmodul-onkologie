@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"13"}
     h3,h4,h5,h6{--heading-prefix:"13"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -277,9 +280,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -292,6 +296,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -299,7 +304,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -337,6 +342,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
@@ -362,6 +368,7 @@ cycle is translated in full below.</p>
 
 <h4 id="further-improvements">Further Improvements</h4>
 <ul>
+  <li><strong>Dependencies raised to the released meta package</strong>: <code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0 and, in lockstep with what it ships, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 and <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1. The generated profiles, extensions and terminology resources are unchanged; only the dependency list of the ImplementationGuide resource differs. The other KDS modules this module depends on are still on their ballot packages.</li>
   <li><strong>oBDS→SNOMED CT concept maps re-curated against SNOMED CT International 20261001 (5 maps)</strong>: TNM clinical and pathological, surgical complications, radiotherapy application mode, end of therapy. All 318 target concepts verified active; 51 previously unmatched values now have a target: 28 via concepts released since 2024 (UICC L0–LX and V0–VX since 20251101, Pn0–PnX since 20260201, c/p prefix since 20260601, cN1mi since 20250101; bronchial stump fistula 1366730005 since 20250601; PRRT and PSMA radioligand therapy as Lu-177 concepts since 20241001) and 23 via pre-existing broader or narrower concepts with <code class="language-plaintext highlighter-rouge">wider</code>/<code class="language-plaintext highlighter-rouge">narrower</code> (serum markers S0–SX as finding concepts, anastomotic and suture dehiscence, stoma disorder, peripheral paresis, combined external-beam application modes, SIRT, change of medication, discontinuation due to adverse effects). Still <code class="language-plaintext highlighter-rouge">unmatched</code>, each with a reason in <code class="language-plaintext highlighter-rouge">comment</code>: the count values 2–10 of the m suffix (not a terminology concept; belongs in a numeric element), the markers i±/mol±/sn (available in SNOMED CT only pre-coordinated as category values such as pN0(i+)), u prefix, Tis(pu)/Tis(pd), MX, pM0, pT3e, stage X, Tb-161, involved node/field, R1(is)/R1(cy+) and the registry-specific reasons for end of therapy. Provenance of the five maps now in <code class="language-plaintext highlighter-rouge">group.targetVersion</code> (20261001) instead of a versioned URI in <code class="language-plaintext highlighter-rouge">group.target</code>; <code class="language-plaintext highlighter-rouge">description</code> and <code class="language-plaintext highlighter-rouge">date</code> updated.</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Two inactivated SNOMED CT targets in the surgical-complication map replaced</strong>: 19220005 “Complication of implant” → 1354666001 “Disorder associated with implant” (SAME AS; values KIM, SKI) and 1162567000 “Postoperative paralytic ileus” → 235833007 “Postoperative ileus” (REPLACED BY, <code class="language-plaintext highlighter-rouge">wider</code>; value PDA). In the application-mode map the display of 113120007 corrected to the FSN “Interstitial brachytherapy” (the code was right, the display said “Intracavitary”).</li>
   <li><code class="language-plaintext highlighter-rouge">documentation</code> <strong>ICD-O-4 described on the page <a href="icd-o-terminologie.html">ICD-O Terminology</a></strong>: analysis of the IARC tables of 16 July 2026 — five-character, alphanumeric morphology codes (<code class="language-plaintext highlighter-rouge">XXXXY/B</code>, fifth character <code class="language-plaintext highlighter-rouge">0</code>–<code class="language-plaintext highlighter-rouge">9</code> and <code class="language-plaintext highlighter-rouge">A</code>–<code class="language-plaintext highlighter-rouge">K</code>), change table against ICD-O-3.2 (109 new stem/behaviour combinations, 1,175 new sub-codes, 29 deleted codes, 19 stem changes, 24 behaviour changes, 935 term changes), transition rule 3.2 → 4 with the 38 codes that cannot be transitioned by appending <code class="language-plaintext highlighter-rouge">0</code>, optional four-digit topography, consequences for the oBDS XSD and the FHIR artefacts. No ICD-O-4 artefacts, since the German BfArM edition is still pending; adoption in the oBDS is expected only with oBDS 4.0.</li>
@@ -516,9 +523,11 @@ page.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -527,7 +536,11 @@ page.</p>
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Nov 17, 2026 13:37+0000">2026-11-17</span>
+          Generated 
+  <span title="2026-12-18 15:08:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -537,9 +550,8 @@ page.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -550,10 +562,25 @@ page.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

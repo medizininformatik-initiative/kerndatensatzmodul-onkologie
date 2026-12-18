@@ -1,18 +1,6 @@
 # MII PR Onkologie Melanom Breslow Tiefe - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Melanom Breslow Tiefe**
-
 ## Resource Profile: MII PR Onkologie Melanom Breslow Tiefe 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-melanom-breslow-tiefe | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Melanom_Breslow_Tiefe |
-
- 
-Dieses Profil beschreibt die Breslow-Tumordicke beim Malignen Melanom der Haut 
 
 ### Content
 
@@ -26,7 +14,7 @@ The profile is based on a FHIR Observation resource and uses SNOMED CT for the s
 
 Breslow depth is a central histopathological observation in melanoma:
 
-* references the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
+* references the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
 * references the patient (Patient resource) via `Observation.subject`
 * can be linked to a specific treatment case via `Observation.encounter`
 
@@ -59,13 +47,13 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-onko-melanom-breslow-tiefe](Observation-mii-exa-onko-melanom-breslow-tiefe.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-melanom-breslow-tiefe.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -119,6 +107,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-melan
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -212,7 +201,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-melan
   "title" : "MII PR Onkologie Melanom Breslow Tiefe",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -221,7 +210,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-melan
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Breslow-Tumordicke beim Malignen Melanom der Haut",
+  "description" : "This profile describes the Breslow tumor thickness in malignant melanoma of the skin.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Breslow-Tumordicke beim malignen Melanom der Haut."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -23,7 +23,7 @@
   </meta>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-onko-residualstatus</b></p><a name="de-mii-cs-onko-residualstatus"> </a><a name="de-hcmii-cs-onko-residualstatus"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">R0<a name="de-mii-cs-onko-residualstatus-R0"> </a></td><td>Kein Residualtumor</td></tr><tr><td style="white-space:nowrap">R1<a name="de-mii-cs-onko-residualstatus-R1"> </a></td><td>Mikroskopischer Residualtumor</td></tr><tr><td style="white-space:nowrap">R1(is)<a name="de-mii-cs-onko-residualstatus-R1.40is.41"> </a></td><td>In-Situ-Rest</td></tr><tr><td style="white-space:nowrap">R1(cy+)<a name="de-mii-cs-onko-residualstatus-R1.40cy.43.41"> </a></td><td>Cytologischer Rest</td></tr><tr><td style="white-space:nowrap">R2<a name="de-mii-cs-onko-residualstatus-R2"> </a></td><td>Makroskopischer Residualtumor</td></tr><tr><td style="white-space:nowrap">RX<a name="de-mii-cs-onko-residualstatus-RX"> </a></td><td>Vorhandensein von Residualtumor kann nicht beurteilt werden</td></tr><tr><td style="white-space:nowrap">U<a name="de-mii-cs-onko-residualstatus-U"> </a></td><td>Residualtumorstatus ist nicht bekannt</td></tr></table></div>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-onko-residualstatus</b></p><a name="de-mii-cs-onko-residualstatus"> </a><a name="de-hcmii-cs-onko-residualstatus"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">R0<a name="de-mii-cs-onko-residualstatus-R0"> </a></td><td>Kein Residualtumor</td></tr><tr><td style="white-space:nowrap">R1<a name="de-mii-cs-onko-residualstatus-R1"> </a></td><td>Mikroskopischer Residualtumor</td></tr><tr><td style="white-space:nowrap">R1(is)<a name="de-mii-cs-onko-residualstatus-R1.40is.41"> </a></td><td>In-Situ-Rest</td></tr><tr><td style="white-space:nowrap">R1(cy+)<a name="de-mii-cs-onko-residualstatus-R1.40cy.43.41"> </a></td><td>Cytologischer Rest</td></tr><tr><td style="white-space:nowrap">R2<a name="de-mii-cs-onko-residualstatus-R2"> </a></td><td>Makroskopischer Residualtumor</td></tr><tr><td style="white-space:nowrap">RX<a name="de-mii-cs-onko-residualstatus-RX"> </a></td><td>Vorhandensein von Residualtumor kann nicht beurteilt werden</td></tr><tr><td style="white-space:nowrap">U<a name="de-mii-cs-onko-residualstatus-U"> </a></td><td>Residualtumorstatus ist nicht bekannt</td></tr></table></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -35,13 +35,11 @@
     <valueCodeableConcept>
       <coding>
         <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
         <code value="package"/>
         <display value="Package"/>
       </coding>
     </valueCodeableConcept>
-  </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-topic">
     <valueCodeableConcept>
@@ -107,6 +105,9 @@
       <display value="SemVer"/>
     </valueCoding>
   </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
+    <valueDate value="2026-09-15"/>
+  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
       <start value="2027"/>
@@ -118,7 +119,7 @@
   <title value="MII CS Onkologie Residualstatus"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-11-17T13:37:18+00:00"/>
+  <date value="2026-09-15"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -127,7 +128,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="oBDS-spezifisches Codesystem für R-Klassifikation"/>
+  <description value="oBDS-specific code system for the R classification (residual tumor status)."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

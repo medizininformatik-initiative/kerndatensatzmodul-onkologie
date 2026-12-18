@@ -49,7 +49,7 @@ different mechanisms — what matters is whether the statement is *binary*,
 |---|---|---|
 | **c/p prefix** | how was the category established? | extension on the category's `code` |
 | **y, r, a prefix** | binary prefix — applies or not (multimodal pre-treatment, recurrence, autopsy) | **`modifierExtension`** on the respective category (they change how the value is interpreted) |
-| **(m) suffix** | **value-bearing**: multiple primary tumours, oBDS 8.10 — `(m)`, `(2)`, `(3)`, `(4)` | **`component[multipleTumoren]`** on the T category (LOINC `42030-7` as component code, value from the UICC code system) — the suffix is T-exclusive |
+| **(m) suffix** | **value-bearing**: multiple primary tumours, oBDS 8.10 — `(m)` or a count `(2)`…`(999)`, optionally with the addition `is` | on the T category, the suffix is T-exclusive: **`component[multipleTumoren]`** for `(m)` (LOINC `42030-7`, value `m` from the UICC code system), **`component[anzahlTumoren]`** for a count (SNOMED CT `443748007`, `valueInteger`), **`component[inSituAnteil]`** for the addition `is` |
 | **category value** (T2, N0, M1c …) | the category itself | dual coding in `valueCodeableConcept`: `uicc` (1..1) plus optional `snomed-ct` (0..1) |
 
 **Why the (m) symbol looks different from y/r/a.** It is not a presence flag but

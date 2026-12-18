@@ -1,18 +1,6 @@
-# MII CM Onko ATC Code Changes 2023 to 2024 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie ATC Code Changes 2023 to 2024 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Onko ATC Code Changes 2023 to 2024**
-
-## ConceptMap: MII CM Onko ATC Code Changes 2023 to 2024 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2024 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-12-12 | *Computable Name*:MII_CM_Onko_ATC_Transitions_2024 |
-
- 
-Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere immunmodulatorische Substanzen wurden in neue Kategorien umklassifiziert, und Kombinationspräparate erhielten neue Codes. 
+## ConceptMap: MII CM Onkologie ATC Code Changes 2023 to 2024 
 
 
 
@@ -58,14 +46,11 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -148,7 +137,7 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2024",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CM_Onko_ATC_Transitions_2024",
-  "title" : "MII CM Onko ATC Code Changes 2023 to 2024",
+  "title" : "MII CM Onkologie ATC Code Changes 2023 to 2024",
   "status" : "active",
   "experimental" : false,
   "date" : "2024-12-12",
@@ -160,7 +149,20 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere immunmodulatorische Substanzen wurden in neue Kategorien umklassifiziert, und Kombinationspräparate erhielten neue Codes.",
+  "description" : "This ConceptMap documents the ATC code changes from 2023 to 2024. Several immunomodulating substances were reclassified into new categories, and combination products received new codes.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2023 zu 2024. Mehrere immunmodulatorische Substanzen wurden in neue Kategorien umklassifiziert, und Kombinationspräparate erhielten neue Codes."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

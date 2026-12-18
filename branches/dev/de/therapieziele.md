@@ -1,11 +1,8 @@
 # Therapy Goals - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Therapy Goals**
-
 ## Therapy Goals
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Dieses Modul dokumentiert, **was geschehen ist**: Diagnosen, Klassifikationen, Prozeduren, systemische Therapien, Verlauf — die oBDS-Meldesicht auf einen onkologischen Krankheitsverlauf. Was es bisher nicht strukturiert abbildet, ist das **Warum**: das Therapieziel, das Patient:in und Behandlungsteam vereinbaren, wenn ein Therapieplan aufgestellt wird.
 
@@ -13,14 +10,14 @@ Diese Lücke adressiert eine eigene Spezifikation:
 
 > **[Implementierungsleitfaden Therapieziele Onkologie](https://bih-cei.github.io/TherapiezieleOnkologie/)** (BIH-CEI, entwickelt im Rahmen der BIH-CEI-/gematik-Onkologie-Kooperation, derzeit 1.0.0-ballot)
 
-#### Was die Therapieziele-Spezifikation abdeckt
+### Was die Therapieziele-Spezifikation abdeckt
 
 * **OnkoCarePlan** — der onkologische Versorgungsplan mit Therapieintention, adressierter Tumorerkrankung und Bezug zu Therapielinien.
 * **OnkoBehandlungsepisode** — Behandlungsepisoden, deren Art systemische Therapielinien (nach dem **EnLiST**-Linienmodell), lokoregionale Behandlung, Diagnostik und Surveillance unterscheidet.
 * **OnkoTherapyGoal** — das strukturierte Therapieziel mit codierter Zielart (Heilung, Lebensverlängerung, Symptomkontrolle, Lebensqualität).
 * **OnkoTherapyIntent** — die Therapieintention (kurativ, neoadjuvant, adjuvant, Erhaltung, palliativ, supportiv) als Extension.
 
-#### Verhältnis zu diesem Modul
+### Verhältnis zu diesem Modul
 
 Beide Spezifikationen betrachten denselben Behandlungsverlauf von zwei Seiten — und berühren sich dort, wo dieses Modul schon heute intentionsartige Fakten erfasst:
 

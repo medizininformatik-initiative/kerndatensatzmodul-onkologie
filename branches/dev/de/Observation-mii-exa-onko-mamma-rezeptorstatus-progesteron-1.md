@@ -1,9 +1,5 @@
 # mii-exa-onko-mamma-rezeptorstatus-progesteron-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-mamma-rezeptorstatus-progesteron-1**
-
 ## Beispiel Observation: mii-exa-onko-mamma-rezeptorstatus-progesteron-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Rezeptorstatus Progesteron](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -21,6 +17,8 @@ Profile: [MII PR Onkologie Rezeptorstatus Progesteron](StructureDefinition-mii-p
 **subject**: [Martha MammaCa (no stated gender), DoB Unknown](Patient-mii-exa-onko-mamma-bundle-patient.md)
 
 **focus**: [Condition Bösartige Neubildung: Unterer innerer Quadrant der Brustdrüse](Condition-mii-exa-onko-mamma-diagnose.md)
+
+**effective**: 2020-03-07
 
 **value**: Positive
 
@@ -53,6 +51,7 @@ Profile: [MII PR Onkologie Rezeptorstatus Progesteron](StructureDefinition-mii-p
   "focus" : [{
     "reference" : "Condition/mii-exa-onko-mamma-diagnose"
   }],
+  "effectiveDateTime" : "2020-03-07",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://loinc.org",

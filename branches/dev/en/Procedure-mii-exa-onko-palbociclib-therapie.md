@@ -1,9 +1,5 @@
 # mii-exa-onko-palbociclib-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-palbociclib-therapie**
-
 ## Example Procedure: mii-exa-onko-palbociclib-therapie
 
 -------
@@ -14,11 +10,11 @@
 
 Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**basedOn**: [CarePlan: status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
+**basedOn**: [CarePlan: status = active; intent = plan; category = Molekulares Tumorboard; created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
 
-**partOf**: [Procedure Applikation von Medikamenten, Liste 1: Trastuzumab, intravenös](Procedure-mii-exa-onko-trastuzumab-therapie.md)
+**partOf**: [Procedure Trastuzumab](Procedure-mii-exa-onko-trastuzumab-therapie.md)
 
 **status**: Preparation
 
@@ -74,8 +70,8 @@ Implements CarePlan activity[0]: Anti-HER2 targeted therapy
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2024",
-      "code" : "8-54",
-      "display" : "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie"
+      "code" : "8-542",
+      "display" : "Nicht komplexe Chemotherapie"
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",

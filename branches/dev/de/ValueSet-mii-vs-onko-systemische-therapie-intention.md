@@ -1,22 +1,10 @@
 # MII VS Onkologie Systemische Therapie Intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie Systemische Therapie Intention**
-
 ## ValueSet: MII VS Onkologie Systemische Therapie Intention 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-intention | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_Systemische_Therapie_Intention |
-
- 
-Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen Therapie 
 
  **References** 
 
-* [MII EX Onko Systemische Therapie Intention](StructureDefinition-mii-ex-onko-systemische-therapie-intention.md)
+* [MII EX Onkologie Systemische Therapie Intention](StructureDefinition-mii-ex-onko-systemische-therapie-intention.md)
 
 ### Logical Definition (CLD)
 
@@ -78,14 +66,11 @@ Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen The
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen The
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen The
   "title" : "MII VS Onkologie Systemische Therapie Intention",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen The
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen Therapie",
+  "description" : "Value set of oBDS codes for classifying the intention of systemic therapy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für oBDS-Codes für die Klassifikation der Intention der systemischen Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ Value Set für oBDS-Codes für Klassifikation von Intention der Systemischen The
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "K",
         "display" : "kurativ"

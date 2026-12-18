@@ -1,9 +1,5 @@
 # MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3**
-
 ## Example AdverseEvent: MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3
 
 -------
@@ -31,7 +27,7 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
 | | |
 | :--- | :--- |
 | - | **Instance** |
-| * | [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md) |
+| * | [Procedure Nicht komplexe Chemotherapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md) |
 
 
 

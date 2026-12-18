@@ -1,17 +1,6 @@
 # MII EX Onkologie TNM a-Präfix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onkologie TNM a-Präfix**
-
 ## Extension: MII EX Onkologie TNM a-Präfix 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-tnm-a-praefix | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_TNM_a_Praefix |
-
-Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.
 
 **Context of Use**
 
@@ -25,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -79,6 +68,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-a
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -172,7 +162,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-a
   "title" : "MII EX Onkologie TNM a-Präfix",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,7 +171,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-a
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.",
+  "description" : "Marks a TNM T, N or M category that was determined only in the course of an autopsy (UICC a prefix). To be used as a modifierExtension because the a prefix changes the interpretation of the category value.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -204,7 +207,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-a
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX Onkologie TNM a-Präfix",
-      "definition" : "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.",
+      "definition" : "Marks a TNM T, N or M category that was determined only in the course of an autopsy (UICC a prefix). To be used as a modifierExtension because the a prefix changes the interpretation of the category value.",
       "isModifier" : true,
       "isModifierReason" : "Das a-Präfix verändert die Interpretation der TNM-Kategorie: die Klassifikation wurde erst durch eine Autopsie festgestellt und ist nicht mit prämortalen Klassifikationen vergleichbar."
     },

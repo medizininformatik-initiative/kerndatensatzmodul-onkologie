@@ -1,18 +1,6 @@
 # mii-sp-onko-procedure-ext-strahlentherapie-intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-procedure-ext-strahlentherapie-intention**
-
 ## SearchParameter: mii-sp-onko-procedure-ext-strahlentherapie-intention (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-intention | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-04-15 | *Maschinenlesbarer Name*:MII_SP_Procedure_Extension_Strahlentherapie_Intention |
-
- 
-SearchParameter for Procedure.extension[intention] 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Procedure.extension[intention]
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Procedure.extension[intention]
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-intention",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Procedure_Extension_Strahlentherapie_Intention",
+  "name" : "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Intention",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-15",
@@ -159,7 +148,20 @@ SearchParameter for Procedure.extension[intention]
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Procedure.extension[intention]",
+  "description" : "SearchParameter for Procedure.extension[intention] of the radiotherapy profile: search for radiotherapies by their intention.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Procedure.extension[intention] des Strahlentherapieprofils: Suche nach Strahlentherapien über die Intention."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

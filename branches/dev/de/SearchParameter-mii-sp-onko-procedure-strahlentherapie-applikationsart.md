@@ -1,18 +1,6 @@
 # mii-sp-onko-procedure-strahlentherapie-applikationsart - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-procedure-strahlentherapie-applikationsart**
-
 ## SearchParameter: mii-sp-onko-procedure-strahlentherapie-applikationsart (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-applikationsart | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-04-15 | *Maschinenlesbarer Name*:MII_SP_Procedure_Strahlentherapie_Applikationsart |
-
- 
-SearchParameter for Procedure.usedCode:Applikationsart 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Procedure.usedCode:Applikationsart
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Procedure.usedCode:Applikationsart
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-applikationsart",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Procedure_Strahlentherapie_Applikationsart",
+  "name" : "MII_SP_Onko_Procedure_Strahlentherapie_Applikationsart",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-15",
@@ -159,7 +148,20 @@ SearchParameter for Procedure.usedCode:Applikationsart
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Procedure.usedCode:Applikationsart",
+  "description" : "SearchParameter for Procedure.usedCode:Applikationsart: search for irradiations by their application type.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Procedure.usedCode:Applikationsart: Suche nach Bestrahlungen über die Applikationsart."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

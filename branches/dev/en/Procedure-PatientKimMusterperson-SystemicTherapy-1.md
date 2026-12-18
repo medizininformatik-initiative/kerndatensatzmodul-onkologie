@@ -1,9 +1,5 @@
 # PatientKimMusterperson-SystemicTherapy-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapy-1**
-
 ## Example Procedure: PatientKimMusterperson-SystemicTherapy-1
 
 -------
@@ -14,9 +10,9 @@
 
 Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: neoadjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: neoadjuvant
 
 **basedOn**: [CarePlan: status = completed; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2021-06-25](CarePlan-PatientKimMusterperson-Tumorkonferenz-1.md)
 
@@ -24,7 +20,7 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
 
 **category**: Administration of medication
 
-**code**: Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie
+**code**: Nicht komplexe Chemotherapie
 
 **subject**: [Kim Musterperson (no stated gender), DoB: 1956-03-14](Patient-PatientKimMusterperson.md)
 
@@ -74,8 +70,8 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2021",
-      "code" : "8-54",
-      "display" : "Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie"
+      "code" : "8-542",
+      "display" : "Nicht komplexe Chemotherapie"
     }]
   },
   "subject" : {

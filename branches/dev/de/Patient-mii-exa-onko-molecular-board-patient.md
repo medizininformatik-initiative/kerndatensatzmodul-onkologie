@@ -1,9 +1,5 @@
 # Molecular Tumor Board Patient - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Molecular Tumor Board Patient**
-
 ## Beispiel Patient: Molecular Tumor Board Patient
 
 -------

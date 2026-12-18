@@ -1,9 +1,5 @@
 # MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium)**
-
 ## Example Observation: MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium)
 
 -------

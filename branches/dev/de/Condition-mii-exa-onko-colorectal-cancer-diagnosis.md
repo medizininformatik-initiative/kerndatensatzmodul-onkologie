@@ -1,10 +1,6 @@
-# Kolonkarzinom Primärdiagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Kolonkarzinom Diagnose Primärtumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kolonkarzinom Primärdiagnose**
-
-## Beispiel Condition: Kolonkarzinom Primärdiagnose
+## Beispiel Condition: Kolonkarzinom Diagnose Primärtumor
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 
 **Condition Asserted Date**: 2024-01-15
 

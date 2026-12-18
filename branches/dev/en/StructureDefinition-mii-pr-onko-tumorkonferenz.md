@@ -1,18 +1,6 @@
 # MII PR Onkologie Tumorkonferenz - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Tumorkonferenz**
-
 ## Resource Profile: MII PR Onkologie Tumorkonferenz 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Tumorkonferenz |
-
- 
-Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen 
 
 This profile describes the tumor board and the therapy recommendations for both traditional and molecular tumor board workflows. The data fields have been part of the oBDS since version 2021 and are captured in two different modules. Since all the fields involved can be represented very well via the FHIR CarePlan resource, all the tumor board and therapy recommendation fields were combined in the tumor board profile.
 
@@ -41,7 +29,7 @@ For detailed molecular tumor boards with structured therapy protocols:
 Both slices share the common CarePlan elements:
 
 * **Patient reference**: `subject`
-* **Primary diagnosis reference**: `addresses`
+* **Primary tumour diagnosis reference**: `addresses`
 * **Tumor board category**: `category` according to oBDS 18.2
 * **Date**: `created` according to oBDS 18.1
 * **Additional information**: `supportingInfo` for relevant follow-up stagings
@@ -65,7 +53,7 @@ The CarePlan resource requires a mandatory specification of the `status` element
 
 Status tracking takes place in the referenced resources (RequestGroup, MedicationRequest, ServiceRequest). `activity.progress` can be used for narrative progress notes.
 
-Every tumor board with a therapy recommendation SHOULD be stored as a separate resource and reference the primary diagnosis via `CarePlan.addresses(Reference(Condition))`.
+Every tumor board with a therapy recommendation SHOULD be stored as a separate resource and reference the primary tumour diagnosis via `CarePlan.addresses(Reference(Condition))`.
 
 ### FHIR invariant management
 
@@ -138,13 +126,13 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 
 * Refer to this Profile: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md), [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md), [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md), [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) and [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
 * Examples for this Profile: [CarePlan/PatientKimMusterperson-Tumorkonferenz-1](CarePlan-PatientKimMusterperson-Tumorkonferenz-1.md), [CarePlan/PatientKimMusterperson-Tumorkonferenz-2](CarePlan-PatientKimMusterperson-Tumorkonferenz-2.md), [CarePlan/PatientKimMusterperson-Tumorkonferenz-3](CarePlan-PatientKimMusterperson-Tumorkonferenz-3.md), [CarePlan/PatientKimMusterperson-Tumorkonferenz-4](CarePlan-PatientKimMusterperson-Tumorkonferenz-4.md)... Show 12 more, [CarePlan/mii-exa-onko-kim-tk1](CarePlan-mii-exa-onko-kim-tk1.md), [CarePlan/mii-exa-onko-kim-tk2](CarePlan-mii-exa-onko-kim-tk2.md), [CarePlan/mii-exa-onko-kim-tk3](CarePlan-mii-exa-onko-kim-tk3.md), [CarePlan/mii-exa-onko-kim-tk4](CarePlan-mii-exa-onko-kim-tk4.md), [CarePlan/mii-exa-onko-tnm-synth-tumorkonferenz](CarePlan-mii-exa-onko-tnm-synth-tumorkonferenz.md), [CarePlan/mii-exa-onko-tumorkonferenz-01](CarePlan-mii-exa-onko-tumorkonferenz-01.md), [CarePlan/mii-exa-onko-tumorkonferenz-02](CarePlan-mii-exa-onko-tumorkonferenz-02.md), [CarePlan/mii-exa-onko-tumorkonferenz-folfox-modification](CarePlan-mii-exa-onko-tumorkonferenz-folfox-modification.md), [CarePlan/mii-exa-onko-tumorkonferenz-folfox](CarePlan-mii-exa-onko-tumorkonferenz-folfox.md), [CarePlan/mii-exa-onko-tumorkonferenz-mixed-approach](CarePlan-mii-exa-onko-tumorkonferenz-mixed-approach.md), [CarePlan/mii-exa-onko-tumorkonferenz-molekular](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md) and [CarePlan/mii-exa-onko-tumorkonferenz-pure-molecular](CarePlan-mii-exa-onko-tumorkonferenz-pure-molecular.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tumorkonferenz.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -198,6 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -291,7 +280,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
   "title" : "MII PR Onkologie Tumorkonferenz",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -300,7 +289,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen",
+  "description" : "This profile describes the tumor board and its therapy recommendations.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -482,6 +484,30 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
     {
       "id" : "CarePlan.supportingInfo",
       "path" : "CarePlan.supportingInfo",
+      "short" : "Besprochener Zustand",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Besprochener Zustand"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Grundlage der Konferenz: vorzugsweise die Verlauf-Observation mit dem zuletzt strukturiert dokumentierten Zustand; außerdem TNM-Klassifikationen - auch synthetisiert - und Befunde. Weitere Observations und DiagnosticReports sind zulässig",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf",
+        "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation",
+        "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation-synthetisiert",
+        "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund",
+        "http://hl7.org/fhir/StructureDefinition/Observation",
+        "http://hl7.org/fhir/StructureDefinition/DiagnosticReport"]
+      }],
       "mustSupport" : true
     },
     {
@@ -508,7 +534,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
       "short" : "Standard oBDS therapy recommendation with category only",
       "definition" : "Standard tumor board recommendation using oBDS 19.1 therapy type categorization",
       "min" : 0,
-      "max" : "*"
+      "max" : "*",
+      "mustSupport" : true
     },
     {
       "id" : "CarePlan.activity:obds.reference",
@@ -522,7 +549,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
       "constraint" : [{
         "key" : "tumorkonferenz-empfehlung-entscheidung-patient",
         "severity" : "error",
-        "human" : "Therapieabweichung aufgrund Patientenwunsch: Bei nichtangetretener oder abgebrochener Therapie ist anzugeben, ob dies dem Patientenwunsch entspricht oder ggfs. andere Gründe hat ",
+        "human" : "Therapieabweichung aufgrund Patientenwunsch: Bei nichtangetretener oder abgebrochener Therapie ist anzugeben, ob dies dem Patientenwunsch entspricht oder ggfs. andere Gründe hat",
         "expression" : "status = 'cancelled' or status = 'stopped' implies statusReason.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz"
       }],
@@ -690,7 +717,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tumor
       "short" : "Extended molecular tumor board recommendation with detailed protocols",
       "definition" : "Detailed molecular tumor board recommendation using RequestGroup for structured multi-agent protocols and specific medication choices",
       "min" : 0,
-      "max" : "*"
+      "max" : "*",
+      "mustSupport" : true
     },
     {
       "id" : "CarePlan.activity:extended.progress",

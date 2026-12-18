@@ -1,9 +1,5 @@
 # LV5FU2 Therapie - Phase 2 (Zyklen 7-12) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **LV5FU2 Therapie - Phase 2 (Zyklen 7-12)**
-
 ## Example Procedure: LV5FU2 Therapie - Phase 2 (Zyklen 7-12)
 
 -------
@@ -14,9 +10,9 @@
 
 Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
 
-**MII EX Onko Systemische Therapie Intention**: Kurativ
+**MII EX Onkologie Systemische Therapie Intention**: Kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: Adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: Adjuvant
 
 **basedOn**: [CarePlan: identifier = Tumorkonferenz_FOLFOX_Modification_001; status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-03-05](CarePlan-mii-exa-onko-tumorkonferenz-folfox-modification.md)
 

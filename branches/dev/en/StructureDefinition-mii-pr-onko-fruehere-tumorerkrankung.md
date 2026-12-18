@@ -1,18 +1,6 @@
 # MII PR Onkologie Frühere Tumorerkrankung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Frühere Tumorerkrankung**
-
 ## Resource Profile: MII PR Onkologie Frühere Tumorerkrankung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Fruehere_Tumorerkrankung |
-
- 
-Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen. 
 
 ### Content
 
@@ -40,6 +28,14 @@ In contrast to the profile "Diagnose Primärtumor" (MII_PR_Onko_Diagnose_Primaer
 * **Base profile**: based on FHIR Condition (not on MII Diagnose), in order to allow flexible free-text recording
 * **Level of detail**: reduced requirements for diagnostic certainty, topography and further details
 
+**Distinguishing criterion from the current diagnosis**: Not `Condition.category` — both profiles carry the same oncology marker (SNOMED CT 55342001 "Neoplastic disease"). The distinction is made by
+
+* the **profile** (`meta.profile`, search parameter `_profile`),
+* the **direction of reference**: the current diagnosis points to the previous one via `occurredFollowing`, never the other way round,
+* the **`clinicalStatus`**: a previous tumour disease is usually `resolved` or `remission`; `active` is permitted when the previous disease still exists at the time the new primary tumour is diagnosed (e.g. metachronous second tumour under ongoing therapy).
+
+A second category code "Medical oncology" (SNOMED CT 394593009), which this profile required up to v2027.0.0-ballot.1, has been dropped (HDB-1006): it described the specialty, not the temporal status, and therefore was not a distinguishing feature.
+
 -------
 
 ### Usage notes
@@ -47,7 +43,7 @@ In contrast to the profile "Diagnose Primärtumor" (MII_PR_Onko_Diagnose_Primaer
 #### Mandatory data
 
 * **code.text**: textual description of the previous tumour disease (e.g. "skin cancer on the back, approx. 2010")
-* **category**: categorisation as an oncological diagnosis (SNOMED CT: 394593009 "Medical oncology")
+* **category[onkologie]**: oncology marker (SNOMED CT: 55342001 "Neoplastic disease"), identical to Diagnose Primärtumor
 * **subject**: reference to the patient
 
 #### Optional data
@@ -127,13 +123,13 @@ Example 4: previous tumour disease, free text only (typical anamnestic entry wit
 
 * Refer to this Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 * Examples for this Profile: [Condition/mii-exa-onko-fruehere-tumorerkrankung-cervix](Condition-mii-exa-onko-fruehere-tumorerkrankung-cervix.md), [Condition/mii-exa-onko-fruehere-tumorerkrankung-freetext](Condition-mii-exa-onko-fruehere-tumorerkrankung-freetext.md), [Condition/mii-exa-onko-fruehere-tumorerkrankung-mamma](Condition-mii-exa-onko-fruehere-tumorerkrankung-mamma.md) and [Condition/mii-exa-onko-fruehere-tumorerkrankung-prostata](Condition-mii-exa-onko-fruehere-tumorerkrankung-prostata.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -187,6 +183,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-frueh
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -293,7 +290,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-frueh
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -302,7 +299,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-frueh
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen.",
+  "description" : "This profile describes earlier tumor diseases from the patient history that were diagnosed or treated at an earlier point in time. It is based on FHIR Condition because historical data are often available as free text only.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -437,36 +447,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-frueh
         }],
         "rules" : "open"
       },
-      "min" : 2,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Condition.category:oncology",
-      "path" : "Condition.category",
-      "sliceName" : "oncology",
-      "short" : "Kategorisierung als onkologische Diagnose",
-      "_short" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Kategorisierung als onkologische Diagnose"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
       "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "394593009",
-          "display" : "Medical oncology (qualifier value)"
-        }]
-      },
       "mustSupport" : true
     },
     {

@@ -1,9 +1,5 @@
 # Liste der Evidenz zum Erstdiagnosezeitpunkt - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Liste der Evidenz zum Erstdiagnosezeitpunkt**
-
 ## Beispiel List: Liste der Evidenz zum Erstdiagnosezeitpunkt
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Evidenz Diagnose Primärtumor](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Evidenz Diagnose Primärtumor](StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.md) version: 2027.0.0-ballot.1
 
-## Liste der Evidenz zum Erstdiagnosezeitpunkt
+### Liste der Evidenz zum Erstdiagnosezeitpunkt
 
 | | |
 | :--- | :--- |

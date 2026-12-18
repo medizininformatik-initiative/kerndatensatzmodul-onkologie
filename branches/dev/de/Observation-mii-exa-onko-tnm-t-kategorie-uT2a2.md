@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-t-kategorie-uT2a2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-t-kategorie-uT2a2**
-
 ## Beispiel Observation: mii-exa-onko-tnm-t-kategorie-uT2a2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

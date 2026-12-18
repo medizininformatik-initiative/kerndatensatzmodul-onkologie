@@ -1,9 +1,5 @@
 # mii-exa-onko-tnm-journey-pn-kategorie-Pn0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-journey-pn-kategorie-Pn0**
-
 ## Beispiel Observation: mii-exa-onko-tnm-journey-pn-kategorie-Pn0
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM Pn-Kategorie](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md)
+Profil: [MII PR Onkologie TNM Pn-Kategorie](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md)
 
 **status**: Final
 

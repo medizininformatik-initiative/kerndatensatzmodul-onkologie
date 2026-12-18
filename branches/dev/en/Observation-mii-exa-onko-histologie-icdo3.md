@@ -1,9 +1,5 @@
 # mii-exa-onko-histologie-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-histologie-icdo3**
-
 ## Example Observation: mii-exa-onko-histologie-icdo3
 
 -------
@@ -19,6 +15,8 @@ Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-h
 **code**: Histology and Behavior ICD-O-3 Cancer
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
+
+**effective**: 2020-02-16
 
 **value**: Invasives duktales Karzinom o.n.A.
 
@@ -47,12 +45,13 @@ Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-h
   "subject" : {
     "reference" : "Patient/example"
   },
+  "effectiveDateTime" : "2020-02-16",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
       "version" : "2019",
       "code" : "8500/3",
-      "display" : "Infiltrating duct carcinoma, NOS"
+      "display" : "Invasives duktales Karzinom o.n.A."
     }],
     "text" : "Invasives duktales Karzinom o.n.A."
   },

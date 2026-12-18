@@ -1,9 +1,5 @@
 # Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen)**
-
 ## Beispiel MedicationStatement: Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen)
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
+Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md)
 
 **basedOn**: [CarePlan: identifier = Tumorkonferenz_FOLFOX_Modification_001; status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-03-05](CarePlan-mii-exa-onko-tumorkonferenz-folfox-modification.md)
 
@@ -64,6 +60,7 @@ FOLFOX4 - Cycles 1-6 only. Discontinued due to severe peripheral neuropathy. Pat
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XA03",
       "display" : "Oxaliplatin"
     }],

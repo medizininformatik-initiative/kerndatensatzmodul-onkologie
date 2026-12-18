@@ -1,9 +1,5 @@
 # MII EXA Onko Prostata Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko Prostata Operation**
-
 ## Beispiel Procedure: MII EXA Onko Prostata Operation
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **status**: Completed
 

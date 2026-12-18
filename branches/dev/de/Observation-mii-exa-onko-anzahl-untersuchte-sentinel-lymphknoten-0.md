@@ -1,9 +1,5 @@
 # mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0**
-
 ## Beispiel Observation: mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

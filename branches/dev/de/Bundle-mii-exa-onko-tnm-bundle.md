@@ -1,10 +1,6 @@
-# MII EXA Onko TNM Bundle (cT2 cN3 cM0) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko TNM Bundle (cT2 cN2 cM0) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko TNM Bundle (cT2 cN3 cM0)**
-
-## Beispiel Bundle: MII EXA Onko TNM Bundle (cT2 cN3 cM0)
+## Beispiel Bundle: MII EXA Onko TNM Bundle (cT2 cN2 cM0)
 
 
 
@@ -54,7 +50,7 @@
       },
       "text" : {
         "status" : "extensions",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Condition_mii-exa-onko-tnm-bundle-diagnose\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Condition mii-exa-onko-tnm-bundle-diagnose</b></p><a name=\"mii-exa-onko-tnm-bundle-diagnose\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-diagnose\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-diagnose-primaertumor.html\">MII PR Onkologie Diagnose Primärtumor</a> version: 2027.0.0-ballot.1</p></div><p><b>Condition Asserted Date</b>: 2024-01-11</p><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\">Active</span></p><p><b>verificationStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}\">Confirmed</span></p><p><b>category</b>: <span title=\"Codes:{http://snomed.info/sct 55342001}\">Neoplastic disease</span></p><p><b>code</b>: <span title=\"Codes:{http://fhir.de/CodeSystem/bfarm/icd-10-gm C20}\">Bösartige Neubildung des Rektums</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>recordedDate</b>: 2024-01-11</p></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Condition_mii-exa-onko-tnm-bundle-diagnose\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Condition mii-exa-onko-tnm-bundle-diagnose</b></p><a name=\"mii-exa-onko-tnm-bundle-diagnose\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-diagnose\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-diagnose-primaertumor.html\">MII PR Onkologie Diagnose Primärtumor</a> version: 2027.0.0-ballot.1</p></div><p><b>Condition Asserted Date</b>: 2024-01-11</p><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\">Active</span></p><p><b>verificationStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}\">Confirmed</span></p><p><b>category</b>: <span title=\"Codes:{http://snomed.info/sct 55342001}\">Neoplastic disease</span></p><p><b>code</b>: <span title=\"Codes:{http://fhir.de/CodeSystem/bfarm/icd-10-gm C20}\">Bösartige Neubildung des Rektums</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>recordedDate</b>: 2024-01-11</p></div></div>"
       },
       "extension" : [{
         "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -107,7 +103,7 @@
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-t-kategorie-cT2</b></p><a name=\"mii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-t-kategorie.html\">MII PR Onkologie TNM T-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399504009}\">cT category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm T2}, {http://snomed.info/sct 1352993004}\">T2</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-t-kategorie-cT2</b></p><a name=\"mii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-t-kategorie-cT2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-t-kategorie.html\">MII PR Onkologie TNM T-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399504009}\">cT category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm T2}, {http://snomed.info/sct 1352993004}\">T2</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
       },
       "status" : "final",
       "code" : {
@@ -157,16 +153,16 @@
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "mii-exa-onko-tnm-bundle-n-kategorie-cN3",
+      "id" : "mii-exa-onko-tnm-bundle-n-kategorie-cN2",
       "meta" : {
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0-ballot.1"]
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-n-kategorie-cN3\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-n-kategorie-cN3</b></p><a name=\"mii-exa-onko-tnm-bundle-n-kategorie-cN3\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-n-kategorie-cN3\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-n-kategorie.html\">MII PR Onkologie TNM N-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399534004}\">cN category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm N3}, {http://snomed.info/sct 1353045000}\">N3</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-n-kategorie-cN2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-n-kategorie-cN2</b></p><a name=\"mii-exa-onko-tnm-bundle-n-kategorie-cN2\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-n-kategorie-cN2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-n-kategorie.html\">MII PR Onkologie TNM N-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399534004}\">cN category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm N2}, {http://snomed.info/sct 1353047008}\">N2</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
       },
       "status" : "final",
       "code" : {
@@ -193,13 +189,13 @@
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "https://www.uicc.org/resources/tnm",
-          "code" : "N3",
-          "display" : "N3"
+          "code" : "N2",
+          "display" : "N2"
         },
         {
           "system" : "http://snomed.info/sct",
-          "code" : "1353045000",
-          "display" : "Union for International Cancer Control cN3 (qualifier value)"
+          "code" : "1353047008",
+          "display" : "Union for International Cancer Control cN2 (qualifier value)"
         }]
       },
       "method" : {
@@ -225,7 +221,7 @@
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-m-kategorie-cM0</b></p><a name=\"mii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-m-kategorie.html\">MII PR Onkologie TNM M-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399387003}\">cM category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm M0}, {http://snomed.info/sct 1352512001}\">M0</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-m-kategorie-cM0</b></p><a name=\"mii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-m-kategorie-cM0\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-m-kategorie.html\">MII PR Onkologie TNM M-Kategorie</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399387003}\">cM category (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm M0}, {http://snomed.info/sct 1352512001}\">M0</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p></div></div>"
       },
       "status" : "final",
       "code" : {
@@ -275,16 +271,16 @@
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0",
+      "id" : "mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0",
       "meta" : {
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"]
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0</b></p><a name=\"mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-klassifikation.html\">MII PR Onkologie TNM-Klassifikation</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399537006}\">Clinical TNM stage grouping</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>focus</b>: <a href=\"Condition-mii-exa-onko-tnm-bundle-diagnose.html\">Condition Bösartige Neubildung des Rektums</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm IIIB}\">Stadium IIIB</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p><p><b>hasMember</b>: </p><ul><li><a href=\"Observation-mii-exa-onko-tnm-bundle-t-kategorie-cT2.html\">Observation cT category (observable entity)</a></li><li><a href=\"Observation-mii-exa-onko-tnm-bundle-n-kategorie-cN3.html\">Observation cN category (observable entity)</a></li><li><a href=\"Observation-mii-exa-onko-tnm-bundle-m-kategorie-cM0.html\">Observation cM category (observable entity)</a></li></ul></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"Observation_mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0</b></p><a name=\"mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0\"> </a><a name=\"hcmii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-onko-tnm-klassifikation.html\">MII PR Onkologie TNM-Klassifikation</a> version: 2027.0.0-ballot.1</p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 399537006}\">Clinical TNM stage grouping</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-onko-tnm-bundle-patient.html\">Tobias TNMBeispiel  Male, DoB: 1962-04-18</a></p><p><b>focus</b>: <a href=\"Condition-mii-exa-onko-tnm-bundle-diagnose.html\">Condition Bösartige Neubildung des Rektums</a></p><p><b>effective</b>: 2024-01-11</p><p><b>value</b>: <span title=\"Codes:{https://www.uicc.org/resources/tnm IIIB}\">Stadium IIIB</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version 8}\">8. Auflage</span></p><p><b>hasMember</b>: </p><ul><li><a href=\"Observation-mii-exa-onko-tnm-bundle-t-kategorie-cT2.html\">Observation cT category (observable entity)</a></li><li><a href=\"Observation-mii-exa-onko-tnm-bundle-n-kategorie-cN2.html\">Observation cN category (observable entity)</a></li><li><a href=\"Observation-mii-exa-onko-tnm-bundle-m-kategorie-cM0.html\">Observation cM category (observable entity)</a></li></ul></div></div>"
       },
       "status" : "final",
       "code" : {
@@ -319,7 +315,7 @@
         "reference" : "Observation/mii-exa-onko-tnm-bundle-t-kategorie-cT2"
       },
       {
-        "reference" : "Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN3"
+        "reference" : "Observation/mii-exa-onko-tnm-bundle-n-kategorie-cN2"
       },
       {
         "reference" : "Observation/mii-exa-onko-tnm-bundle-m-kategorie-cM0"

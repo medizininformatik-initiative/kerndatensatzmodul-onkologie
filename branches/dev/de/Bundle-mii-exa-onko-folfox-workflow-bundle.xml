@@ -477,6 +477,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="L01BC02"/>
             <display value="Fluorouracil"/>
           </coding>
@@ -509,6 +510,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="V03AF03"/>
             <display value="Calciumfolinat"/>
           </coding>
@@ -541,6 +543,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="L01XA03"/>
             <display value="Oxaliplatin"/>
           </coding>
@@ -894,6 +897,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="L01BC02"/>
             <display value="Fluorouracil"/>
           </coding>
@@ -934,6 +938,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="V03AF03"/>
             <display value="Calciumfolinat"/>
           </coding>
@@ -974,6 +979,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2026"/>
             <code value="L01XA03"/>
             <display value="Oxaliplatin"/>
           </coding>

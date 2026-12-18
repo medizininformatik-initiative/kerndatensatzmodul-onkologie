@@ -1,9 +1,5 @@
 # MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3)**
-
 ## Example Condition: MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3)
 
 -------
@@ -16,7 +12,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **Condition Asserted Date**: 2026-04-14
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Malignes Meningeom
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Malignes Meningeom
 
 **MII EX Onkologie Transformation von**: [Condition Gutartige Neubildung: Hirnhäute](Condition-mii-exa-onko-diagnose-meningeom-benigne.md)
 

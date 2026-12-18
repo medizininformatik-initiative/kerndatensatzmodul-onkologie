@@ -1,9 +1,5 @@
 # Studienteilnahme PRO-B - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Studienteilnahme PRO-B**
-
 ## Beispiel Observation: Studienteilnahme PRO-B
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

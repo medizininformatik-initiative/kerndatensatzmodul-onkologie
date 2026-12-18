@@ -1,9 +1,5 @@
 # mii-exa-onko-kim-synthesis-provenance - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-kim-synthesis-provenance**
-
 ## Example Provenance: mii-exa-onko-kim-synthesis-provenance
 
 -------
@@ -31,6 +27,17 @@ Summary
 
 * **Type**: Performer
   * **who**: [ETL-Pipeline (synthesize_tnm v1.0.0)](Device-mii-exa-onko-kim-synthesis-device.md)
+
+**Entities**
+
+* **Role**: Source
+  * **What**: [synthesize_tnm v1.0.0](Library-mii-lib-onko-synthesize-tnm.md)
+* **Role**: Source
+  * **What**: [Observation Clinical TNM stage grouping](Observation-mii-exa-onko-kim-klass1.md)
+* **Role**: Source
+  * **What**: [Observation Clinical TNM stage grouping](Observation-mii-exa-onko-kim-klass2.md)
+* **Role**: Source
+  * **What**: [Observation Pathologic TNM stage grouping](Observation-mii-exa-onko-kim-klass3.md)
 
 
 

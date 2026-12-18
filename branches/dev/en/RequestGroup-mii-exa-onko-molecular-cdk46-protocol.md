@@ -1,9 +1,5 @@
 # mii-exa-onko-molecular-cdk46-protocol - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-molecular-cdk46-protocol**
-
 ## Example RequestGroup: mii-exa-onko-molecular-cdk46-protocol
 
 -------
@@ -31,7 +27,7 @@ Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDef
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Title** | **Description** | **Resource** |
-| * | CDK4/6 Inhibitor (pharmazeutische Klasse) | Beliebiger CDK4/6 Inhibitor: Palbociclib, Ribociclib oder Abemaciclib je nach Verfügbarkeit und Patientenfaktoren | [MedicationRequest: status = active; intent = option; medication[x] = Cyclin-abhängige Kinasen (CDK)-Inhibitoren; authoredOn = 2024-01-15; note = Molekulares Tumorboard empfiehlt beliebigen CDK4/6 Inhibitor basierend auf HR+/HER2- Profil. Konkrete Wirkstoffauswahl nach Verfügbarkeit und Patientenfaktoren.](MedicationRequest-mii-exa-onko-cdk46-class-medication.md) |
+| * | CDK4/6 Inhibitor (pharmazeutische Klasse) | Beliebiger CDK4/6 Inhibitor: Palbociclib, Ribociclib oder Abemaciclib je nach Verfügbarkeit und Patientenfaktoren | [MedicationRequest: status = active; intent = option; medication[x] = CDK4/6 Inhibitor (Klasse L01EF) - Palbociclib, Ribociclib oder Abemaciclib; authoredOn = 2024-01-15; note = Molekulares Tumorboard empfiehlt beliebigen CDK4/6 Inhibitor basierend auf HR+/HER2- Profil. Konkrete Wirkstoffauswahl nach Verfügbarkeit und Patientenfaktoren.](MedicationRequest-mii-exa-onko-cdk46-class-medication.md) |
 
 
 

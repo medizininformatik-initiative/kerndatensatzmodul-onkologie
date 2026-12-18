@@ -1,8 +1,8 @@
 ﻿{
   "openapi": "3.0.2",
   "info": {
-    "title": "MII CPS Onkology CapabilityStatement",
-    "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik Initiative zu implementieren.",
+    "title": "MII CPS Onkologie CapabilityStatement",
+    "description": "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Oncology module of the Medical Informatics Initiative.",
     "license": {
       "name": "Creative Commons Zero v1.0 Universal",
       "url": "http://spdx.org/licenses/CC0-1.0.html"
@@ -162,7 +162,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Condition.extension[morphology-behavior-icdo3]"
+            "description": "SearchParameter for Condition.extension[morphology-behavior-icdo3]: search for diagnoses by ICD-O-3 morphology and behavior code."
           },
           {
             "name": "code",
@@ -861,7 +861,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
+            "description": "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`)."
           },
           {
             "name": "tnm-y-praefix",
@@ -869,7 +869,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.modifierExtension[y-praefix]. Kennzeichnet TNM-Kategorien, die während oder nach initialer multimodaler Therapie festgestellt wurden (UICC y-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
+            "description": "SearchParameter for Observation.modifierExtension[y-praefix]. Marks TNM categories that were determined during or after initial multimodal therapy (UICC y prefix). T, N and M category are distinguished by the category code of the Observation."
           },
           {
             "name": "tnm-r-praefix",
@@ -877,7 +877,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.modifierExtension[r-praefix]. Kennzeichnet TNM-Kategorien, die zur Beurteilung eines Rezidivs festgestellt wurden (UICC r-Präfix). Die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation."
+            "description": "SearchParameter for Observation.modifierExtension[r-praefix]. Marks TNM categories that were determined to assess a recurrence (UICC r prefix). T, N and M category are distinguished by the category code of the Observation."
           },
           {
             "name": "tnm-n-itc",
@@ -885,7 +885,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.extension[itc]"
+            "description": "SearchParameter for Observation.extension[itc]: search for TNM N and M categories by their isolated tumor cells (ITC) suffix."
           },
           {
             "name": "tnm-n-sn-suffix",
@@ -893,7 +893,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.extension[sn-suffix]"
+            "description": "SearchParameter for Observation.extension[sn-suffix]: search for TNM N categories by their sentinel lymph node suffix."
           }
         ]
       }
@@ -1243,7 +1243,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension[intention]"
+            "description": "SearchParameter for Procedure.extension[intention] of the surgery profile: search for surgical procedures by their intention."
           },
           {
             "name": "based-on",
@@ -1332,42 +1332,39 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension[intention]"
+            "description": "SearchParameter for Procedure.extension[intention] of the radiotherapy profile: search for radiotherapies by their intention."
           },
           {
             "name": "strahlentherapie-stellung",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.extension[StellungZurOp] of the radiotherapy profile: search for radiotherapies by their relation to surgery."
           },
           {
             "name": "bestrahlung-applikationsart",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.usedCode:Applikationsart: search for irradiations by their application type."
           },
           {
             "name": "bestrahlung-strahlenart",
             "in": "query",
             "schema": {
               "type": "string"
-            }
-          },
-          {
-            "name": "bestrahlung-zielgebiet",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.usedCode:Strahlenart: search for irradiations by the type of radiation."
           },
           {
             "name": "bestrahlung-zielgebiet-lateralitaet",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation: search for irradiations by the laterality of the target region."
           },
           {
             "name": "bestrahlung-gesamtdosis",
@@ -1375,7 +1372,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:gesamtdosis"
+            "description": "SearchParameter for Procedure.extension:gesamtdosis: search for irradiations by their total dose."
           },
           {
             "name": "bestrahlung-einzeldosis",
@@ -1383,7 +1380,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:einzeldosis"
+            "description": "SearchParameter for Procedure.extension:einzeldosis: search for irradiations by their single dose."
           },
           {
             "name": "bestrahlung-boost",
@@ -1391,21 +1388,23 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:boost"
+            "description": "SearchParameter for Procedure.extension:boost: search for irradiations by their boost."
           },
           {
             "name": "systemischetherapie-intention",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.extension[intention] of the systemic therapy profile: search for systemic therapies by their intention."
           },
           {
             "name": "systemischetherapie-stellung",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "SearchParameter for Procedure.extension[StellungZurOp] of the systemic therapy profile: search for systemic therapies by their relation to surgery."
           }
         ]
       }

@@ -1,9 +1,5 @@
 # Migration Beispiel: Prostata mit Lymphknoten (oBDS 2014 → 2021) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Migration Beispiel: Prostata mit Lymphknoten (oBDS 2014 → 2021)**
-
 ## Example Procedure: Migration Beispiel: Prostata mit Lymphknoten (oBDS 2014 → 2021)
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 78 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 78 Gy (Details: UCUM codeGy = 'Gy')
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
 
 **status**: Completed
 

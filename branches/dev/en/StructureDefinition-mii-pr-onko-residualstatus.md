@@ -1,18 +1,6 @@
 # MII PR Onkologie Residualstatus - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Residualstatus**
-
 ## Resource Profile: MII PR Onkologie Residualstatus 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-residualstatus | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_Residualstatus |
-
- 
-Umfang eines Residualtumors nach einer Therapie 
 
 This profile describes the overall status of the tumour residue after (surgical) therapy in oncology.
 
@@ -30,13 +18,13 @@ Because of the direct relationship, the assessment of the local residual status 
 
 * Refer to this Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
 * Examples for this Profile: [Observation/mii-exa-onko-residualstatus-1](Observation-mii-exa-onko-residualstatus-1.md) and [Observation/mii-exa-onko-tnm-journey-residualstatus-R0](Observation-mii-exa-onko-tnm-journey-residualstatus-R0.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-residualstatus.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -90,6 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-resid
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -183,7 +172,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-resid
   "title" : "MII PR Onkologie Residualstatus",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -192,7 +181,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-resid
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Umfang eines Residualtumors nach einer Therapie",
+  "description" : "Residual status: extent of a residual tumor after a therapy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Residualstatus: Umfang eines Residualtumors nach einer Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -311,7 +313,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-resid
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
         "code" : "445200009"
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code.coding:snomed.system",

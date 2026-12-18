@@ -133,6 +133,7 @@
       "focus" : [{
         "reference" : "Condition/mii-exa-onko-mamma-diagnose"
       }],
+      "effectiveDateTime" : "2020-03-07",
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
@@ -172,6 +173,7 @@
       "focus" : [{
         "reference" : "Condition/mii-exa-onko-mamma-diagnose"
       }],
+      "effectiveDateTime" : "2020-03-07",
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://loinc.org",
@@ -241,6 +243,7 @@
       "focus" : [{
         "reference" : "Condition/mii-exa-onko-mamma-diagnose"
       }],
+      "effectiveDateTime" : "2020-03-07",
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "http://loinc.org",
@@ -348,13 +351,6 @@
         "status" : "generated"
       },
       "status" : "completed",
-      "category" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "103693007",
-          "display" : "Diagnostic procedure (procedure)"
-        }]
-      },
       "code" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",

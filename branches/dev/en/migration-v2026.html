@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"14"}
     h3,h4,h5,h6{--heading-prefix:"14"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -277,9 +280,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -292,6 +296,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -299,7 +304,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Migration from v2026</b></li>
@@ -337,11 +342,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
-</div>
 
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#1-uicc-prefixes-y-r-a-as-modifierextension" id="markdown-toc-1-uicc-prefixes-y-r-a-as-modifierextension">1. UICC prefixes y, r, a as modifierExtension</a></li>
+  <li><a href="#2-karnofskyecog-loinc-concept-maps-corrected" id="markdown-toc-2-karnofskyecog-loinc-concept-maps-corrected">2. Karnofsky/ECOG LOINC concept maps corrected</a></li>
+  <li><a href="#3-oncology-categorisation-on-the-diagnosis-now-mandatory" id="markdown-toc-3-oncology-categorisation-on-the-diagnosis-now-mandatory">3. Oncology categorisation on the diagnosis now mandatory</a></li>
+  <li><a href="#4-gleason-profiles-codecoding-sliced" id="markdown-toc-4-gleason-profiles-codecoding-sliced">4. Gleason profiles: code.coding sliced</a></li>
+  <li><a href="#5-ctcae-catalogue-version-moved-out-of-the-meddra-coding" id="markdown-toc-5-ctcae-catalogue-version-moved-out-of-the-meddra-coding">5. CTCAE catalogue version moved out of the MedDRA coding</a></li>
+  <li><a href="#6-reference-types-tightened" id="markdown-toc-6-reference-types-tightened">6. Reference types tightened</a></li>
+  <li><a href="#7-tnm-symbol-profiles-deprecated" id="markdown-toc-7-tnm-symbol-profiles-deprecated">7. TNM symbol profiles deprecated</a></li>
+  <li><a href="#8-legacy-artifacts-removed" id="markdown-toc-8-legacy-artifacts-removed">8. Legacy artifacts removed</a></li>
+  <li><a href="#9-dependencies-moved-to-the-2027-ballot-line" id="markdown-toc-9-dependencies-moved-to-the-2027-ballot-line">9. Dependencies moved to the 2027 ballot line</a></li>
+  <li><a href="#10-canonical-urls-aligned-with-the-naming-convention-10-artefacts" id="markdown-toc-10-canonical-urls-aligned-with-the-naming-convention-10-artefacts">10. Canonical URLs aligned with the naming convention (10 artefacts)</a></li>
+</ul>
+
+</div>
 <!-- markdownlint-disable MD041 -->
 <!-- English source page. German mirror:
      input/translations/de/pagecontent/migration-v2026.md — both files must say the
@@ -374,7 +391,7 @@ and technical diff sit side by side.</p>
 
 <hr />
 
-<h4 id="1-uicc-prefixes-y-r-a-as-modifierextension">1. UICC prefixes y, r, a as modifierExtension</h4>
+<h3 id="1-uicc-prefixes-y-r-a-as-modifierextension">1. UICC prefixes y, r, a as modifierExtension</h3>
 
 <p><strong>What changed.</strong> The prefixes y (during/after multimodal therapy), r
 (recurrence) and a (autopsy) are no longer carried in the category value and
@@ -397,12 +414,14 @@ reads neoadjuvantly pre-treated findings as untreated ones.</p>
 
 <p><strong>Migration.</strong> For each existing y/r/a symbol observation, set the
 corresponding modifierExtension on the referenced category; the m symbol
-becomes <code class="language-plaintext highlighter-rouge">component[multipleTumoren]</code> on the T category (component code LOINC
-<code class="language-plaintext highlighter-rouge">42030-7</code>, value still from the UICC code system). The step is mechanical and
+becomes a component on the T category: <code class="language-plaintext highlighter-rouge">(m)</code> becomes <code class="language-plaintext highlighter-rouge">component[multipleTumoren]</code>
+(component code LOINC <code class="language-plaintext highlighter-rouge">42030-7</code>, value <code class="language-plaintext highlighter-rouge">m</code> from the UICC code system), a count
+<code class="language-plaintext highlighter-rouge">(2)</code>, <code class="language-plaintext highlighter-rouge">(3)</code> … becomes <code class="language-plaintext highlighter-rouge">component[anzahlTumoren]</code> (SNOMED CT
+<code class="language-plaintext highlighter-rouge">443748007</code>, <code class="language-plaintext highlighter-rouge">valueInteger</code>). The step is mechanical and
 scriptable, since the symbol observations reference their target category
 unambiguously.</p>
 
-<h4 id="2-karnofskyecog-loinc-concept-maps-corrected">2. Karnofsky/ECOG LOINC concept maps corrected</h4>
+<h3 id="2-karnofskyecog-loinc-concept-maps-corrected">2. Karnofsky/ECOG LOINC concept maps corrected</h3>
 
 <p><strong>What changed</strong> (GH #269). The previous LOINC answer codes in the concept
 maps were systematically wrong: Karnofsky shifted by ten LA numbers, ECOG with
@@ -423,7 +442,7 @@ propagating wrong codes and must switch to the corrected maps.</p>
 <a href="ConceptMap-mii-cm-onko-allgemeiner-leistungszustand-ecog-loinc.html">ECOG</a>). The mapping is 1:1 and
 lossless — every old code has exactly one corrected successor.</p>
 
-<h4 id="3-oncology-categorisation-on-the-diagnosis-now-mandatory">3. Oncology categorisation on the diagnosis now mandatory</h4>
+<h3 id="3-oncology-categorisation-on-the-diagnosis-now-mandatory">3. Oncology categorisation on the diagnosis now mandatory</h3>
 
 <p><strong>What changed.</strong> <code class="language-plaintext highlighter-rouge">Condition.category</code> carries a new mandatory slice
 <code class="language-plaintext highlighter-rouge">onkologie</code> (<code class="language-plaintext highlighter-rouge">1..1</code>) with SNOMED CT <code class="language-plaintext highlighter-rouge">55342001</code> "Neoplastic disease" on the
@@ -444,7 +463,7 @@ existing searches keep working.</p>
 on every existing instance — mechanical, lossless, scriptable; existing
 category entries remain in place.</p>
 
-<h4 id="4-gleason-profiles-codecoding-sliced">4. Gleason profiles: code.coding sliced</h4>
+<h3 id="4-gleason-profiles-codecoding-sliced">4. Gleason profiles: code.coding sliced</h3>
 
 <p><strong>What changed</strong> (GH #259). <code class="language-plaintext highlighter-rouge">code.coding</code> used to be unsliced; SNOMED CT is
 now mandatory (<code class="language-plaintext highlighter-rouge">1..1</code>) with LOINC as optional secondary coding (<code class="language-plaintext highlighter-rouge">0..1</code>) — for
@@ -462,7 +481,7 @@ become <strong>invalid</strong>. Error signature: "slice snomed: minimum require
 stated as a pattern on the profile's artifact page); an existing LOINC code
 remains as secondary coding.</p>
 
-<h4 id="5-ctcae-catalogue-version-moved-out-of-the-meddra-coding">5. CTCAE catalogue version moved out of the MedDRA coding</h4>
+<h3 id="5-ctcae-catalogue-version-moved-out-of-the-meddra-coding">5. CTCAE catalogue version moved out of the MedDRA coding</h3>
 
 <p><strong>What changed</strong> (oBDS 15.3). The CTCAE catalogue version no longer lives in
 <code class="language-plaintext highlighter-rouge">AdverseEvent.event.coding[meddra].version</code> but in the new extension
@@ -489,7 +508,7 @@ extension and remove <code class="language-plaintext highlighter-rouge">coding.v
 (here: <code class="language-plaintext highlighter-rouge">4</code>, display "CTCAE Version 4") — a format alignment, not a substantive
 correction.</p>
 
-<h4 id="6-reference-types-tightened">6. Reference types tightened</h4>
+<h3 id="6-reference-types-tightened">6. Reference types tightened</h3>
 
 <p><strong>What changed.</strong> Previously generic references are now restricted to the
 professionally admissible profiles: <code class="language-plaintext highlighter-rouge">Verlauf.hasMember</code> (only the seven
@@ -514,7 +533,7 @@ declaration on the target suffices. References to out-of-domain targets were
 already wrong in substance — <strong>deliberately, no migration path is provided for
 those.</strong></p>
 
-<h4 id="7-tnm-symbol-profiles-deprecated">7. TNM symbol profiles deprecated</h4>
+<h3 id="7-tnm-symbol-profiles-deprecated">7. TNM symbol profiles deprecated</h3>
 
 <p><strong>What changed.</strong> <code class="language-plaintext highlighter-rouge">mii-pr-onko-tnm-y-symbol</code>, <code class="language-plaintext highlighter-rouge">-r-symbol</code>, <code class="language-plaintext highlighter-rouge">-a-symbol</code> and
 <code class="language-plaintext highlighter-rouge">-m-symbol</code> are set to <code class="language-plaintext highlighter-rouge">retired</code>. Their successors are the modifierExtensions
@@ -532,7 +551,7 @@ transition period.</p>
 mechanical (see entry 1) and recommended for data stocks under active
 maintenance.</p>
 
-<h4 id="8-legacy-artifacts-removed">8. Legacy artifacts removed</h4>
+<h3 id="8-legacy-artifacts-removed">8. Legacy artifacts removed</h3>
 
 <p><strong>What changed.</strong> Removed were the commented-out legacy radiotherapy family
 (profile, extension, example) and the never-activated Quantity profiles for
@@ -543,7 +562,7 @@ effective in any published version (commented out or never activated); no
 conforming stored data can exist. <strong>Deliberately, no migration path is
 provided.</strong></p>
 
-<h4 id="9-dependencies-moved-to-the-2027-ballot-line">9. Dependencies moved to the 2027 ballot line</h4>
+<h3 id="9-dependencies-moved-to-the-2027-ballot-line">9. Dependencies moved to the 2027 ballot line</h3>
 
 <p><strong>What changed.</strong> <code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> 2027.0.0-ballot.rc3,
 <code class="language-plaintext highlighter-rouge">kerndatensatz.base</code> 2027.0.0-ballot.rc1, <code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0,
@@ -562,7 +581,7 @@ base modules) are untested.</p>
 <p><strong>Migration.</strong> Raise dependencies together with the module; no data migration
 step.</p>
 
-<h4 id="10-canonical-urls-aligned-with-the-naming-convention-10-artefacts">10. Canonical URLs aligned with the naming convention (10 artefacts)</h4>
+<h3 id="10-canonical-urls-aligned-with-the-naming-convention-10-artefacts">10. Canonical URLs aligned with the naming convention (10 artefacts)</h3>
 
 <p><strong>What changed.</strong> Seven therapy ValueSets carried canonicals without the
 <code class="language-plaintext highlighter-rouge">onko-</code> segment, three logical models the Simplifier-era path
@@ -644,9 +663,11 @@ them through the module's profiles follows automatically.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -655,7 +676,11 @@ them through the module's profiles follows automatically.</p>
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Nov 17, 2026 13:37+0000">2026-11-17</span>
+          Generated 
+  <span title="2026-12-18 15:08:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -665,9 +690,8 @@ them through the module's profiles follows automatically.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -678,10 +702,25 @@ them through the module's profiles follows automatically.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

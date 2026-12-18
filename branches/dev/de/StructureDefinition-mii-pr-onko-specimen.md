@@ -1,18 +1,6 @@
 # MII PR Onkologie Specimen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Specimen**
-
 ## Ressourcenprofil: MII PR Onkologie Specimen 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_Specimen |
-
- 
-Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie. 
 
 Dieses Profil beschreibt einer Bioprobe im Rahmen in der Onkologie.
 
@@ -36,10 +24,10 @@ Hierbei müssen zusätzlich zu den beiden oberen Datenpunkte folgende Elemente f
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md)
-* Refer to this Profile: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md), [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md), [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) and [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
-* Examples for this Profile: [Specimen/mii-exa-onko-prostata-specimen-stanze](Specimen-mii-exa-onko-prostata-specimen-stanze.md) and [Specimen/mii-exa-onko-specimen-1](Specimen-mii-exa-onko-specimen-1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Derived from this Profil: [MII PR Onkologie KRK Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md)
+* Refer to this Profil: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md), [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md), [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) and [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
+* Examples for this Profil: [Specimen/mii-exa-onko-prostata-specimen-stanze](Specimen-mii-exa-onko-prostata-specimen-stanze.md) and [Specimen/mii-exa-onko-specimen-1](Specimen-mii-exa-onko-specimen-1.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-specimen.json)
 
@@ -65,17 +53,6 @@ Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.htm
 
 Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.collection.collected[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -93,17 +70,6 @@ Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.html) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.collection.collected[x]
 
  
 
@@ -157,6 +123,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -250,7 +217,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie Specimen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -259,7 +226,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie.",
+  "description" : "Histology: this profile describes a tissue specimen in oncology.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

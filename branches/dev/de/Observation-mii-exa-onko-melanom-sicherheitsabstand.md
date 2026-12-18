@@ -1,9 +1,5 @@
 # MII EXA Onko Melanom Sicherheitsabstand - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko Melanom Sicherheitsabstand**
-
 ## Beispiel Observation: MII EXA Onko Melanom Sicherheitsabstand
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Melanom Sicherheitsabstand](StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand.md)
+Profil: [MII PR Onkologie Melanom Sicherheitsabstand](StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand.md)
 
 **status**: Final
 

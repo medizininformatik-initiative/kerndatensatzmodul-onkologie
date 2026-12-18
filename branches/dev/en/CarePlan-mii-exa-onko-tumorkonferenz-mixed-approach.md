@@ -1,9 +1,5 @@
 # mii-exa-onko-tumorkonferenz-mixed-approach - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-tumorkonferenz-mixed-approach**
-
 ## Example CarePlan: mii-exa-onko-tumorkonferenz-mixed-approach
 
 -------
@@ -44,7 +40,7 @@ Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumor
 Molecular profiling shows HR+/HER2- status with PI3K pathway activation - CDK4/6 inhibitor combination recommended
 
 
-**reference**: [RequestGroup Chemotherapie + zielgerichtete Substanzen](RequestGroup-mii-exa-onko-molecular-cdk46-protocol.md)
+**reference**: [RequestGroup CDK4/6 Inhibitor + Hormontherapie Kombination](RequestGroup-mii-exa-onko-molecular-cdk46-protocol.md)
 
 
 

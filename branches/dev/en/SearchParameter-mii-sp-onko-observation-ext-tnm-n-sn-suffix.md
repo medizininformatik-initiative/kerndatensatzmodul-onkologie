@@ -1,18 +1,6 @@
 # mii-sp-onko-observation-ext-tnm-n-sn-suffix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-onko-observation-ext-tnm-n-sn-suffix**
-
 ## SearchParameter: mii-sp-onko-observation-ext-tnm-n-sn-suffix (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-ext-tnm-n-sn-suffix | *Version*:2027.0.0-ballot.1 |
-| Active as of 2024-04-15 | *Computable Name*:MII_SP_Observation_Extension_TNM_N__SN_Suffix |
-
- 
-SearchParameter for Observation.extension[sn-suffix] 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Observation.extension[sn-suffix]
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Observation.extension[sn-suffix]
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-ext-tnm-n-sn-suffix",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Observation_Extension_TNM_N__SN_Suffix",
+  "name" : "MII_SP_Onko_Observation_Extension_TNM_N_SN_Suffix",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-15",
@@ -159,7 +148,20 @@ SearchParameter for Observation.extension[sn-suffix]
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Observation.extension[sn-suffix]",
+  "description" : "SearchParameter for Observation.extension[sn-suffix]: search for TNM N categories by their sentinel lymph node suffix.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Observation.extension[sn-suffix]: Suche nach TNM N-Kategorien über das Sentinel-Lymphknoten-Suffix."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

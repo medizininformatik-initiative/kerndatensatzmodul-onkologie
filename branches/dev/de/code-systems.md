@@ -1,11 +1,8 @@
 # CodeSystems - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **CodeSystems**
-
 ## CodeSystems
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Code-Systeme und Terminologien
 
@@ -15,7 +12,7 @@ Diese Seite beschreibt die im Modul Onkologie verwendeten Terminologien und Code
 
 #### ICD-10-GM
 
-Die International Statistical Classification of Diseases and Related Health Problems, 10. Revision, German Modification (ICD-10-GM) wird für die Beschreibung der Primärdiagnose, für Vorerkrankungen und für die Kodierung der Todesursache verwendet. Das BfArM gibt die ICD-10-GM jährlich im Auftrag des Bundesministeriums für Gesundheit heraus; die aktuelle Version ist auf der [BfArM-Seite](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html) verfügbar.
+Die International Statistical Classification of Diseases and Related Health Problems, 10. Revision, German Modification (ICD-10-GM) wird für die Beschreibung der Diagnose Primärtumor, für Vorerkrankungen und für die Kodierung der Todesursache verwendet. Das BfArM gibt die ICD-10-GM jährlich im Auftrag des Bundesministeriums für Gesundheit heraus; die aktuelle Version ist auf der [BfArM-Seite](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html) verfügbar.
 
 Hinweis: Im oBDS ist eine Todesursachenmeldung mittels ICD-10-GM vorgesehen. Laut BfArM soll eine Todesursache mit ICD-10-WHO kodiert werden. Das KDS-Modul Onkologie folgt hier den Vorgaben des oBDS und kodiert mit ICD-10-GM.
 

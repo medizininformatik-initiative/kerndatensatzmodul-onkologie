@@ -1,9 +1,5 @@
 # Sigmaresektion - Haupteingriff - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Sigmaresektion - Haupteingriff**
-
 ## Beispiel Procedure: Sigmaresektion - Haupteingriff
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
+Profil: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md)
 
-**MII EX Onko Operation Intention**: Kurativ
+**MII EX Onkologie Operation Intention**: Kurativ
 
 **status**: Completed
 

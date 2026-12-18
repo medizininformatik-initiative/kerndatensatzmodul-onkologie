@@ -1,17 +1,6 @@
-# MII EX Onko Strahlentherapie Intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Strahlentherapie Intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Strahlentherapie Intention**
-
-## Extension: MII EX Onko Strahlentherapie Intention 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Strahlentherapie_Intention |
-
-Strahlentherapie Intention
+## Extension: MII EX Onkologie Strahlentherapie Intention 
 
 **Context of Use**
 
@@ -28,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -82,6 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -172,10 +162,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Strahlentherapie_Intention",
-  "title" : "MII EX Onko Strahlentherapie Intention",
+  "title" : "MII EX Onkologie Strahlentherapie Intention",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -184,7 +174,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Strahlentherapie Intention",
+  "description" : "Intention of the radiotherapy (e.g. curative, palliative) as defined in oBDS 14.2.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Intention der Strahlentherapie (z. B. kurativ, palliativ) nach oBDS 14.2."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -206,8 +209,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Strahlentherapie Intention",
-      "definition" : "Strahlentherapie Intention"
+      "short" : "MII EX Onkologie Strahlentherapie Intention",
+      "definition" : "Intention of the radiotherapy (e.g. curative, palliative) as defined in oBDS 14.2."
     },
     {
       "id" : "Extension.extension",

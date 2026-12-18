@@ -1,9 +1,5 @@
 # MII EXA Onkologie Prostata Stanzbiopsie Specimen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onkologie Prostata Stanzbiopsie Specimen**
-
 ## Beispiel Specimen: MII EXA Onkologie Prostata Stanzbiopsie Specimen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-specimen.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-specimen.md) version: 2027.0.0-ballot.1
 
 **accessionIdentifier**: P-2024-000812
 

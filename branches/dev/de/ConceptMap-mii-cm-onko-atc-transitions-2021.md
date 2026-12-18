@@ -1,18 +1,6 @@
-# MII CM Onko ATC Code Changes 2020 to 2021 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie ATC Code Changes 2020 to 2021 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CM Onko ATC Code Changes 2020 to 2021**
-
-## ConceptMap: MII CM Onko ATC Code Changes 2020 to 2021 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2021 | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-12-12 | *Maschinenlesbarer Name*:MII_CM_Onko_ATC_Transitions_2021 |
-
- 
-Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 zu 2021. Im Jahr 2021 erfolgte eine umfassende Reorganisation der ATC-Klassifikation für onkologische Substanzen mit Umkodierung von über 60 Wirkstoffen. 
+## ConceptMap: MII CM Onkologie ATC Code Changes 2020 to 2021 
 
 
 
@@ -58,14 +46,11 @@ Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -148,7 +137,7 @@ Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2021",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CM_Onko_ATC_Transitions_2021",
-  "title" : "MII CM Onko ATC Code Changes 2020 to 2021",
+  "title" : "MII CM Onkologie ATC Code Changes 2020 to 2021",
   "status" : "active",
   "experimental" : false,
   "date" : "2024-12-12",
@@ -160,7 +149,20 @@ Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 zu 2021. Im Jahr 2021 erfolgte eine umfassende Reorganisation der ATC-Klassifikation für onkologische Substanzen mit Umkodierung von über 60 Wirkstoffen.",
+  "description" : "This ConceptMap documents only the ATC code changes from 2020 to 2021. In 2021 the ATC classification of oncological substances was comprehensively reorganized, with more than 60 active substances being recoded.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Diese ConceptMap dokumentiert ausschließlich die ATC-Code-Änderungen von 2020 zu 2021. Im Jahr 2021 erfolgte eine umfassende Reorganisation der ATC-Klassifikation für onkologische Substanzen mit Umkodierung von über 60 Wirkstoffen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

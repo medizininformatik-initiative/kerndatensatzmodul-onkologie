@@ -136,6 +136,7 @@
         <focus>
           <reference value="Condition/mii-exa-onko-mamma-diagnose"/>
         </focus>
+        <effectiveDateTime value="2020-03-07"/>
         <valueCodeableConcept>
           <coding>
             <system value="http://snomed.info/sct"/>
@@ -176,6 +177,7 @@
         <focus>
           <reference value="Condition/mii-exa-onko-mamma-diagnose"/>
         </focus>
+        <effectiveDateTime value="2020-03-07"/>
         <valueCodeableConcept>
           <coding>
             <system value="http://loinc.org"/>
@@ -246,6 +248,7 @@
         <focus>
           <reference value="Condition/mii-exa-onko-mamma-diagnose"/>
         </focus>
+        <effectiveDateTime value="2020-03-07"/>
         <valueCodeableConcept>
           <coding>
             <system value="http://loinc.org"/>
@@ -355,13 +358,6 @@
           <status value="generated"/>
         </text>
         <status value="completed"/>
-        <category>
-          <coding>
-            <system value="http://snomed.info/sct"/>
-            <code value="103693007"/>
-            <display value="Diagnostic procedure (procedure)"/>
-          </coding>
-        </category>
         <code>
           <coding>
             <system value="http://snomed.info/sct"/>

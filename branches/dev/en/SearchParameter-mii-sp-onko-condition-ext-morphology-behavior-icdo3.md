@@ -1,18 +1,6 @@
 # mii-sp-onko-condition-ext-morphology-behavior-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-onko-condition-ext-morphology-behavior-icdo3**
-
 ## SearchParameter: mii-sp-onko-condition-ext-morphology-behavior-icdo3 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-condition-ext-morphology-behavior-icdo3 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-08-25 | *Computable Name*:MII_SP_Condition_Extension_Morphology_Behavior_ICD-O-3 |
-
- 
-SearchParameter for Condition.extension[morphology-behavior-icdo3] 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Condition.extension[morphology-behavior-icdo3]
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Condition.extension[morphology-behavior-icdo3]
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-condition-ext-morphology-behavior-icdo3",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Condition_Extension_Morphology_Behavior_ICD-O-3",
+  "name" : "MII_SP_Onko_Condition_Extension_Morphology_Behavior_ICDO3",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-08-25",
@@ -159,7 +148,20 @@ SearchParameter for Condition.extension[morphology-behavior-icdo3]
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Condition.extension[morphology-behavior-icdo3]",
+  "description" : "SearchParameter for Condition.extension[morphology-behavior-icdo3]: search for diagnoses by ICD-O-3 morphology and behavior code.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Condition.extension[morphology-behavior-icdo3]: Suche nach Diagnosen über den ICD-O-3-Morphologie- und Verhaltenscode."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

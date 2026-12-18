@@ -1,9 +1,5 @@
 # Folinsäure Phase 1 (Zyklen 1-6) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Folinsäure Phase 1 (Zyklen 1-6)**
-
 ## Example MedicationStatement: Folinsäure Phase 1 (Zyklen 1-6)
 
 -------
@@ -54,6 +50,7 @@ FOLFOX4 - Cycles 1-6
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "V03AF03",
       "display" : "Calciumfolinat"
     }],

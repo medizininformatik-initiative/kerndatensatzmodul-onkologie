@@ -1,9 +1,5 @@
 # mii-exa-onko-prostata-psa-diagnose-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-prostata-psa-diagnose-1**
-
 ## Beispiel Observation: mii-exa-onko-prostata-psa-diagnose-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

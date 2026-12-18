@@ -1,9 +1,5 @@
 # mii-exa-onko-tucatinib-option - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-tucatinib-option**
-
 ## Example MedicationRequest: mii-exa-onko-tucatinib-option
 
 -------
@@ -49,6 +45,7 @@ Drittlinien-Kombination für Hirnmetastasen oder mehrfach resistente HER2+ Erkra
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01EH03",
       "display" : "Tucatinib"
     }],

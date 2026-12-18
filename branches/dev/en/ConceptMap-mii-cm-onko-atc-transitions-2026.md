@@ -1,18 +1,6 @@
-# MII CM Onko ATC Code Changes 2025 to 2026 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie ATC Code Changes 2025 to 2026 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Onko ATC Code Changes 2025 to 2026**
-
-## ConceptMap: MII CM Onko ATC Code Changes 2025 to 2026 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2026 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-03-10 | *Computable Name*:MII_CM_Onko_ATC_Transitions_2026 |
-
- 
-Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-Kinase-Inhibitoren wurden in die neue Untergruppe L01EP umklassifiziert. 
+## ConceptMap: MII CM Onkologie ATC Code Changes 2025 to 2026 
 
 
 
@@ -58,14 +46,11 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-K
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,6 +125,10 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-K
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -148,7 +137,7 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-K
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-atc-transitions-2026",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CM_Onko_ATC_Transitions_2026",
-  "title" : "MII CM Onko ATC Code Changes 2025 to 2026",
+  "title" : "MII CM Onkologie ATC Code Changes 2025 to 2026",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-03-10",
@@ -160,7 +149,20 @@ Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-K
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-Kinase-Inhibitoren wurden in die neue Untergruppe L01EP umklassifiziert.",
+  "description" : "This ConceptMap documents the ATC code changes from 2025 to 2026. c-MET kinase inhibitors were reclassified into the new subgroup L01EP.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Diese ConceptMap dokumentiert die ATC-Code-Änderungen von 2025 zu 2026. c-MET-Kinase-Inhibitoren wurden in die neue Untergruppe L01EP umklassifiziert."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

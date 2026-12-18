@@ -1,18 +1,6 @@
-# MII PR Onkologie Specimen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie KRK Specimen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Onkologie Specimen**
-
-## Resource Profile: MII PR Onkologie Specimen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-specimen | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_PR_Onko_KRK_Specimen |
-
- 
-Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie. 
+## Resource Profile: MII PR Onkologie KRK Specimen 
 
 ### Content
 
@@ -62,7 +50,7 @@ Mapping dataset to FHIR
 
 Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie KRK Specimen](StructureDefinition-mii-pr-onko-krk-specimen.md).
 
 **Examples**
 
@@ -71,13 +59,13 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Usages:**
 
 * Examples for this Profile: [Specimen/mii-exa-onko-krk-specimen](Specimen-mii-exa-onko-krk-specimen.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-krk-specimen.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -131,6 +119,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-krk-s
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -221,10 +210,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-krk-s
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-specimen",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_KRK_Specimen",
-  "title" : "MII PR Onkologie Specimen",
+  "title" : "MII PR Onkologie KRK Specimen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -233,7 +222,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-krk-s
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie.",
+  "description" : "Histology: this profile describes a tissue specimen in colorectal carcinoma. It specializes the general specimen profile with the quality of the TME specimen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Histologie: Dieses Profil beschreibt eine Gewebeprobe beim kolorektalen Karzinom. Es spezialisiert das allgemeine Specimen-Profil um die Qualität des TME-Präparats."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

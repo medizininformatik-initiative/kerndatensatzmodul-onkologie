@@ -1,18 +1,6 @@
 # MII VS Onkologie TNM UICC Stadium - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie TNM UICC Stadium**
-
 ## ValueSet: MII VS Onkologie TNM UICC Stadium 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc-stadium | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_TNM_UICC_Stadium |
-
- 
-The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinteilung von Patienten. 
 
  **References** 
 
@@ -78,14 +66,11 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,6 +145,10 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -171,7 +160,7 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
   "title" : "MII VS Onkologie TNM UICC Stadium",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinteilung von Patienten.",
+  "description" : "The value set contains codes for the TNM stages used for the prognostic grouping of patients.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinteilung von Patienten."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
   "compose" : {
     "include" : [{
       "system" : "https://www.uicc.org/resources/tnm",
+      "version" : "2027.0.0-ballot.1",
       "concept" : [{
         "code" : "okk",
         "display" : "Stadium X"
@@ -210,6 +213,10 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
       {
         "code" : "I",
         "display" : "Stadium I"
+      },
+      {
+        "code" : "IA",
+        "display" : "Stadium IA"
       },
       {
         "code" : "IA1",
@@ -300,12 +307,24 @@ The ValueSet enthält Codes für die TNM-Stadien zur prognostischen Gruppeneinte
         "display" : "Stadium IIIC2"
       },
       {
+        "code" : "IIID",
+        "display" : "Stadium IIID"
+      },
+      {
         "code" : "IV",
         "display" : "Stadium IV"
       },
       {
         "code" : "IVA",
         "display" : "Stadium IVA"
+      },
+      {
+        "code" : "IVA1",
+        "display" : "Stadium IVA1"
+      },
+      {
+        "code" : "IVA2",
+        "display" : "Stadium IVA2"
       },
       {
         "code" : "IVB",

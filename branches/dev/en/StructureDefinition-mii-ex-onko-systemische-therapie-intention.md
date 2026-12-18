@@ -1,17 +1,6 @@
-# MII EX Onko Systemische Therapie Intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Systemische Therapie Intention - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Systemische Therapie Intention**
-
-## Extension: MII EX Onko Systemische Therapie Intention 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Systemische_Therapie_Intention |
-
-Systemische Therapie Intention
+## Extension: MII EX Onkologie Systemische Therapie Intention 
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -80,6 +69,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-syste
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -170,10 +160,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-syste
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Systemische_Therapie_Intention",
-  "title" : "MII EX Onko Systemische Therapie Intention",
+  "title" : "MII EX Onkologie Systemische Therapie Intention",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -182,7 +172,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-syste
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Systemische Therapie Intention",
+  "description" : "Intention of the systemic therapy (e.g. curative, palliative) as defined in oBDS 16.2.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Intention der systemischen Therapie (z. B. kurativ, palliativ) nach oBDS 16.2."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -204,8 +207,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-syste
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Systemische Therapie Intention",
-      "definition" : "Systemische Therapie Intention"
+      "short" : "MII EX Onkologie Systemische Therapie Intention",
+      "definition" : "Intention of the systemic therapy (e.g. curative, palliative) as defined in oBDS 16.2."
     },
     {
       "id" : "Extension.extension",

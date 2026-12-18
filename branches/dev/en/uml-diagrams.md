@@ -1,9 +1,5 @@
 # UML Diagrams - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **UML Diagrams**
-
 ## UML Diagrams
 
 The following UML diagram shows the implemented content and cardinalities of the oBDS as realized by the CDS module Oncology.

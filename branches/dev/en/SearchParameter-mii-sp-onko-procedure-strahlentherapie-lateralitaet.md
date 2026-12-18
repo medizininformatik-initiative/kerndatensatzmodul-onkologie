@@ -1,18 +1,6 @@
 # mii-sp-onko-procedure-strahlentherapie-lateralitaet - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-onko-procedure-strahlentherapie-lateralitaet**
-
 ## SearchParameter: mii-sp-onko-procedure-strahlentherapie-lateralitaet (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-lateralitaet | *Version*:2027.0.0-ballot.1 |
-| Active as of 2025-05-17 | *Computable Name*:MII_SP_Procedure_Strahlentherapie_Lateralitaet |
-
- 
-SearchParameter for Procedure.bodySite.extension:Seitenlokalisation 
 
 
 
@@ -59,6 +47,7 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -147,7 +136,7 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-lateralitaet",
   "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Procedure_Strahlentherapie_Lateralitaet",
+  "name" : "MII_SP_Onko_Procedure_Strahlentherapie_Lateralitaet",
   "status" : "active",
   "experimental" : true,
   "date" : "2025-05-17",
@@ -159,7 +148,20 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation",
+  "description" : "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation: search for irradiations by the laterality of the target region.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Procedure.bodySite.extension:Seitenlokalisation: Suche nach Bestrahlungen über die Seitenlokalisation des Zielgebiets."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

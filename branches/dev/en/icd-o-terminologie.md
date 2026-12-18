@@ -1,9 +1,5 @@
 # ICD-O: Revisions and Validation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Code Systems**](code-systems.md)
-* **ICD-O: Revisions and Validation**
-
 ## ICD-O: Revisions and Validation
 
 ### Overview and Governance

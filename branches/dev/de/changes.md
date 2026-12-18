@@ -1,25 +1,25 @@
 # Änderungshistorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Hier sind alle Änderungen aufgelistet.
 
-## Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)
+### Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)
 
-### Weitere Verbesserungen
+#### Weitere Verbesserungen
 
+* **Abhängigkeiten auf das veröffentlichte Meta-Package gehoben**: `kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0 und, im Gleichschritt mit dessen eigenen Pins, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1. Die generierten Profile, Extensions und Terminologie-Ressourcen sind unverändert; nur die Abhängigkeitsliste der ImplementationGuide-Ressource unterscheidet sich. Die übrigen KDS-Module, von denen dieses Modul abhängt, liegen weiterhin auf ihren Ballot-Packages.
 * **oBDS→SNOMED-CT-ConceptMaps gegen SNOMED CT International 20261001 nachkuratiert (5 Maps)**: TNM klinisch und pathologisch, OP-Komplikation, Strahlentherapie-Applikationsart, Therapieende. Alle 318 Zielkonzepte auf Aktivität geprüft; 51 bisher unbesetzte Werte haben jetzt ein Ziel: 28 über seit 2024 veröffentlichte Konzepte (UICC L0–LX und V0–VX seit 20251101, Pn0–PnX seit 20260201, c-/p-Präfix seit 20260601, cN1mi seit 20250101; Bronchusstumpfinsuffizienz 1366730005 seit 20250601; PRRT und PSMA-Radioligandentherapie als Lu-177-Konzepte seit 20241001) und 23 über ältere Ober-/Unterkonzepte mit `wider`/`narrower` (Serummarker S0–SX als Finding-Konzepte, Anastomosen- und Nahtinsuffizienz, Stomakomplikation, periphere Parese, kombinierte perkutane Applikationsarten, SIRT, Substanzwechsel, Abbruch wegen Nebenwirkungen). Weiterhin `unmatched`, jeweils mit Begründung im `comment`: die Zählwerte 2–10 zum Suffix m (kein terminologisches Konzept, gehört in ein numerisches Element), die Marker i±/mol±/sn (in SNOMED CT nur präkoordiniert als Kategoriewert wie pN0(i+)), u-Präfix, Tis(pu)/Tis(pd), MX, pM0, pT3e, Stadium X, Tb-161, Involved Node/Field, R1(is)/R1(cy+) und die registerspezifischen Therapieende-Gründe. Provenienz der fünf Maps jetzt in `group.targetVersion` (20261001) statt als versionierte URI in `group.target`; `description` und `date` aktualisiert.
 * `fix` **Zwei inaktivierte SNOMED-CT-Ziele in der OP-Komplikations-Map ersetzt**: 19220005 „Complication of implant“ → 1354666001 „Disorder associated with implant“ (SAME AS; Werte KIM, SKI) und 1162567000 „Postoperative paralytic ileus“ → 235833007 „Postoperative ileus“ (REPLACED BY, `wider`; Wert PDA). In der Applikationsart-Map das Display von 113120007 auf die FSN „Interstitial brachytherapy“ korrigiert (Code war richtig, Anzeige nannte „Intracavitary“).
 * `documentation` **ICD-O-4 auf der Seite [ICD-O-Terminologie](icd-o-terminologie.md) beschrieben**: Auswertung der IARC-Tabellen vom 16.07.2026 — fünfstellige, alphanumerische Morphologie-Codes (`XXXXY/B`, fünfte Stelle `0`–`9` und `A`–`K`), Änderungstabelle gegenüber ICD-O-3.2 (109 neue Stamm-Dignitäts-Kombinationen, 1.175 neue Subcodes, 29 gestrichene Codes, 19 Stammwechsel, 24 Dignitätswechsel, 935 Termänderungen), Überleitungsregel 3.2 → 4 mit den 38 nicht per angehängter `0` überleitbaren Codes, optionale vierstellige Topographie, Folgen für oBDS-XSD und FHIR-Artefakte. Keine ICD-O-4-Artefakte, da die deutsche BfArM-Ausgabe aussteht; Aufnahme in das oBDS voraussichtlich erst mit oBDS 4.0.
 
-## Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)
+### Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)
 
 * **`kerndatensatz.molgen` auf `2027.0.0-ballot.1` gehoben**: molgens eigener Dependency-Hygiene-Patch (dessen ballot zog transitiv noch meta rc3 / base rc1 / biobank rc2; keine strukturellen Änderungen — alle StructureDefinitions als identisch verifiziert). Der Abhängigkeitsbaum dieses Moduls liegt damit einheitlich auf der plain-Ballot-Linie. Keine inhaltlichen Änderungen in diesem Modul.
 
-## Änderungen v2027.0.0-ballot (Ballot)
+### Änderungen v2027.0.0-ballot (Ballot)
 
 * **`kerndatensatz.studie` als harte Dependency entfernt**: Kein Artefakt dieses Moduls referenziert einen studie-Canonical — das Studienteilnahme-Profil bindet `focus[studie]` auf schlichtes `Reference(ResearchStudy)`, die SOLL-Empfehlung auf `MII_PR_Studie_Studie` steht in der Elementdefinition. studie ist das letzte Modul auf einer rc; ohne den Pin blockiert es diese Ballot-Linie nicht mehr.
 * **`BREAKING`** **Canonical-URLs an die Namenskonvention angeglichen (10 Artefakte)**: sieben Therapie-ValueSets erhielten das fehlende `onko-`-Segment, drei logische Modelle verloren den Simplifier-Altpfad `…/LogicalModel/<Name>` — vollständige Alt→Neu-Tabelle und Migrationshinweise auf der Seite [Migration von v2026](migration-v2026.md), Eintrag 10. Instanzen sind nicht betroffen (sie tragen diese Canonicals nie); Profil-Bindings folgen automatisch.
@@ -31,9 +31,9 @@ Hier sind alle Änderungen aufgelistet.
 * **Neue Seiten**: [Therapieziele](therapieziele.md) (Verhältnis zur BIH-CEI-Therapieziele-Spezifikation) und die vervollständigte [Anleitung für Forschende](researcher-guidance.md) (Meldeverzug, Standort-Fragmentierung); alle Template-TODO-Boxen entfernt (Security & Privacy, Übersetzungsstand, Versionierung, Downloads).
 * `chore` IG-Ressourcen-id umbenannt `mii-ig-onko-de-v2026` → `mii-ig-onko-de` (die Version lebt im version-Feld); Package-id und Modul-Canonical unverändert.
 
-## Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)
+### Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)
 
-### ⚠️ Breaking Changes
+#### ⚠️ Breaking Changes
 
 Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implementierungen. Jeder Eintrag ist auf der Seite [Migration von v2026](migration-v2026.md) einzeln erläutert — mit Auswirkung auf Bestandsdaten, Auswirkung auf Implementierungen und konkretem Migrationsweg:
 
@@ -50,7 +50,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **`BREAKING`** **Legacy-Artefakte entfernt**: die auskommentierte Strahlentherapie-Alt-Familie (Profil, Extension, Beispiel) sowie die nie aktivierten Quantity-Profile für ECOG und Karnofsky.
 * **`BREAKING`** **Abhängigkeiten auf die 2027-Ballot-Linie**: `kerndatensatz.meta` 2027.0.0-ballot.rc3, `kerndatensatz.base` 2027.0.0-ballot.rc1, `de.basisprofil.r4` 1.6.0, `kerndatensatz.biobank` und `kerndatensatz.molgen` je 2027.0.0-ballot.rc2, `kerndatensatz.studie` 2027.0.0-ballot.rc1, `kerndatensatz.medikation` 2027.0.0-ballot.rc5. Neu hinzugekommen: `kerndatensatz.laborbefund` 2027.0.0-ballot.rc3 (für das Tumormarker-Profil) und `hl7.fhir.uv.genomics-reporting` 3.0.0.
 
-### Neue Profile und Funktionalität
+#### Neue Profile und Funktionalität
 
 * `feat` **Synthetisierte TNM-Klassifikation finalisiert** (`mii-pr-onko-tnm-klassifikation-synthetisiert`): Zusammenführung mehrerer Meldungs-bezogener TNM-Klassifikationen zu einem kohärenten Stand zum Entscheidungszeitpunkt (z. B. Tumorkonferenz). 
 * **Code fix** auf SNOMED CT `399703000` "Integrated TNM category"; das Typ-ValueSet `mii-vs-onko-tnm-klassifikation-typ` wurde entsprechend erweitert (klinisch / pathologisch / integriert)
@@ -78,11 +78,11 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `feat` **Bezug zum KDS-Modul Medizinisches Forschungsvorhaben** (GH #232): `Studienteilnahme.focus[studie]` verweist auf `MII_PR_Studie_Studie`; der generische `ResearchStudy` bleibt als dokumentierter Rückfall für Standorte ohne das Modul.
 * `feat` **oBDS-Mapping am Logical Model**: Das Haupt-LM `mii-lm-onko` trägt neben dem FHIR-Mapping jetzt ein zweites mit `Id: oBDS` — alle 16 Bereiche und 85 Unterelemente sind auf ihre oBDS-Feldnummern abgebildet.
 
-### Refaktorierungen
+#### Refaktorierungen
 
 * `refactor` **SearchParameter für das c/p/u-Präfix konsolidiert**: Die drei defekten SearchParameter `tnm-t-cppraefix`, `tnm-n-cppraefix` und `tnm-m-cppraefix` wurden durch den gemeinsamen SearchParameter `mii-sp-onko-observation-tnm-cp-praefix` (Code `tnm-cp-praefix`) ersetzt. Die Extension existiert genau einmal auf `Observation.code`; die Unterscheidung zwischen T-, N- und M-Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`).
 
-### Weitere Verbesserungen
+#### Weitere Verbesserungen
 
 * `note` **Known Issue — ~4.100 ATC-QA-Meldungen sind ein Publisher-Bug, keine ungültigen Codes**: Der IG Publisher validiert enumerierte ValueSet-Codes über einen `$batch-validate-code`-Dialekt ohne `url`-Parameter je Validierung; der MII-Terminologieserver lehnt jede Anfrage korrekt ab („must specify either valueSet or url"), was der Publisher als „code not valid in the value set 'null'" meldet. Die Codes sind serverseitig als gültig verifiziert (z. B. `L01XE01@2020` → Imatinib). Betrifft die Jahres-Substanzen-ValueSets und ATC-Übergangs-Maps; unverändert reproduziert mit Publisher 2.3.2 und 2.3.4, Upstream-Issue folgt.
 * `fix` **CapabilityStatement-Canonical in den Namensraum des Moduls gezogen**: Die URL lautete `…/fhir/modul-onko/CapabilityStatement/metadata` — ohne das Segment `ext/` und damit als einzige Ressource des Moduls außerhalb des eigenen Canonical, zudem endend auf `metadata` statt auf der `id`. Sie lautet jetzt `…/fhir/ext/modul-onko/CapabilityStatement/mii-cps-onko-capabilitystatement`. Formal eine Canonical-Änderung; praktisch referenziert kein Profil und keine Instanz ein CapabilityStatement-Canonical, und die alte URL zeigte ins Leere, weil unter `/fhir/modul-onko/` nichts publiziert wird.
@@ -108,9 +108,9 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 
 -------
 
-## Änderungen v2026.0.3 (veröffentlicht 27.03.2026)
+### Änderungen v2026.0.3 (veröffentlicht 27.03.2026)
 
-### Technische Verbesserungen
+#### Technische Verbesserungen
 
 * `fix` Package-Erstellung auf macOS korrigiert: `COPYFILE_DISABLE=1` beim tar-Aufruf verhindert AppleDouble (`._`)-Datei-Kontamination (v2026.0.2 enthielt 490 solcher Dateien)
 * `fix` Abhängigkeiten aktualisiert: biobank `2026.0.1`, medikation `2026.0.1`, studie `2026.0.2`
@@ -118,28 +118,28 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 
 -------
 
-## Änderungen v2026.0.2 (veröffentlicht 10.03.2026)
+### Änderungen v2026.0.2 (veröffentlicht 10.03.2026)
 
-### Terminologie
+#### Terminologie
 
 * `feat` ATC-DE 2026 ValueSet aktualisiert: 23 neue Codes hinzugefügt, neue Substanzklasse L01EP (c-MET-Inhibitoren)
 * `fix` 27 ATC Display-Namen korrigiert (WIdO-validiert)
 * `feat` ATC-Code Transitions-ConceptMap für 2026 aktualisiert
 
-### Technische Verbesserungen
+#### Technische Verbesserungen
 
 * `fix` advisor.json Suppressionen für externe TX-Server Fehler erweitert
 
 -------
 
-## Änderungen v2026.0.1 (veröffentlicht 05.02.2026)
+### Änderungen v2026.0.1 (veröffentlicht 05.02.2026)
 
-### Abhängigkeiten
+#### Abhängigkeiten
 
 * `fix` Modul-Studie Abhängigkeit auf 2026.0.2 aktualisiert
 * `fix` ResearchStudy Beispiel wiederhergestellt
 
-### Technische Verbesserungen
+#### Technische Verbesserungen
 
 * `fix` ig.ini an umbenannte IG-Ressource angepasst (v2025→v2026)
 * `fix` MII IG Namenskonventionen für 2026 Release angewendet
@@ -147,16 +147,16 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 
 -------
 
-## Änderungen v2026.0.0 (veröffentlicht 03.01.2026)
+### Änderungen v2026.0.0 (veröffentlicht 03.01.2026)
 
-### ⚠️ Breaking Changes
+#### ⚠️ Breaking Changes
 
 Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implementierungen:
 
 * **`BREAKING`** Canonical URL des Strahlentherapie Applikationsart ValueSets von `mii-vs-onko-sstrahlentherapie-applikationsart` auf `mii-vs-onko-strahlentherapie-applikationsart` korrigiert (Tippfehler-Korrektur). Bestehende Referenzen müssen aktualisiert werden. [[HDB-708](https://hl7germany.atlassian.net/browse/HDB-708), [#219](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/issues/219)]
 * **`BREAKING`** CodeSystem-URLs für therapie-ende-grund und therapie-stellungzurop korrigiert. Bestehende Referenzen müssen aktualisiert werden.
 
-### Neue Profile und Funktionalität
+#### Neue Profile und Funktionalität
 
 * `feat` **Frühere Tumorerkrankungen Profil**: Neues [FruehereTumorerkrankungCondition](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) Profil zur Erfassung anamnestischer Tumorerkrankungen mit Mapping zu oBDS 5.9 
 * **Basis**: FHIR Condition (nicht MII Diagnose) für flexible Freitexterfassung
@@ -168,11 +168,11 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `feat` PRO-B Studienteilnahme-Beispiel mit ResearchStudy-Referenz zur Demonstration der Integration mit dem Forschungsvorhaben-Modul
 * `feat` QA Validierungsseite zur Dokumentation der Qualitätssicherungsprozesse hinzugefügt
 
-### Refaktorierungen
+#### Refaktorierungen
 
 * `refactor` **ASA-Klassifikation**: Vom KRK-Modul in das Allgemeiner Leistungszustand Profil verschoben für breitere Anwendbarkeit über verschiedene Tumorentitäten hinweg
 
-### Validierung und Qualitätsverbesserungen
+#### Validierung und Qualitätsverbesserungen
 
 * `fix` Package-Abhängigkeiten auf 2026.0.0-ballot Versionen aktualisiert (studie, biobank, molgen) um fehlende Snapshots zu beheben
 * `fix` advisor.json Suppressionen für IG Parameter-Code Validierung erweitert
@@ -182,7 +182,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `fix` Neun fehlende Profile zum CapabilityStatement hinzugefügt für vollständige Server-Capability-Dokumentation
 * `fix` capabilitystatement-expectation Extension aus Profile RuleSet entfernt (verursachte Validierungsfehler)
 
-### Display-Namen und Terminologie-Korrekturen
+#### Display-Namen und Terminologie-Korrekturen
 
 * `fix` OPS- und SNOMED-CT Display-Namen in diversen Beispielen korrigiert (Sigmoidresektion, Right-Hemikolektomie, KRK-Operation, etc.)
 * `fix` CodeSystem-URLs für therapie-ende-grund und therapie-stellungzurop korrigiert
@@ -191,13 +191,13 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `fix` Residualstatus Display-Namen korrigiert
 * `fix` FUFOL durch LV5FU2 ersetzt mit korrektem OPS Display-Namen
 
-### oBDS-Mapping Verbesserungen
+#### oBDS-Mapping Verbesserungen
 
 * `fix` oBDS-Mapping zur Operation Urgency Extension und Dokumentation hinzugefügt
 * `fix` Korrektes oBDS-Mapping zum Tumorgröße-Profil hinzugefügt und Dokumentationsseite erstellt
 * `fix` oBDS-Mapping zum Prostata PSA-Profil hinzugefügt
 
-### Beispieldaten-Korrekturen
+#### Beispieldaten-Korrekturen
 
 * `fix` Fehlende OPS-Versionen zu diversen Procedure-Instanzen hinzugefügt (palbociclib-therapie, pertuzumab-therapie, Strahlentherapie-Beispiele, etc.)
 * `fix` [ops] Slice-Notation zu allen OPS code.coding in example-patient-1 hinzugefügt
@@ -212,17 +212,17 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `fix` TKI-Beispiel Therapieempfehlung korrigiert
 * `fix` Systemische Therapie Beispiel-Kategorie korrigiert
 
-### ATC-Code Transitionen
+#### ATC-Code Transitionen
 
 * `feat` ATC-Code Transitionsbeispiele hinzugefügt und Display-Namen korrigiert zur Demonstration temporaler ATC-Änderungen (z.B. Imatinib, Quizartinib)
 * `feat` Umfassende ATC-Code Transitions-Dokumentation und ConceptMaps hinzugefügt
 * `feat` Protokoll- und Medikations-Tracking für Kombinationstherapie-Empfehlungen ergänzt
 
-### Therapieempfehlung Medikation Erweiterung
+#### Therapieempfehlung Medikation Erweiterung
 
 * `improve` **reasonReference erweitert**: `MII_PR_Onko_Therapieempfehlung_Medikation` (MedicationRequest) erlaubt nun neben der Pflicht-Referenz auf `MII_PR_Onko_Diagnose_Primaertumor` auch Referenzen auf `Condition` und `Observation` zur Unterstützung zusätzlicher klinischer Begründungen für Therapieempfehlungen
 
-### Technische Verbesserungen
+#### Technische Verbesserungen
 
 * `chore` Version auf 2026.0.0-rc.1 aktualisiert
 * `chore` .validation-history zu gitignore hinzugefügt
@@ -232,7 +232,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `fix` ECOG und Karnofsky Constraint Validierungsausdrücke verbessert
 * `chore` Simplifier Build-Skript hinzugefügt und molgen Dependency aktualisiert
 
-### Weitere Verbesserungen
+#### Weitere Verbesserungen
 
 * `improve` Dinatriumfolinat/Natriumfolinat zu Systemische Therapie Substanzen ValueSets hinzugefügt: UNII-Code für Leucovorin Sodium (4MXU9LJS4Q) und ATC-Code V03AF06 (Natriumfolinat). Dokumentation auf Terminologie-Seite aktualisiert. [[HDB-628](https://hl7germany.atlassian.net/browse/HDB-628)]
 * `documentation` Fehlerhafte interne Dokumentationslinks (pagelinks) korrigiert, die nach Export von Simplifier zur MII-Homepage nicht funktionierten: Topic-Namen in Kommentierungs-Seite, Operation-Profile und Extension-Dokumentation aktualisiert. [[HDB-646](https://hl7germany.atlassian.net/browse/HDB-646)]
@@ -253,9 +253,9 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * `improve` Prostata PSA LOINC ValueSet mit korrekten LOINC Display-Namen erstellt: Total-PSA (generisch und per Immunoassay), freies PSA (generisch und per Immunoassay) und ultrasensitives PSA (Nachweisgrenze ≤ 0.01 ng/mL). [[HDB-688](https://hl7germany.atlassian.net/browse/HDB-688), [#235](https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/issues/235)]
 * `improve` Her2neu Status Profil für Mamma-Modul mit dualer Kodierungsstrategie implementiert: oBDS-Spezifikation (P/N/U) und S3-Leitlinie/ASCO-CAP Guidelines (positiv/low/ultralow/negativ/equivocal) mit IHC Score und ISH Result Komponenten für moderne HER2-low Therapieansätze.
 
-## Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)
+### Änderungen Kommentierungs-Version 2026 (veröffentlicht 21.08.2025)
 
-### Weitere Klassifikationen und Molekulare Tumorboards
+#### Weitere Klassifikationen und Molekulare Tumorboards
 
 * **Hierarchische Klassifikationssysteme**: Implementierung weiterer Klassifikationssysteme (BINET, Ann Arbor, ISS, WHO-Grad, etc.) als hierarchisches CodeSystem 
 * **Grund**: Unterstützung hämatologischer und anderer spezifischer Klassifikationssysteme gemäß oBDS-Anforderungen
@@ -263,16 +263,16 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **mCODE-Kompatibilität**: Integration des mCODE STU4 code+method+value Patterns für Staging-Observationen
  
 
-### Tumorkonferenz-Erweiterung
+#### Tumorkonferenz-Erweiterung
 
 * **Erweiterte [CarePlan](StructureDefinition-mii-pr-onko-tumorkonferenz.md)** zur Unterstützung sowohl bisheriger oBDS-Darstellung der Tumorkonferenzen als auch komplexere Darstellung von Therapieempfehlungen wie im Modul Molekulares Tumorboard
 * **Grund**: FHIR R4 Invariant cpl-3 verhindert gleichzeitige Nutzung von `activity.detail.code` und `activity.reference`
 * **Lösung**: Activity-Slicing mit `obds` (Standard oBDS 19.1 Kategorisierung) und `extended` ([TherapieempfehlungKombinationstherapieRequestGroup](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md)-basierte Protokolle) Slices
 * **Rückwärtskompatibilität**: Bestehende oBDS-Implementierungen werden unverändert unterstützt
 
-### Systemische Therapie Erweiterungen
+#### Systemische Therapie Erweiterungen
 
-#### Protokoll-Implementierung
+##### Protokoll-Implementierung
 
 * **usedCode-Implementierung**: Strukturierte Dokumentation von Therapieprotokollen in [SystemischeTherapieProcedure](StructureDefinition-mii-pr-onko-systemische-therapie.md) 
 * **Grund**: Ablösung der unstrukturierten `note.text` Protokollangaben durch standardisierte Kodierung
@@ -282,7 +282,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **oBDS-Mapping**: Protokollfeld 16.6 im oBDS-Mapping nun auch zur Systemischen Therapie hinzugefügt (vorher nur in MedicationStatements)
  
 
-#### UNII-Kodierung für experimentelle Substanzen
+##### UNII-Kodierung für experimentelle Substanzen
 
 * **Dual-Coding-Support**: [SystemischeTherapieMedicationStatement](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) erweitert um UNII-Slice zusätzlich zum bestehenden ATC-Slice 
 * **Grund**: Unterstützung experimenteller/neuerer Substanzen ohne etablierte ATC-Codes
@@ -293,7 +293,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **Beispiel**: Iberdomide (UNII: 8V66F27X44) als experimenteller Immunmodulator
  
 
-#### ATC-Code Transitionen und Post-hoc Mapping
+##### ATC-Code Transitionen und Post-hoc Mapping
 
 * **Dokumentation temporaler ATC-Änderungen**: Neue Dokumentation für Terminologie-Besonderheiten 
 * **Quizartinib-Beispiel**: L01XE52 (bis 2020) → L01EX11 (ab 2021)
@@ -305,9 +305,9 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **Originaltext erhalten**: Im `medicationCodeableConcept.text` Element
  
 
-### OperationProcedure Erweiterungen
+#### OperationProcedure Erweiterungen
 
-#### Mehrteilige Eingriffe Unterstützung
+##### Mehrteilige Eingriffe Unterstützung
 
 * **OPS-Code Kardinalität**: Änderung von `code.coding[ops] 1..1` zu `code.coding[ops] 0..1` 
 * **Grund**: GitHub Issue #194 - Unterstützung für mehrteilige Operationen mit mehreren OPS-Codes
@@ -321,7 +321,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **Harmonisierung**: Hinweis auf Schwierigkeit der post-hoc Harmonisierung bei komplexen Tumoroperationen
  
 
-#### Urgency Extension (Art des Eingriffs)
+##### Urgency Extension (Art des Eingriffs)
 
 * **Neue Extension**: [ExtensionUrgencyOperation](StructureDefinition-mii-ex-onko-operation-urgency.md) zur Erfassung der Eingriffsmodalität 
 * **Herkunft**: Ursprünglich aus KRK 6 oBDS 2021, aber universell auf alle Procedures anwendbar
@@ -330,14 +330,14 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **Integration**: Extension in allgemeines [OperationProcedure](StructureDefinition-mii-pr-onko-operation.md) Profil integriert für breite Anwendbarkeit
  
 
-### Verlauf-Profil Anpassungen
+#### Verlauf-Profil Anpassungen
 
 * **Component-Kardinalität**: Änderung von `component 1..*` zu `component 0..*` im **AllgemeinerObservation** 
 * **Grund**: GitHub Issue #202 - Unterstützung für "K - keine Änderung" Fälle und hämatologische Krebsarten ohne TNM-Anwendbarkeit
 * **Betroffene Felder**: Tumor_Verlauf, Lymphknoten_Verlauf, Fernmetastasen_Verlauf bleiben 0..1
  
 
-### Strahlentherapie Zielgebiet - oBDS 2014/2021 Kompatibilität
+#### Strahlentherapie Zielgebiet - oBDS 2014/2021 Kompatibilität
 
 * **oBDS 2014 CodeSystem Integration**: Unterstützung für oBDS 2014 Zielgebiet-Definitionen zur Abwärtskompatibilität in [StrahlentherapieProcedure](StructureDefinition-mii-pr-onko-strahlentherapie.md) 
 * **Grund**: oBDS 2021 führte architektonische Änderung ein - Trennung von Organ- und Lymphknotenkodierung
@@ -348,7 +348,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * **Migration Pattern**: 2014 Einzelkodes → 2021 Mehrfachkodierung (z.B. `"3.1.+"` → `#3.1` + `#9.3`)
  
 
-### Neue Profile zur Abdeckung der organspezifischen Module
+#### Neue Profile zur Abdeckung der organspezifischen Module
 
 * **Mamma**: Vollständige Implementierung des [MammaModule](profiles.md) 
 * **Estrogen-Rezeptorstatus**: [MammaEstrogenRezeptorstatus](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.md) mit dualer Kodierung (oBDS/S3-Leitlinien) und Komponenten für Anteil positiver Zellen und Färbeintensität
@@ -391,7 +391,7 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 
 -------
 
-## Änderungen in 2025.1.0 (veröffentlicht 12.06.2025)
+### Änderungen in 2025.1.0 (veröffentlicht 12.06.2025)
 
 * Umprofilierung des Strahlentherapie-Profils (BREAKING CHANGE!) 
 * bisher: 
@@ -435,22 +435,22 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * Procedure-PatientKimMusterperson-SystemicTherapy-2 und -3: Einfügen der Kategorie `18629005 |Administration of drug or medicament (procedure)|`; Einfügen der Version bei OPS
  
 
-## Änderungen in 2025.0.4 (veröffentlicht 28.03.2025)
+### Änderungen in 2025.0.4 (veröffentlicht 28.03.2025)
 
 * Nebenwirkung: Kardinalität des Elements AdverseEvent.event von 1..1 auf 0..1 gesenkt, da in den Krebsregisterdaten keine näheren Informationen zu CTCAE 0-2 gegeben werden.
 * Studienteilnahme: Korrektur eines falschen SNOMED-Codes auf der IG-Seite von 70709491003 auf 709491003(Code im Profil war korrekt)
 * Strahlentherapie-Bestrahlung: ValueSet-Binding von Strahlenart, Applikationsart und Lokalisation von required auf extensible gesenkt. Hintergrund war, dass auch experimentelle Strahlentherapien kodierbar sein sollen, und dass historische Werte teilweise auf der alten Werteliste Zielgebiet_2014 basieren (siehe https://plattform65c.atlassian.net/wiki/spaces/UMK/pages/15532594/oBDS_Zielgebiet2014_Typ)
 
-## Änderungen in 2025.0.3
+### Änderungen in 2025.0.3
 
 * Hinzufügen von ValueSets für ICD-O-3 Morphologie und Topologie, sowie required-binding bei den Profilen "Diagnose" und "Verlaufshistologie"
 * Einfügen von fehlender SNOMED-Categories bei Operations-Beispielen
 * kleine Korrekturen von Rechtschreibfehlern im IG
 * Aktualisierung von externen Links
 
-## Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot
+### Änderungen in der Profilierung seit der Kommentierungsversion 2024.0.0-ballot
 
-### FHIR-Profile
+#### FHIR-Profile
 
 * SystemicTherapyMedication(MedicationStatement): Lockerung der Einschränkung von `MedicationStatement.basedOn`, so dass ein MedicationStatement andere MedicationStatements referenzieren kann
 * Diagnose (Condition): Auslagerung des morphologischen ICD-O-3-Codes in die Extension `https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3` (vgl. bei mCODE), da ICD-O-3 Morphologie-Codes nicht das gleiche klinische Konzept wie ein ICD-10 Code oder ein Orpha-Code beschreiben.
@@ -464,13 +464,13 @@ Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implement
 * Tod (Observation): Lockerung der Kardinalitäten von Todesursache(`valueCodeableConcept`), Todesdatum(`effective`) und Zusammenhang mit Tumorerkrankung(`interpretation`) von 1..1 auf 0..1, da Informationen im Krankenhaus nicht immer bekannt und von den Krebsregistern häufig über Todesmeldungen in Standesämtern abgefragt
 * Nebenwirkungen (AdverseEvent): Ändern des CTCAE-Grads von `AdverseEvent.severity` zu `AdverseEvent.seriousness`
 
-### Dokumentation und Implementation Guide
+#### Dokumentation und Implementation Guide
 
 * Erarbeitung und Dokumentation von Kodierempfehlungen für `category` und `code` der Strahlentherapie und Systemischen / Abwartenden Therapie
 * Aktualisierung der UML-Diagramme
 * Anpassen der Beispieldateien
 
-### SNOMED-CT Mappings
+#### SNOMED-CT Mappings
 
 * IDs der ConceptMaps auf MII-Naming convention angepasst (mii-cm-*); Vereinheitlichen der ids, urls und Dateinamen
 * Beheben inhaltlicher Fehler

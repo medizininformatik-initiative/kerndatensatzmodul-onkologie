@@ -1,9 +1,5 @@
 # mii-pr-onko-nebenwirkung-text - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-pr-onko-nebenwirkung-text**
-
 ## Example AdverseEvent: mii-pr-onko-nebenwirkung-text
 
 -------
@@ -27,7 +23,7 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
 | | |
 | :--- | :--- |
 | - | **Instance** |
-| * | [Procedure Strahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md) |
+| * | [Procedure Hochvoltstrahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md) |
 
 
 

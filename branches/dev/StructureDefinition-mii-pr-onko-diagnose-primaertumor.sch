@@ -15,7 +15,6 @@
       <sch:assert test="count(f:extension[@url = 'http://hl7.org/fhir/StructureDefinition/condition-related']) &lt;= 1">extension with URL = 'http://hl7.org/fhir/StructureDefinition/condition-related': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org/fhir/StructureDefinition/condition-assertedDate']) &gt;= 1">extension with URL = 'http://hl7.org/fhir/StructureDefinition/condition-assertedDate': minimum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org/fhir/StructureDefinition/condition-assertedDate']) &lt;= 1">extension with URL = 'http://hl7.org/fhir/StructureDefinition/condition-assertedDate': maximum cardinality of 'extension' is 1</sch:assert>
-      <sch:assert test="count(f:evidence) &lt;= 1">evidence: maximum cardinality of 'evidence' is 1</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern>

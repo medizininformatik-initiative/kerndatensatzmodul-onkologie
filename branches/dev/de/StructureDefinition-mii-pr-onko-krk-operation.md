@@ -1,18 +1,6 @@
-# MII PR Onkologie Präoperative Drahtmarkierung Mamma - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie KRK Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie Präoperative Drahtmarkierung Mamma**
-
-## Ressourcenprofil: MII PR Onkologie Präoperative Drahtmarkierung Mamma 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-operation | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_KRK_Operation |
-
- 
-Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels der Brust. Dabei können verschiedene Methoden gewählt werden. Die 
+## Ressourcenprofil: MII PR Onkologie KRK Operation 
 
 ### Inhalt
 
@@ -28,7 +16,7 @@ Die KRK-Operation ist ein zentraler therapeutischer Eingriff:
 
 * verweist über `Procedure.subject` auf den Patienten (Patient-Ressource)
 * kann über `Procedure.encounter` mit einem spezifischen Behandlungsfall verknüpft werden
-* steht in Bezug zur Primärdiagnose über `Procedure.reasonReference`
+* steht in Bezug zur Diagnose Primärtumor über `Procedure.reasonReference`
 * kann mit Specimen-Ressourcen für die pathologische Aufarbeitung verknüpft werden
 
 -------
@@ -59,7 +47,7 @@ Mapping Datensatz zu FHIR
 
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) zu FHIR
 
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Präoperative Drahtmarkierung Mamma](StructureDefinition-mii-pr-onko-krk-operation.md).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie KRK Operation](StructureDefinition-mii-pr-onko-krk-operation.md).
 
 **Beispiele**
 
@@ -67,9 +55,9 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Onkologie KRK Anastomoseninsuffizienz](StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.md)
-* Examples for this Profile: [Procedure/mii-exa-onko-krk-operation](Procedure-mii-exa-onko-krk-operation.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Refer to this Profil: [MII PR Onkologie KRK Anastomoseninsuffizienz](StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.md)
+* Examples for this Profil: [Procedure/mii-exa-onko-krk-operation](Procedure-mii-exa-onko-krk-operation.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-krk-operation.json)
 
@@ -95,23 +83,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mi
 
 Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mii-pr-onko-operation.md) 
 
-** Summary **
-
-Must-Support: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Operation (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation)](StructureDefinition-mii-pr-onko-operation.md)
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Procedure.usedCode.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -129,23 +100,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mi
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Onko_Operation](StructureDefinition-mii-pr-onko-operation.md) 
-
-** Summary **
-
-Must-Support: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Operation (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation)](StructureDefinition-mii-pr-onko-operation.md)
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Procedure.usedCode.coding
 
  
 
@@ -290,10 +244,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-krk-operation",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_Onko_KRK_Operation",
-  "title" : "MII PR Onkologie Präoperative Drahtmarkierung Mamma",
+  "title" : "MII PR Onkologie KRK Operation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -302,7 +256,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das vorliegende Profil beschreibt eine radiologisch durchgeführte Markierung von Tumorgewebe mittels  der Brust. Dabei können verschiedene Methoden gewählt werden. Die  ",
+  "description" : "This profile describes a surgical procedure on the colon or rectum in the treatment of colorectal carcinoma. It specializes the general oncological surgery profile with colorectal-specific aspects of the oBDS module for colorectal carcinoma.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dieses Profil beschreibt eine Operation am Kolon oder Rektum im Rahmen der Behandlung des kolorektalen Karzinoms. Es spezialisiert das allgemeine onkologische Operationsprofil um die kolorektalspezifischen Angaben des oBDS-Zusatzmoduls Kolorektales Karzinom."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -361,7 +328,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "id" : "Procedure.code",
       "path" : "Procedure.code",
       "short" : "Kolorektale Operation",
-      "definition" : "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors, "
+      "definition" : "Operation des Kolons und des Rektums, z.B. Exzision eines Tumors,"
     },
     {
       "id" : "Procedure.code.coding",

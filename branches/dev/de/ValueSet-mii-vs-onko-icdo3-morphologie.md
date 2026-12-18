@@ -1,22 +1,10 @@
 # MII VS Onkologie ICD-O-3 Morphologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie ICD-O-3 Morphologie**
-
 ## ValueSet: MII VS Onkologie ICD-O-3 Morphologie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-morphologie | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_VS_Onko_ICDO3_Morphologie |
-
- 
-Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung 
 
  **References** 
 
-* [MII EX Onko Histology Morphology Behavior ICDO3](StructureDefinition-mii-ex-onko-histology-morphology-behavior-icdo3.md)
+* [MII EX Onkologie Histology Morphology Behavior ICDO3](StructureDefinition-mii-ex-onko-histology-morphology-behavior-icdo3.md)
 * [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md)
 
 ### Logical Definition (CLD)
@@ -79,14 +67,11 @@ Codes für histologische Morphologie und Verhalten einer neoplastischen Verände
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -161,6 +146,10 @@ Codes für histologische Morphologie und Verhalten einer neoplastischen Verände
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -172,7 +161,7 @@ Codes für histologische Morphologie und Verhalten einer neoplastischen Verände
   "title" : "MII VS Onkologie ICD-O-3 Morphologie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,7 +170,20 @@ Codes für histologische Morphologie und Verhalten einer neoplastischen Verände
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung",
+  "description" : "Codes for the histological morphology and behavior of a neoplasm according to ICD-O-3, independent of the edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung gemäß ICD-O-3, unabhängig von der Ausgabe."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

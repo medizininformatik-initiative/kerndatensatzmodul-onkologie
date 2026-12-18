@@ -1,9 +1,5 @@
 # Strahlentherapie: Beispiel einer Nuklearmedizinischen Bestrahlungstherapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Strahlentherapie: Beispiel einer Nuklearmedizinischen Bestrahlungstherapie**
-
 ## Beispiel Procedure: Strahlentherapie: Beispiel einer Nuklearmedizinischen Bestrahlungstherapie
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 30 GBq
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 30 GBq
 
-**MII EX Onko Strahlentherapie Bestrahlung Boost**: nein, ohne Boost
+**MII EX Onkologie Strahlentherapie Bestrahlung Boost**: nein, ohne Boost
 
 **Procedure Method**: PSMA-Therapie
 

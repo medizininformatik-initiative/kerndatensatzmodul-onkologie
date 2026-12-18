@@ -1,9 +1,5 @@
 # mii-exa-onko-kim-klass2-ysym - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-kim-klass2-ysym**
-
 ## Beispiel Observation: mii-exa-onko-kim-klass2-ysym
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM y-Symbol](StructureDefinition-mii-pr-onko-tnm-y-symbol.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM y-Symbol](StructureDefinition-mii-pr-onko-tnm-y-symbol.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

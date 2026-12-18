@@ -1,17 +1,6 @@
-# MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation**
-
-## Extension: MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_EX_Onko_Strahlentherapie_Bestrahlung_Seitenlokalisation |
-
-Strahlentherapie: Seitenlokalisation einer Bestrahlung
+## Extension: MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation 
 
 **Context of Use**
 
@@ -19,14 +8,14 @@ Strahlentherapie: Seitenlokalisation einer Bestrahlung
 
 **Usages:**
 
-* Use this Extension: [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md) and [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md)
+* Use this Extension: [MII PR Onkologie Strahlentherapie Nuklearmedizin](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-nuklearmedizin.md) and [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md)
 * Examples for this Extension: [Procedure/mii-exa-onko-strahlentherapie-2021-mamma-lymphknoten](Procedure-mii-exa-onko-strahlentherapie-2021-mamma-lymphknoten.md), [Procedure/mii-exa-onko-strahlentherapie-2021-mamma-primaer](Procedure-mii-exa-onko-strahlentherapie-2021-mamma-primaer.md), [Procedure/mii-exa-onko-strahlentherapie-bestrahlung-nuklearmedizin-1](Procedure-mii-exa-onko-strahlentherapie-bestrahlung-nuklearmedizin-1.md) and [Procedure/mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1](Procedure-mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation.json)
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -80,6 +69,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -170,10 +160,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_EX_Onko_Strahlentherapie_Bestrahlung_Seitenlokalisation",
-  "title" : "MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation",
+  "title" : "MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -182,7 +172,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Strahlentherapie: Seitenlokalisation einer Bestrahlung",
+  "description" : "Radiotherapy: laterality of the target region of an irradiation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Strahlentherapie: Seitenlokalisation des Zielgebiets einer Bestrahlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -204,8 +207,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-strah
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "short" : "MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation",
-      "definition" : "Strahlentherapie: Seitenlokalisation einer Bestrahlung"
+      "short" : "MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation",
+      "definition" : "Radiotherapy: laterality of the target region of an irradiation."
     },
     {
       "id" : "Extension.extension",

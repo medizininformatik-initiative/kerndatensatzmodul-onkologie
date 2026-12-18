@@ -1,9 +1,5 @@
 # MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4**
-
 ## Example AdverseEvent: MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4
 
 -------
@@ -63,7 +59,7 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
     },
     {
       "system" : "http://snomed.info/sct",
-      "code" : "710027002",
+      "code" : "891589671000119104",
       "display" : "Cytokine release syndrome"
     }]
   },

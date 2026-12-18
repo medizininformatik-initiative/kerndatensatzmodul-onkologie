@@ -1,9 +1,5 @@
 # Example systemic therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Example systemic therapy**
-
 ## Beispiel Procedure: Example systemic therapy
 
 -------
@@ -12,17 +8,17 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: adjuvant
 
 **status**: Completed
 
 **category**: Chemotherapy (procedure)
 
-**code**: Chemotherapie
+**code**: Nicht komplexe Chemotherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -75,7 +71,8 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
     {
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2021",
-      "code" : "8-52"
+      "code" : "8-542",
+      "display" : "Nicht komplexe Chemotherapie"
     }]
   },
   "subject" : {

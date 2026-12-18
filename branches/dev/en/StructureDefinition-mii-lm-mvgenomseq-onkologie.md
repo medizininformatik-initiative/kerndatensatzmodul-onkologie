@@ -1,18 +1,6 @@
 # MII LM Modellvorhaben Genomsequenzierung Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Modellvorhaben Genomsequenzierung Onkologie**
-
 ## Logical Model: MII LM Modellvorhaben Genomsequenzierung Onkologie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-lm-mvgenomseq-onkologie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_LM_MVGenomSeq_Onkologie |
-
- 
-MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -76,6 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mvgenomseq
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -169,7 +158,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mvgenomseq
   "title" : "MII LM Modellvorhaben Genomsequenzierung Onkologie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -178,7 +167,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mvgenomseq
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie",
+  "description" : "Logical model of the oncological data set of the model project genome sequencing (Modellvorhaben Genomsequenzierung, section 64e SGB V): the clinical case data of the oncology data set (OncologyCase) to which the profiles of this module are mapped.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell des onkologischen Datensatzes des Modellvorhabens Genomsequenzierung (§ 64e SGB V): die klinischen Falldaten des Datenkranzes Onkologie (OncologyCase), auf die die Profile dieses Moduls abgebildet werden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -201,7 +203,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mvgenomseq
       "id" : "mii-lm-mvgenomseq-onkologie",
       "path" : "mii-lm-mvgenomseq-onkologie",
       "short" : "MII LM Modellvorhaben Genomsequenzierung Onkologie",
-      "definition" : "MII LogicalModel Modellvorhaben Genomsequenzierung Onkologie"
+      "definition" : "Logical model of the oncological data set of the model project genome sequencing (Modellvorhaben Genomsequenzierung, section 64e SGB V): the clinical case data of the oncology data set (OncologyCase) to which the profiles of this module are mapped."
     },
     {
       "id" : "mii-lm-mvgenomseq-onkologie.OnkologieFall",

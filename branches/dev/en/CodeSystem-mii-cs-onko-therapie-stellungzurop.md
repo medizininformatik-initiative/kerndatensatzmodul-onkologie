@@ -1,23 +1,12 @@
-# MII CS Onkologie Therapie Stellung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CS Onkologie Therapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Onkologie Therapie Stellung**
-
-## CodeSystem: MII CS Onkologie Therapie Stellung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-17 | *Computable Name*:MII_CS_Onko_Therapie_StellungZurOp |
-
- 
-oBDS-spezifisches Codesystem für Klassifikation von Stellung zur OP 
+## CodeSystem: MII CS Onkologie Therapie Stellung zur OP 
 
 This Code system is referenced in the definition of the following value sets:
 
 * [MII VS Onkologie Strahlentherapie Stellung zur OP](ValueSet-mii-vs-onko-strahlentherapie-stellungzurop.md)
-* [MII VS Onkologie Systemische Therapie Stellung](ValueSet-mii-vs-onko-systemische-therapie-stellungzurop.md)
+* [MII VS Onkologie Systemische Therapie Stellung zur OP](ValueSet-mii-vs-onko-systemische-therapie-stellungzurop.md)
+* [MII VS Onkologie Therapie Stellung zur OP (modulübergreifend)](ValueSet-mii-vs-onko-therapie-stellungzurop.md)
 
 -------
 
@@ -68,14 +57,11 @@ This Code system is referenced in the definition of the following value sets:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -150,6 +136,10 @@ This Code system is referenced in the definition of the following value sets:
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-15"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
@@ -158,10 +148,10 @@ This Code system is referenced in the definition of the following value sets:
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_CS_Onko_Therapie_StellungZurOp",
-  "title" : "MII CS Onkologie Therapie Stellung",
+  "title" : "MII CS Onkologie Therapie Stellung zur OP",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -170,7 +160,20 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches Codesystem für Klassifikation von Stellung zur OP",
+  "description" : "oBDS-specific code system for classifying the relation of a therapy to surgery.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches Codesystem für die Klassifikation der Stellung einer Therapie zur OP."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

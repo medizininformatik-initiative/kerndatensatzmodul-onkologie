@@ -1,18 +1,6 @@
 # MII PR Onkologie TNM-Klassifikation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie TNM-Klassifikation**
-
 ## Ressourcenprofil: MII PR Onkologie TNM-Klassifikation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-17 | *Maschinenlesbarer Name*:MII_PR_Onko_TNM_Klassifikation |
-
- 
-TNM-Klassifikation: Grouper-Profil für Komponenten der TNM-Klassifikation. 
 
 Dieses Profil ist das Gruppierungsprofil für eine TNM-Klassifikation in der Onkologie.
 
@@ -62,7 +50,7 @@ Für strukturell ähnlich aussehende Angaben verwendet das Modul bewusst drei ve
 | :--- | :--- | :--- |
 | **c/p-Präfix** | Wie wurde die Kategorie festgestellt? | Extension am`code`der Kategorie |
 | **y-, r-, a-Präfix** | binäres Präfix — trifft zu oder nicht (multimodale Vortherapie, Rezidiv, Autopsie) | **`modifierExtension`**an der jeweiligen Kategorie (sie verändern die Interpretation des Werts) |
-| **(m)-Suffix** | **wertetragend**: multiple Primärtumoren, oBDS 8.10 —`(m)`,`(2)`,`(3)`,`(4)` | **`component[multipleTumoren]`**an der T-Kategorie (LOINC`42030-7`als Component-Code, Wert aus dem UICC-CodeSystem) — das Suffix ist T-exklusiv |
+| **(m)-Suffix** | **wertetragend**: multiple Primärtumoren, oBDS 8.10 —`(m)`oder eine Anzahl`(2)`…`(999)`, optional mit dem Zusatz`is` | an der T-Kategorie, das Suffix ist T-exklusiv:**`component[multipleTumoren]`**für`(m)`(LOINC`42030-7`, Wert`m`aus dem UICC-CodeSystem),**`component[anzahlTumoren]`**für eine Anzahl (SNOMED CT`443748007`,`valueInteger`),**`component[inSituAnteil]`**für den Zusatz`is` |
 | **Kategoriewert**(T2, N0, M1c …) | die Kategorie selbst | Dual-Coding im`valueCodeableConcept`:`uicc`(1..1) + optional`snomed-ct`(0..1) |
 
 **Warum das (m)-Symbol anders aussieht als y/r/a.** Es ist kein Präsenz-Flag, sondern trägt eine Ausprägung: Bei `(3)` sind drei simultane Primärtumoren gemeint. Ein `modifierExtension` ohne Wert würde diese Information verlieren. Für die Zählvarianten `(2)`/`(3)`/`(4)` existiert zudem kein SNOMED-CT-Äquivalent, weshalb hier — anders als bei den Kategorien — kein Dual-Coding angeboten wird.
@@ -71,10 +59,10 @@ Für strukturell ähnlich aussehende Angaben verwendet das Modul bewusst drei ve
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md)
-* Refer to this Profile: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md) and [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
-* Examples for this Profile: [Observation/TNM-Klassifikation-Observation-2](Observation-TNM-Klassifikation-Observation-2.md), [Observation/mii-exa-onko-ascending-colon-tnm](Observation-mii-exa-onko-ascending-colon-tnm.md), [Observation/mii-exa-onko-colorectal-tnm](Observation-mii-exa-onko-colorectal-tnm.md), [Observation/mii-exa-onko-cup-tnm-klassifikation](Observation-mii-exa-onko-cup-tnm-klassifikation.md)... Show 14 more, [Observation/mii-exa-onko-kim-klass1](Observation-mii-exa-onko-kim-klass1.md), [Observation/mii-exa-onko-kim-klass2](Observation-mii-exa-onko-kim-klass2.md), [Observation/mii-exa-onko-kim-klass3](Observation-mii-exa-onko-kim-klass3.md), [Observation/mii-exa-onko-tnm-biopsy-cT4cN1cM0](Observation-mii-exa-onko-tnm-biopsy-cT4cN1cM0.md), [Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0](Observation-mii-exa-onko-tnm-bundle-klassifikation-cT2cN3cM0.md), [Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0](Observation-mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0.md), [Observation/mii-exa-onko-tnm-clinical-cT3cN1cM0](Observation-mii-exa-onko-tnm-clinical-cT3cN1cM0.md), [Observation/mii-exa-onko-tnm-klassifikation-TisN0M0](Observation-mii-exa-onko-tnm-klassifikation-TisN0M0.md), [Observation/mii-exa-onko-tnm-klassifikation-uT2a2pN0023i-sncM1](Observation-mii-exa-onko-tnm-klassifikation-uT2a2pN0023i-sncM1.md), [Observation/mii-exa-onko-tnm-post-chemo-ycT2ycN0cM0](Observation-mii-exa-onko-tnm-post-chemo-ycT2ycN0cM0.md), [Observation/mii-exa-onko-tnm-post-surgery-ypT0ypN0cM0](Observation-mii-exa-onko-tnm-post-surgery-ypT0ypN0cM0.md), [Observation/mii-exa-onko-tnm-recurrence-rcT2cN1cM1](Observation-mii-exa-onko-tnm-recurrence-rcT2cN1cM1.md), [Observation/mii-exa-onko-tnm-synth-meldung1-klassifikation](Observation-mii-exa-onko-tnm-synth-meldung1-klassifikation.md) and [Observation/mii-exa-onko-tnm-synth-meldung2-klassifikation](Observation-mii-exa-onko-tnm-synth-meldung2-klassifikation.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Derived from this Profil: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md)
+* Refer to this Profil: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md), [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) and [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md)
+* Examples for this Profil: [Observation/TNM-Klassifikation-Observation-2](Observation-TNM-Klassifikation-Observation-2.md), [Observation/mii-exa-onko-ascending-colon-tnm](Observation-mii-exa-onko-ascending-colon-tnm.md), [Observation/mii-exa-onko-colorectal-tnm](Observation-mii-exa-onko-colorectal-tnm.md), [Observation/mii-exa-onko-cup-tnm-klassifikation](Observation-mii-exa-onko-cup-tnm-klassifikation.md)... Show 14 more, [Observation/mii-exa-onko-kim-klass1](Observation-mii-exa-onko-kim-klass1.md), [Observation/mii-exa-onko-kim-klass2](Observation-mii-exa-onko-kim-klass2.md), [Observation/mii-exa-onko-kim-klass3](Observation-mii-exa-onko-kim-klass3.md), [Observation/mii-exa-onko-tnm-biopsy-cT4cN1cM0](Observation-mii-exa-onko-tnm-biopsy-cT4cN1cM0.md), [Observation/mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0](Observation-mii-exa-onko-tnm-bundle-klassifikation-cT2cN2cM0.md), [Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0](Observation-mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0.md), [Observation/mii-exa-onko-tnm-clinical-cT3cN1cM0](Observation-mii-exa-onko-tnm-clinical-cT3cN1cM0.md), [Observation/mii-exa-onko-tnm-klassifikation-TisN0M0](Observation-mii-exa-onko-tnm-klassifikation-TisN0M0.md), [Observation/mii-exa-onko-tnm-klassifikation-uT2a2pN0023i-sncM1](Observation-mii-exa-onko-tnm-klassifikation-uT2a2pN0023i-sncM1.md), [Observation/mii-exa-onko-tnm-post-chemo-ycT2ycN0cM0](Observation-mii-exa-onko-tnm-post-chemo-ycT2ycN0cM0.md), [Observation/mii-exa-onko-tnm-post-surgery-ypT0ypN0cM0](Observation-mii-exa-onko-tnm-post-surgery-ypT0ypN0cM0.md), [Observation/mii-exa-onko-tnm-recurrence-rcT2cN1cM1](Observation-mii-exa-onko-tnm-recurrence-rcT2cN1cM1.md), [Observation/mii-exa-onko-tnm-synth-meldung1-klassifikation](Observation-mii-exa-onko-tnm-synth-meldung1-klassifikation.md) and [Observation/mii-exa-onko-tnm-synth-meldung2-klassifikation](Observation-mii-exa-onko-tnm-synth-meldung2-klassifikation.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tnm-klassifikation.json)
 
@@ -104,29 +92,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-* [MII PR Onkologie TNM L-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-l-kategorie)](StructureDefinition-mii-pr-onko-tnm-l-kategorie.md)
-* [MII PR Onkologie TNM M-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie)](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md)
-* [MII PR Onkologie TNM m-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-symbol)](StructureDefinition-mii-pr-onko-tnm-m-symbol.md)
-* [MII PR Onkologie TNM N-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md)
-* [MII PR Onkologie TNM T-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie)](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md)
-* [MII PR Onkologie TNM Pn-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-pn-kategorie)](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md)
-* [MII PR Onkologie TNM S-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-s-kategorie)](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md)
-* [MII PR Onkologie TNM V-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-v-kategorie)](StructureDefinition-mii-pr-onko-tnm-v-kategorie.md)
-* [MII PR Onkologie TNM a-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-a-symbol)](StructureDefinition-mii-pr-onko-tnm-a-symbol.md)
-* [MII PR Onkologie TNM r-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-r-symbol)](StructureDefinition-mii-pr-onko-tnm-r-symbol.md)
-* [MII PR Onkologie TNM y-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-y-symbol)](StructureDefinition-mii-pr-onko-tnm-y-symbol.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -148,29 +113,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 1 element(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](StructureDefinition-mii-pr-onko-specimen.md)
-* [MII PR Onkologie TNM L-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-l-kategorie)](StructureDefinition-mii-pr-onko-tnm-l-kategorie.md)
-* [MII PR Onkologie TNM M-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie)](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md)
-* [MII PR Onkologie TNM m-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-symbol)](StructureDefinition-mii-pr-onko-tnm-m-symbol.md)
-* [MII PR Onkologie TNM N-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)](StructureDefinition-mii-pr-onko-tnm-n-kategorie.md)
-* [MII PR Onkologie TNM T-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie)](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md)
-* [MII PR Onkologie TNM Pn-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-pn-kategorie)](StructureDefinition-mii-pr-onko-tnm-pn-kategorie.md)
-* [MII PR Onkologie TNM S-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-s-kategorie)](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md)
-* [MII PR Onkologie TNM V-Kategorie (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-v-kategorie)](StructureDefinition-mii-pr-onko-tnm-v-kategorie.md)
-* [MII PR Onkologie TNM a-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-a-symbol)](StructureDefinition-mii-pr-onko-tnm-a-symbol.md)
-* [MII PR Onkologie TNM r-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-r-symbol)](StructureDefinition-mii-pr-onko-tnm-r-symbol.md)
-* [MII PR Onkologie TNM y-Symbol (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-y-symbol)](StructureDefinition-mii-pr-onko-tnm-y-symbol.md)
 
  
 
@@ -224,6 +166,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -317,7 +260,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   "title" : "MII PR Onkologie TNM-Klassifikation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-17T13:37:18+00:00",
+  "date" : "2026-09-15",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -326,7 +269,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "TNM-Klassifikation: Grouper-Profil für Komponenten der TNM-Klassifikation.",
+  "description" : "TNM classification: grouper profile for the components of the TNM classification.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "TNM-Klassifikation: Grouper-Profil für Komponenten der TNM-Klassifikation."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
