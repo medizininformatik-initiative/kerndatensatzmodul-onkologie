@@ -25,7 +25,7 @@ Title: "MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo)"
 * bodySite.coding[icd-o-3].version = "2019"
 * extension[Feststellungsdatum].valueDateTime = 2026-03-18
 // Verursachung: alkylanzhaltige Chemotherapie (Cyclophosphamid)
-* extension[dueTo].valueReference = Reference(mii-exa-onko-systemische-therapie-medikation1)
+* extension[Ursache].valueReference = Reference(mii-exa-onko-systemische-therapie-medikation1)
 
 // Fall 2: Radiogenes Hämangiosarkom der Thoraxwand nach Strahlentherapie —
 // dueTo verweist auf die Bestrahlungs-Procedure.
@@ -49,4 +49,4 @@ Title: "MII EXA Onkologie Diagnose radiogenes Angiosarkom nach Strahlentherapie 
 * bodySite.coding[icd-o-3].version = "2019"
 * extension[Feststellungsdatum].valueDateTime = 2026-07-01
 // Verursachung: Strahlentherapie im früheren Bestrahlungsfeld
-* extension[dueTo].valueReference = Reference(mii-exa-onko-strahlentherapie-strahlentherapie-1)
+* extension[Ursache].valueReference = Reference(mii-exa-onko-strahlentherapie-strahlentherapie-1)

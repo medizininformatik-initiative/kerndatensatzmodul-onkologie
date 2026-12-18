@@ -80,7 +80,7 @@ Description: "Laparoscopic right hemicolectomy with lymph node dissection"
 Instance: mii-exa-onko-ascending-colon-tnm-t
 InstanceOf: MII_PR_Onko_TNM_T_Kategorie
 Usage: #example
-Title: "TNM T-Kategorie - pT3"
+Title: "TNM T-Kategorie - pT3 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie)
 * status = #final
 * code = $SCT#384625004 "pT category (observable entity)"
@@ -96,7 +96,7 @@ Title: "TNM T-Kategorie - pT3"
 Instance: mii-exa-onko-ascending-colon-tnm-n
 InstanceOf: MII_PR_Onko_TNM_N_Kategorie
 Usage: #example
-Title: "TNM N-Kategorie - pN1"
+Title: "TNM N-Kategorie - pN1 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)
 * status = #final
 * code = $SCT#371494008 "pN category (observable entity)"
@@ -112,7 +112,7 @@ Title: "TNM N-Kategorie - pN1"
 Instance: mii-exa-onko-ascending-colon-tnm-m
 InstanceOf: MII_PR_Onko_TNM_M_Kategorie
 Usage: #example
-Title: "TNM M-Kategorie - cM0"
+Title: "TNM M-Kategorie - cM0 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie)
 * status = #final
 * code = $SCT#399387003 "cM category (observable entity)"
@@ -389,7 +389,6 @@ Description: "Grade 3 peripheral neuropathy caused by oxaliplatin, leading to tr
 * severity.coding.display = "Severe"
 * event.coding.system = "https://www.meddra.org"
 * event.coding.code = #10034620
-* event.coding.display = "Peripheral sensory neuropathy"
 * event.text = "Oxaliplatin-induced peripheral neuropathy, grade 3 (CTCAE v5.0)"
 * suspectEntity.instance = Reference(mii-exa-onko-modification-oxaliplatin-phase1)
 * suspectEntity.causality.assessment.coding.system = "http://terminology.hl7.org/CodeSystem/adverse-event-causality-assess"

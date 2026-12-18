@@ -11,7 +11,7 @@ naming, versions and CRMI metadata are enforced by CI regexes, not by convention
 
 ```bash
 sushi .                                   # compile FSH -> fsh-generated/ (SUSHI 3.21.1 = CI pin)
-./_updatePublisher.sh && ./_genonce.sh    # full IG build -> output/qa.html (publisher.jar into input-cache/)
+scripts/build-local.sh                    # full IG build with the CI pins -> output/qa.html (--sushi-only for FSH)
 node --test scripts/*.test.mjs            # script unit tests (what convention-check.yml runs)
 node scripts/convention-check.mjs         # MII metadata contract; M6 currently fails on the -ballot.1 version
 bash scripts/language-model-check.sh      # EN-default / DE-translation language guard

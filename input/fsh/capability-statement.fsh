@@ -280,10 +280,10 @@ Usage: #definition
 * insert SupportSearchParam(_id, http://hl7.org/fhir/SearchParameter/Resource-id, #token, #SHALL)
 * insert SupportSearchParam(_lastUpdated, http://hl7.org/fhir/SearchParameter/Resource-lastUpdated, #date, #SHALL)
 * insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
-* insert SupportSearchParam(event, http://hl7.org/fhir/SearchParameter/event, #token, #SHALL)
+* insert SupportSearchParam(event, http://hl7.org/fhir/SearchParameter/AdverseEvent-event, #token, #SHALL)
 * insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/AdverseEvent-subject, #reference, #SHALL)
 * insert SupportSearchParam(encounter, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter, #reference, #SHALL)
-* insert SupportSearchParam(seriousness, http://hl7.org/fhir/SearchParameter/seriousness, #token, #SHALL)
+* insert SupportSearchParam(seriousness, http://hl7.org/fhir/SearchParameter/AdverseEvent-seriousness, #token, #SHALL)
 * insert SupportSearchParam(suspectEntity, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-instance, #reference, #SHALL)
 
 // Medication Statement requirements
@@ -297,7 +297,7 @@ Usage: #definition
 * insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
 * insert SupportSearchParam(based-on, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medicationstatement-based-on, #reference, #SHALL)
 * insert SupportSearchParam(part-of, http://hl7.org/fhir/SearchParameter/MedicationStatement-part-of, #reference, #SHALL)
-* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/MedicationStatement-code, #token, #SHALL)
+* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
 * insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/MedicationStatement-subject, #reference, #SHALL)
 * insert SupportSearchParam(date, http://hl7.org/fhir/SearchParameter/clinical-date, #date, #SHALL)
 * insert SupportSearchParam(note, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medicationstatement-note, #token, #SHALL)

@@ -55,7 +55,7 @@ Description: "Logical model of the MII core data set module Oncology. It represe
   * TNMSKategorie 0..1 code "TNM S-Kategorie" "Serumtumormarker."
   * TNMSKategorie ^code = $SCT#399424006 "Serum tumor marker category (observable entity)"
   * UICCStadium 0..1 code "UICC Stadium" "Stadium nach aktuell gültiger TNM-Klassifikation."
-* WeitereKlassifikationen 0..* BackboneElement ""
+* WeitereKlassifikationen 0..* BackboneElement "Weitere Klassifikationen" "Hämatoonkologische und sonstige Klassifikationen, die nicht über TNM abgebildet werden (oBDS Kapitel 9)."
   * WeitereKlassifikationDatum 1..1 date "Hämatoonkologische und sonstige Klassifikationen Datum" "Gibt an, auf welches Datum sich die Klassifikation bezieht."
   * WeitereKlassifikationName 1..1 string "Hämatoonkologische und sonstige Klassifikationen Name" "Name der hämatologischen oder sonstigen Klassifikation. Art der Klassifikation."
   * WeitereKlassifikationEinstufung 1..1 code "Hämatoonkologische und sonstige Klassifikationen Einstufung" "Einstufung gemäß der verwendeten hämatoonkologischen oder sonstigen Klassifikationen."
