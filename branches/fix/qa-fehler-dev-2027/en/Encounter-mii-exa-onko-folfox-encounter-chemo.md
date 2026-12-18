@@ -1,0 +1,36 @@
+# FOLFOX Kontakt Chemotherapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+
+## Example Encounter: FOLFOX Kontakt Chemotherapie
+
+-------
+
+**English**
+
+-------
+
+**status**: Finished
+
+**class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
+
+**subject**: [Hans Schmidt Male, DoB: 1959-03-15 ( https://www.medizininformatik-initiative.de/fhir/sid/patienten#FOLFOX-2024-001)](Patient-mii-exa-onko-folfox-patient.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Encounter",
+  "id" : "mii-exa-onko-folfox-encounter-chemo",
+  "status" : "finished",
+  "class" : {
+    "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+    "code" : "AMB",
+    "display" : "ambulatory"
+  },
+  "subject" : {
+    "reference" : "Patient/mii-exa-onko-folfox-patient"
+  }
+}
+
+```
