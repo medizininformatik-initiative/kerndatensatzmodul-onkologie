@@ -13,4 +13,4 @@ Expression: "value.exists() xor dataAbsentReason.exists()"
 Invariant: onko-ecog-obds-oder-verstorben
 Description: "Der oBDS-ECOG-Code (0-4, U) ist Pflicht; er darf nur fehlen, wenn der LOINC-Wert LA9627-6 'Dead' (ECOG 5, verstorben) angegeben ist, den das oBDS nicht kennt."
 Severity: #error
-Expression: "valueCodeableConcept.exists() implies (valueCodeableConcept.coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or valueCodeableConcept.coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())"
+Expression: "value.ofType(CodeableConcept).exists() implies (value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or value.ofType(CodeableConcept).coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())"

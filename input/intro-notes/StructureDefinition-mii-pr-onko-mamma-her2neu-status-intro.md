@@ -42,6 +42,7 @@ HER2/neu determination is a multi-step process:
 - **Equivocal**: Borderline findings that require retesting
 
 The Molecular Tumor Board module offers more fine-grained profiles for representing the IHC and ISH data points within a molecular pathology findings report.
+
 ---
 
 ### Links to other resources

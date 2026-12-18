@@ -1,18 +1,22 @@
 // CTCAE-v4.03-Beispielinstanzen (beads qst): typische Nebenwirkungen mit
-// MedDRA-Pflichtkodierung (+ deutsches Display via Supplement
-// mii-cs-onko-nebenwirkung-meddra-de), optionaler SNOMED-CT-Zweitkodierung
+// MedDRA-Pflichtkodierung, optionaler SNOMED-CT-Zweitkodierung
 // (via ConceptMap mii-cm-onko-nebenwirkung-meddra-sct) und CTCAE-Grad.
+// Der MedDRA-Term steht in event.text statt in coding.display: das Basis-
+// CodeSystem ist ein display-loses Fragment (MedDRA-Lizenz), der Validator
+// meldet deshalb JEDES Display als Fehler, und Fehler lassen sich über
+// ignoreWarnings.txt nicht unterdrücken. Die deutschen Bezeichnungen liefert
+// das Supplement mii-cs-onko-nebenwirkung-meddra-de.
 
 Instance: mii-exa-onko-nebenwirkung-anaemie-grad3
 InstanceOf: mii-pr-onko-nebenwirkung-adverse-event
 Usage: #example
 Title: "MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3"
-Description: "Anämie CTCAE Grad 3 (MedDRA 10002272, deutsches Display aus dem Supplement) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap."
+Description: "Anämie CTCAE Grad 3 (MedDRA 10002272) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap."
 * actuality = #actual
 * event.coding[meddra].system = "https://www.meddra.org"
 * event.coding[meddra].code = #10002272
 * extension[ctcaeVersion].valueCodeableConcept = $mii-cs-onko-nebenwirkung-ctcae-version#4.03 "CTCAE Version 4.03"
-* event.coding[meddra].display = "Anämie"
+* event.text = "Anämie"
 * event.coding[snomed] = $SCT#271737000 "Anaemia"
 * subject = Reference(PatientKimMusterperson)
 * date = "2021-08-30"
@@ -28,7 +32,7 @@ Description: "Cytokine-Release-Syndrom CTCAE Grad 4 (MedDRA 10052015) unter medi
 * event.coding[meddra].system = "https://www.meddra.org"
 * event.coding[meddra].code = #10052015
 * extension[ctcaeVersion].valueCodeableConcept = $mii-cs-onko-nebenwirkung-ctcae-version#4.03 "CTCAE Version 4.03"
-* event.coding[meddra].display = "Zytokin-Freisetzungs-Syndrom"
+* event.text = "Zytokin-Freisetzungs-Syndrom"
 * event.coding[snomed] = $SCT#891589671000119104 "Cytokine release syndrome"
 * subject = Reference(PatientKimMusterperson)
 * date = "2021-09-02"
@@ -44,7 +48,7 @@ Description: "Rektale Mukositis CTCAE Grad 2 (MedDRA 10063190) nach Strahlenther
 * event.coding[meddra].system = "https://www.meddra.org"
 * event.coding[meddra].code = #10063190
 * extension[ctcaeVersion].valueCodeableConcept = $mii-cs-onko-nebenwirkung-ctcae-version#4.03 "CTCAE Version 4.03"
-* event.coding[meddra].display = "Rektale Mukositis"
+* event.text = "Rektale Mukositis"
 * subject = Reference(PatientKimMusterperson)
 * date = "2021-09-10"
 * seriousness.coding = $mii-cs-onko-nebenwirkung-ctcae-grad#2 "moderat"

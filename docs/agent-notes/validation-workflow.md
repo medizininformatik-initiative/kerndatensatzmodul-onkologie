@@ -19,8 +19,7 @@ with the move to template v1.0.0. The .NET QC job is configured upstream to alwa
 
 ```bash
 sushi .                       # FSH errors
-./_updatePublisher.sh         # once: publisher.jar into input-cache/
-./_genonce.sh                 # full build; QA report in output/qa.html (0 errors is the goal)
+scripts/build-local.sh        # full build with the CI pins; QA report in output/qa.html (0 errors is the goal)
 bash .claude/scripts/qa_filter.sh [qa-eslintcompact.txt]   # dev preview errors minus known SU-TermServ families
 ```
 

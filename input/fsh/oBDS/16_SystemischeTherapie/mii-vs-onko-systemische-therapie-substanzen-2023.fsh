@@ -269,7 +269,6 @@ Description: "ATC codes for substances of systemic therapy, validated against AT
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX09 "Mogamulizumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L03AA03 "Molgramostim"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX24 "Teclistamab"
-* include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX25 "Mosunetuzumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FB02 "Moxetumomab pasudotox"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L04AA02 "Muromonab-CD3"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L04AA06 "Mycophenolsäure"

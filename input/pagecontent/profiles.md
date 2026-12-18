@@ -14,7 +14,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <style>
 .onko-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;margin:1em 0}
 .onko-map .grp{border:1px solid #b9c4d0;border-radius:8px;padding:10px 12px;background:#fafcfe}
-.onko-map .grp h5{margin:0 0 8px 0;font-size:0.95em;color:#20456b}
+.onko-map .grp h4{margin:0 0 8px 0;font-size:0.95em;color:#20456b}
 .onko-sec{border:2px solid #4a7ab5;border-radius:10px;padding:12px 14px 6px 14px;margin:1em 0;background:#f4f8fc}
 .onko-sec.organ{border-color:#c98a2b;background:#fdf8f0}
 .onko-sec>.sec-title{font-weight:bold;font-size:1.0em;color:#20456b;margin:0 0 6px 0}
@@ -28,12 +28,12 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 </style>
 <div class="onko-sec"><div class="sec-title">oBDS base dataset</div>
 <div class="onko-map">
-<div class="grp"><h5>Diagnosis (oBDS 5)</h5>
+<div class="grp"><h4>Diagnosis (oBDS 5)</h4>
 <a class="chip" style="background:#FFF3A3" href="StructureDefinition-mii-pr-onko-diagnose-primaertumor.html" title="Condition">Diagnose Primärtumor</a>
 <a class="chip" style="background:#FFF3A3" href="StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.html" title="Condition">Frühere Tumorerkrankung</a>
 <a class="chip" style="background:#EDEDED" href="StructureDefinition-mii-pr-onko-liste-evidenz-erstdiagnose.html" title="List">Evidenz Erstdiagnose</a>
 </div>
-<div class="grp"><h5>Histology &amp; Pathology (oBDS 6)</h5>
+<div class="grp"><h4>Histology &amp; Pathology (oBDS 6)</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-histologie-icdo3.html" title="Observation">Histologie ICD-O-3</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-grading.html" title="Observation">Grading</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-tumorgroesse.html" title="Observation">Tumorgröße</a>
@@ -44,7 +44,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.html" title="Observation">Sentinel untersucht</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-anzahl-befallene-sentinel-lymphknoten.html" title="Observation">Sentinel befallen</a>
 </div>
-<div class="grp"><h5>TNM &amp; Staging (oBDS 8–12)</h5>
+<div class="grp"><h4>TNM &amp; Staging (oBDS 8–12)</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-tnm-klassifikation.html" title="Observation">TNM-Klassifikation</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.html" title="Observation">TNM synthetisiert</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-tnm-t-kategorie.html" title="Observation">T</a>
@@ -65,7 +65,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.html" title="Observation">Karnofsky</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-asa-klassifikation.html" title="Observation">ASA</a>
 </div>
-<div class="grp"><h5>Therapy (oBDS 13–16)</h5>
+<div class="grp"><h4>Therapy (oBDS 13–16)</h4>
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-operation.html" title="Procedure">Operation</a>
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-strahlentherapie.html" title="Procedure">Strahlentherapie</a>
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.html" title="Procedure">Bestrahlung</a>
@@ -74,7 +74,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#F8D8F0" href="StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html" title="MedicationStatement">Medikation</a>
 <a class="chip" style="background:#F5C6C6" href="StructureDefinition-mii-pr-onko-nebenwirkung-adverse-event.html" title="AdverseEvent">Nebenwirkung</a>
 </div>
-<div class="grp"><h5>Follow-up, Conference &amp; Closure (oBDS 17–20)</h5>
+<div class="grp"><h4>Follow-up, Conference &amp; Closure (oBDS 17–20)</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-verlauf.html" title="Observation">Verlauf</a>
 <a class="chip" style="background:#E0E0FA" href="StructureDefinition-mii-pr-onko-tumorkonferenz.html" title="CarePlan">Tumorkonferenz</a>
 <a class="chip" style="background:#E0E0FA" href="StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html" title="RequestGroup">Empf. Kombinationstherapie</a>
@@ -82,7 +82,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#E4F7E4" href="StructureDefinition-mii-pr-onko-therapieempfehlung-operation.html" title="ServiceRequest">Empf. Operation</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-tod.html" title="Observation">Tod</a>
 </div>
-<div class="grp"><h5>Genetics &amp; Studies (oBDS 23–24)</h5>
+<div class="grp"><h4>Genetics &amp; Studies (oBDS 23–24)</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-genetische-variante.html" title="Observation">Genetische Variante</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-studienteilnahme.html" title="Observation">Studienteilnahme</a>
 </div>
@@ -90,7 +90,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 </div>
 <div class="onko-sec organ"><div class="sec-title">Organ-specific modules</div>
 <div class="onko-map">
-<div class="grp"><h5>Breast</h5>
+<div class="grp"><h4>Breast</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.html" title="Observation">Estrogen-Rezeptor</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-progesteron.html" title="Observation">Progesteron-Rezeptor</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-mamma-her2neu-status.html" title="Observation">HER2/neu</a>
@@ -99,7 +99,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-mamma-operation.html" title="Procedure">Mamma-OP</a>
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-mamma-sozialdienst.html" title="Procedure">Sozialdienst</a>
 </div>
-<div class="grp"><h5>Prostate</h5>
+<div class="grp"><h4>Prostate</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-prostate-psa.html" title="Observation">PSA</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-prostate-gleason-patterns.html" title="Observation">Gleason Patterns</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-prostate-gleason-score-gesamt.html" title="Observation">Gleason Score</a>
@@ -110,7 +110,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-prostate-clavien-dindo.html" title="Observation">Clavien-Dindo</a>
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-prostata-operation.html" title="Procedure">Prostata-OP</a>
 </div>
-<div class="grp"><h5>Colorectal</h5>
+<div class="grp"><h4>Colorectal</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html" title="Observation">Abstand Anokutanlinie</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-krk-abstand-aboral.html" title="Observation">Abstand aboral</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html" title="Observation">CRM/Resektionsebene</a>
@@ -120,7 +120,7 @@ Each box links directly to the profile page; colors by FHIR resource type, group
 <a class="chip" style="background:#C9C9F5" href="StructureDefinition-mii-pr-onko-krk-stoma-markierung.html" title="Procedure">Stoma-Markierung</a>
 <a class="chip" style="background:#BDEDED" href="StructureDefinition-mii-pr-onko-krk-specimen.html" title="Specimen">KRK-Specimen</a>
 </div>
-<div class="grp"><h5>Melanoma</h5>
+<div class="grp"><h4>Melanoma</h4>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-melanom-breslow-tiefe.html" title="Observation">Breslow-Tiefe</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-melanom-ulzeration.html" title="Observation">Ulzeration</a>
 <a class="chip" style="background:#CDEFC0" href="StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand.html" title="Observation">Sicherheitsabstand</a>

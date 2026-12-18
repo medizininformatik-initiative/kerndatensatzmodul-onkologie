@@ -124,7 +124,7 @@ ORGAN_GRUPPEN = [
 CSS = '''<style>
 .onko-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;margin:1em 0}
 .onko-map .grp{border:1px solid #b9c4d0;border-radius:8px;padding:10px 12px;background:#fafcfe}
-.onko-map .grp h5{margin:0 0 8px 0;font-size:0.95em;color:#20456b}
+.onko-map .grp h4{margin:0 0 8px 0;font-size:0.95em;color:#20456b}
 .onko-sec{border:2px solid #4a7ab5;border-radius:10px;padding:12px 14px 6px 14px;margin:1em 0;background:#f4f8fc}
 .onko-sec.organ{border-color:#c98a2b;background:#fdf8f0}
 .onko-sec>.sec-title{font-weight:bold;font-size:1.0em;color:#20456b;margin:0 0 6px 0}
@@ -151,7 +151,7 @@ def _grid(groups, lang, ids):
     out = ['<div class="onko-map">']
     for de_t, en_t, items in groups:
         title = de_t if lang == 'de' else en_t
-        out.append(f'<div class="grp"><h5>{html.escape(title)}</h5>')
+        out.append(f'<div class="grp"><h4>{html.escape(title)}</h4>')
         for label, pid in items:
             c = COLORS.get(ids[pid], '#EDEDED')
             out.append(

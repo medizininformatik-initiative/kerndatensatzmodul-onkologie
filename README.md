@@ -57,9 +57,7 @@ gen_uml
 
 #### IG Publisher
 
-At first, the latest version of the publisher needs to be downloaded. You can either use the script from the repository (`_updatePublisher.sh`) or use the version shipped with the container itself (`../_updatePublisher.sh`).
-
-The IG Publisher is started using the script `_genonce.sh`. This first internally calls sushi and generates the pages using the pre-installed tool _Jekyll_. The generated HTML files are placed in the `output/` folder.
+The IG Publisher is started with `scripts/build-local.sh`. The script downloads the IG Publisher and SUSHI versions pinned in CI, verifies the publisher checksum, runs SUSHI and generates the pages using the pre-installed tool _Jekyll_. The HL7 stock scripts (`_genonce.sh`, `_updatePublisher.sh`) are no longer part of the repository: the IG Publisher reports committed scripts in the repository root as an error. The generated HTML files are placed in the `output/` folder.
 
 #### Website
 
