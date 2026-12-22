@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Library xmlns="http://hl7.org/fhir">
+  <id value="mii-lib-onko-synthesize-tnm"/>
+  <meta>
+    <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+      <valueCode value="CC-BY-4.0"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.onkologie"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2027.0.0-ballot.1"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"/>
+      </extension>
+    </extension>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablelibrary"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablelibrary"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+<tr>
+
+
+<th scope="row" class="row-header">Title</th>
+
+
+
+<td class="content-container">MII Onkologie TNM-Synthese Algorithmus</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Version</th>
+
+
+
+<td class="content-container">2027.0.0-ballot.1</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Approval Date</th>
+
+
+
+<td class="content-container">2026-09-15</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Jurisdiction</th>
+
+
+
+<td class="content-container">
+    Germany
+
+
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Topic</th>
+
+
+
+<td class="content-container">
+    <a href="https://ncit.nci.nih.gov/ncitbrowser/pages/home.jsf">http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl</a>#C3262
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Steward (Publisher)</th>
+
+
+
+<td class="content-container">Medizininformatik Initiative</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Steward Contact</th>
+
+
+
+<td class="content-container">Medizininformatik Initiative</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Editor</th>
+
+
+
+<td class="content-container">Taskforce Core Data Set</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Reviewer</th>
+
+
+
+<td class="content-container">Interoperability Working Group</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Reviewer</th>
+
+
+
+<td class="content-container">National Steering Committee</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Endorsed By</th>
+
+
+
+<td class="content-container">Interoperability Working Group</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Endorsed By</th>
+
+
+
+<td class="content-container">National Steering Committee</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container"><div><p>Deterministic algorithm for synthesizing a TNM classification from several report-related source classifications. Implements the UICC General Rules according to the Manual der Krebsregistrierung, chapter 6 (Stegmaier 2019). Three phases: primary (no y/r), post-neoadjuvant (y), recurrence (r). Symbols are read from hasMember (mii-pr-onko-tnm-{y,r,a,m}-symbol). Pre-therapeutic is intentionally NOT a phase: it cannot be derived from TNM data (biopsies can yield a pTNM) and belongs in the workflow context (Tumorkonferenz.category=praeth).</p>
+</div></td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">
+    <a href="http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html">http://terminology.hl7.org/CodeSystem/library-type</a>#logic-library
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="parameters"> </a>Parameters</th>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Parameter</th>
+
+
+
+<td class="content-container">None</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="related-artifacts"> </a>Citations and References</th>
+
+
+</tr>
+
+
+<tr>
+  
+  
+
+<th scope="row" class="row-header">Documentation</th>
+
+
+  
+  
+  
+  
+  
+  <td class="content-container">
+    
+    
+    
+    <em>Content URL</em>: <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/blob/main/.claude/scripts/synthesize_tnm/README.md">https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/blob/main/.claude/scripts/synthesize_tnm/README.md</a>
+    
+    
+    
+    
+    
+    
+  </td>
+</tr>
+
+<tr>
+  
+  
+  
+  
+  
+
+<th scope="row" class="row-header">Dependency</th>
+
+
+  
+  
+  <td class="content-container">
+    
+    
+    
+    <em>Citation</em>: <div><p>Stegmaier C, Hentschel S, Hofstädter F, Katalinic A, Tillack A, Klinkhammer-Schalke M (Hg.). Das Manual der Krebsregistrierung. W. Zuckschwerdt Verlag, München. 2019. ISBN 978-3-86371-165-8. Kap. 6 'Datenzusammenführung, -speicherung und Best-of-Prozess'.</p>
+</div>
+    
+    
+    
+    
+    
+    
+    
+  </td>
+</tr>
+
+<tr>
+  
+  
+  
+  
+  
+
+<th scope="row" class="row-header">Dependency</th>
+
+
+  
+  
+  <td class="content-container">
+    
+    
+    
+    <em>Citation</em>: <div><p>Brierley JD, Gospodarowicz MK, Wittekind C (Hg.). TNM Classification of Malignant Tumours, 8th Edition. Wiley-Blackwell, Oxford. 2017. ISBN 978-1-119-26357-9.</p>
+</div>
+    
+    
+    
+    
+    
+    
+    
+  </td>
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
+    <valueCode value="shareable"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
+    <valueCode value="publishable"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
+        <code value="package"/>
+        <display value="Package"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Library/mii-lib-onko-synthesize-tnm"/>
+  <version value="2027.0.0-ballot.1"/>
+  <name value="MIIOnkoSynthesizeTNM"/>
+  <title value="MII Onkologie TNM-Synthese Algorithmus"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <type>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/library-type"/>
+      <code value="logic-library"/>
+    </coding>
+  </type>
+  <date value="2026-09-15"/>
+  <publisher value="Medizininformatik Initiative"/>
+  <contact>
+    <name value="Medizininformatik Initiative"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/"/>
+    </telecom>
+  </contact>
+  <description value="Deterministic algorithm for synthesizing a TNM classification from several report-related source classifications. Implements the UICC General Rules according to the Manual der Krebsregistrierung, chapter 6 (Stegmaier 2019). Three phases: primary (no y/r), post-neoadjuvant (y), recurrence (r). Symbols are read from hasMember (mii-pr-onko-tnm-{y,r,a,m}-symbol). Pre-therapeutic is intentionally NOT a phase: it cannot be derived from TNM data (biopsies can yield a pTNM) and belongs in the workflow context (Tumorkonferenz.category=praeth)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <approvalDate value="2026-09-15"/>
+  <topic>
+    <coding>
+      <system value="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"/>
+      <code value="C3262"/>
+    </coding>
+  </topic>
+  <author>
+    <telecom>
+      <system value="email"/>
+      <value value="thomas.debertshaeuser@charite.de"/>
+    </telecom>
+  </author>
+  <editor>
+    <name value="Taskforce Core Data Set"/>
+  </editor>
+  <reviewer>
+    <name value="Interoperability Working Group"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
+    </telecom>
+  </reviewer>
+  <reviewer>
+    <name value="National Steering Committee"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
+    </telecom>
+  </reviewer>
+  <endorser>
+    <name value="Interoperability Working Group"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
+    </telecom>
+  </endorser>
+  <endorser>
+    <name value="National Steering Committee"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
+    </telecom>
+  </endorser>
+  <relatedArtifact>
+    <type value="documentation"/>
+    <label value="README mit Algorithmus-Doku, ETL-Integration und Performance-Notes"/>
+    <url value="https://github.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/blob/main/.claude/scripts/synthesize_tnm/README.md"/>
+  </relatedArtifact>
+  <relatedArtifact>
+    <type value="depends-on"/>
+    <label value="UICC General Rules / Best-of-Prozess"/>
+    <citation value="Stegmaier C, Hentschel S, Hofstädter F, Katalinic A, Tillack A, Klinkhammer-Schalke M (Hg.). Das Manual der Krebsregistrierung. W. Zuckschwerdt Verlag, München. 2019. ISBN 978-3-86371-165-8. Kap. 6 'Datenzusammenführung, -speicherung und Best-of-Prozess'."/>
+  </relatedArtifact>
+  <relatedArtifact>
+    <type value="depends-on"/>
+    <label value="UICC TNM 8th Edition"/>
+    <citation value="Brierley JD, Gospodarowicz MK, Wittekind C (Hg.). TNM Classification of Malignant Tumours, 8th Edition. Wiley-Blackwell, Oxford. 2017. ISBN 978-1-119-26357-9."/>
+  </relatedArtifact>
+</Library>
