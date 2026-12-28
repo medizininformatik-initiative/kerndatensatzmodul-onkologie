@@ -72,7 +72,7 @@ Bei komplexen Tumoroperationen, wo die Hierarchie nicht eindeutig ist:
 
 #### Visualisierung am Beispiel Kim Musterperson
 
-<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/MII_Onko_MultiPartSurgery_Example/MII_Onko_MultiPartSurgery_Example.png" alt="Multi-Part Surgery Example: Kim Musterperson">  
+<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/MII_Onko_MultiPartSurgery_Example/MII_Onko_MultiPartSurgery_Example.png" alt="Multi-Part Surgery Example: Kim Musterperson">  
 
 
 ### Extensions

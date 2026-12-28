@@ -4,7 +4,7 @@ Usage: #example
 Title: "MII CM Onkologie Fernmetastasen SNOMED Mapping"
 Description: "Mapping of the oBDS codes for the site of distant metastases to SNOMED CT."
 * insert OnkoCRMIConceptMap
-* date = "2026-12-28"
+* date = "2026-12-29"
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-fernmetastasen-sct"
 * name = "MII_CM_Onko_Fernmetastasen_SCT"					
