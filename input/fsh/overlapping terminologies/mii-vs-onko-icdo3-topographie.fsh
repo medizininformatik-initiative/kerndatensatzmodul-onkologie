@@ -10,10 +10,11 @@ Description: "Codes for the topography of a neoplasm according to ICD-O-3, indep
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-// UNION beider Revisionen (Erste Revision 2014 + Zweite Revision 2019), jeweils
-// versions-gepinnt: Bestandsdaten (2014-codiert, inkl. der in 3.2 gestrichenen
+// UNION aller drei Ausgaben (Erstausgabe 2003 + Erste Revision 2014 + Zweite
+// Revision 2019; oBDS ICD_O_Version 31/32/33), jeweils versions-gepinnt: Bestandsdaten (2014-codiert, inkl. der in 3.2 gestrichenen
 // Codes wie GIST 8936/1) UND aktuelle Daten validieren gegen dieses Binding.
 // Revisionsscharfe Pruefung: mii-vs-onko-icdo3-topographie-2014/-2019;
 // Migration: mii-cm-onko-icdo3-transitions-2019. Hintergrund: beads dq9/14w.30.
+* include codes from system http://terminology.hl7.org/CodeSystem/icd-o-3|2003 where concept descendent-of #T
 * include codes from system http://terminology.hl7.org/CodeSystem/icd-o-3|2014 where concept descendent-of #T
 * include codes from system http://terminology.hl7.org/CodeSystem/icd-o-3|2019 where concept descendent-of #T

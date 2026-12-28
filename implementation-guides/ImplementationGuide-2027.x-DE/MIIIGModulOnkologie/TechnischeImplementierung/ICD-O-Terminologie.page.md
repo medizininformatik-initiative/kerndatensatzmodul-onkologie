@@ -85,9 +85,10 @@ kanonischen URL (`http://terminology.hl7.org/CodeSystem/icd-o-3`, Versionen
    Pflichtfeld, und versionslose `$validate-code`-Aufrufe haben sich auf dem
    Terminologieserver als fragil erwiesen.
 
-Das Binding der Profile zeigt auf die **Union-ValueSets** beider Revisionen:
-Bestandsdaten der Ersten Revision (einschließlich der in 3.2 gestrichenen
-Codes) und aktuelle Daten validieren damit gleichermaßen. Für revisionsscharfe
+Das Binding der Profile zeigt auf die **Union-ValueSets** aller drei Ausgaben
+(2003, 2014, 2019): Bestandsdaten der Erstausgabe und der Ersten Revision
+(einschließlich der in 3.2 gestrichenen Codes) und aktuelle Daten validieren
+damit gleichermaßen. Für revisionsscharfe
 Prüfungen (Data Quality, ETL) stehen die Jahres-ValueSets bereit.
 
 #### Bekannte Abweichung: `8153/1` Gastrinom o.n.A.
@@ -120,8 +121,8 @@ abbilden (Tabelle oben) und das Supplement mitladen, sonst fehlen die Displays.
 
 | Artefakt | Inhalt | Zweck |
 |---|---|---|
-| `mii-vs-onko-icdo3-morphologie` | Morphologie, Union 2014 + 2019 | Profil-Binding (tolerant für Bestands- und Neudaten) |
-| `mii-vs-onko-icdo3-topographie` | Topographie, Union 2014 + 2019 | Profil-Binding |
+| `mii-vs-onko-icdo3-morphologie` | Morphologie, Union 2003 + 2014 + 2019 | Profil-Binding (tolerant für Bestands- und Neudaten) |
+| `mii-vs-onko-icdo3-topographie` | Topographie, Union 2003 + 2014 + 2019 | Profil-Binding |
 | `mii-vs-onko-icdo3-morphologie-2014` / `-2019` | Morphologie, revisionsscharf | DQ-Prüfung, ETL, Auswertung je Datenbestand |
 | `mii-vs-onko-icdo3-topographie-2014` / `-2019` | Topographie, revisionsscharf | DQ-Prüfung, ETL |
 | `mii-cm-onko-icdo3-transitions-2019` | 57 Morphologie-Umsteiger 3.1 → 3.2 | Migration von Bestandsdaten |

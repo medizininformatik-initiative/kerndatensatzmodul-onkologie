@@ -5,7 +5,7 @@ RuleSet: Version
 RuleSet: PR_CS_VS_Version
 * ^version = "2027.0.0"
 // Same value as `date` in sushi-config.yaml; bump both together.
-* ^date = "2026-12-28"
+* ^date = "2026-12-29"
 
 RuleSet: MetaProfile(canonical)
 * meta.profile[+] = "{canonical}|2027.0.0"

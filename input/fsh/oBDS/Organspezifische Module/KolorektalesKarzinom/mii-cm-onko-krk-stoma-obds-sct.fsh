@@ -6,7 +6,7 @@ Description: "Mapping of the oBDS codes for the preoperative stoma marking to SN
 * insert Translation(description, de-DE, [[Mapping der oBDS-Codes für die präoperative Stoma-Anzeichnung zu SNOMED CT.]])
 * insert OnkoCRMIConceptMap
 * name = "MII_CM_Onko_KRK_Stoma_oBDS_SCT"
-* date = "2026-12-28"
+* date = "2026-12-29"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true
