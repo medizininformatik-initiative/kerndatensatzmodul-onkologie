@@ -72,6 +72,12 @@
 #            vars.ZTS_PACKAGES. A no-op without ZTS-only dependencies. See
 #            docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
 #
+# Snapshots: dependencies whose StructureDefinitions ship without a snapshot
+#            (ISiK) get one from Gefyra/fhir-pkg-tool before SUSHI runs, as in
+#            the validation and release workflows. vars.ENABLE_SNAPSHOT_DEPENDENCIES
+#            = 'false' skips it. See docs/workflows.md § Dependencies without
+#            snapshots (#40).
+#
 # Fixed versions: every Action is pinned to a commit SHA (# vX.Y.Z); the
 #            IG Publisher jar, SUSHI and Jekyll are pinned in the `env:` block
 #            below under the SAME names go-publish.yml and module-release.yml
@@ -248,6 +254,26 @@ jobs:
             cp -R "${store}/packages/${spec}" "${HOME}/.fhir/packages/${spec}"
             echo "Pre-installed ${spec} from the fhir-package-store."
           done
+
+      # Some dependency packages ship differential-only StructureDefinitions
+      # (de.gematik.isik#6.0.0: none of its 178), and SUSHI cannot derive from
+      # a parent without a snapshot. Gefyra/fhir-pkg-tool installs the
+      # dependencies of sushi-config.yaml and writes the missing snapshots into
+      # the package cache; packages that carry snapshots are left as they are.
+      # Same tool and pin as the validation and release workflows, so preview,
+      # validation and release build against the same snapshots (#40), unless
+      # package-cache-repository loads packages that already carry snapshots:
+      # the tool leaves those unchanged. It runs
+      # after the ZTS and pre-install steps, whose packages the registry cannot
+      # serve. cache: 'false' — the package cache holds ZTS packages, which
+      # must never be cached (docs/workflows.md § FHIR packages from the
+      # BfArM ZTS). vars.ENABLE_SNAPSHOT_DEPENDENCIES = 'false' skips the step.
+      - name: Install dependencies and generate missing snapshots
+        if: ${{ vars.ENABLE_SNAPSHOT_DEPENDENCIES != 'false' }}
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        with:
+          sushi-deps-file: sushi-config.yaml
+          cache: 'false'
 
       - name: SUSHI compile and decide build mode
         id: build
@@ -663,7 +689,18 @@ jobs:
             exit 0
           fi
           git commit -m "chore: preview ${BRANCH}"
-          git push origin gh-pages
+          # The gh-pages-writes group serializes the writers that share it, but
+          # not every writer is in it: on the template repo release-demo.yml
+          # runs in its own lane, and the merge of a release PR starts a preview
+          # of main and the release demo at the same time. The preview writes
+          # only branches/<branch>/, so a rebase onto the other push cannot
+          # conflict: retry with a rebase pull, bounded, as release-demo.yml does.
+          for attempt in 1 2 3 4 5; do
+            if git push origin gh-pages; then break; fi
+            [ "$attempt" = "5" ] && { echo "::error::gh-pages push failed after 5 attempts"; exit 1; }
+            git pull --rebase origin gh-pages
+            sleep $(( attempt * 5 ))
+          done
 
       - name: Preview URL
         if: ${{ steps.build.outputs.mode == 'full' && github.ref_name != 'main' && github.ref_name != 'gh-pages' }}

@@ -66,6 +66,12 @@
 #            vars.ZTS_PACKAGES. A no-op without ZTS-only dependencies. See
 #            docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
 #
+# Snapshots: dependencies whose StructureDefinitions ship without a snapshot
+#            (ISiK) get one from Gefyra/fhir-pkg-tool before SUSHI runs, as in
+#            the reusable validation workflows. vars.ENABLE_SNAPSHOT_DEPENDENCIES
+#            = 'false' skips it. See docs/workflows.md § Dependencies without
+#            snapshots (#40).
+#
 # Fixed versions: every action is pinned to a commit SHA; the IG
 #   Publisher jar, SUSHI, Jekyll, the nginx image, and the kerndatensatz-meta
 #   ref are pinned by exact version + SHA-256/commit — identical to
@@ -265,6 +271,25 @@ jobs:
             cp -R "${store}/packages/${spec}" "${HOME}/.fhir/packages/${spec}"
             echo "Pre-installed ${spec} from the fhir-package-store."
           done
+
+      # Some dependency packages ship differential-only StructureDefinitions
+      # (de.gematik.isik#6.0.0: none of its 178), and SUSHI cannot derive from
+      # a parent without a snapshot. Gefyra/fhir-pkg-tool installs the
+      # dependencies of sushi-config.yaml and writes the missing snapshots into
+      # the package cache; packages that carry snapshots are left as they are.
+      # Same tool and pin as ci_java_validation.yml / ci_dotnet_validation.yml,
+      # so this build prepares its dependencies like validation does — without
+      # it a module validates green and only fails here (#40). It runs after
+      # the ZTS and pre-install steps, whose packages the registry cannot
+      # serve. cache: 'false' — the package cache holds ZTS packages, which
+      # must never be cached (docs/workflows.md § FHIR packages from the
+      # BfArM ZTS). vars.ENABLE_SNAPSHOT_DEPENDENCIES = 'false' skips the step.
+      - name: Install dependencies and generate missing snapshots
+        if: ${{ vars.ENABLE_SNAPSHOT_DEPENDENCIES != 'false' }}
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        with:
+          sushi-deps-file: sushi-config.yaml
+          cache: 'false'
 
       - name: Select terminology server (SU-TermServ if cert present, else HL7)
         id: terminology
