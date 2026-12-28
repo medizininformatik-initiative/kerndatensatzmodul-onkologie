@@ -1,9 +1,9 @@
 MII_IG_Onko_DE : Validation Results
 =========================================
 
-err = 0, warn = 2790, info = 24949, broken links = 0
-IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
-Generated Mon Dec 28 22:28:19 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-onko)
+err = 0, warn = 2803, info = 24952, broken links = 0
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Mon Dec 28 22:52:25 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-onko)
  Build Errors : 0 / 237 / 0
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/AdverseEvent-mii-exa-onko-nebenwirkung-anaemie-grad3 : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/AdverseEvent-mii-exa-onko-nebenwirkung-crs-grad4 : 0 / 0 / 1
@@ -11,7 +11,7 @@ Generated Mon Dec 28 22:28:19 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/AdverseEvent-mii-exa-onko-oxaliplatin-neuropathy : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/AdverseEvent-mii-pr-onko-nebenwirkung-0 : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/AdverseEvent-mii-pr-onko-nebenwirkung-text : 0 / 1 / 1
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Bundle-mii-exa-onko-cup-bundle : 0 / 8 / 17
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Bundle-mii-exa-onko-cup-bundle : 0 / 9 / 17
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Bundle-mii-exa-onko-folfox-workflow-bundle : 0 / 26 / 56
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Bundle-mii-exa-onko-kim-musterperson-synthesized : 0 / 26 / 60
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Bundle-mii-exa-onko-krk-bundle : 0 / 9 / 29
@@ -60,7 +60,7 @@ Generated Mon Dec 28 22:28:19 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-nebenwirkung-meddra-de : 0 / 4 / 2684
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-operation-komplikation : 0 / 3 / 31
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-operation-urgency : 0 / 3 / 31
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-primaertumor-diagnosesicherung : 0 / 3 / 31
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-primaertumor-diagnosesicherung : 0 / 5 / 33
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-prostata-postsurgical-complications : 0 / 3 / 31
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-residualstatus : 0 / 3 / 31
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/CodeSystem-mii-cs-onko-seitenlokalisation : 0 / 3 / 31
@@ -104,7 +104,7 @@ Generated Mon Dec 28 22:28:19 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-icdo3-transitions-2019 : 0 / 6 / 26
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-intention-sct : 0 / 5 / 24
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-krk-stoma-obds-sct : 0 / 7 / 25
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-nebenwirkung-meddra-sct : 0 / 8 / 25
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-nebenwirkung-meddra-sct : 0 / 9 / 27
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-nebenwirkung-sct : 0 / 4 / 24
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-operation-komplikation-sct : 0 / 87 / 24
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/ConceptMap-mii-cm-onko-primaertumor-diagnosesicherung-sct : 0 / 6 / 25
@@ -133,15 +133,15 @@ Generated Mon Dec 28 22:28:19 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-PatientKimMusterperson-PrimaryDiagnosis-2 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-ascending-colon-cancer-diagnosis : 0 / 1 / 3
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-colorectal-cancer-diagnosis : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose : 0 / 2 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose-aufgeloest : 0 / 2 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-aml-transformation : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-angiosarkom-nach-radiatio : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-mds : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-benigne : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-maligne-transformation : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-taml-nach-chemo : 0 / 1 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose : 0 / 3 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose-aufgeloest : 0 / 3 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose : 0 / 1 / 4
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-aml-transformation : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-angiosarkom-nach-radiatio : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-mds : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-benigne : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-maligne-transformation : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-diagnose-taml-nach-chemo : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-fruehere-tumorerkrankung-cervix : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-fruehere-tumorerkrankung-freetext : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-onkologie/kerndatensatzmodul-onkologie/fsh-generated/resources/Condition-mii-exa-onko-fruehere-tumorerkrankung-mamma : 0 / 0 / 2
@@ -920,6 +920,7 @@ WARNING: AdverseEvent/mii-pr-onko-nebenwirkung-text: AdverseEvent: Constraint fa
 
 == fsh-generated/resources/Bundle-mii-exa-onko-cup-bundle.json ==
 WARNING: Bundle/mii-exa-onko-cup-bundle: Bundle.entry[1].resource/*Condition/mii-exa-onko-cup-diagnose*/.identifier[0].system: No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/sid/tumor-id'
+WARNING: Bundle/mii-exa-onko-cup-bundle: Bundle.entry[1].resource/*Condition/mii-exa-onko-cup-diagnose*/.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Bundle/mii-exa-onko-cup-bundle: Bundle.entry[1].resource/*Condition/mii-exa-onko-cup-diagnose*/.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C80.0 for language(s) 'en'. The display is 'Bösartige Neubildung, primäre Lokalisation unbekannt, so bezeichnet' which is a valid display for the default language
 WARNING: Bundle/mii-exa-onko-cup-bundle: Bundle.entry[1].resource/*Condition/mii-exa-onko-cup-diagnose*/.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C80.0 for language(s) 'en'. The display is 'Bösartige Neubildung, primäre Lokalisation unbekannt, so bezeichnet' which is a valid display for the default language
 WARNING: Bundle/mii-exa-onko-cup-bundle: Bundle.entry[2].resource/*Observation/mii-exa-onko-cup-tnm-t-cTX*/: Best Practice Recommendation: In general, all observations should have a performer
@@ -4683,6 +4684,10 @@ INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.e
 WARNING: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.meta.extension[1].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko'
 INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.extension[3].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.property[2].uri: No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/concept-properties#replaced-by'
+INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem: Resource is not deprecated, but the description mentions deprecated - check whether it should be deprecated
+WARNING: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.property[2]: The base property uri 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/concept-properties' is not known for the property 'replaced-by', so the property values can not be validated fully
+INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.property[2]: The type of property 'code' is 'code', but no ValueSet information was found, so the codes will be validated as internal codes
 INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung: CodeSystem.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5898,6 +5903,7 @@ INFORMATION: Resource: The resource ConceptMap/mii-cm-onko-krk-stoma-obds-sct co
 INFORMATION: ConceptMap.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableconceptmap to 3.0.0-ballot
 INFORMATION: ConceptMap.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableconceptmap to 3.0.0-ballot
 INFORMATION: ConceptMap.sourceScope[x]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-nebenwirkung-art to 2027.0.0
+INFORMATION: ConceptMap.group[0].source: Pinned the version of https://www.meddra.org to 2027.0.0
 INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableconceptmap|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableconceptmap|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableconceptmap|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5920,6 +5926,7 @@ INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.extensio
 INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.extension[10]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableconceptmap|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableconceptmap|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap: Constraint failed: pcm-1: 'A production (active and not experimental) concept map SHOULD specify version, publisher, copyright, and an effective period ((status = 'active' and experimental.where($this = true).empty()) implies (version.exists() and publisher.exists() and copyright.exists() and extension('http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod').exists()))'
+WARNING: ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct: ConceptMap: Constraint failed: pcm-2: 'A production (active and not experimental) concept map SHOULD specify the source and target code systems and versions for each group ((status = 'active' and experimental.where($this = true).empty()) implies group.all(source.exists() and sourceVersion.exists() and target.exists() and targetVersion.exists()))'
 INFORMATION: Resource: The resource ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -6916,47 +6923,56 @@ WARNING: Condition/mii-exa-onko-colorectal-cancer-diagnosis: Condition.code.codi
 
 == fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose.json ==
 WARNING: Condition/mii-exa-onko-cup-diagnose: Condition.identifier[0].system: No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/sid/tumor-id'
+WARNING: Condition/mii-exa-onko-cup-diagnose: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-cup-diagnose: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C80.0 for language(s) 'en'. The display is 'Bösartige Neubildung, primäre Lokalisation unbekannt, so bezeichnet' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-cup-diagnose: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C80.0 for language(s) 'en'. The display is 'Bösartige Neubildung, primäre Lokalisation unbekannt, so bezeichnet' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-cup-diagnose-aufgeloest.json ==
 WARNING: Condition/mii-exa-onko-cup-diagnose-aufgeloest: Condition.identifier[0].system: No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/sid/tumor-id'
+WARNING: Condition/mii-exa-onko-cup-diagnose-aufgeloest: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-cup-diagnose-aufgeloest: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C25.9 for language(s) 'en'. The display is 'Bösartige Neubildung: Pankreas, nicht näher bezeichnet' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-cup-diagnose-aufgeloest: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C25.9 for language(s) 'en'. The display is 'Bösartige Neubildung: Pankreas, nicht näher bezeichnet' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose.json ==
+WARNING: Condition/mii-exa-onko-diagnose: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose: Condition.bodySite[0].coding[0]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed|2027.0.0
 INFORMATION: Condition/mii-exa-onko-diagnose: Condition: 76365002 ('Structure of upper outer quadrant of breast (body structure)') can be on either side, but no side is given - in the code, the body site, or a laterality
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-aml-transformation.json ==
+WARNING: Condition/mii-exa-onko-diagnose-aml-transformation: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-aml-transformation: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C92.0 for language(s) 'en'. The display is 'Akute myeloblastische Leukämie [AML]' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-aml-transformation: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C92.0 for language(s) 'en'. The display is 'Akute myeloblastische Leukämie [AML]' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-angiosarkom-nach-radiatio.json ==
+WARNING: Condition/mii-exa-onko-diagnose-angiosarkom-nach-radiatio: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-angiosarkom-nach-radiatio: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C49.3 for language(s) 'en'. The display is 'Bösartige Neubildung: Bindegewebe und andere Weichteilgewebe des Thorax' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-angiosarkom-nach-radiatio: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C49.3 for language(s) 'en'. The display is 'Bösartige Neubildung: Bindegewebe und andere Weichteilgewebe des Thorax' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-mds.json ==
+WARNING: Condition/mii-exa-onko-diagnose-mds: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-mds: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#D46.2 for language(s) 'en'. The display is 'Refraktäre Anämie mit Blastenüberschuss [RAEB]' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-mds: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#D46.2 for language(s) 'en'. The display is 'Refraktäre Anämie mit Blastenüberschuss [RAEB]' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-benigne.json ==
+WARNING: Condition/mii-exa-onko-diagnose-meningeom-benigne: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-meningeom-benigne: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#D32.0 for language(s) 'en'. The display is 'Gutartige Neubildung: Hirnhäute' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-meningeom-benigne: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#D32.0 for language(s) 'en'. The display is 'Gutartige Neubildung: Hirnhäute' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-meningeom-maligne-transformation.json ==
+WARNING: Condition/mii-exa-onko-diagnose-meningeom-maligne-transformation: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-meningeom-maligne-transformation: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C70.0 for language(s) 'en'. The display is 'Bösartige Neubildung: Hirnhäute' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-meningeom-maligne-transformation: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C70.0 for language(s) 'en'. The display is 'Bösartige Neubildung: Hirnhäute' which is a valid display for the default language
 
 
 == fsh-generated/resources/Condition-mii-exa-onko-diagnose-taml-nach-chemo.json ==
+WARNING: Condition/mii-exa-onko-diagnose-taml-nach-chemo: Condition.verificationStatus.coding[1]: The concept '7' is deprecated and its use should be reviewed
 INFORMATION: Condition/mii-exa-onko-diagnose-taml-nach-chemo: Condition.code.coding[0].display: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C92.0 for language(s) 'en'. The display is 'Akute myeloblastische Leukämie [AML]' which is a valid display for the default language
 WARNING: Condition/mii-exa-onko-diagnose-taml-nach-chemo: Condition.code.coding[0]: There are no valid display names found for the code http://fhir.de/CodeSystem/bfarm/icd-10-gm#C92.0 for language(s) 'en'. The display is 'Akute myeloblastische Leukämie [AML]' which is a valid display for the default language
 

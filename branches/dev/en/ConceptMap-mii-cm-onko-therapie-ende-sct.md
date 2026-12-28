@@ -132,7 +132,7 @@ The main difficulty in mapping was the interplay of outcome and reason/modifier,
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -155,7 +155,7 @@ The main difficulty in mapping was the interplay of outcome and reason/modifier,
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping of the codes for the reason for the end of therapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+  "description" : "Mapping of the codes for the reason for the end of therapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -265,7 +265,8 @@ The main difficulty in mapping was the interplay of outcome and reason/modifier,
       "code" : "F",
       "display" : "Zieldosis erreicht mit Unterbrechung > 3 Kalendertage",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Kein SNOMED-CT-Konzept fuer das Erreichen der Zieldosis mit einer Unterbrechung von mehr als drei Kalendertagen; registerspezifischer Grund ohne Entsprechung."
       }]
     },
     {

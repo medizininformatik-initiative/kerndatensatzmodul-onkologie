@@ -135,7 +135,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -149,7 +149,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS Onkologie Primärtumor Diagnosesicherung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-28",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -158,7 +158,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis.",
+  "description" : "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis. Codes 6 and 7 are marked as deprecated in the oBDS schema (successors 7.2 and 7.1) and carry the concept properties status = deprecated and replaced-by; they remain valid for legacy data and are not recoded.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -167,7 +167,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "content",
-        "valueString" : "Codesystem für die Diagnosesicherung des Primärtumors, d. h. die höchste erreichte Diagnosesicherheit der Diagnose."
+        "valueString" : "Codesystem für die Diagnosesicherung des Primärtumors, d. h. die höchste erreichte Diagnosesicherheit der Diagnose. Die Codes 6 und 7 sind im oBDS-Schema als veraltet gekennzeichnet (Nachfolger 7.2 bzw. 7.1) und tragen die Konzept-Property status = deprecated sowie replaced-by; sie bleiben für Altdaten gültig und werden nicht umkodiert."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -183,6 +183,24 @@ This Code system is referenced in the definition of the following value sets:
   "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-primaertumor-diagnosesicherung",
   "content" : "complete",
   "count" : 12,
+  "property" : [{
+    "code" : "status",
+    "uri" : "http://hl7.org/fhir/concept-properties#status",
+    "description" : "Status of the concept (active | deprecated | retired)",
+    "type" : "code"
+  },
+  {
+    "code" : "deprecationDate",
+    "uri" : "http://hl7.org/fhir/concept-properties#deprecationDate",
+    "description" : "Date of the oBDS schema version that marks the code as deprecated",
+    "type" : "dateTime"
+  },
+  {
+    "code" : "replaced-by",
+    "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/concept-properties#replaced-by",
+    "description" : "Successor code according to oBDS",
+    "type" : "code"
+  }],
   "concept" : [{
     "code" : "0",
     "display" : "Totenschein"
@@ -210,12 +228,36 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "6",
     "display" : "histologische Untersuchung einer Metastase",
-    "definition" : "Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie."
+    "definition" : "Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) durch 7.2 abgelöst, seit oBDS 3.0.3 (04.09.2024) im Schema ausdrücklich als veraltet gekennzeichnet. Für Altdaten weiterhin gültig, keine Umkodierung.",
+    "property" : [{
+      "code" : "status",
+      "valueCode" : "deprecated"
+    },
+    {
+      "code" : "deprecationDate",
+      "valueDateTime" : "2024-09-04"
+    },
+    {
+      "code" : "replaced-by",
+      "valueCode" : "7.2"
+    }]
   },
   {
     "code" : "7",
     "display" : "histologische Untersuchung eines Primärtumors",
-    "definition" : "Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein."
+    "definition" : "Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) als veraltet gekennzeichnet (dort noch mit Verweis auf 7.1, 7.2 oder 7.3), seit oBDS 3.0.3 (04.09.2024) eindeutig durch 7.1 abgelöst. Für Altdaten weiterhin gültig, keine Umkodierung.",
+    "property" : [{
+      "code" : "status",
+      "valueCode" : "deprecated"
+    },
+    {
+      "code" : "deprecationDate",
+      "valueDateTime" : "2023-10-17"
+    },
+    {
+      "code" : "replaced-by",
+      "valueCode" : "7.1"
+    }]
   },
   {
     "code" : "7.1",

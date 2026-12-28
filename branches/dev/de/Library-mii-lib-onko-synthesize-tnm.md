@@ -13,7 +13,7 @@
 * Metadata: Version
   * ?: 2027.0.0
 * Metadata: Approval Date
-  * ?: 2026-12-28
+  * ?: 2026-12-29
 * Metadata: Jurisdiction
   * ?: Germany
 * Metadata: Topic
@@ -118,7 +118,7 @@
       "code" : "logic-library"
     }]
   },
-  "date" : "2026-12-28",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -148,7 +148,7 @@
       "display" : "Germany"
     }]
   }],
-  "approvalDate" : "2026-12-28",
+  "approvalDate" : "2026-12-29",
   "topic" : [{
     "coding" : [{
       "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",

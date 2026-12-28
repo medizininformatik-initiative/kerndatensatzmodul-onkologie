@@ -374,7 +374,7 @@ tumour diagnosis) and morphology via the histology profiles and the extension
 
 <h3 id="revisions-first-2014-and-second-revision-2019">Revisions: First (2014) and Second Revision (2019)</h3>
 
-<p>For ICD-O-3 there are two German revisions that occur side by side in legacy
+<p>For ICD-O-3 there are three German editions that occur side by side in legacy
 data:</p>
 
 <table>
@@ -383,20 +383,30 @@ data:</p>
       <th>Revision</th>
       <th>German edition</th>
       <th>Corresponds to</th>
+      <th>oBDS <code class="language-plaintext highlighter-rouge">ICD_O_Version</code></th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>First edition</td>
+      <td>2003</td>
+      <td>ICD-O-3 (2000)</td>
+      <td><code class="language-plaintext highlighter-rouge">31</code></td>
+      <td>legacy data before 2014 (on the MII terminology server since 11/2026, ballot comment HDB-1005)</td>
+    </tr>
+    <tr>
       <td>First revision</td>
       <td>2014</td>
       <td>ICD-O-3.1</td>
+      <td><code class="language-plaintext highlighter-rouge">32</code></td>
       <td>widespread in cancer registry legacy data</td>
     </tr>
     <tr>
       <td>Second revision</td>
       <td>2019</td>
       <td>ICD-O-3.2</td>
+      <td><code class="language-plaintext highlighter-rouge">33</code></td>
       <td>current edition (publication completed 12/2020)</td>
     </tr>
   </tbody>
@@ -452,13 +462,13 @@ unpinned <code class="language-plaintext highlighter-rouge">descendent-of</code>
 <code class="language-plaintext highlighter-rouge">$validate-code</code> with <code class="language-plaintext highlighter-rouge">systemVersion=2014</code> then incorrectly returned
 <em>not-in-valueset</em> even though the code exists in both revisions. All ICD-O
 ValueSets of this module therefore pin their includes.</li>
-  <li><strong>Instances MUST state <code class="language-plaintext highlighter-rouge">coding.version</code></strong> (<code class="language-plaintext highlighter-rouge">"2003"</code>, <code class="language-plaintext highlighter-rouge">"2014"</code> or <code class="language-plaintext highlighter-rouge">"2019"</code> — the terminology server version string, not the oBDS key 31/32/33 nor BfArM <code class="language-plaintext highlighter-rouge">3.2</code>). The profiles constrain <code class="language-plaintext highlighter-rouge">coding.version</code> to <code class="language-plaintext highlighter-rouge">1..1 MS</code> on all ICD-O slices (topography, morphology extension, histology), mirroring the ICD-10-GM version in the base module: with three editions under one URL a code without version is ambiguous (e.g. <code class="language-plaintext highlighter-rouge">8153/1</code> exists only up to 2014), oBDS carries the version as a mandatory field anyway, and version-less <code class="language-plaintext highlighter-rouge">$validate-code</code> calls proved fragile on the terminology server. This is so that
-validation and analysis know the revision.</li>
+  <li><strong>Instances MUST state <code class="language-plaintext highlighter-rouge">coding.version</code></strong> (<code class="language-plaintext highlighter-rouge">"2003"</code>, <code class="language-plaintext highlighter-rouge">"2014"</code> or <code class="language-plaintext highlighter-rouge">"2019"</code> — the terminology server version string, not the oBDS key 31/32/33 nor BfArM <code class="language-plaintext highlighter-rouge">3.2</code>). The profiles constrain <code class="language-plaintext highlighter-rouge">coding.version</code> to <code class="language-plaintext highlighter-rouge">1..1 MS</code> on all ICD-O slices (topography, morphology extension, histology), mirroring the ICD-10-GM version in the base module: with three editions under one URL a code without version is ambiguous (e.g. <code class="language-plaintext highlighter-rouge">8153/1</code> exists only up to 2014), oBDS carries the version as a mandatory field anyway, and version-less <code class="language-plaintext highlighter-rouge">$validate-code</code> calls proved fragile on the terminology server.</li>
 </ol>
 
-<p>The binding of the profiles points to the <strong>union ValueSets</strong> of both revisions:
-legacy data of the first revision (including the codes removed in 3.2) and
-current data therefore validate equally. For revision-specific checks (data
+<p>The binding of the profiles points to the <strong>union ValueSets</strong> of all three
+editions (2003, 2014, 2019): legacy data of the first edition and the first
+revision (including the codes removed in 3.2) and current data therefore
+validate equally. For revision-specific checks (data
 quality, ETL) the per-year ValueSets are available.</p>
 
 <h4 id="known-discrepancy-81531-gastrinoma-nos">Known Discrepancy: <code class="language-plaintext highlighter-rouge">8153/1</code> Gastrinoma NOS</h4>
@@ -482,12 +492,12 @@ quality, ETL) the per-year ValueSets are available.</p>
   <tbody>
     <tr>
       <td><a href="ValueSet-mii-vs-onko-icdo3-morphologie.html"><code class="language-plaintext highlighter-rouge">mii-vs-onko-icdo3-morphologie</code></a></td>
-      <td>Morphology, union 2014 + 2019</td>
+      <td>Morphology, union 2003 + 2014 + 2019</td>
       <td>Profile binding (tolerant for legacy and new data)</td>
     </tr>
     <tr>
       <td><a href="ValueSet-mii-vs-onko-icdo3-topographie.html"><code class="language-plaintext highlighter-rouge">mii-vs-onko-icdo3-topographie</code></a></td>
-      <td>Topography, union 2014 + 2019</td>
+      <td>Topography, union 2003 + 2014 + 2019</td>
       <td>Profile binding</td>
     </tr>
     <tr>
@@ -691,7 +701,7 @@ does not anticipate any ICD-O-4 artefacts.</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 22:20:00 +0000">
+  <span title="2026-12-28 22:45:00 +0000">
     2026-12-28
   </span>
 

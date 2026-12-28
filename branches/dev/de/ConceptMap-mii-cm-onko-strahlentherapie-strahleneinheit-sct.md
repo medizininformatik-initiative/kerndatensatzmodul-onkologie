@@ -130,7 +130,7 @@ Jede Bestrahlungsdosis erfordert zwingend die Angabe der Bestrahlungseinheit.
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",

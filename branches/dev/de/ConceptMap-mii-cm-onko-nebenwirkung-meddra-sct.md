@@ -126,7 +126,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -175,7 +175,6 @@
   "targetUri" : "http://snomed.info/sct/900000000000207008/version/20260501?fhir_vs",
   "group" : [{
     "source" : "https://www.meddra.org",
-    "sourceVersion" : "2027.0.0",
     "target" : "http://snomed.info/sct",
     "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20260501",
     "element" : [{

@@ -149,7 +149,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -163,7 +163,7 @@
   "title" : "MII VS Onkologie ICD-O-3 Topographie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-28",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -195,6 +195,15 @@
   }],
   "compose" : {
     "include" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2003",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "T"
+      }]
+    },
+    {
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
       "version" : "2014",
       "filter" : [{

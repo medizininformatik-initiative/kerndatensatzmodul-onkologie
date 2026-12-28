@@ -143,7 +143,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   "language" : "en",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-28"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -289,7 +289,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-28",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1975,7 +1975,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ConceptMap/mii-cm-onko-tnm-uicc-sct-clinical"
       },
       "name" : "MII CM Onkologie Clinical TNM UICC SNOMED Mapping",
-      "description" : "Mapping of the clinical TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+      "description" : "Mapping of the clinical TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower; ballot HDB-697: sourceCanonical/targetUri added, prefixes and the suffixes m/sn changed to the UICC prefix/suffix values). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
       "exampleBoolean" : false
     },
     {
@@ -2151,7 +2151,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ConceptMap/mii-cm-onko-operation-komplikation-sct"
       },
       "name" : "MII CM Onkologie Operation Komplikation SNOMED Mapping",
-      "description" : "Mapping of the codes for complications of surgery to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+      "description" : "Mapping of the codes for complications of surgery to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
       "exampleBoolean" : false
     },
     {
@@ -2167,7 +2167,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ConceptMap/mii-cm-onko-tnm-uicc-sct-pathological"
       },
       "name" : "MII CM Onkologie Pathological TNM UICC SNOMED Mapping",
-      "description" : "Mapping of the pathological TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+      "description" : "Mapping of the pathological TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower; ballot HDB-697: sourceCanonical/targetUri added, prefixes and the suffixes m/sn changed to the UICC prefix/suffix values). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
       "exampleBoolean" : false
     },
     {
@@ -2231,7 +2231,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ConceptMap/mii-cm-onko-strahlentherapie-applikationsart-sct"
       },
       "name" : "MII CM Onkologie Strahlentherapie Applikationsart SNOMED Mapping",
-      "description" : "Mapping of the codes for the application type of radiotherapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+      "description" : "Mapping of the codes for the application type of radiotherapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
       "exampleBoolean" : false
     },
     {
@@ -2327,7 +2327,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ConceptMap/mii-cm-onko-therapie-ende-sct"
       },
       "name" : "MII CM Onkologie Therapie Ende SNOMED Mapping",
-      "description" : "Mapping of the codes for the reason for the end of therapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+      "description" : "Mapping of the codes for the reason for the end of therapy to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
       "exampleBoolean" : false
     },
     {
@@ -2839,7 +2839,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung"
       },
       "name" : "MII CS Onkologie Primärtumor Diagnosesicherung",
-      "description" : "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis.",
+      "description" : "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis. Codes 6 and 7 are marked as deprecated in the oBDS schema (successors 7.2 and 7.1) and carry the concept properties status = deprecated and replaced-by; they remain valid for legacy data and are not recoded.",
       "exampleBoolean" : false
     },
     {
