@@ -181,7 +181,7 @@ dependencies:
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
   # Explizit (transitiv ohnehin via molgen): benötigt, damit SUSHI die
   # Basiskette der molgen-variante auflösen kann (Reference-Typprüfung, agi).
   hl7.fhir.uv.genomics-reporting: 3.0.0
