@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-mamma-example-bundle-1-intro.md (de) -->
-
 ### Content
 
 The **Mamma bundle example** demonstrates the structured assembly of all breast-specific FHIR resources in a single transaction bundle. This bundle shows the practical use of the Mamma profiles and how they link to one another in a realistic clinical scenario.
@@ -130,3 +128,5 @@ The bundle shows the practical use of various terminologies:
 - Progesterone receptor status: [mii-exa-onko-mamma-rezeptorstatus-progesteron-1](Observation-mii-exa-onko-mamma-rezeptorstatus-progesteron-1.html)
 - Tumour size determination: [mii-exa-onko-mamma-tumorgroesse-1](Observation-mii-exa-onko-mamma-tumorgroesse-1.html)
 - Preoperative marking: [mii-exa-onko-mamma-praeoperative-markierung-1](Procedure-mii-exa-onko-mamma-praeoperative-markierung-1.html)
+
+<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-mamma-example-bundle-1-intro.md (de) -->

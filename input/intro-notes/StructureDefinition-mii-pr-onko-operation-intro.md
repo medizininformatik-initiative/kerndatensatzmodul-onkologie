@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-operation-intro.md (de) -->
-
 This profile describes an operation in oncology.
 
 - The operation profile for oncology is derived from the MII procedure module and additionally specified for oBDS content. https://simplifier.net/guide/mii-ig-modul-prozedur-2024-de/MIIIGModulProzedur/TechnischeImplementierung/FHIRProfile/Prozedur-Procedure.page.md?version=current
@@ -121,3 +119,5 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 **Examples**
 
 [mii-exa-onko-operation-1](Procedure-mii-exa-onko-operation-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-operation-intro.md (de) -->

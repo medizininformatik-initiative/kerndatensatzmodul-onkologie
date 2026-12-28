@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-histologie-icdo3-intro.md (de) -->
 This profile describes a histological examination in the context of oncology.
 
 For histologies that are used to establish the initial diagnosis, the ICD-O-3 codings SHOULD be recorded directly in the Diagnose Primärtumor resource.
@@ -10,3 +9,5 @@ Examinations that lead to new cancer diagnoses SHOULD be coded directly as part 
 **Examples**
 
 [mii-exa-onko-histologie-icdo3](Observation-mii-exa-onko-histologie-icdo3.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-histologie-icdo3-intro.md (de) -->

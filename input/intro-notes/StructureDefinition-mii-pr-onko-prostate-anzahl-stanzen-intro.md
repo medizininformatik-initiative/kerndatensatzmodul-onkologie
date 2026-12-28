@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-stanzen-intro.md (de) -->
-
 ### Content
 This profile describes the total number of biopsy cores taken during prostate biopsy. This information is important for assessing the representativeness of the biopsy and interpreting the findings.
 
@@ -40,3 +38,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-prostata-anzahl-stanzen-1](Observation-mii-exa-onko-prostata-anzahl-stanzen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-stanzen-intro.md (de) -->

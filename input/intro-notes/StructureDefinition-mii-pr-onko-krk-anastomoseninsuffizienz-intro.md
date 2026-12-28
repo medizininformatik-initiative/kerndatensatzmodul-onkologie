@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz-intro.md (de) -->
-
 ### Content
 This profile describes the occurrence of anastomotic leakage in colorectal carcinoma according to oBDS KR8. Anastomotic leakage is an important postoperative complication after colorectal resections and has an impact on prognosis and further therapy planning.
 
@@ -51,3 +49,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-krk-anastomoseninsuffizienz](Observation-mii-exa-onko-krk-anastomoseninsuffizienz.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz-intro.md (de) -->

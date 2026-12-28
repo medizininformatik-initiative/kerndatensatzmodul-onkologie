@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page ValueSet-mii-vs-onko-kdl-dokumentklassen-intro.md (de) -->
-<!-- TODO:REVIEW KDL class designations and MII module names are official German labels and were kept verbatim; only the surrounding prose and the table headers were translated. -->
 Oncological care produces documents across all specialties — pathology reports, imaging reports,
 therapy protocols, tumour board minutes, registry notifications. At the document level
 (e.g. `DocumentReference.type` in document exchange) these are classified in Germany via the
@@ -192,3 +190,6 @@ as expected, no international equivalent and remain KDL-only.
 | `AD010103` | Entlassungsbericht intern | `BERI` Arztberichte (⊃) | `373942005` Discharge summary (⊃) | `18842-5` Discharge summary (⊃) |
 | `AD010104` | Entlassungsbericht extern | `BERI` Arztberichte (⊃) | `373942005` Discharge summary (⊃) | `18842-5` Discharge summary (⊃) |
 | `SD150199` | Sonstiger onkologischer Dokumentationsbogen | `ONKO` Onkologische Dokumente (⊃) | — | `34806-0` Oncology Note (⊃) |
+
+<!-- TODO:REVIEW machine translation of source page ValueSet-mii-vs-onko-kdl-dokumentklassen-intro.md (de) -->
+<!-- TODO:REVIEW KDL class designations and MII module names are official German labels and were kept verbatim; only the surrounding prose and the table headers were translated. -->

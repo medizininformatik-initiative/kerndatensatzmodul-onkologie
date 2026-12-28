@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-operation-urgency-intro.md (de) -->
-
 ### Content
 
 This extension captures the **modality of procedure performance** (type of procedure) and distinguishes between elective and emergency procedures.
@@ -38,3 +36,5 @@ This extension maps to the **KRK module** field:
 
 - [Operation: Procedure](StructureDefinition-mii-pr-onko-operation.html)
 - [Extension Intention (Operation)](StructureDefinition-mii-ex-onko-operation-intention.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-operation-urgency-intro.md (de) -->
