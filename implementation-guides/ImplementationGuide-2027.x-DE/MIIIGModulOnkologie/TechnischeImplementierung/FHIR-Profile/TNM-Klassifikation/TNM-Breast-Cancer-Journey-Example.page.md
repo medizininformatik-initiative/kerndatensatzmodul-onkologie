@@ -12,9 +12,9 @@ Dieses umfassende Beispiel demonstriert die vollständige TNM-Staging-Journey ei
 
 ### Grafische Darstellung
 
-<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/TNM_Breast_Cancer_Journey.svg" width="100%"></br>
+<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/TNM_Breast_Cancer_Journey.svg" width="100%"></br>
 
-Die Bildatei kann [hier (Github)](https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/TNM_Breast_Cancer_Journey.svg) zur besseren Darstellung einzeln betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
+Die Bildatei kann [hier (Github)](https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/TNM_Breast_Cancer_Journey.svg) zur besseren Darstellung einzeln betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
 
 ### Klinischer Kontext
 

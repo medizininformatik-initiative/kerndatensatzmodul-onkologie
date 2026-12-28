@@ -57,5 +57,5 @@ Die Diagnose enthält sowohl Informationen zur Diagnose selbst, als auch zur His
 ### Verlauf, Tumorkonferenz, Tod und  Genetische Variante
 
 <div style="width: 100%; overflow-x: auto;">
-<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/MII_Onko_17-20_23_Others.svg" style="width: 100%; height: auto;" />
+<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/refs/heads/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/MII_Onko_17-20_24_Others.svg" style="width: 100%; height: auto;" />
 </div>

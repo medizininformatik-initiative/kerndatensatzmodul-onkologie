@@ -57,7 +57,7 @@ Aus den oben genannten Punkten ergibt sich folgende Kodierempfehlung für die oB
 
 Die Strahlentherapie Zielgebiet-Kodierung hat sich zwischen oBDS 2014 und 2021 grundlegend geändert:
 
-<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2026.x-DE/Images/MII_Onko_Strahlentherapie_Zielgebiet_Migration/MII_Onko_Strahlentherapie_Zielgebiet_Migration.png" alt="oBDS 2014 → 2021 Strahlentherapie Zielgebiet Migration">
+<img src="https://raw.githubusercontent.com/medizininformatik-initiative/kerndatensatzmodul-onkologie/dev/implementation-guides/ImplementationGuide-2027.x-DE/Images/MII_Onko_Strahlentherapie_Zielgebiet_Migration/MII_Onko_Strahlentherapie_Zielgebiet_Migration.png" alt="oBDS 2014 → 2021 Strahlentherapie Zielgebiet Migration">
 
 <!-- Original PlantUML removed for brevity
 @startuml MII_Onko_Strahlentherapie_Zielgebiet_Migration
