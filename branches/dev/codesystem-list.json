@@ -41,8 +41,8 @@
     "description" : "oBDS-specific code system for the general performance status according to Karnofsky.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-allgemeiner-leistungszustand-karnofsky.html" : "MII VS Onkologie Allgemeiner Leistungszustand nach Karnofsky",
-    "ConceptMap-mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc.html" : "MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC"
+    "ConceptMap-mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc.html" : "MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC",
+    "ValueSet-mii-vs-onko-allgemeiner-leistungszustand-karnofsky.html" : "MII VS Onkologie Allgemeiner Leistungszustand nach Karnofsky"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds",
@@ -53,8 +53,8 @@
     "description" : "oBDS-based code system for the ASA classification (originally KR9 from the colorectal carcinoma module, generalized for all oncological indications).",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-asa-obds.html" : "MII VS Onkologie ASA oBDS",
-    "ConceptMap-mii-cm-onko-asa-obds-loinc.html" : "MII CM Onkologie ASA oBDS zu LOINC"
+    "ConceptMap-mii-cm-onko-asa-obds-loinc.html" : "MII CM Onkologie ASA oBDS zu LOINC",
+    "ValueSet-mii-vs-onko-asa-obds.html" : "MII VS Onkologie ASA oBDS"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen",
@@ -77,8 +77,8 @@
     "description" : "oBDS-specific code system for the expression of a genetic variant (e.g. mutation, wild type).",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-genetische-variante-auspraegung-sct.html" : "MII CM Onkologie Genetische Variante Ausprägung SNOMED Mapping",
-    "ValueSet-mii-vs-onko-genetische-variante-auspraegung.html" : "MII VS Onkologie Genetische Variante Ausprägung"
+    "ValueSet-mii-vs-onko-genetische-variante-auspraegung.html" : "MII VS Onkologie Genetische Variante Ausprägung",
+    "ConceptMap-mii-cm-onko-genetische-variante-auspraegung-sct.html" : "MII CM Onkologie Genetische Variante Ausprägung SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-grading",
@@ -89,8 +89,8 @@
     "description" : "Code system for histological grading. States the degree of differentiation of the tumor according to the current TNM edition.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-grading.html" : "MII VS Onkologie Grading",
-    "ConceptMap-mii-cm-onko-grading-sct.html" : "MII CM Onkologie Grading SNOMED Mapping"
+    "ConceptMap-mii-cm-onko-grading-sct.html" : "MII CM Onkologie Grading SNOMED Mapping",
+    "ValueSet-mii-vs-onko-grading.html" : "MII VS Onkologie Grading"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention",
@@ -101,11 +101,11 @@
     "description" : "oBDS-specific code system for classifying the intention of surgery, radiotherapy and systemic therapy.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-intention.html" : "MII VS Onkologie Intention (modulübergreifend)",
+    "ValueSet-mii-vs-onko-systemische-therapie-intention.html" : "MII VS Onkologie Systemische Therapie Intention",
     "ValueSet-mii-vs-onko-strahlentherapie-intention.html" : "MII VS Onkologie Strahlentherapie Intention",
     "ValueSet-mii-vs-onko-operation-intention.html" : "MII VS Onkologie Operation Intention",
-    "ConceptMap-mii-cm-onko-intention-sct.html" : "MII CM Onkologie Intention SNOMED Mapping",
-    "ValueSet-mii-vs-onko-systemische-therapie-intention.html" : "MII VS Onkologie Systemische Therapie Intention"
+    "ValueSet-mii-vs-onko-intention.html" : "MII VS Onkologie Intention (modulübergreifend)",
+    "ConceptMap-mii-cm-onko-intention-sct.html" : "MII CM Onkologie Intention SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz",
@@ -146,8 +146,8 @@
     "description" : "oBDS-based code system for the preoperative marking of the stoma position in rectal carcinoma.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-krk-stoma-obds-sct.html" : "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT",
-    "ValueSet-mii-vs-onko-krk-stoma-anzeichnung.html" : "MII VS Onkologie KRK Stoma Anzeichnung"
+    "ValueSet-mii-vs-onko-krk-stoma-anzeichnung.html" : "MII VS Onkologie KRK Stoma Anzeichnung",
+    "ConceptMap-mii-cm-onko-krk-stoma-obds-sct.html" : "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet",
@@ -244,8 +244,8 @@
     "description" : "oBDS-specific code system for classifying complications of the surgical procedure.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-operation-komplikation.html" : "MII VS Onkologie Operation Komplikationen",
-    "ConceptMap-mii-cm-onko-operation-komplikation-sct.html" : "MII CM Onkologie Operation Komplikation SNOMED Mapping"
+    "ConceptMap-mii-cm-onko-operation-komplikation-sct.html" : "MII CM Onkologie Operation Komplikation SNOMED Mapping",
+    "ValueSet-mii-vs-onko-operation-komplikation.html" : "MII VS Onkologie Operation Komplikationen"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency",
@@ -267,8 +267,8 @@
     "description" : "Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-primaertumor-diagnosesicherung.html" : "MII VS Onkologie Primärtumor Diagnosesicherung",
-    "ConceptMap-mii-cm-onko-primaertumor-diagnosesicherung-sct.html" : "MII CM Onkologie Primärtumor Diagnosesicherung SNOMED Mapping"
+    "ConceptMap-mii-cm-onko-primaertumor-diagnosesicherung-sct.html" : "MII CM Onkologie Primärtumor Diagnosesicherung SNOMED Mapping",
+    "ValueSet-mii-vs-onko-primaertumor-diagnosesicherung.html" : "MII VS Onkologie Primärtumor Diagnosesicherung"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-prostata-postsurgical-complications",
@@ -290,9 +290,9 @@
     "description" : "oBDS-specific code system for the R classification (residual tumor status).",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-beurteilung-lokaler-residualstatus.html" : "MII VS Onkologie Beurteilung des lokalen Residualstatus",
+    "ConceptMap-mii-cm-onko-residualstatus-uicc-sct.html" : "MII CM Onkologie Residualstatus UICC SNOMED Mapping",
     "ValueSet-mii-vs-onko-gesamtbeurteilung-residualstatus.html" : "MII VS Onkologie Gesamtbeurteilung des Residualstatus",
-    "ConceptMap-mii-cm-onko-residualstatus-uicc-sct.html" : "MII CM Onkologie Residualstatus UICC SNOMED Mapping"
+    "ValueSet-mii-vs-onko-beurteilung-lokaler-residualstatus.html" : "MII VS Onkologie Beurteilung des lokalen Residualstatus"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation",
@@ -303,8 +303,8 @@
     "description" : "Code system for laterality, i.e. the organ-specific statement of the affected side.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-seitenlokalisation-sct.html" : "MII CM Onkologie Seitenlokalisation SNOMED Mapping",
-    "ValueSet-mii-vs-onko-seitenlokalisation.html" : "MII VS Onkologie Seitenlokalisation"
+    "ValueSet-mii-vs-onko-seitenlokalisation.html" : "MII VS Onkologie Seitenlokalisation",
+    "ConceptMap-mii-cm-onko-seitenlokalisation-sct.html" : "MII CM Onkologie Seitenlokalisation SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-applikationsart",
@@ -351,8 +351,8 @@
     "description" : "oBDS-specific code system for classifying the target region of radiotherapy.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-strahlentherapie-zielgebiet-sct.html" : "MII CM Onkologie Strahlentherapie Zielgebiet SNOMED Mapping",
-    "ValueSet-mii-vs-onko-strahlentherapie-zielgebiet.html" : "MII VS Onkologie Strahlentherapie Zielgebiet"
+    "ValueSet-mii-vs-onko-strahlentherapie-zielgebiet.html" : "MII VS Onkologie Strahlentherapie Zielgebiet",
+    "ConceptMap-mii-cm-onko-strahlentherapie-zielgebiet-sct.html" : "MII CM Onkologie Strahlentherapie Zielgebiet SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet-2014",
@@ -374,8 +374,8 @@
     "description" : "oBDS-specific code system for the status of study participation.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-studienteilnahme.html" : "MII VS Onkologie Studienteilnahme",
-    "ConceptMap-mii-cm-onko-studienteilnahme-sct.html" : "MII CM Onkologie Studienteilnahme SNOMED Mapping"
+    "ConceptMap-mii-cm-onko-studienteilnahme-sct.html" : "MII CM Onkologie Studienteilnahme SNOMED Mapping",
+    "ValueSet-mii-vs-onko-studienteilnahme.html" : "MII VS Onkologie Studienteilnahme"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle",
@@ -398,9 +398,9 @@
     "uses" : {
     },
     "ConceptMap-mii-cm-onko-therapie-ende-sct.html" : "MII CM Onkologie Therapie Ende SNOMED Mapping",
-    "ValueSet-mii-vs-onko-systemische-therapie-ende-grund.html" : "MII VS Onkologie Systemische Therapie Ende Grund",
     "ValueSet-mii-vs-onko-strahlentherapie-ende-grund.html" : "MII VS Onkologie Strahlentherapie Ende Grund",
-    "ValueSet-mii-vs-onko-therapie-ende-grund.html" : "MII VS Onkologie Therapie Ende Grund (modulübergreifend)"
+    "ValueSet-mii-vs-onko-therapie-ende-grund.html" : "MII VS Onkologie Therapie Ende Grund (modulübergreifend)",
+    "ValueSet-mii-vs-onko-systemische-therapie-ende-grund.html" : "MII VS Onkologie Systemische Therapie Ende Grund"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop",
@@ -411,10 +411,10 @@
     "description" : "oBDS-specific code system for classifying the relation of a therapy to surgery.",
     "uses" : {
     },
+    "ValueSet-mii-vs-onko-strahlentherapie-stellungzurop.html" : "MII VS Onkologie Strahlentherapie Stellung zur OP",
     "ConceptMap-mii-cm-onko-therapie-stellung-sct.html" : "MII CM Onkologie Therapie Stellung SNOMED Mapping",
     "ValueSet-mii-vs-onko-therapie-stellungzurop.html" : "MII VS Onkologie Therapie Stellung zur OP (modulübergreifend)",
-    "ValueSet-mii-vs-onko-systemische-therapie-stellungzurop.html" : "MII VS Onkologie Systemische Therapie Stellung zur OP",
-    "ValueSet-mii-vs-onko-strahlentherapie-stellungzurop.html" : "MII VS Onkologie Strahlentherapie Stellung zur OP"
+    "ValueSet-mii-vs-onko-systemische-therapie-stellungzurop.html" : "MII VS Onkologie Systemische Therapie Stellung zur OP"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
@@ -425,10 +425,10 @@
     "description" : "oBDS-specific code system for the type of therapy (e.g. chemotherapy, hormone therapy, immunotherapy, targeted substances, stem cell transplantation), as used for systemic therapy (oBDS 16.1) and tumor board recommendations.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-systemische-therapie-art.html" : "MII VS Onkologie Systemische Therapie Art",
-    "ConceptMap-mii-cm-onko-therapie-typ-sct.html" : "MII CM Onkologie Therapie Typ SNOMED Mapping",
     "ValueSet-mii-vs-onko-therapieempfehlung-typ.html" : "MII VS Onkologie Therapieempfehlung Typ",
-    "ValueSet-mii-vs-onko-therapie-typ.html" : "MII VS Onkologie Therapie Typ (modulübergreifend)"
+    "ConceptMap-mii-cm-onko-therapie-typ-sct.html" : "MII CM Onkologie Therapie Typ SNOMED Mapping",
+    "ValueSet-mii-vs-onko-therapie-typ.html" : "MII VS Onkologie Therapie Typ (modulübergreifend)",
+    "ValueSet-mii-vs-onko-systemische-therapie-art.html" : "MII VS Onkologie Systemische Therapie Art"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieabweichung",
@@ -439,8 +439,8 @@
     "description" : "oBDS-specific code system for a deviation from the recommended therapy at the patient's request.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-therapieabweichung-sct.html" : "MII CM Onkologie Therapieabweichung SNOMED Mapping",
-    "ValueSet-mii-vs-onko-therapieabweichung.html" : "MII VS Onkologie Therapieabweichung"
+    "ValueSet-mii-vs-onko-therapieabweichung.html" : "MII VS Onkologie Therapieabweichung",
+    "ConceptMap-mii-cm-onko-therapieabweichung-sct.html" : "MII CM Onkologie Therapieabweichung SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ",
@@ -502,8 +502,8 @@
     "description" : "oBDS-specific code system for the assessment of distant metastases in the course of treatment.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-verlauf-fernmetastasen-sct.html" : "MII CM Onkologie Verlauf Fernmetastasen SNOMED Mapping",
-    "ValueSet-mii-vs-onko-verlauf-fernmetastasen.html" : "MII VS Onkologie Verlauf Fernmetastasen"
+    "ValueSet-mii-vs-onko-verlauf-fernmetastasen.html" : "MII VS Onkologie Verlauf Fernmetastasen",
+    "ConceptMap-mii-cm-onko-verlauf-fernmetastasen-sct.html" : "MII CM Onkologie Verlauf Fernmetastasen SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung",
@@ -514,8 +514,8 @@
     "description" : "oBDS-specific code system for the overall assessment of the disease status in the course of treatment.",
     "uses" : {
     },
-    "ConceptMap-mii-cm-onko-verlauf-gesamtbeurteilung-sct.html" : "MII CM Onkologie Verlauf Gesamtbeurteilung SNOMED Mapping",
-    "ValueSet-mii-vs-onko-verlauf-gesamtbeurteilung.html" : "MII VS Onkologie Verlauf Gesamtbeurteilung"
+    "ValueSet-mii-vs-onko-verlauf-gesamtbeurteilung.html" : "MII VS Onkologie Verlauf Gesamtbeurteilung",
+    "ConceptMap-mii-cm-onko-verlauf-gesamtbeurteilung-sct.html" : "MII CM Onkologie Verlauf Gesamtbeurteilung SNOMED Mapping"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten",
@@ -561,20 +561,20 @@
     "description" : "Codes for TNM UICC values. NOTE on edition versioning: this code system is deliberately a union across editions (8th edition plus additions of the 9th edition, e.g. T1b3/M1c1/M1c2); the edition used is documented as a separate data element (TNM version, oBDS 8.2). A formally stricter, edition-versioned validation (one CS/VS state per edition, following the pattern of the yearly ATC and ICD-O versions) is planned as a later stage.",
     "uses" : {
     },
-    "ValueSet-mii-vs-onko-tnm-uicc.html" : "MII VS Onkologie TNM UICC (gesamt)",
-    "ValueSet-mii-vs-onko-tnm-cp-praefix.html" : "MII VS Onkologie TNM c/p/u Präfix",
-    "ValueSet-mii-vs-onko-tnm-m-kategorie-werte.html" : "MII VS Onkologie TNM M Kategorie Werte",
-    "ValueSet-mii-vs-onko-tnm-itc-suffix.html" : "MII VS Onkologie TNM ITC Suffix",
-    "ValueSet-mii-vs-onko-tnm-uicc-stadium.html" : "MII VS Onkologie TNM UICC Stadium",
-    "ValueSet-mii-vs-onko-tnm-sn-suffix.html" : "MII VS Onkologie TNM SN Suffix",
-    "ValueSet-mii-vs-onko-tnm-pn-kategorie-werte.html" : "MII VS Onkologie TNM Pn Kategorie Werte",
-    "ConceptMap-mii-cm-onko-tnm-uicc-sct-clinical.html" : "MII CM Onkologie Clinical TNM UICC SNOMED Mapping",
-    "ValueSet-mii-vs-onko-tnm-l-kategorie-werte.html" : "MII VS Onkologie TNM L Kategorie Werte",
-    "ConceptMap-mii-cm-onko-tnm-uicc-sct-pathological.html" : "MII CM Onkologie Pathological TNM UICC SNOMED Mapping",
-    "ValueSet-mii-vs-onko-tnm-n-kategorie-werte.html" : "MII VS Onkologie TNM N Kategorie Werte",
-    "ValueSet-mii-vs-onko-tnm-s-kategorie-werte.html" : "MII VS Onkologie TNM S Kategorie Werte",
-    "ValueSet-mii-vs-onko-tnm-v-kategorie-werte.html" : "MII VS Onkologie TNM V Kategorie Werte",
     "ValueSet-mii-vs-onko-tnm-m-symbol.html" : "MII VS Onkologie TNM m-Symbol",
-    "ValueSet-mii-vs-onko-tnm-t-kategorie-werte.html" : "MII VS Onkologie TNM T Kategorie Werte"
+    "ValueSet-mii-vs-onko-tnm-sn-suffix.html" : "MII VS Onkologie TNM SN Suffix",
+    "ValueSet-mii-vs-onko-tnm-v-kategorie-werte.html" : "MII VS Onkologie TNM V Kategorie Werte",
+    "ValueSet-mii-vs-onko-tnm-t-kategorie-werte.html" : "MII VS Onkologie TNM T Kategorie Werte",
+    "ValueSet-mii-vs-onko-tnm-uicc-stadium.html" : "MII VS Onkologie TNM UICC Stadium",
+    "ValueSet-mii-vs-onko-tnm-m-kategorie-werte.html" : "MII VS Onkologie TNM M Kategorie Werte",
+    "ValueSet-mii-vs-onko-tnm-s-kategorie-werte.html" : "MII VS Onkologie TNM S Kategorie Werte",
+    "ConceptMap-mii-cm-onko-tnm-uicc-sct-pathological.html" : "MII CM Onkologie Pathological TNM UICC SNOMED Mapping",
+    "ConceptMap-mii-cm-onko-tnm-uicc-sct-clinical.html" : "MII CM Onkologie Clinical TNM UICC SNOMED Mapping",
+    "ValueSet-mii-vs-onko-tnm-uicc.html" : "MII VS Onkologie TNM UICC (gesamt)",
+    "ValueSet-mii-vs-onko-tnm-itc-suffix.html" : "MII VS Onkologie TNM ITC Suffix",
+    "ValueSet-mii-vs-onko-tnm-l-kategorie-werte.html" : "MII VS Onkologie TNM L Kategorie Werte",
+    "ValueSet-mii-vs-onko-tnm-n-kategorie-werte.html" : "MII VS Onkologie TNM N Kategorie Werte",
+    "ValueSet-mii-vs-onko-tnm-cp-praefix.html" : "MII VS Onkologie TNM c/p/u Präfix",
+    "ValueSet-mii-vs-onko-tnm-pn-kategorie-werte.html" : "MII VS Onkologie TNM Pn Kategorie Werte"
   }]
 }
