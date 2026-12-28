@@ -6,7 +6,7 @@ Description: "Mapping of the oBDS codes for the ECOG performance status to the L
 * insert Translation(description, de-DE, [[Mapping der oBDS-Codes für den ECOG Performance Status zur LOINC Answer List LL529-9.]])
 * insert OnkoCRMIConceptMap
 * name = "MII_CM_Onko_Allgemeiner_Leistungszustand_ECOG_LOINC"
-* date = "2026-09-15"
+* date = "2026-12-28"
 * status = #active
 * experimental = false
 * insert Version

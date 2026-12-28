@@ -6,7 +6,7 @@ topic: ReleaseNotes
 ## {{page-title}}
 Hier sind alle Änderungen aufgelistet. 
 
-## Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)
+## Änderungen v2027.0.0 (veröffentlicht 28.12.2026)
 
 ### ⚠️ Breaking Changes
 
@@ -19,6 +19,7 @@ Hier sind alle Änderungen aufgelistet.
 - `feat` **Leistungszustand ECOG/Karnofsky: `dataAbsentReason` und ECOG 5** (Ballot HDB-1001, Modellvorhaben Genomsequenzierung): `value[x]` an beiden Profilen 0..1 (bisher faktisch 1..1), `dataAbsentReason` Must-Support, neue Invariante `onko-leistungszustand-wert-oder-grund` (genau eines von beiden). Am ECOG-Profil ist der oBDS-Slice jetzt 0..1; die Invariante `onko-ecog-obds-oder-verstorben` erlaubt sein Fehlen nur bei LOINC `LA9627-6` "Dead" (ECOG 5, im oBDS nicht vorgesehen). Festlegung auf der ECOG-Seite: unbekannt = oBDS `U` als Wert, nicht anwendbar = `dataAbsentReason=not-applicable` ohne Wert. Zwei neue Beispiele. Bestandsinstanzen bleiben gültig.
 
 ### Weitere Verbesserungen
+- **`kerndatensatz.molgen` auf das veröffentlichte `2027.0.2` gehoben** (von 2027.0.0-ballot.1): Das Modul hängt jetzt am veröffentlichten Package des Moduls Molekulargenetik statt an dessen Ballot-Version. Dessen eigene Abhängigkeiten stimmen mit den Pins dieses Moduls überein (`kerndatensatz.meta` und `.base` 2027.0.0, `hl7.fhir.uv.crmi` 3.0.0-ballot, `hl7.fhir.uv.genomics-reporting` 3.0.0).
 - `fix` **Eigene CodeSysteme in ValueSets und ConceptMaps versioniert**: `ValueSet.compose.include.version` sowie `ConceptMap.group.sourceVersion`/`targetVersion` tragen jetzt die Modulversion, sobald sie auf ein CodeSystem dieses Moduls verweisen (65 ValueSets, 31 ConceptMaps). Gesteuert zentral aus `version.fsh` über die RuleSets `OnkoCS`, `OnkoCSWhere`, `OnkoCode` (ValueSets) und `CMSourceVersionOnko`/`CMTargetVersionOnko` (ConceptMaps), analog zu `MetaProfile`. Externe Systeme (SNOMED CT, ICD, OPS, ATC, MedDRA-Fragment) bleiben unversioniert bzw. behalten ihre eigene Version.
 - `fix` **Must Support an Slices konsistent zum Slicing-Element**: SNOMED-CT-Zweitkodierung `code.coding:snomed` (Lymphknoten-Anzahlen, Grading, Residualstatus, Tumorgröße), `value[x]:valueCodeableConcept` (Verlauf), `activity:obds`/`activity:extended` (Tumorkonferenz), `interpretation:oBDS` und `category:labCategory`/`category:geCategory` (Genetische Variante) jetzt Must Support.
 - `fix` **Invariante `onko-icd-meldepflicht` versionsunabhängig**: Prüfung per Code-Muster statt `memberOf()` auf das auf ICD-10-GM 2026 gepinnte ValueSet; Diagnosen mit älterer ICD-Version lösten bisher Fehlalarme aus. Kein Terminologieserver mehr nötig.

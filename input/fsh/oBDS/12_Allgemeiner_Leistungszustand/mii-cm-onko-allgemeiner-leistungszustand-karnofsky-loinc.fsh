@@ -6,7 +6,7 @@ Description: "Mapping of the oBDS codes for the Karnofsky performance status to 
 * insert Translation(description, de-DE, [[Mapping der oBDS-Codes für den Karnofsky Performance Status zur LOINC Answer List LL4986-7.]])
 * insert OnkoCRMIConceptMap
 * name = "MII_CM_Onko_Allgemeiner_Leistungszustand_Karnofsky_LOINC"
-* date = "2026-09-15"
+* date = "2026-12-28"
 * status = #active
 * experimental = false
 * insert Version

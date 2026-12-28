@@ -5,7 +5,7 @@ Usage: #example
 * status = #final
 * code = $SCT#254372002 "Ann Arbor lymphoma staging system"
 * code.text = "Ann Arbor Klassifikation"
-* method = $SCT#254373007 "Ann Arbor Hodgkin's disease tumor staging system"
+* method = $SCT#254373007 "Ann Arbor Hodgkin disease tumor staging system"
 * subject = Reference(Patient/example)
 * focus = Reference(Condition/primaertumor-example)
 * effectiveDateTime = "2024-01-12"

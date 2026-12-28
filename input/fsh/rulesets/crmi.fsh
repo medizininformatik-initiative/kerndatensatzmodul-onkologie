@@ -210,8 +210,9 @@ RuleSet: CRMIKnowledgeCapabilitiesValueSet
 
 // ── Onko-Aggregate (beads pxy) ───────────────────────────────────────────────
 // Ein Insert pro Artefakt-Deklaration. Parameter zentral festgelegt:
-//   approvalDate 2026-09-15 = TF-Termin der 2027-Ballot-Freigabe (User 2026-09-13;
-//   davor stand hier 2026-01-03 = Freigabedatum Release v2026.0.0);
+//   approvalDate 2026-12-28 = Datum der Release-Entscheidung v2027.0.0, gleich dem
+//   Publikationsdatum (davor 2026-09-15 = TF-Termin der 2027-Ballot-Freigabe,
+//   davor 2026-01-03 = Freigabedatum Release v2026.0.0);
 //   Topic NCI C3262 "Neoplasm" (Gate-A-Entscheid Migration, 2026-08-27).
 // Bei neuen Releases nur HIER das Datum nachziehen.
 
@@ -221,7 +222,7 @@ RuleSet: OnkoCRMIProfile
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageProfile
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -234,7 +235,7 @@ RuleSet: OnkoCRMIExtension
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageExtension
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -247,7 +248,7 @@ RuleSet: OnkoCRMILogicalModel
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageLogicalModel
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -260,7 +261,7 @@ RuleSet: OnkoCRMIValueSet
 * insert CRMIComputableValueSet
 * insert CRMIKnowledgeCapabilitiesValueSet
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -277,7 +278,7 @@ RuleSet: OnkoCRMICodeSystemSupplement
 * insert CRMIPublishableCodeSystem
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -289,7 +290,7 @@ RuleSet: OnkoCRMICodeSystem
 * insert CRMIPublishableCodeSystem
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIMetaLicenseAndSource
@@ -302,7 +303,7 @@ RuleSet: OnkoCRMICapabilityStatement
 * insert CRMIKnowledgeCapabilitiesCapabilityStatement
 * insert CRMIArtifactUsageCapabilityStatement
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-15)
+* insert CRMIApprovalDateInstance(2026-12-28)
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributorsInstance
 
@@ -335,7 +336,7 @@ RuleSet: OnkoCRMIProfileUK
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIArtifactUsageProfileUK
-* insert CRMIMetadataStructureDefinitionUK(2026-09-15, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
+* insert CRMIMetadataStructureDefinitionUK(2026-12-28, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 // Ergaenzt 2026-09-13 (Lektion aus dem molgen-CRMI-Einbau): SUSHI vererbt vom
 // CRMI-tragenden Parent NUR contributors/topic/usage/versionPolicy/
 // versionAlgorithm/knowledgeCapability — meta.profile, meta.extension
@@ -365,7 +366,7 @@ RuleSet: CRMIMetaLicenseAndSource
 // ACHTUNG: Versionsliteral — bei /release-prepare mitziehen (steht nicht in
 // version.fsh; beim Sprung auf 2027.0.0-ballot.rc1 wurde es hier vergessen).
 * ^meta.extension[=].extension[+].url = "version"
-* ^meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* ^meta.extension[=].extension[=].valueString = "2027.0.0"
 * ^meta.extension[=].extension[+].url = "uri"
 * ^meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"
 
@@ -382,7 +383,7 @@ RuleSet: CRMIMetaLicenseAndSourceInstance
 // vorhandene uri-Sub-Extension nachgezogen. Versionsliteral: bei
 // /release-prepare mitziehen.
 * meta.extension[=].extension[+].url = "version"
-* meta.extension[=].extension[=].valueString = "2027.0.0-ballot.1"
+* meta.extension[=].extension[=].valueString = "2027.0.0"
 * meta.extension[=].extension[+].url = "uri"
 * meta.extension[=].extension[=].valueUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"
 
@@ -407,7 +408,7 @@ RuleSet: OnkoCRMIConceptMap
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
 * extension[=].valueCode = #publishable
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-15)
+* insert CRMIApprovalDateInstance(2026-12-28)
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributorsInstance
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm"
@@ -424,7 +425,7 @@ RuleSet: OnkoCRMISearchParameter(title)
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
 * extension[=].valueCode = #publishable
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-15)
+* insert CRMIApprovalDateInstance(2026-12-28)
 * insert CRMIArtifactContributorsInstance
 // QA-Fix (17x 'Slice artifact-title required'): crmi-publishablesearchparameter
 // verlangt die artifact-title-Extension, weil SearchParameter kein natives
@@ -448,7 +449,7 @@ RuleSet: OnkoCRMILibrary
 // artifact-*-Extensions sind an Library nicht zulaessig. Inhalte identisch zu
 // CRMIApprovalDateInstance/ArtifactTopicInstance/ArtifactContributorsInstance,
 // nur als native Felder.
-* approvalDate = "2026-09-15"
+* approvalDate = "2026-12-28"
 * topic = http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C3262
 * author.telecom[+].system = #email
 * author.telecom[=].value = "thomas.debertshaeuser@charite.de"
@@ -477,7 +478,7 @@ RuleSet: OnkoCRMICodeSystemFremdinhalt
 * insert CRMIPublishableCodeSystem
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIApprovalDate(2026-12-28)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C3262)
 * insert CRMIArtifactContributors
 * insert CRMIVersionAlgorithm

@@ -207,7 +207,7 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * name = "MII_CM_Onko_MII_To_MVGenomSeq_Diagnose_Primaertumor"
 * insert Version
-* date = "2026-09-15"
+* date = "2026-12-28"
 * title = "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq"
 * description = "Draft: mapping of the profile Diagnose Primärtumor to the logical model of the model project genome sequencing (MVGenomSeq)."
 * insert Translation(description, de-DE, [[Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq).]])
