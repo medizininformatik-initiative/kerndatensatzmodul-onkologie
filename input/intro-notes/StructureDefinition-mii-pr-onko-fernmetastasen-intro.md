@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-fernmetastasen-intro.md (de) -->
 This profile describes distant metastases as they are recorded within the oBDS in oncology for reporting to the cancer registries. The following data fields are to be given individually for each metastasis:
 * date of detection
 * localisation based on the oBDS-specific coding
@@ -13,3 +12,5 @@ This profile is conformant to the [Patho Finding profile of the MII pathology re
 **Examples**
 
 [mii-exa-onko-fernmetastasen-1](Observation-mii-exa-onko-fernmetastasen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-fernmetastasen-intro.md (de) -->

@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-ldh-intro.md (de) -->
-
 ### Content
 This profile describes the lactate dehydrogenase (LDH) laboratory values in malignant melanoma according to oBDS "LDH". LDH is an important prognostic marker in metastatic melanoma and is used to assess disease course and prognosis. Elevated LDH values correlate with a worse prognosis.
 
@@ -55,3 +53,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-melanom-ldh](Observation-mii-exa-onko-melanom-ldh.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-ldh-intro.md (de) -->

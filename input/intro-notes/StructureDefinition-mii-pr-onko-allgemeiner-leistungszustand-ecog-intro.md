@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog-intro.md (de) -->
 ### Context
 This profile describes the general performance status of a patient in oncology according to ECOG.
 
@@ -61,3 +60,5 @@ The following ConceptMap is available for translating between oBDS and LOINC cod
 
 <!-- TODO:REVIEW the source page references mii-exa-onko-allgemeiner-leistungszustand-ecog-1; only mii-exa-onko-allgemeiner-leistungszustand-ecog exists in the repository -->
 [mii-exa-onko-allgemeiner-leistungszustand-ecog](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog-intro.md (de) -->

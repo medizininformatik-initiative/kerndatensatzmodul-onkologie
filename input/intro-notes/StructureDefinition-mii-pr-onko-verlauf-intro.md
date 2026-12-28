@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-verlauf-intro.md (de) -->
-
 ### Context
 
 This profile describes a follow-up observation in the context of oncological therapy.
@@ -38,3 +36,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-verlauf-tumor](Observation-mii-exa-onko-verlauf-tumor.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-verlauf-intro.md (de) -->

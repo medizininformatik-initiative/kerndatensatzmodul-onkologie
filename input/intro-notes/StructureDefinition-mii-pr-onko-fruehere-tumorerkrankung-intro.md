@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung-intro.md (de) -->
 ### Content
 This profile describes previous tumour diseases that were diagnosed or treated at an earlier point in time according to the patient history. It is based on the FHIR Condition resource, because historical anamnestic data are often only available as free text.
 
@@ -114,3 +113,5 @@ Example 2: previous tumour disease cervix in situ (with ICD-10-GM coding) — [m
 Example 3: previous tumour disease prostate (with ICD-10-GM and ICD-O-3 coding) — [mii-exa-onko-fruehere-tumorerkrankung-prostata](Condition-mii-exa-onko-fruehere-tumorerkrankung-prostata.html)
 
 Example 4: previous tumour disease, free text only (typical anamnestic entry without coding) — [mii-exa-onko-fruehere-tumorerkrankung-freetext](Condition-mii-exa-onko-fruehere-tumorerkrankung-freetext.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung-intro.md (de) -->

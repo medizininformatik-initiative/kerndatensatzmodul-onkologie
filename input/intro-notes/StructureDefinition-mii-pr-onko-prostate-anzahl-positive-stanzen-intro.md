@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen-intro.md (de) -->
-
 ### Content
 This profile describes the number of tumor-positive biopsy cores in the prostate biopsy. This information is decisive for risk assessment and therapy planning, as it reflects the extent of tumor spread within the prostate.
 
@@ -41,3 +39,5 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Examples**
 
 [mii-exa-onko-prostata-anzahl-positiver-stanzen-1](Observation-mii-exa-onko-prostata-anzahl-positiver-stanzen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen-intro.md (de) -->

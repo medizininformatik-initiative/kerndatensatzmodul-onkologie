@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-menopause-status-intro.md (de) -->
-
 ### Content
 This profile describes the (pretherapeutic) menopausal status of a patient with breast cancer in oncology. Menopausal status is an important prognostic factor for treatment planning and therapy selection in breast cancer.
 
@@ -50,3 +48,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-mamma-menopause-status-1](Observation-mii-exa-onko-mamma-menopause-status-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-menopause-status-intro.md (de) -->

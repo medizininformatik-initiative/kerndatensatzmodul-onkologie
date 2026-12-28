@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-studienteilnahme-intro.md (de) -->
-
 This profile describes whether and when a patient participated in a study.
 
 It includes:
@@ -57,3 +55,5 @@ This example shows the documentation of study participation with a reference to 
 ResearchStudy resource:
 
 [mii-exa-onko-studie-prob](ResearchStudy-mii-exa-onko-studie-prob.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-studienteilnahme-intro.md (de) -->

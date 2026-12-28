@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-genetische-variante-intro.md (de) -->
-
 ### Context
 
 Information on genetic variants has been captured as part of the oBDS since the 2021 version. A variant is captured via two data fields:
@@ -60,3 +58,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-genetische-variante-braf](Observation-mii-exa-onko-genetische-variante-braf.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-genetische-variante-intro.md (de) -->

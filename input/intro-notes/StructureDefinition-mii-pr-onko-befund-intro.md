@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-befund-intro.md (de) -->
-
 This profile describes a pathology report in the oncology context.
 
 Since the data originate from local tumour documentation systems, a large part of the reports will be available as plain text only.
@@ -25,3 +23,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-befund-1](DiagnosticReport-mii-exa-onko-befund-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-befund-intro.md (de) -->
