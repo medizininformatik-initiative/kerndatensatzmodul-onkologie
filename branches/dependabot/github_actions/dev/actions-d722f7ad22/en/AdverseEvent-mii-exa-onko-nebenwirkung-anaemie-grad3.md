@@ -54,14 +54,14 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
   "event" : {
     "coding" : [{
       "system" : "https://www.meddra.org",
-      "code" : "10002272",
-      "display" : "Anämie"
+      "code" : "10002272"
     },
     {
       "system" : "http://snomed.info/sct",
       "code" : "271737000",
       "display" : "Anaemia"
-    }]
+    }],
+    "text" : "Anämie"
   },
   "subject" : {
     "reference" : "Patient/PatientKimMusterperson"

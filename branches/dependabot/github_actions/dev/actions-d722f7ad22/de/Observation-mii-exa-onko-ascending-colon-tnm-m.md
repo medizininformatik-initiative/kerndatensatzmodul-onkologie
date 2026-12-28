@@ -1,6 +1,6 @@
-# TNM M-Kategorie - cM0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM M-Kategorie - cM0 (Colon ascendens) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-## Beispiel Observation: TNM M-Kategorie - cM0
+## Beispiel Observation: TNM M-Kategorie - cM0 (Colon ascendens)
 
 -------
 

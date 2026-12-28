@@ -23,13 +23,13 @@
     <coding>
       <system value="https://www.meddra.org"/>
       <code value="10002272"/>
-      <display value="Anämie"/>
     </coding>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="271737000"/>
       <display value="Anaemia"/>
     </coding>
+    <text value="Anämie"/>
   </event>
   <subject>
     <reference value="Patient/PatientKimMusterperson"/>

@@ -773,7 +773,7 @@
         <valueString value="Procedure"/>
       </extension>
       <reference>
-        <reference value="Procedure/mii-exa-onko-strahlentherapie-nuklearmedizin-1"/>
+        <reference value="Procedure/mii-exa-onko-strahlentherapie-strahlentherapie-1"/>
       </reference>
       <name value="Example radiation therapy"/>
       <description value="Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy"/>
@@ -784,9 +784,9 @@
         <valueString value="Procedure"/>
       </extension>
       <reference>
-        <reference value="Procedure/mii-exa-onko-strahlentherapie-strahlentherapie-1"/>
+        <reference value="Procedure/mii-exa-onko-strahlentherapie-nuklearmedizin-1"/>
       </reference>
-      <name value="Example radiation therapy"/>
+      <name value="Example radiation therapy (nuclear medicine)"/>
       <description value="Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie"/>
     </resource>
@@ -2776,7 +2776,7 @@
         <reference value="AdverseEvent/mii-exa-onko-nebenwirkung-anaemie-grad3"/>
       </reference>
       <name value="MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3"/>
-      <description value="Anämie CTCAE Grad 3 (MedDRA 10002272, deutsches Display aus dem Supplement) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap."/>
+      <description value="Anämie CTCAE Grad 3 (MedDRA 10002272) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-nebenwirkung-adverse-event"/>
     </resource>
     <resource>
@@ -2860,7 +2860,7 @@
         <reference value="Observation/mii-exa-onko-tumormarker-cea"/>
       </reference>
       <name value="MII EXA Onkologie Tumormarker CEA"/>
-      <description value="CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster &lt;LOINC&gt;_&lt;Meldungs-ID&gt; für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus."/>
+      <description value="CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster LOINC-Code_Meldungs-ID für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker"/>
     </resource>
     <resource>
@@ -4631,7 +4631,7 @@
         <reference value="ValueSet/mii-vs-onko-systemische-therapie-substanzen"/>
       </reference>
       <name value="MII VS Onkologie Systemische Therapie Substanzen"/>
-      <description value="Validated ATC codes for substances of systemic therapy, based on the oBDS implementation guide. Generated automatically and validated against the MII terminology server."/>
+      <description value="ATC codes for substances of systemic therapy, based on the oBDS implementation guide: the union of the yearly value sets for ATC-DE 2018 to 2026, so that codes of earlier ATC versions remain valid for historical data."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -7390,7 +7390,7 @@
       <reference>
         <reference value="Observation/mii-exa-onko-ascending-colon-tnm-m"/>
       </reference>
-      <name value="TNM M-Kategorie - cM0"/>
+      <name value="TNM M-Kategorie - cM0 (Colon ascendens)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie"/>
     </resource>
     <resource>
@@ -7410,7 +7410,7 @@
       <reference>
         <reference value="Observation/mii-exa-onko-ascending-colon-tnm-n"/>
       </reference>
-      <name value="TNM N-Kategorie - pN1"/>
+      <name value="TNM N-Kategorie - pN1 (Colon ascendens)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie"/>
     </resource>
     <resource>
@@ -7430,7 +7430,7 @@
       <reference>
         <reference value="Observation/mii-exa-onko-ascending-colon-tnm-t"/>
       </reference>
-      <name value="TNM T-Kategorie - pT3"/>
+      <name value="TNM T-Kategorie - pT3 (Colon ascendens)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"/>
     </resource>
     <resource>

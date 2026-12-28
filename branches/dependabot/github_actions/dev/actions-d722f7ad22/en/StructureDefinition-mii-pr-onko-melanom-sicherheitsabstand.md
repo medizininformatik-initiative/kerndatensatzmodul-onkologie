@@ -282,7 +282,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-melan
         "key" : "mii-onko-melanom-sicherheitsabstand-1",
         "severity" : "error",
         "human" : "Entweder muss valueQuantity oder dataAbsentReason vorhanden sein",
-        "expression" : "valueQuantity.exists() or dataAbsentReason.exists()",
+        "expression" : "value.ofType(Quantity).exists() or dataAbsentReason.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-melanom-sicherheitsabstand"
       }],
       "mapping" : [{

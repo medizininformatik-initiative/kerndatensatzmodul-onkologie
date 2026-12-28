@@ -28,12 +28,12 @@ The oBDS contains value lists primarily defined by ADT/GEKID without a direct re
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).

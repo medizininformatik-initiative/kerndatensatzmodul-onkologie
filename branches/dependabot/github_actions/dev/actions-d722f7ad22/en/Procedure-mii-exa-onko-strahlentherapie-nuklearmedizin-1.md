@@ -1,6 +1,6 @@
-# Example radiation therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Example radiation therapy (nuclear medicine) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-## Example Procedure: Example radiation therapy
+## Example Procedure: Example radiation therapy (nuclear medicine)
 
 -------
 

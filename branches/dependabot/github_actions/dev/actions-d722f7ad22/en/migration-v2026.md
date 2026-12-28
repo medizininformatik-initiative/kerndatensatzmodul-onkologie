@@ -67,7 +67,7 @@ From the second formal publication of this guide onwards, the IG Publisher's mac
 
 ### 6. Reference types tightened
 
-**What changed.** Previously generic references are now restricted to the professionally admissible profiles: `Verlauf.hasMember` (only the seven defined members instead of any Observation), `AdverseEvent.suspectEntity.instance` (radiotherapy / systemic therapy / medication), `Condition.extension:dueTo.valueReference`, `Residualstatus.partOf` (operation), `TNM-synthetisiert.device` (Device) and `Tumorkonferenz.activity[extended].reference` (the three therapy recommendation profiles).
+**What changed.** Previously generic references are now restricted to the professionally admissible profiles: `Verlauf.hasMember` (only the seven defined members instead of any Observation), `AdverseEvent.suspectEntity.instance` (radiotherapy / systemic therapy / medication), `Condition.extension:Ursache.valueReference`, `Residualstatus.partOf` (operation), `TNM-synthetisiert.device` (Device) and `Tumorkonferenz.activity[extended].reference` (the three therapy recommendation profiles).
 
 **Stored data.** Instances whose reference targets do not satisfy the required profiles become **invalid**. Error signature: "Unable to find a profile match … among choices" or a type error on the respective reference.
 

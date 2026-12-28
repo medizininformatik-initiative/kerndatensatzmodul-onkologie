@@ -4,7 +4,7 @@
 
  **References** 
 
-This value set is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+* Included into [MII VS Onkologie Systemische Therapie Substanzen](ValueSet-mii-vs-onko-systemische-therapie-substanzen.md)
 
 ### Logical Definition (CLD)
 
@@ -307,14 +307,6 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
         "display" : "Asparaginase"
       },
       {
-        "code" : "L01XC32",
-        "display" : "Atezolizumab"
-      },
-      {
-        "code" : "L01XC31",
-        "display" : "Avelumab"
-      },
-      {
         "code" : "L01XE17",
         "display" : "Axitinib"
       },
@@ -421,10 +413,6 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       {
         "code" : "L01XC24",
         "display" : "Daratumumab"
-      },
-      {
-        "code" : "L01XC28",
-        "display" : "Durvalumab"
       },
       {
         "code" : "L01XC26",

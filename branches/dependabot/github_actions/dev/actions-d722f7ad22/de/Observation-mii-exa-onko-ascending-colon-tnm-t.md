@@ -1,6 +1,6 @@
-# TNM T-Kategorie - pT3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM T-Kategorie - pT3 (Colon ascendens) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
 
-## Beispiel Observation: TNM T-Kategorie - pT3
+## Beispiel Observation: TNM T-Kategorie - pT3 (Colon ascendens)
 
 -------
 

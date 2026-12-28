@@ -69,7 +69,7 @@ Ab der zweiten formalen Publikation dieses Leitfadens wird der maschinell erzeug
 
 ### 6. Referenztypen gehärtet
 
-**Was sich geändert hat.** Bisher generische Referenzen sind auf die fachlich zulässigen Profile eingeschränkt: `Verlauf.hasMember` (nur die sieben definierten Mitglieder statt beliebiger Observation), `AdverseEvent.suspectEntity.instance` (Strahlentherapie / Systemische Therapie / Medikation), `Condition.extension:dueTo.valueReference`, `Residualstatus.partOf` (Operation), `TNM-synthetisiert.device` (Device) und `Tumorkonferenz.activity[extended].reference` (die drei Therapieempfehlungs-Profile).
+**Was sich geändert hat.** Bisher generische Referenzen sind auf die fachlich zulässigen Profile eingeschränkt: `Verlauf.hasMember` (nur die sieben definierten Mitglieder statt beliebiger Observation), `AdverseEvent.suspectEntity.instance` (Strahlentherapie / Systemische Therapie / Medikation), `Condition.extension:Ursache.valueReference`, `Residualstatus.partOf` (Operation), `TNM-synthetisiert.device` (Device) und `Tumorkonferenz.activity[extended].reference` (die drei Therapieempfehlungs-Profile).
 
 **Bestandsdaten.** Instanzen, deren Referenzziele die geforderten Profile nicht erfüllen, werden **ungültig**. Fehlerbild: „Unable to find a profile match … among choices" bzw. Typ-Fehler an der jeweiligen Referenz.
 

@@ -4,7 +4,7 @@
 
 Dieses Profil beschreibt Einzelbestrahlungen im Rahmen einer Strahlentherapie in der Onkologie. Dieses Profil beschriebt Strahlentherapie im engeren Sinne; Brachytherapien und systemische nuklearmedizinische Prozeduren werden über das Profil Nuklearmedizinische Therapien abgebildet. Das Strahlentherapieprofil für die Onkologie basiert auf dem Prozedurenmodul der MII.
 
-#### Implementierungsempfehlung
+### Implementierungsempfehlung
 
 Aus den oben genannten Punkten ergibt sich folgende Kodierempfehlung für die oBDS-Strahlentherapie:
 
