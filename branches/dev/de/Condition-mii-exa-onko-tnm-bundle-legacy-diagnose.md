@@ -1,4 +1,4 @@
-# mii-exa-onko-tnm-bundle-legacy-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tnm-bundle-legacy-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: mii-exa-onko-tnm-bundle-legacy-diagnose
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-01-11
 
@@ -33,7 +33,7 @@ Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-tnm-bundle-legacy-diagnose",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

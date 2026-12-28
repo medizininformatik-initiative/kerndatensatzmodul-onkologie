@@ -1,4 +1,4 @@
-# MII CM Onkologie Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ConceptMap: MII CM Onkologie Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03) 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -126,7 +126,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -135,7 +135,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-nebenwirkung-meddra-sct",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Onko_Nebenwirkung_MedDRA_SCT",
   "title" : "MII CM Onkologie Nebenwirkung MedDRA zu SNOMED CT (CTCAE v4.03)",
   "status" : "active",
@@ -175,7 +175,7 @@
   "targetUri" : "http://snomed.info/sct/900000000000207008/version/20260501?fhir_vs",
   "group" : [{
     "source" : "https://www.meddra.org",
-    "sourceVersion" : "2027.0.0-ballot.1",
+    "sourceVersion" : "2027.0.0",
     "target" : "http://snomed.info/sct",
     "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20260501",
     "element" : [{

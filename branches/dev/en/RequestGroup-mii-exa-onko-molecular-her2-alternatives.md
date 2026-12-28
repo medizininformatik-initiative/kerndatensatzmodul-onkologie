@@ -1,4 +1,4 @@
-# mii-exa-onko-molecular-her2-alternatives - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-molecular-her2-alternatives - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example RequestGroup: mii-exa-onko-molecular-her2-alternatives
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.md) version: 2027.0.0
 
 **status**: Active
 
@@ -42,7 +42,7 @@ Profile: [MII PR Onkologie Therapieempfehlung Kombinationstherapie](StructureDef
   "resourceType" : "RequestGroup",
   "id" : "mii-exa-onko-molecular-her2-alternatives",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-kombinationstherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-kombinationstherapie|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

@@ -1,4 +1,4 @@
-# MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: MII EXA Onkologie TNM Klassifikation CUP (cTX cNX cM1, ohne Stadium)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md) version: 2027.0.0
 
 **status**: Final
 
@@ -37,7 +37,7 @@ Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-t
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-cup-tnm-klassifikation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,4 +1,4 @@
-# MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2025-06-02
 
@@ -41,7 +41,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-aml-transformation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

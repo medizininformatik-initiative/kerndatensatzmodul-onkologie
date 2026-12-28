@@ -1,4 +1,4 @@
-# TNM Mammakarzinom-Patientenreise (Beispiel) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM Mammakarzinom-Patientenreise (Beispiel) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## TNM Mammakarzinom-Patientenreise (Beispiel)
 

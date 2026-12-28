@@ -1,4 +1,4 @@
-# mii-exa-onko-pertuzumab-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-pertuzumab-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: mii-exa-onko-pertuzumab-therapie
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0
 
 **MII EX Onkologie Systemische Therapie Intention**: kurativ
 
@@ -33,7 +33,7 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-pertuzumab-therapie",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",

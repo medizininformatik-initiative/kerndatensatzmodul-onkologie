@@ -1,4 +1,4 @@
-# mii-exa-onko-kim-synthesis-provenance - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-kim-synthesis-provenance - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Provenance: mii-exa-onko-kim-synthesis-provenance
 

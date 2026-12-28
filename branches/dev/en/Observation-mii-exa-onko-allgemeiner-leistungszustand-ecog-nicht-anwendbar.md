@@ -1,4 +1,4 @@
-# MII EXA Onkologie Allgemeiner Leistungszustand ECOG nicht anwendbar - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Allgemeiner Leistungszustand ECOG nicht anwendbar - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: MII EXA Onkologie Allgemeiner Leistungszustand ECOG nicht anwendbar
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0
 
 **status**: Final
 
@@ -29,7 +29,7 @@ Profile: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinitio
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-allgemeiner-leistungszustand-ecog-nicht-anwendbar",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog|2027.0.0"]
   },
   "status" : "final",
   "code" : {

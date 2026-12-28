@@ -1,4 +1,4 @@
-# Verlauf - 6 Monate nach FOLFOX - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Verlauf - 6 Monate nach FOLFOX - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: Verlauf - 6 Monate nach FOLFOX
 

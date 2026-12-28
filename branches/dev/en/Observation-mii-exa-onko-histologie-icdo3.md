@@ -1,4 +1,4 @@
-# mii-exa-onko-histologie-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-histologie-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-histologie-icdo3
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) version: 2027.0.0
 
 **status**: Final
 
@@ -33,7 +33,7 @@ Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-h
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-histologie-icdo3",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3|2027.0.0"]
   },
   "status" : "final",
   "code" : {

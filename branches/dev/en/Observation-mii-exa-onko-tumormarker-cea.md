@@ -1,4 +1,4 @@
-# MII EXA Onkologie Tumormarker CEA - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Tumormarker CEA - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: MII EXA Onkologie Tumormarker CEA
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Tumormarker](StructureDefinition-mii-pr-onko-tumormarker.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Tumormarker](StructureDefinition-mii-pr-onko-tumormarker.md) version: 2027.0.0
 
 **identifier**: Observation Instance Identifier/2039-6_M2026-0042
 
@@ -35,7 +35,7 @@ Profile: [MII PR Onkologie Tumormarker](StructureDefinition-mii-pr-onko-tumormar
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-tumormarker-cea",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker|2027.0.0"]
   },
   "identifier" : [{
     "type" : {

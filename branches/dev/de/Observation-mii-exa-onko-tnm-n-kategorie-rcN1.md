@@ -1,4 +1,4 @@
-# mii-exa-onko-tnm-n-kategorie-rcN1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tnm-n-kategorie-rcN1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-tnm-n-kategorie-rcN1
 

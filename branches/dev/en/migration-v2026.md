@@ -1,4 +1,4 @@
-# Migration from v2026 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Migration from v2026 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Migration from v2026
 

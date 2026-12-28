@@ -1,4 +1,4 @@
-# MII VS Onkologie Weitere Klassifikationen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Weitere Klassifikationen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ValueSet: MII VS Onkologie Weitere Klassifikationen 
 
@@ -36,7 +36,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -145,7 +145,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -154,12 +154,12 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Onko_Weitere_Klassifikationen",
   "title" : "MII VS Onkologie Weitere Klassifikationen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -211,7 +211,7 @@
       },
       {
         "code" : "254373007",
-        "display" : "Ann Arbor Hodgkin's disease tumor staging system"
+        "display" : "Ann Arbor Hodgkin disease tumor staging system"
       },
       {
         "code" : "254372002",
@@ -219,7 +219,7 @@
       },
       {
         "code" : "254374001",
-        "display" : "Ann Arbor non-Hodgkin's lymphoma tumour staging system"
+        "display" : "Ann Arbor non-Hodgkin lymphoma tumor staging system"
       },
       {
         "code" : "254361007",
@@ -243,7 +243,7 @@
       },
       {
         "code" : "254375000",
-        "display" : "Cotswolds Hodgkin's disease tumor staging system"
+        "display" : "Cotswolds Hodgkin disease tumor staging system"
       },
       {
         "code" : "254360008",

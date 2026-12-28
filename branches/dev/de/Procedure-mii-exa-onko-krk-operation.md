@@ -1,4 +1,4 @@
-# MII EXA Onko KRK Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko KRK Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: MII EXA Onko KRK Operation
 

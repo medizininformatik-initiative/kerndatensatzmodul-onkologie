@@ -1,4 +1,4 @@
-# MII LM Modellvorhaben Genomsequenzierung Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII LM Modellvorhaben Genomsequenzierung Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Logisches Modell: MII LM Modellvorhaben Genomsequenzierung Onkologie 
 
@@ -57,7 +57,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mvgen
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -93,7 +93,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mvgen
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -174,12 +174,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mvgen
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-lm-mvgenomseq-onkologie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_LM_MVGenomSeq_Onkologie",
   "title" : "MII LM Modellvorhaben Genomsequenzierung Onkologie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

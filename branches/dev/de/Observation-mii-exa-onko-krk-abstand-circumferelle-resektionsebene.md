@@ -1,4 +1,4 @@
-# MII EXA Onko KRK Abstand Circumferelle Resektionsebene - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko KRK Abstand Circumferelle Resektionsebene - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: MII EXA Onko KRK Abstand Circumferelle Resektionsebene
 

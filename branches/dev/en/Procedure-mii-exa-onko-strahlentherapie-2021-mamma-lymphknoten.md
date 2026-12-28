@@ -1,4 +1,4 @@
-# Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: Beispiel Strahlentherapie oBDS 2021 - Axilläre Lymphknoten
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0
 
 **MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 46 Gy (Details: UCUM codeGy = 'Gy')
 
@@ -41,7 +41,7 @@ Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-2021-mamma-lymphknoten",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis",

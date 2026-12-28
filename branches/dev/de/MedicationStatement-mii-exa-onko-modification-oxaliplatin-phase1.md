@@ -1,4 +1,4 @@
-# Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel MedicationStatement: Oxaliplatin Phase 1 (Zyklen 1-6, dann abgebrochen)
 

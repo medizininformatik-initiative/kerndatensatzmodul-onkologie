@@ -1,4 +1,4 @@
-# mii-exa-onko-residualstatus-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-residualstatus-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-residualstatus-1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Residualstatus](StructureDefinition-mii-pr-onko-residualstatus.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Residualstatus](StructureDefinition-mii-pr-onko-residualstatus.md) version: 2027.0.0
 
 **status**: Final
 
@@ -29,7 +29,7 @@ Profile: [MII PR Onkologie Residualstatus](StructureDefinition-mii-pr-onko-resid
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-residualstatus-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-residualstatus|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-residualstatus|2027.0.0"]
   },
   "status" : "final",
   "code" : {

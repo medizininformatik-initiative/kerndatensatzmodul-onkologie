@@ -1,4 +1,4 @@
-# FOLFOX - Fluorouracil tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# FOLFOX - Fluorouracil tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example MedicationStatement: FOLFOX - Fluorouracil tatsächlich verabreicht
 

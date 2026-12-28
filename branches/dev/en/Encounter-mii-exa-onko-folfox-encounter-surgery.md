@@ -1,4 +1,4 @@
-# FOLFOX Kontakt Sigmaresektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# FOLFOX Kontakt Sigmaresektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Encounter: FOLFOX Kontakt Sigmaresektion
 

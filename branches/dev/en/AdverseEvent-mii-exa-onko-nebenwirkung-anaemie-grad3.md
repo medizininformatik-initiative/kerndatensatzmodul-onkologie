@@ -1,4 +1,4 @@
-# MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example AdverseEvent: MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3
 

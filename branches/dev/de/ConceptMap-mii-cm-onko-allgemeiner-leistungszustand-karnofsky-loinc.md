@@ -1,4 +1,4 @@
-# MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ConceptMap: MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -126,7 +126,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -135,12 +135,12 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Onko_Allgemeiner_Leistungszustand_Karnofsky_LOINC",
   "title" : "MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -174,7 +174,7 @@
   "targetCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-karnofsky-loinc",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky",
-    "sourceVersion" : "2027.0.0-ballot.1",
+    "sourceVersion" : "2027.0.0",
     "target" : "http://loinc.org",
     "element" : [{
       "code" : "100%",

@@ -1,4 +1,4 @@
-# TNM-y-Symbol-Observation-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM-y-Symbol-Observation-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: TNM-y-Symbol-Observation-2
 

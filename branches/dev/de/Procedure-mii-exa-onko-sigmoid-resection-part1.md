@@ -1,4 +1,4 @@
-# Sigmaresektion Teil 1 - Resektion und Anastomose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Sigmaresektion Teil 1 - Resektion und Anastomose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Sigmaresektion Teil 1 - Resektion und Anastomose
 

@@ -1,4 +1,4 @@
-# FOLFOX - Folinsäure MedicationRequest - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# FOLFOX - Folinsäure MedicationRequest - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel MedicationRequest: FOLFOX - Folinsäure MedicationRequest
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0
 
 **status**: Active
 
@@ -31,7 +31,7 @@ Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-onko-folfox-leucovorin-request",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

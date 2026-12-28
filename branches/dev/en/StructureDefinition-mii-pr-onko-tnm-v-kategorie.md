@@ -1,4 +1,4 @@
-# MII PR Onkologie TNM V-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie TNM V-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Resource Profile: MII PR Onkologie TNM V-Kategorie 
 
@@ -46,7 +46,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -82,7 +82,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -163,12 +163,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-tnm-v
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-v-kategorie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Onko_TNM_V_Kategorie",
   "title" : "MII PR Onkologie TNM V-Kategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

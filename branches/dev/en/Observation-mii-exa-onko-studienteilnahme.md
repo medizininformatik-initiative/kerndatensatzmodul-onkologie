@@ -1,4 +1,4 @@
-# mii-exa-onko-studienteilnahme - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-studienteilnahme - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-studienteilnahme
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profile: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-stu
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-studienteilnahme",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-studienteilnahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-studienteilnahme|2027.0.0"]
   },
   "status" : "final",
   "code" : {

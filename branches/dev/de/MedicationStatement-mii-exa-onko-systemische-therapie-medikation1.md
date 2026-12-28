@@ -1,4 +1,4 @@
-# Example chemotherapy 1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Example chemotherapy 1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel MedicationStatement: Example chemotherapy 1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie Medikation](StructureDefinition-mii-pr-onko-systemische-therapie-medikation.md) version: 2027.0.0
 
 **partOf**: [Procedure Nicht komplexe Chemotherapie](Procedure-mii-exa-onko-systemische-therapie-1.md)
 
@@ -36,7 +36,7 @@ AC
   "resourceType" : "MedicationStatement",
   "id" : "mii-exa-onko-systemische-therapie-medikation1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation|2027.0.0"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-onko-systemische-therapie-1"

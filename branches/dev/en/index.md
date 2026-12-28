@@ -1,4 +1,4 @@
-# Home - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Home - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Home
 
@@ -10,7 +10,7 @@ The Oncology module is based on the **German oncology base dataset (oBDS)**, whi
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 

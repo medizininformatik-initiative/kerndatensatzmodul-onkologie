@@ -1,4 +1,4 @@
-# MII CM Onkologie Seitenlokalisation SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Seitenlokalisation SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ConceptMap: MII CM Onkologie Seitenlokalisation SNOMED Mapping (Experimental) 
 
@@ -26,7 +26,7 @@ Laterality is used both in the coding of the primary tumour and in radiotherapy.
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -130,7 +130,7 @@ Laterality is used both in the coding of the primary tumour and in radiotherapy.
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -139,7 +139,7 @@ Laterality is used both in the coding of the primary tumour and in radiotherapy.
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-seitenlokalisation-sct",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Onko_Seitenlokalisation_SCT",
   "title" : "MII CM Onkologie Seitenlokalisation SNOMED Mapping",
   "status" : "active",
@@ -180,7 +180,7 @@ Laterality is used both in the coding of the primary tumour and in radiotherapy.
   "targetUri" : "http://snomed.info/sct?fhir_vs",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation",
-    "sourceVersion" : "2027.0.0-ballot.1",
+    "sourceVersion" : "2027.0.0",
     "target" : "http://snomed.info/sct/900000000000207008/version/20240401",
     "element" : [{
       "code" : "L",

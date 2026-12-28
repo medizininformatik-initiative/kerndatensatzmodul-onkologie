@@ -1,4 +1,4 @@
-# Example systemic therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Example systemic therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Example systemic therapy
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0
 
 **MII EX Onkologie Systemische Therapie Intention**: kurativ
 
@@ -35,7 +35,7 @@ Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-systemische-therapie-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",

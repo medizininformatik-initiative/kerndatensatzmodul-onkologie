@@ -1,4 +1,4 @@
-# mii-exa-onko-cup-patient - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-cup-patient - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Patient: mii-exa-onko-cup-patient
 

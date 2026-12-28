@@ -1,4 +1,4 @@
-# Frühere Tumorerkrankung Cervix in situ - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Frühere Tumorerkrankung Cervix in situ - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: Frühere Tumorerkrankung Cervix in situ
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2013
 
@@ -33,7 +33,7 @@ Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-o
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-fruehere-tumorerkrankung-cervix",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

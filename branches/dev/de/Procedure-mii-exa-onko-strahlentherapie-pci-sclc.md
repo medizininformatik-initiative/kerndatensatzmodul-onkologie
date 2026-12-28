@@ -1,4 +1,4 @@
-# MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0
 
 **MII EX Onkologie Strahlentherapie Intention**: kurativ
 
@@ -33,7 +33,7 @@ Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-stra
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-pci-sclc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",

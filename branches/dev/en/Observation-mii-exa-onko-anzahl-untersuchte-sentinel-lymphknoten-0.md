@@ -1,4 +1,4 @@
-# mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profile: [MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten](Structu
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-anzahl-untersuchte-sentinel-lymphknoten-0",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

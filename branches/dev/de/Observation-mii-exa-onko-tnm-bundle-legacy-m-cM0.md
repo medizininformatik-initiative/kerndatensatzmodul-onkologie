@@ -1,4 +1,4 @@
-# mii-exa-onko-tnm-bundle-legacy-m-cM0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tnm-bundle-legacy-m-cM0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-tnm-bundle-legacy-m-cM0
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profil: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-tnm-bundle-legacy-m-cM0",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0"]
   },
   "status" : "final",
   "code" : {

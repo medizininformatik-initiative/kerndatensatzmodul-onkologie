@@ -1,4 +1,4 @@
-# mii-exa-onko-tumorkonferenz-01 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tumorkonferenz-01 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example CarePlan: mii-exa-onko-tumorkonferenz-01
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0
 
 **identifier**: Tumorkonferenz_1
 
@@ -41,7 +41,7 @@ Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumor
   "resourceType" : "CarePlan",
   "id" : "mii-exa-onko-tumorkonferenz-01",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0"]
   },
   "identifier" : [{
     "value" : "Tumorkonferenz_1"

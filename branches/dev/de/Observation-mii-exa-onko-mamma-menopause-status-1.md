@@ -1,4 +1,4 @@
-# mii-exa-onko-mamma-menopause-status-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-mamma-menopause-status-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-mamma-menopause-status-1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onko-mamma-menopause-status.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onko-mamma-menopause-status.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profil: [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onk
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-mamma-menopause-status-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0"]
   },
   "status" : "final",
   "code" : {

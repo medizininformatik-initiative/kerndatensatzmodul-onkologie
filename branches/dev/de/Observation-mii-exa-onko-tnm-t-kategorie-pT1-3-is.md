@@ -1,4 +1,4 @@
-# MII EXA Onkologie TNM T-Kategorie pT1(3,is) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie TNM T-Kategorie pT1(3,is) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: MII EXA Onkologie TNM T-Kategorie pT1(3,is)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t-kategorie.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +35,7 @@ Profil: [MII PR Onkologie TNM T-Kategorie](StructureDefinition-mii-pr-onko-tnm-t
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-tnm-t-kategorie-pT1-3-is",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie|2027.0.0"]
   },
   "status" : "final",
   "code" : {

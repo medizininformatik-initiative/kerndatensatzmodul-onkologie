@@ -1,4 +1,4 @@
-# mii-exa-onko-genetische-variante-braf - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-genetische-variante-braf - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-genetische-variante-braf
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Genetische Variante](StructureDefinition-mii-pr-onko-genetische-variante.md) version: 2027.0.0
 
 **status**: Final
 
@@ -38,7 +38,7 @@ BRAF1 Class II Mutation
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-genetische-variante-braf",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-genetische-variante|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-genetische-variante|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

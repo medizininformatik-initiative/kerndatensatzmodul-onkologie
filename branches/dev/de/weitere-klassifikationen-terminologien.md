@@ -1,4 +1,4 @@
-# Weitere Klassifikationen: Terminologien - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Weitere Klassifikationen: Terminologien - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Weitere Klassifikationen: Terminologien
 

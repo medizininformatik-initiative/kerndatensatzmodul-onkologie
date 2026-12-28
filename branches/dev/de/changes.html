@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1</title>
+    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Onkologie - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Onkologie - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
@@ -325,7 +325,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht" id="markdown-toc-änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</a></li>
+  <li><a href="#änderungen-v202700-veröffentlicht-28122026" id="markdown-toc-änderungen-v202700-veröffentlicht-28122026">Änderungen v2027.0.0 (veröffentlicht 28.12.2026)</a></li>
   <li><a href="#änderungen-v202700-ballot1-ballot-dependency-patch" id="markdown-toc-änderungen-v202700-ballot1-ballot-dependency-patch">Änderungen v2027.0.0-ballot.1 (Ballot, Dependency-Patch)</a></li>
   <li><a href="#änderungen-v202700-ballot-ballot" id="markdown-toc-änderungen-v202700-ballot-ballot">Änderungen v2027.0.0-ballot (Ballot)</a></li>
   <li><a href="#änderungen-v202700-ballotrc2-ballot-kandidat" id="markdown-toc-änderungen-v202700-ballotrc2-ballot-kandidat">Änderungen v2027.0.0-ballot.rc2 (Ballot-Kandidat)</a></li>
@@ -344,11 +344,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Hier sind alle Änderungen aufgelistet.</p>
 
-<h3 id="änderungen-seit-v202700-ballot1-noch-nicht-veröffentlicht">Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)</h3>
+<h3 id="änderungen-v202700-veröffentlicht-28122026">Änderungen v2027.0.0 (veröffentlicht 28.12.2026)</h3>
 
 <h4 id="weitere-verbesserungen">Weitere Verbesserungen</h4>
 <ul>
   <li><strong>Abhängigkeiten auf das veröffentlichte Meta-Package gehoben</strong>: <code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0 und, im Gleichschritt mit dessen eigenen Pins, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1. Die generierten Profile, Extensions und Terminologie-Ressourcen sind unverändert; nur die Abhängigkeitsliste der ImplementationGuide-Ressource unterscheidet sich. Die übrigen KDS-Module, von denen dieses Modul abhängt, liegen weiterhin auf ihren Ballot-Packages.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">kerndatensatz.molgen</code> auf das veröffentlichte <code class="language-plaintext highlighter-rouge">2027.0.2</code> gehoben</strong> (von 2027.0.0-ballot.1): Das Modul hängt jetzt am veröffentlichten Package des Moduls Molekulargenetik statt an dessen Ballot-Version. Dessen eigene Abhängigkeiten stimmen mit den Pins dieses Moduls überein (<code class="language-plaintext highlighter-rouge">kerndatensatz.meta</code> und <code class="language-plaintext highlighter-rouge">.base</code> 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code> 3.0.0).</li>
   <li><strong>oBDS→SNOMED-CT-ConceptMaps gegen SNOMED CT International 20261001 nachkuratiert (5 Maps)</strong>: TNM klinisch und pathologisch, OP-Komplikation, Strahlentherapie-Applikationsart, Therapieende. Alle 318 Zielkonzepte auf Aktivität geprüft; 51 bisher unbesetzte Werte haben jetzt ein Ziel: 28 über seit 2024 veröffentlichte Konzepte (UICC L0–LX und V0–VX seit 20251101, Pn0–PnX seit 20260201, c-/p-Präfix seit 20260601, cN1mi seit 20250101; Bronchusstumpfinsuffizienz 1366730005 seit 20250601; PRRT und PSMA-Radioligandentherapie als Lu-177-Konzepte seit 20241001) und 23 über ältere Ober-/Unterkonzepte mit <code class="language-plaintext highlighter-rouge">wider</code>/<code class="language-plaintext highlighter-rouge">narrower</code> (Serummarker S0–SX als Finding-Konzepte, Anastomosen- und Nahtinsuffizienz, Stomakomplikation, periphere Parese, kombinierte perkutane Applikationsarten, SIRT, Substanzwechsel, Abbruch wegen Nebenwirkungen). Weiterhin <code class="language-plaintext highlighter-rouge">unmatched</code>, jeweils mit Begründung im <code class="language-plaintext highlighter-rouge">comment</code>: die Zählwerte 2–10 zum Suffix m (kein terminologisches Konzept, gehört in ein numerisches Element), die Marker i±/mol±/sn (in SNOMED CT nur präkoordiniert als Kategoriewert wie pN0(i+)), u-Präfix, Tis(pu)/Tis(pd), MX, pM0, pT3e, Stadium X, Tb-161, Involved Node/Field, R1(is)/R1(cy+) und die registerspezifischen Therapieende-Gründe. Provenienz der fünf Maps jetzt in <code class="language-plaintext highlighter-rouge">group.targetVersion</code> (20261001) statt als versionierte URI in <code class="language-plaintext highlighter-rouge">group.target</code>; <code class="language-plaintext highlighter-rouge">description</code> und <code class="language-plaintext highlighter-rouge">date</code> aktualisiert.</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Zwei inaktivierte SNOMED-CT-Ziele in der OP-Komplikations-Map ersetzt</strong>: 19220005 „Complication of implant“ → 1354666001 „Disorder associated with implant“ (SAME AS; Werte KIM, SKI) und 1162567000 „Postoperative paralytic ileus“ → 235833007 „Postoperative ileus“ (REPLACED BY, <code class="language-plaintext highlighter-rouge">wider</code>; Wert PDA). In der Applikationsart-Map das Display von 113120007 auf die FSN „Interstitial brachytherapy“ korrigiert (Code war richtig, Anzeige nannte „Intracavitary“).</li>
   <li><code class="language-plaintext highlighter-rouge">documentation</code> <strong>ICD-O-4 auf der Seite <a href="icd-o-terminologie.html">ICD-O-Terminologie</a> beschrieben</strong>: Auswertung der IARC-Tabellen vom 16.07.2026 — fünfstellige, alphanumerische Morphologie-Codes (<code class="language-plaintext highlighter-rouge">XXXXY/B</code>, fünfte Stelle <code class="language-plaintext highlighter-rouge">0</code>–<code class="language-plaintext highlighter-rouge">9</code> und <code class="language-plaintext highlighter-rouge">A</code>–<code class="language-plaintext highlighter-rouge">K</code>), Änderungstabelle gegenüber ICD-O-3.2 (109 neue Stamm-Dignitäts-Kombinationen, 1.175 neue Subcodes, 29 gestrichene Codes, 19 Stammwechsel, 24 Dignitätswechsel, 935 Termänderungen), Überleitungsregel 3.2 → 4 mit den 38 nicht per angehängter <code class="language-plaintext highlighter-rouge">0</code> überleitbaren Codes, optionale vierstellige Topographie, Folgen für oBDS-XSD und FHIR-Artefakte. Keine ICD-O-4-Artefakte, da die deutsche BfArM-Ausgabe aussteht; Aufnahme in das oBDS voraussichtlich erst mit oBDS 4.0.</li>
@@ -956,9 +957,9 @@ konkretem Migrationsweg:</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 06:35:00 +0000">
+  <span title="2026-12-28 13:20:00 +0000">
     2026-12-28
   </span>
 

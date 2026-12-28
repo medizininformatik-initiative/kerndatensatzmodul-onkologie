@@ -1,4 +1,4 @@
-# RSNA RadElement Common Data Elements (Fragment) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# RSNA RadElement Common Data Elements (Fragment) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## CodeSystem: RSNA RadElement Common Data Elements (Fragment) 
 
@@ -19,12 +19,12 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "radelement",
   "url" : "https://radelement.org",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "RadElement",
   "title" : "RSNA RadElement Common Data Elements (Fragment)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-28T06:35:22+00:00",
+  "date" : "2026-12-28T13:20:52+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,4 +1,4 @@
-# FOLFOX Kontakt Diagnosestellung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# FOLFOX Kontakt Diagnosestellung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Encounter: FOLFOX Kontakt Diagnosestellung
 

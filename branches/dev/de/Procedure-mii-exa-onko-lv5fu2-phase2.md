@@ -1,4 +1,4 @@
-# LV5FU2 Therapie - Phase 2 (Zyklen 7-12) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# LV5FU2 Therapie - Phase 2 (Zyklen 7-12) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: LV5FU2 Therapie - Phase 2 (Zyklen 7-12)
 

@@ -1,4 +1,4 @@
-# mii-exa-onko-mamma-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-mamma-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: mii-exa-onko-mamma-diagnose
 

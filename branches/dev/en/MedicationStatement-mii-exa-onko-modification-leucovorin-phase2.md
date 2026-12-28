@@ -1,4 +1,4 @@
-# Folinsäure Phase 2 (Zyklen 7-12) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Folinsäure Phase 2 (Zyklen 7-12) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example MedicationStatement: Folinsäure Phase 2 (Zyklen 7-12)
 

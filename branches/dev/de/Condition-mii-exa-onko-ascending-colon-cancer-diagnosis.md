@@ -1,4 +1,4 @@
-# Kolonkarzinom Diagnose Primärtumor - Colon ascendens - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Kolonkarzinom Diagnose Primärtumor - Colon ascendens - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: Kolonkarzinom Diagnose Primärtumor - Colon ascendens
 

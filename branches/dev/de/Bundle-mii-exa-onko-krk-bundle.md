@@ -1,4 +1,4 @@
-# MII EXA Onko KRK Bundle - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko KRK Bundle - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Bundle: MII EXA Onko KRK Bundle
 

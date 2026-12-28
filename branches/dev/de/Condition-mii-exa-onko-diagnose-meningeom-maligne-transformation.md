@@ -1,4 +1,4 @@
-# MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2026-04-14
 
@@ -39,7 +39,7 @@ Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-meningeom-maligne-transformation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

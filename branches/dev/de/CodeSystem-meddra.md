@@ -1,4 +1,4 @@
-# MedDRA (Fragment, nur Codes) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MedDRA (Fragment, nur Codes) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## CodeSystem: MedDRA (Fragment, nur Codes) 
 
@@ -19,12 +19,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "resourceType" : "CodeSystem",
   "id" : "meddra",
   "url" : "https://www.meddra.org",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MedDRAFragment",
   "title" : "MedDRA (Fragment, nur Codes)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-28T06:35:22+00:00",
+  "date" : "2026-12-28T13:20:52+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,4 +1,4 @@
-# Sigmaresektion Teil 2 - Lymphknotendissektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Sigmaresektion Teil 2 - Lymphknotendissektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: Sigmaresektion Teil 2 - Lymphknotendissektion
 

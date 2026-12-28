@@ -1,4 +1,4 @@
-# Molecular Tumor Board Patient - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Molecular Tumor Board Patient - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Patient: Molecular Tumor Board Patient
 

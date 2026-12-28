@@ -1,4 +1,4 @@
-# Tumormarker: kuratierte LOINC-Codes - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Tumormarker: kuratierte LOINC-Codes - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Tumormarker: kuratierte LOINC-Codes
 

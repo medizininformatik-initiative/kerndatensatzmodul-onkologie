@@ -1,4 +1,4 @@
-# Beispiel-Kontakt Operation FOLFOX-Modifikation (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Beispiel-Kontakt Operation FOLFOX-Modifikation (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Encounter: Beispiel-Kontakt Operation FOLFOX-Modifikation (Anker)
 

@@ -1,4 +1,4 @@
-# mii-exa-onko-anzahl-befallene-lymphknoten-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-anzahl-befallene-lymphknoten-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-anzahl-befallene-lymphknoten-0
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Anzahl der befallenen Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-lymphknoten.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Anzahl der befallenen Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-befallene-lymphknoten.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profile: [MII PR Onkologie Anzahl der befallenen Lymphknoten](StructureDefinitio
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-anzahl-befallene-lymphknoten-0",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-befallene-lymphknoten|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-befallene-lymphknoten|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

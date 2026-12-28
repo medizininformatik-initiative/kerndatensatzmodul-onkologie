@@ -1,4 +1,4 @@
-# Use Cases and Information Model - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Use Cases and Information Model - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Use Cases and Information Model
 

@@ -1,4 +1,4 @@
-# PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: PatientKimMusterperson-PrimaryDiagnosis-2
 

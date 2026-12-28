@@ -1,4 +1,4 @@
-# PatientKimMusterperson-Tumorkonferenz-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# PatientKimMusterperson-Tumorkonferenz-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel CarePlan: PatientKimMusterperson-Tumorkonferenz-1
 

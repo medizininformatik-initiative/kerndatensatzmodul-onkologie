@@ -1,4 +1,4 @@
-# mii-exa-onko-tnm-s-kategorie-S1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tnm-s-kategorie-S1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-tnm-s-kategorie-S1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM S-Kategorie](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie TNM S-Kategorie](StructureDefinition-mii-pr-onko-tnm-s-kategorie.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profile: [MII PR Onkologie TNM S-Kategorie](StructureDefinition-mii-pr-onko-tnm-
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-tnm-s-kategorie-S1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-s-kategorie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-s-kategorie|2027.0.0"]
   },
   "status" : "final",
   "code" : {

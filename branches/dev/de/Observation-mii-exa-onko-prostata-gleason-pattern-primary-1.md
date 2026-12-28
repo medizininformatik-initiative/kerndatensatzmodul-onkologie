@@ -1,4 +1,4 @@
-# mii-exa-onko-prostata-gleason-pattern-primary-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-prostata-gleason-pattern-primary-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-prostata-gleason-pattern-primary-1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Prostata Gleason Pattern](StructureDefinition-mii-pr-onko-prostate-gleason-patterns.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Prostata Gleason Pattern](StructureDefinition-mii-pr-onko-prostate-gleason-patterns.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profil: [MII PR Onkologie Prostata Gleason Pattern](StructureDefinition-mii-pr-o
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-prostata-gleason-pattern-primary-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-gleason-patterns|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-gleason-patterns|2027.0.0"]
   },
   "status" : "final",
   "code" : {

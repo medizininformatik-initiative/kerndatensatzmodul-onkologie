@@ -1,4 +1,4 @@
-# mii-exa-onko-allgemeiner-leistungszustand-karnofsky - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-allgemeiner-leistungszustand-karnofsky - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-allgemeiner-leistungszustand-karnofsky
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky.md) version: 2027.0.0
 
 **status**: Final
 
@@ -29,7 +29,7 @@ Profil: [MII PR Onkologie Allgemeiner Leistungszustand nach Karnofsky](Structure
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-allgemeiner-leistungszustand-karnofsky",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky|2027.0.0"]
   },
   "status" : "final",
   "code" : {

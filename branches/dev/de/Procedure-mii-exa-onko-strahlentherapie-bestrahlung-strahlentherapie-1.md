@@ -1,4 +1,4 @@
-# Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Strahlentherapie: Beispiel einer Strahlentherapie mit OPS-Kategorie 8-522
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0
 
 **Procedure Method**: perkutan mit Chemotherapie/Sensitizer
 
@@ -41,7 +41,7 @@ Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-bestrahlung-strahlentherapie-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/procedure-method",

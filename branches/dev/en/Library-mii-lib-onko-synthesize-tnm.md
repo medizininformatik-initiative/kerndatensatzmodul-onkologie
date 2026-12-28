@@ -1,4 +1,4 @@
-# MII Onkologie TNM-Synthese Algorithmus - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII Onkologie TNM-Synthese Algorithmus - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Library: MII Onkologie TNM-Synthese Algorithmus 
 
@@ -11,9 +11,9 @@
 * Metadata: Title
   * ?: MII Onkologie TNM-Synthese Algorithmus
 * Metadata: Version
-  * ?: 2027.0.0-ballot.1
+  * ?: 2027.0.0
 * Metadata: Approval Date
-  * ?: 2026-09-15
+  * ?: 2026-12-28
 * Metadata: Jurisdiction
   * ?: Germany
 * Metadata: Topic
@@ -68,7 +68,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -107,7 +107,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Library/mii-lib-onko-synthesize-tnm",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MIIOnkoSynthesizeTNM",
   "title" : "MII Onkologie TNM-Synthese Algorithmus",
   "status" : "active",
@@ -118,7 +118,7 @@
       "code" : "logic-library"
     }]
   },
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -148,7 +148,7 @@
       "display" : "Germany"
     }]
   }],
-  "approvalDate" : "2026-09-15",
+  "approvalDate" : "2026-12-28",
   "topic" : [{
     "coding" : [{
       "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",

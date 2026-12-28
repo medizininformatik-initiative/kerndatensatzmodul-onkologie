@@ -1,4 +1,4 @@
-# MII CM Onkologie Strahlentherapie Strahleneinheit SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Strahlentherapie Strahleneinheit SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ConceptMap: MII CM Onkologie Strahlentherapie Strahleneinheit SNOMED Mapping (Experimental) 
 
@@ -26,7 +26,7 @@ Every radiation dose mandatorily requires the radiation unit to be stated.
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -130,7 +130,7 @@ Every radiation dose mandatorily requires the radiation unit to be stated.
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -139,7 +139,7 @@ Every radiation dose mandatorily requires the radiation unit to be stated.
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-strahlentherapie-strahleneinheit-sct",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Onko_Strahlentherapie_Strahleneinheit_SCT",
   "title" : "MII CM Onkologie Strahlentherapie Strahleneinheit SNOMED Mapping",
   "status" : "active",

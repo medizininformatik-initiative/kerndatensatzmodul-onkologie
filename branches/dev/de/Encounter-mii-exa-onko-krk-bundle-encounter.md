@@ -1,4 +1,4 @@
-# mii-exa-onko-krk-bundle-encounter - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-krk-bundle-encounter - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Encounter: mii-exa-onko-krk-bundle-encounter
 

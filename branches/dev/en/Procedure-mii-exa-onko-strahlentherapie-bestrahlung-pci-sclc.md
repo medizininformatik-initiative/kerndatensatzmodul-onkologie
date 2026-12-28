@@ -1,4 +1,4 @@
-# MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: MII EXA Onkologie Bestrahlung PCI Ganzhirn (Zielgebiet 1.1)
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0
 
 **Procedure Method**: perkutan ohne Chemotherapie/Sensitizer
 
@@ -41,7 +41,7 @@ Profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-bestrahlung-pci-sclc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/procedure-method",

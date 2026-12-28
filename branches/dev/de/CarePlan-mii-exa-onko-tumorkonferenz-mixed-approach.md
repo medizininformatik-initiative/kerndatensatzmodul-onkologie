@@ -1,4 +1,4 @@
-# mii-exa-onko-tumorkonferenz-mixed-approach - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tumorkonferenz-mixed-approach - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel CarePlan: mii-exa-onko-tumorkonferenz-mixed-approach
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0
 
 **identifier**: Tumorkonferenz_Mixed_001
 
@@ -51,7 +51,7 @@ Molecular profiling shows HR+/HER2- status with PI3K pathway activation - CDK4/6
   "resourceType" : "CarePlan",
   "id" : "mii-exa-onko-tumorkonferenz-mixed-approach",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0"]
   },
   "identifier" : [{
     "value" : "Tumorkonferenz_Mixed_001"

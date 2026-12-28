@@ -1,4 +1,4 @@
-# PatientKimMusterperson-SystemicTherapy-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# PatientKimMusterperson-SystemicTherapy-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: PatientKimMusterperson-SystemicTherapy-1
 

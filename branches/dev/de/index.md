@@ -1,4 +1,4 @@
-# Startseite - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Startseite - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Startseite
 
@@ -12,7 +12,7 @@ Das Modul Onkologie orientiert sich am **onkologischen Basisdatensatz (oBDS)**, 
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 

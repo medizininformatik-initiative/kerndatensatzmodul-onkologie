@@ -1,4 +1,4 @@
-# MII PR Onkologie Mamma Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII PR Onkologie Mamma Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Resource Profile: MII PR Onkologie Mamma Operation 
 
@@ -108,7 +108,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -216,7 +216,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -225,12 +225,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-onko-mamma
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-operation",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Onko_Mamma_Operation",
   "title" : "MII PR Onkologie Mamma Operation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-28",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

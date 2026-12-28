@@ -1,4 +1,4 @@
-# mii-exa-onko-kim-synth4 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-kim-synth4 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-kim-synth4
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinition-mii-pr-onko-tnm-klassifikation-synthetisiert.md) version: 2027.0.0
 
 **status**: Final
 
@@ -50,7 +50,7 @@ Profil: [MII PR Onkologie TNM-Klassifikation (synthetisiert)](StructureDefinitio
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-kim-synth4",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation-synthetisiert|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation-synthetisiert|2027.0.0"]
   },
   "status" : "final",
   "code" : {

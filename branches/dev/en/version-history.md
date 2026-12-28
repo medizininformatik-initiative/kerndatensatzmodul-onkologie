@@ -1,4 +1,4 @@
-# Versioning - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Versioning - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Versioning
 

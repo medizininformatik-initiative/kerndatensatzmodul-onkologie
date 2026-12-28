@@ -1,4 +1,4 @@
-# Toronto-Klassifikation (pädiatrische Onkologie) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Toronto-Klassifikation (pädiatrische Onkologie) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Toronto-Klassifikation (pädiatrische Onkologie)
 

@@ -11,7 +11,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.onkologie"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot.1"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"/>
@@ -55,7 +55,7 @@
 
 
 
-<td class="content-container">2027.0.0-ballot.1</td>
+<td class="content-container">2027.0.0</td>
 
 
 </tr>
@@ -78,7 +78,7 @@
 
 
 
-<td class="content-container">2026-09-15</td>
+<td class="content-container">2026-12-28</td>
 
 
 </tr>
@@ -459,7 +459,7 @@
 
 
 
-<td class="content-container">2027.0.0-ballot.1</td>
+<td class="content-container">2027.0.0</td>
 
 
 </tr>
@@ -482,7 +482,7 @@
 
 
 
-<td class="content-container">2026-09-15</td>
+<td class="content-container">2026-12-28</td>
 
 
 </tr>
@@ -855,7 +855,7 @@
     </valueCoding>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Library/mii-lib-onko-synthesize-tnm"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.0"/>
   <name value="MIIOnkoSynthesizeTNM"/>
   <title value="MII Onkologie TNM-Synthese Algorithmus"/>
   <status value="active"/>
@@ -866,7 +866,7 @@
       <code value="logic-library"/>
     </coding>
   </type>
-  <date value="2026-09-15"/>
+  <date value="2026-12-28"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -892,7 +892,7 @@
       <display value="Germany"/>
     </coding>
   </jurisdiction>
-  <approvalDate value="2026-09-15"/>
+  <approvalDate value="2026-12-28"/>
   <topic>
     <coding>
       <system value="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"/>

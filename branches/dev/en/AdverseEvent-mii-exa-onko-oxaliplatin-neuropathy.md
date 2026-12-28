@@ -1,4 +1,4 @@
-# Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example AdverseEvent: Unerwünschtes Ereignis - Oxaliplatin-induzierte Neuropathie
 

@@ -1,4 +1,4 @@
-# TNM-T-Observation-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM-T-Observation-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: TNM-T-Observation-2
 

@@ -1,4 +1,4 @@
-# mii-pr-onko-nebenwirkung-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-pr-onko-nebenwirkung-0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel AdverseEvent: mii-pr-onko-nebenwirkung-0
 

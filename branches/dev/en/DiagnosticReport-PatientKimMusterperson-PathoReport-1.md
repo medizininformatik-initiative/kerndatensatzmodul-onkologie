@@ -1,4 +1,4 @@
-# PatientKimMusterperson-PathoReport-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# PatientKimMusterperson-PathoReport-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example DiagnosticReport: PatientKimMusterperson-PathoReport-1
 

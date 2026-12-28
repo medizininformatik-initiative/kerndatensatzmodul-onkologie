@@ -1,4 +1,4 @@
-# mii-exa-onko-allgemeiner-leistungszustand-ecog - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-allgemeiner-leistungszustand-ecog - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-allgemeiner-leistungszustand-ecog
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-ecog.md) version: 2027.0.0
 
 **status**: Final
 
@@ -29,7 +29,7 @@ Profil: [MII PR Onkologie Allgemeiner Leistungszustand ECOG](StructureDefinition
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-allgemeiner-leistungszustand-ecog",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,4 +1,4 @@
-# mii-sp-onko-ext-strahlentherapie-stellungzurop - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-sp-onko-ext-strahlentherapie-stellungzurop - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## SearchParameter: mii-sp-onko-ext-strahlentherapie-stellungzurop (Experimental) 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -54,7 +54,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -124,7 +124,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-ext-strahlentherapie-stellungzurop",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Onko_Procedure_Extension_Strahlentherapie_StellungZurOp",
   "status" : "active",
   "experimental" : true,

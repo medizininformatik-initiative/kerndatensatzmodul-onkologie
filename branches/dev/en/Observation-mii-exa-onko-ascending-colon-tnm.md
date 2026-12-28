@@ -1,4 +1,4 @@
-# TNM Klassifikation - Stadium IIIB - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM Klassifikation - Stadium IIIB - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: TNM Klassifikation - Stadium IIIB
 

@@ -1,4 +1,4 @@
-# MII EXA Onko KRK Abstand Resektionsrand Aboral - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko KRK Abstand Resektionsrand Aboral - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: MII EXA Onko KRK Abstand Resektionsrand Aboral
 

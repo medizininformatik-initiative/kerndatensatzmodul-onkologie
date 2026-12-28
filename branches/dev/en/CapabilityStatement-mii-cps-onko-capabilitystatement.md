@@ -1,4 +1,4 @@
-# MII CPS Onkologie CapabilityStatement - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CPS Onkologie CapabilityStatement - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## CapabilityStatement: MII CPS Onkologie CapabilityStatement 
 
@@ -41,7 +41,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -108,7 +108,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CapabilityStatement/mii-cps-onko-capabilitystatement",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Onkology_CapabilityStatement",
   "title" : "MII CPS Onkologie CapabilityStatement",
   "status" : "active",

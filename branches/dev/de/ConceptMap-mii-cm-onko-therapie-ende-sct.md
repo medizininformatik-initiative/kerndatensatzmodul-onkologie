@@ -1,4 +1,4 @@
-# MII CM Onkologie Therapie Ende SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Therapie Ende SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ConceptMap: MII CM Onkologie Therapie Ende SNOMED Mapping (Experimentell) 
 
@@ -28,7 +28,7 @@ Problematisch beim Mappen war hier vor allem das Zusammenspiel aus Outcome und G
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -132,7 +132,7 @@ Problematisch beim Mappen war hier vor allem das Zusammenspiel aus Outcome und G
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-28"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -141,7 +141,7 @@ Problematisch beim Mappen war hier vor allem das Zusammenspiel aus Outcome und G
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-therapie-ende-sct",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Onko_Therapie_Ende_SCT",
   "title" : "MII CM Onkologie Therapie Ende SNOMED Mapping",
   "status" : "active",
@@ -182,7 +182,7 @@ Problematisch beim Mappen war hier vor allem das Zusammenspiel aus Outcome und G
   "targetUri" : "http://snomed.info/sct?fhir_vs",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund",
-    "sourceVersion" : "2027.0.0-ballot.1",
+    "sourceVersion" : "2027.0.0",
     "target" : "http://snomed.info/sct",
     "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20261001",
     "element" : [{

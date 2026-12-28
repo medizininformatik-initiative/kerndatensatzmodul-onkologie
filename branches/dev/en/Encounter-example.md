@@ -1,4 +1,4 @@
-# Beispiel-Kontakt (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Beispiel-Kontakt (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Encounter: Beispiel-Kontakt (Anker)
 

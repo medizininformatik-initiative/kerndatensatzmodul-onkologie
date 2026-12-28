@@ -1,4 +1,4 @@
-# FOLFOX - Oxaliplatin tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# FOLFOX - Oxaliplatin tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel MedicationStatement: FOLFOX - Oxaliplatin tatsächlich verabreicht
 

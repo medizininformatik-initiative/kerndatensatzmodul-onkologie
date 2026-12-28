@@ -113,7 +113,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-onko-mamma-menopause-status-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0-ballot.1"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -153,7 +153,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-onko-mamma-rezeptorstatus-estrogen-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-estrogen|2027.0.0-ballot.1"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-estrogen|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -223,7 +223,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-onko-mamma-rezeptorstatus-progesteron-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-progesteron|2027.0.0-ballot.1"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-progesteron|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -293,7 +293,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-onko-mamma-tumorgroesse-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorgroesse|2027.0.0-ballot.1"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorgroesse|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -344,7 +344,7 @@
       "resourceType" : "Procedure",
       "id" : "mii-exa-onko-mamma-praeoperative-markierung-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0-ballot.1"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0"]
       },
       "language" : "de",
       "text" : {

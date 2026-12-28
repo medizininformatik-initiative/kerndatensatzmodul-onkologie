@@ -1,4 +1,4 @@
-# mii-exa-onko-mamma-praeoperative-markierung-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-mamma-praeoperative-markierung-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: mii-exa-onko-mamma-praeoperative-markierung-1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Mamma Präoperative Markierung](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Präoperative Markierung](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -29,7 +29,7 @@ Profil: [MII PR Onkologie Mamma Präoperative Markierung](StructureDefinition-mi
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-mamma-praeoperative-markierung-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0"]
   },
   "status" : "completed",
   "code" : {

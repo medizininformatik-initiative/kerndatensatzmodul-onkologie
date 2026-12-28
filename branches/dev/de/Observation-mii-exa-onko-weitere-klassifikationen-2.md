@@ -1,4 +1,4 @@
-# mii-exa-onko-weitere-klassifikationen-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-weitere-klassifikationen-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-weitere-klassifikationen-2
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-onko-weitere-klassifikationen.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-onko-weitere-klassifikationen.md) version: 2027.0.0
 
 **status**: Final
 
@@ -22,7 +22,7 @@ Profil: [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-o
 
 **value**: Ann Arbor Stadium IIIX
 
-**method**: Ann Arbor Hodgkin's disease tumor staging system
+**method**: Ann Arbor Hodgkin disease tumor staging system
 
 
 
@@ -33,7 +33,7 @@ Profil: [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-o
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-weitere-klassifikationen-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-weitere-klassifikationen|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-weitere-klassifikationen|2027.0.0"]
   },
   "status" : "final",
   "code" : {
@@ -62,7 +62,7 @@ Profil: [MII PR Onkologie Weitere Klassifikationen](StructureDefinition-mii-pr-o
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "254373007",
-      "display" : "Ann Arbor Hodgkin's disease tumor staging system"
+      "display" : "Ann Arbor Hodgkin disease tumor staging system"
     }]
   }
 }

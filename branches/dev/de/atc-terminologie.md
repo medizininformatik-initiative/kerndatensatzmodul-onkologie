@@ -1,4 +1,4 @@
-# ATC: Jahresversionen und Überleitungen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# ATC: Jahresversionen und Überleitungen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ATC: Jahresversionen und Überleitungen
 

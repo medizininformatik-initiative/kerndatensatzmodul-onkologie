@@ -1,4 +1,4 @@
-# Hauptprocedure: Komplexe abdominale Tumorchirurgie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Hauptprocedure: Komplexe abdominale Tumorchirurgie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: Hauptprocedure: Komplexe abdominale Tumorchirurgie
 

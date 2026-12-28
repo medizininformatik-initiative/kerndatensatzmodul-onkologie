@@ -1,4 +1,4 @@
-# mii-exa-onko-mamma-rezeptorstatus-estrogen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-mamma-rezeptorstatus-estrogen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-mamma-rezeptorstatus-estrogen-1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Mamma Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Mamma Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +35,7 @@ Profile: [MII PR Onkologie Mamma Rezeptorstatus Estrogen](StructureDefinition-mi
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-mamma-rezeptorstatus-estrogen-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-estrogen|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-rezeptorstatus-estrogen|2027.0.0"]
   },
   "status" : "final",
   "code" : {

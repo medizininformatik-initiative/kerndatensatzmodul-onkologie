@@ -1,4 +1,4 @@
-# mii-exa-onko-tnm-t-kategorie-ypT0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-tnm-t-kategorie-ypT0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-tnm-t-kategorie-ypT0
 

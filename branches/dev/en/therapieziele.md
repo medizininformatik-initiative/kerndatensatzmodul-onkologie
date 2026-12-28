@@ -1,4 +1,4 @@
-# Therapy Goals - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Therapy Goals - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Therapy Goals
 

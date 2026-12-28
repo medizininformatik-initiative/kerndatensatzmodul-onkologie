@@ -1,4 +1,4 @@
-# Frühere Tumorerkrankung Mamma - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Frühere Tumorerkrankung Mamma - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: Frühere Tumorerkrankung Mamma
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2013
 
@@ -42,7 +42,7 @@ Z.n. brusterhaltender Therapie und Radiatio, derzeit tumorfrei
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-fruehere-tumorerkrankung-mamma",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

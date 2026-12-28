@@ -1,4 +1,4 @@
-# Beispiel-Patient (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Beispiel-Patient (Anker) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Patient: Beispiel-Patient (Anker)
 

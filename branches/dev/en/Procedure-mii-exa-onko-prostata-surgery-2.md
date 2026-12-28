@@ -1,4 +1,4 @@
-# MII EXA Onko Prostata Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII EXA Onko Prostata Operation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: MII EXA Onko Prostata Operation
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.md) version: 2027.0.0
 
 **MII EX Onkologie Operation Intention**: kurativ
 
@@ -39,7 +39,7 @@ Profile: [MII PR Onkologie Operation](StructureDefinition-mii-pr-onko-operation.
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-prostata-surgery-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-intention",

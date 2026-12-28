@@ -1,4 +1,4 @@
-# mii-exa-onko-anzahl-untersuchte-lymphknoten-23 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-anzahl-untersuchte-lymphknoten-23 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-anzahl-untersuchte-lymphknoten-23
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Anzahl der untersuchten Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-lymphknoten.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Anzahl der untersuchten Lymphknoten](StructureDefinition-mii-pr-onko-anzahl-untersuchte-lymphknoten.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profil: [MII PR Onkologie Anzahl der untersuchten Lymphknoten](StructureDefiniti
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-anzahl-untersuchte-lymphknoten-23",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-untersuchte-lymphknoten|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-anzahl-untersuchte-lymphknoten|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

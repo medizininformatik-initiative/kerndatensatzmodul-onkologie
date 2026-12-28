@@ -1,4 +1,4 @@
-# mii-exa-onko-verlauf-tumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# mii-exa-onko-verlauf-tumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-verlauf-tumor
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md) version: 2027.0.0
 
 **status**: Final
 
@@ -37,7 +37,7 @@ Profile: [MII PR Onkologie Verlauf](StructureDefinition-mii-pr-onko-verlauf.md) 
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-verlauf-tumor",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf|2027.0.0"]
   },
   "status" : "final",
   "code" : {

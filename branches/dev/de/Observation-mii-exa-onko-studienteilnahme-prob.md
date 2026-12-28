@@ -1,4 +1,4 @@
-# Studienteilnahme PRO-B - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Studienteilnahme PRO-B - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: Studienteilnahme PRO-B
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Studienteilnahme](StructureDefinition-mii-pr-onko-studienteilnahme.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Patientin mit metastasiertem Mammakarzinom in PRO-B Studie randomisiert. Teilnah
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-studienteilnahme-prob",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-studienteilnahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-studienteilnahme|2027.0.0"]
   },
   "status" : "final",
   "code" : {

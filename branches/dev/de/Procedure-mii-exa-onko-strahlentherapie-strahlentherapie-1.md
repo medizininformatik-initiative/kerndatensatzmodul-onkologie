@@ -1,4 +1,4 @@
-# Example radiation therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Example radiation therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Example radiation therapy
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0
 
 **MII EX Onkologie Strahlentherapie Intention**: palliativ
 
@@ -33,7 +33,7 @@ Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-stra
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-strahlentherapie-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
