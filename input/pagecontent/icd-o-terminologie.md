@@ -17,13 +17,14 @@ tumour diagnosis) and morphology via the histology profiles and the extension
 
 ### Revisions: First (2014) and Second Revision (2019)
 
-For ICD-O-3 there are two German revisions that occur side by side in legacy
+For ICD-O-3 there are three German editions that occur side by side in legacy
 data:
 
-| Revision | German edition | Corresponds to | Status |
-|---|---|---|---|
-| First revision | 2014 | ICD-O-3.1 | widespread in cancer registry legacy data |
-| Second revision | 2019 | ICD-O-3.2 | current edition (publication completed 12/2020) |
+| Revision | German edition | Corresponds to | oBDS `ICD_O_Version` | Status |
+|---|---|---|---|---|
+| First edition | 2003 | ICD-O-3 (2000) | `31` | legacy data before 2014 (on the MII terminology server since 11/2026, ballot comment HDB-1005) |
+| First revision | 2014 | ICD-O-3.1 | `32` | widespread in cancer registry legacy data |
+| Second revision | 2019 | ICD-O-3.2 | `33` | current edition (publication completed 12/2020) |
 
 The second revision differs substantially (morphology axis: **124 new** and
 **56 removed** codes alongside approximately 1,080 unchanged ones; 55 verified against the server, plus `8153/1` per the official BfArM update list of 2021-01-29, see the note below):
@@ -70,12 +71,12 @@ Two rules follow from this:
    `$validate-code` with `systemVersion=2014` then incorrectly returned
    *not-in-valueset* even though the code exists in both revisions. All ICD-O
    ValueSets of this module therefore pin their includes.
-2. **Instances MUST state `coding.version`** (`"2003"`, `"2014"` or `"2019"` — the terminology server version string, not the oBDS key 31/32/33 nor BfArM `3.2`). The profiles constrain `coding.version` to `1..1 MS` on all ICD-O slices (topography, morphology extension, histology), mirroring the ICD-10-GM version in the base module: with three editions under one URL a code without version is ambiguous (e.g. `8153/1` exists only up to 2014), oBDS carries the version as a mandatory field anyway, and version-less `$validate-code` calls proved fragile on the terminology server. This is so that
-   validation and analysis know the revision.
+2. **Instances MUST state `coding.version`** (`"2003"`, `"2014"` or `"2019"` — the terminology server version string, not the oBDS key 31/32/33 nor BfArM `3.2`). The profiles constrain `coding.version` to `1..1 MS` on all ICD-O slices (topography, morphology extension, histology), mirroring the ICD-10-GM version in the base module: with three editions under one URL a code without version is ambiguous (e.g. `8153/1` exists only up to 2014), oBDS carries the version as a mandatory field anyway, and version-less `$validate-code` calls proved fragile on the terminology server.
 
-The binding of the profiles points to the **union ValueSets** of both revisions:
-legacy data of the first revision (including the codes removed in 3.2) and
-current data therefore validate equally. For revision-specific checks (data
+The binding of the profiles points to the **union ValueSets** of all three
+editions (2003, 2014, 2019): legacy data of the first edition and the first
+revision (including the codes removed in 3.2) and current data therefore
+validate equally. For revision-specific checks (data
 quality, ETL) the per-year ValueSets are available.
 
 #### Known Discrepancy: `8153/1` Gastrinoma NOS
@@ -90,8 +91,8 @@ BfArM also publishes the second revision as the FHIR package `bfarm.terminologie
 
 | Artifact | Content | Purpose |
 |---|---|---|
-| [`mii-vs-onko-icdo3-morphologie`](ValueSet-mii-vs-onko-icdo3-morphologie.html) | Morphology, union 2014 + 2019 | Profile binding (tolerant for legacy and new data) |
-| [`mii-vs-onko-icdo3-topographie`](ValueSet-mii-vs-onko-icdo3-topographie.html) | Topography, union 2014 + 2019 | Profile binding |
+| [`mii-vs-onko-icdo3-morphologie`](ValueSet-mii-vs-onko-icdo3-morphologie.html) | Morphology, union 2003 + 2014 + 2019 | Profile binding (tolerant for legacy and new data) |
+| [`mii-vs-onko-icdo3-topographie`](ValueSet-mii-vs-onko-icdo3-topographie.html) | Topography, union 2003 + 2014 + 2019 | Profile binding |
 | [`mii-vs-onko-icdo3-morphologie-2014`](ValueSet-mii-vs-onko-icdo3-morphologie-2014.html) / [`-2019`](ValueSet-mii-vs-onko-icdo3-morphologie-2019.html) | Morphology, revision-specific | DQ checks, ETL, analysis per data stock |
 | [`mii-vs-onko-icdo3-topographie-2014`](ValueSet-mii-vs-onko-icdo3-topographie-2014.html) / [`-2019`](ValueSet-mii-vs-onko-icdo3-topographie-2019.html) | Topography, revision-specific | DQ checks, ETL |
 | [`mii-cm-onko-icdo3-transitions-2019`](ConceptMap-mii-cm-onko-icdo3-transitions-2019.html) | 57 morphology transitions 3.1 → 3.2 | Migration of legacy data |

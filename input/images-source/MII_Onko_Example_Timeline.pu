@@ -19,7 +19,7 @@ Patient -down-> Diagnose_Primaertumor
 
 object DiagnosticProcedure_1 {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)    
+* reasonReference = Reference(Diagnose_Primaertumor)    
 * status = #completed
 * code.coding = $OPS#3-225 "CT des Abdomens mit KM"
 * code.coding.version = "OPS 2024"
@@ -28,7 +28,7 @@ object DiagnosticProcedure_1 {
 
 object DiagnosticProcedure_2 {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)
+* reasonReference = Reference(Diagnose_Primaertumor)
 * status = #completed
 * code.coding = $OPS#1-853.2 "Aszitespunktion"
 * performedDateTime = 2021-06-15
@@ -36,7 +36,7 @@ object DiagnosticProcedure_2 {
 
 object DiagnosticProcedure_3 {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)    
+* reasonReference = Reference(Diagnose_Primaertumor)    
 * status = #completed
 * code.coding = $OPS#3-222 "CT Thorax"
 * performedDateTime = 2021-06-22
@@ -50,7 +50,7 @@ DiagnosticProcedure_3 -left----> Diagnose_Primaertumor
 
 
 object Tumorboard_1 #CCCCFF {
-* addresses = Reference(Primaerdiagnose)
+* addresses = Reference(Diagnose_Primaertumor)
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * intent = #plan
@@ -65,7 +65,7 @@ object Tumorboard_1 #CCCCFF {
 }
 object SystemicTherapy_1 #AAAAFF {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)    
+* reasonReference = Reference(Diagnose_Primaertumor)    
 * status = #completed
 * code.coding = $OPS#8-54 "Chemotherapie " // bei Bedarf spezifischer? 
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K // impliziert 
@@ -77,7 +77,7 @@ object SystemicTherapy_1 #AAAAFF {
 
 object SystemicTherapyMedication_1 #FFCCFF {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)    
+* reasonReference = Reference(Diagnose_Primaertumor)    
 * status = #completed
 * effectivePeriod.start = 2021-07-05  
 * effectivePeriod.end = 2021-09-05
@@ -100,7 +100,7 @@ SystemicTherapyMedicationAdministration_1_2_3 -right-> SystemicTherapyMedication
 
 object Verlauf_21_09_15 #22FF22 {
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * status = #final
 * effectiveDateTime = 2021-09-15
 * code.coding = $mii-cs-onko-verlauf-gesamtbeurteilung#P "Progression"
@@ -115,7 +115,7 @@ Tumorboard_1 -down-> Verlauf_21_09_15
 
 object Tumorboard_2 #CCCCFF {
 * subject = Reference(PatientKimMusterperson)
-* addresses = Reference(Primaerdiagnose)
+* addresses = Reference(Diagnose_Primaertumor)
 * status = #completed
 * intent = #plan
 * category.coding = $mii-cs-onko-therapieplanung-typ#praeth "Prätherapeutische Tumorkonferenz" 
@@ -129,7 +129,7 @@ Verlauf_21_09_15  -down-> Tumorboard_2
 
 object SurgicalProcedure_1 #AAAAFF {
 * status = #completed
-* reasonReference = Reference(Primaerdiagnose)    
+* reasonReference = Reference(Diagnose_Primaertumor)    
 * subject = Reference(PatientKimMusterperson)
 * code.coding[0] = $OPS#5-547.0 "Resektion von Gewebe ohne sichere Organzuordnung - intraperitoneal" // alternativ 5-590.8 Resektion von Gewebe ohne sichere Organzuordnung
 * code.coding[1] = $OPS#5-683 "Hysterektomie"
@@ -141,7 +141,7 @@ object SurgicalProcedure_1 #AAAAFF {
  Tumorboard_2 <-right-- "basedOn" SurgicalProcedure_1 
 
 object TNM_Klassifikation #22FF22 {
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * code.coding = $SCT#263642008 "Tumor-node-metastasis (TNM) staging classification (attribute)"
@@ -152,7 +152,7 @@ object TNM_Klassifikation #22FF22 {
 object TNM_T_Kategorie #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.extension[cpPraefix].valueCodeableConcept = $UICC#p
 * code.coding =  $SCT#384625004 "pT category (observable entity)"
 * effectiveDateTime = 2021-06-22
@@ -163,7 +163,7 @@ object TNM_T_Kategorie #22FF22 {
 object TNM_M_Kategorie #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.extension[cpPraefix].valueCodeableConcept = $UICC#p
 * code.coding = $SCT#371497001 "pM category (observable entity)"
 * effectiveDateTime = 2021-06-22
@@ -175,7 +175,7 @@ object TNM_M_Kategorie #22FF22 {
 object TNM_y_Symbol #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.coding = $LNC#101658-3
 * effectiveDateTime = 2021-06-22
 * method = #8
@@ -185,7 +185,7 @@ object TNM_y_Symbol #22FF22 {
 object TNM_Pn_Observation #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.coding = $SCT#371513001
 * effectiveDateTime = 2021-06-22
 * method = #8
@@ -196,7 +196,7 @@ object TNM_Pn_Observation #22FF22 {
 object TNM_L_Observation #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson
-* focus = Reference(Primaerdiagnose))
+* focus = Reference(Diagnose_Primaertumor))
 * code.coding = $SCT#395715009
 * effectiveDateTime = 2021-06-22
 * method = #8
@@ -206,7 +206,7 @@ object TNM_L_Observation #22FF22 {
 object TNM_V_Observation #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.coding = $SCT#371493002
 * effectiveDateTime = 2021-06-22
 * method = #8
@@ -225,7 +225,7 @@ TNM_V_Observation -up--> TNM_Klassifikation
 object FIGO_Observation_2 #22FF22 {
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * code.coding = $SCT#385361009 "International Federation of Gynecology and Obstetrics tumor stage (observable entity)"
 * code.text = "FIGO Klassifikation für ovariale Tumore"
 * effectiveDateTime = 2021-06-22
@@ -237,7 +237,7 @@ FIGO_Observation_2 -left----->  SurgicalProcedure_1
 
 object Tumorboard_3 #CCCCFF {
 * subject = Reference(PatientKimMusterperson)
-* addresses = Reference(Primaerdiagnose)
+* addresses = Reference(Diagnose_Primaertumor)
 * status = #completed
 * intent = #plan
 * category.coding = $mii-cs-onko-therapieplanung-typ#postop "Posttherapeutische Tumorkonferenz" 
@@ -269,7 +269,7 @@ Pathobericht_1 --up->SurgicalProcedure_1
 
 object Verlauf_21_10_25 #22FF22 {
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * status = #final
 * effectiveDateTime = 2021-10-25
 * code.coding = $mii-cs-onko-verlauf-gesamtbeurteilung#V "Vollremission" // 26 Tage postop, aber sehr unsicher weil Neoadjuvanter progress
@@ -284,7 +284,7 @@ Verlauf_21_10_25-down->Tumorboard_3
 
 object Verlauf_22_01_22 #22FF22 {
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * status = #final
 * effectiveDateTime = 2022-01-22
 * code.coding = $mii-cs-onko-verlauf-gesamtbeurteilung#V "Vollremission" 
@@ -297,7 +297,7 @@ Tumorboard_3 -down->Verlauf_22_01_22
 
 object SystemicTherapy_2  #AAAAFF {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)
+* reasonReference = Reference(Diagnose_Primaertumor)
 * status = #completed
 * code.coding = $OPS#8-54 "Chemotherapie " // bei Bedarf spezifischer? 
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K // impliziert 
@@ -309,7 +309,7 @@ SystemicTherapy_2 -left-> Tumorboard_3
 
 object SystemicTherapyMedication_2 #FFCCFF {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)
+* reasonReference = Reference(Diagnose_Primaertumor)
 * status = #completed
 * effectivePeriod.start = 2021-11-08  
 * effectivePeriod.end = 2022-01-09
@@ -326,7 +326,7 @@ SystemicTherapyMedication_2 -left-> SystemicTherapy_2
 
 object GenetischeVariante_1 #22FF22 {
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * status = #final
 * note.text = "BRCAwt"
 * interpretation = $mii-cs-onko-genetische-variante-auspraegung#W "Wildtyp"
@@ -335,7 +335,7 @@ GenetischeVariante_1 -left--> Verlauf_22_01_22
 
 object Tumorboard_4 #CCCCFF {
 * subject = Reference(PatientKimMusterperson)
-* addresses = Reference(Primaerdiagnose)
+* addresses = Reference(Diagnose_Primaertumor)
 * status = #active
 * intent = #plan
 * category.coding = $mii-cs-onko-therapieplanung-typ#postop "postoperativ Tumorkonferenz" 
@@ -352,7 +352,7 @@ Verlauf_22_01_22 --down->Tumorboard_4
 
 object SystemicTherapy_3 #AAAAFF {
 * subject = Reference(PatientKimMusterperson)
-* focus = Reference(Primaerdiagnose)
+* focus = Reference(Diagnose_Primaertumor)
 * status = #active
 * code.coding = $OPS#8-54 "Chemotherapie " 
 * extension[Intention].valueCodeableConcept = $mii-cs-onko-intention#K 
@@ -362,7 +362,7 @@ object SystemicTherapy_3 #AAAAFF {
 
 object SystemicTherapyMedication_3 #FFCCFF {
 * subject = Reference(PatientKimMusterperson)
-* reasonReference = Reference(Primaerdiagnose)
+* reasonReference = Reference(Diagnose_Primaertumor)
 * status = #active
 * effectivePeriod.start = 2022-01-25  
 * medicationCodeableConcept.coding[atcClassDe][0] = $ATC_DE#L01XK02  "Niraparib"
@@ -374,7 +374,7 @@ SystemicTherapy_3 -left-> Tumorboard_4
 SystemicTherapyMedication_3 -left-> SystemicTherapy_3
 
 
-object Primaerdiagnose_final #FFFF66 {
+object Diagnose_Primaertumor_final #FFFF66 {
 * recordedDate = 2021-10-25 
 * subject = Reference(PatientKimMusterperson)
 * clinicalStatus = #remission 
@@ -383,7 +383,7 @@ object Primaerdiagnose_final #FFFF66 {
 * extension[morphology-behaviour-icdo3]  = $ICDO3#M_8441_3 "Seröses Adenokarzinom" 
 * bodySite = $ICDO3#C56.9 "Ovar o.n.A."
 }
-Tumorboard_4 -down-> Primaerdiagnose_final
+Tumorboard_4 -down-> Diagnose_Primaertumor_final
 
 legend right 
 |Color|Type|

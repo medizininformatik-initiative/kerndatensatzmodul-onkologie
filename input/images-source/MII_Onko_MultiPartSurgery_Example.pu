@@ -57,7 +57,7 @@ package "Teil-Operationen mit OPS-Codes" {
 
 package "Gemeinsame Referenzen" {
   object "**Condition**" as cond {
-    Primärdiagnose
+    Diagnose Primärtumor
     Ovarialkarzinom
   }
   
