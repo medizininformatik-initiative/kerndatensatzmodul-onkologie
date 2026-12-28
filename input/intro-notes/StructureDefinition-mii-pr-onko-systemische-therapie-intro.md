@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-systemische-therapie-intro.md (de) -->
-
 This profile describes a systemic therapy or watchful waiting therapy in oncology.
 
 ### Description
@@ -81,3 +79,5 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Examples**
 
 [mii-exa-onko-systemische-therapie-1](Procedure-mii-exa-onko-systemische-therapie-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-systemische-therapie-intro.md (de) -->

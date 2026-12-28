@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-t-kategorie-intro.md (de) -->
 This profile describes the T category of the TNM classification. The T category codes the tumour size and is coded entity-specifically.
 
 > **UICC prefixes y/r/a (modifierExtension):** The prefixes y (during/after multimodal
@@ -19,3 +18,5 @@ This profile describes the T category of the TNM classification. The T category 
 [mii-exa-onko-tnm-t-kategorie-Tis](Observation-mii-exa-onko-tnm-t-kategorie-Tis.html)
 
 [mii-exa-onko-tnm-t-kategorie-uT2a2](Observation-mii-exa-onko-tnm-t-kategorie-uT2a2.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-t-kategorie-intro.md (de) -->

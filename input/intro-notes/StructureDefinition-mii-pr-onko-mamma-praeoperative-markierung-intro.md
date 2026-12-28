@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung-intro.md (de) -->
-
 ### Content
 
 The **Mamma Preoperative Marking Profile** documents radiologically performed markings of tumor tissue in the breast prior to surgical procedures. This profile is based on the FHIR Procedure resource and captures various marking modalities used for the precise localization of tumor tissue.
@@ -72,3 +70,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-mamma-praeoperative-markierung-1](Procedure-mii-exa-onko-mamma-praeoperative-markierung-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung-intro.md (de) -->

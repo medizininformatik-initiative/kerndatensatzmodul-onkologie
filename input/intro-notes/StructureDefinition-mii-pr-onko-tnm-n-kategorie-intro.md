@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-n-kategorie-intro.md (de) -->
 This profile describes the N category of the TNM classification. The N category codes the absence or presence of regional lymph node metastases and is coded entity-specifically.
 
 > **UICC prefixes y/r/a (modifierExtension):** The prefixes y (during/after multimodal
@@ -19,3 +18,5 @@ This profile describes the N category of the TNM classification. The N category 
 [mii-exa-onko-tnm-n-kategorie-N0](Observation-mii-exa-onko-tnm-n-kategorie-N0.html)
 
 [mii-exa-onko-tnm-n-kategorie-pN0i-sn](Observation-mii-exa-onko-tnm-n-kategorie-pN0i-sn.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-n-kategorie-intro.md (de) -->

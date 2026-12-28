@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-breslow-tiefe-intro.md (de) -->
-
 ### Content
 This profile describes the Breslow tumor thickness in malignant melanoma of the skin according to oBDS MM2 (Tumordicke nach Breslow). Breslow depth is the most important prognostic factor for primary melanoma and describes the vertical tumor thickness in millimeters from the granular layer of the epidermis to the deepest point of tumor invasion.
 
@@ -40,3 +38,5 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 **Examples**
 
 [mii-exa-onko-melanom-breslow-tiefe](Observation-mii-exa-onko-melanom-breslow-tiefe.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-breslow-tiefe-intro.md (de) -->
