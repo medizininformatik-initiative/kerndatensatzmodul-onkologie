@@ -734,7 +734,7 @@ JSON-Profil
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.key">key</a>" : "onko-ecog-obds-oder-verstorben",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.severity">severity</a>" : "error",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>" : "Der oBDS-ECOG-Code (0-4, U) ist Pflicht; er darf nur fehlen, wenn der LOINC-Wert LA9627-6 'Dead' (ECOG 5, verstorben) angegeben ist, den das oBDS nicht kennt.",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>" : "valueCodeableConcept.exists() implies (valueCodeableConcept.coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or valueCodeableConcept.coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>" : "value.ofType(CodeableConcept).exists() implies (value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or value.ofType(CodeableConcept).coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
           }
         ],
@@ -5862,7 +5862,7 @@ JSON-Profil
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.key">key</a>" : "onko-ecog-obds-oder-verstorben",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.severity">severity</a>" : "error",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>" : "Der oBDS-ECOG-Code (0-4, U) ist Pflicht; er darf nur fehlen, wenn der LOINC-Wert LA9627-6 'Dead' (ECOG 5, verstorben) angegeben ist, den das oBDS nicht kennt.",
-            "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>" : "valueCodeableConcept.exists() implies (valueCodeableConcept.coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or valueCodeableConcept.coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>" : "value.ofType(CodeableConcept).exists() implies (value.ofType(CodeableConcept).coding.where(system = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog').exists() or value.ofType(CodeableConcept).coding.where(system = 'http://loinc.org' and code = 'LA9627-6').exists())",
             "<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog"
           }
         ],
@@ -6107,8 +6107,8 @@ JSON-Profil
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 15:08:00 +0000">
-    2026-12-18
+  <span title="2026-12-28 06:35:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

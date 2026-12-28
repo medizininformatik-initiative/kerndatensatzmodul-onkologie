@@ -39,7 +39,8 @@ Die Her2neu-Bestimmung erfolgt mehrstufig:
 - **Negativ**: HER2/CEP17-Ratio <2,0 und HER2-Kopienzahl <4,0 pro Zelle
 - **Equivocal**: Grenzwertige Befunde, die eine Nachtestung erfordern
 
-Das Modul Molekulares Tumorboard bietet feingranulärereProfile zur Abbildung der IHC- und ISH-Datenpunkte innerhalb eines molekularpathologisch Befundberichts.
+Das Modul Molekulares Tumorboard bietet feingranularere Profile zur Abbildung der IHC- und ISH-Datenpunkte innerhalb eines molekularpathologischen Befundberichts.
+
 ---
 
 ### Verknüpfungen zu anderen Ressourcen

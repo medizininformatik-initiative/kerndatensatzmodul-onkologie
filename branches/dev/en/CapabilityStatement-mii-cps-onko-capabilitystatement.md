@@ -1575,7 +1575,7 @@
           "valueCode" : "SHALL"
         }],
         "name" : "event",
-        "definition" : "http://hl7.org/fhir/SearchParameter/event",
+        "definition" : "http://hl7.org/fhir/SearchParameter/AdverseEvent-event",
         "type" : "token"
       },
       {
@@ -1602,7 +1602,7 @@
           "valueCode" : "SHALL"
         }],
         "name" : "seriousness",
-        "definition" : "http://hl7.org/fhir/SearchParameter/seriousness",
+        "definition" : "http://hl7.org/fhir/SearchParameter/AdverseEvent-seriousness",
         "type" : "token"
       },
       {
@@ -1694,7 +1694,7 @@
           "valueCode" : "SHALL"
         }],
         "name" : "code",
-        "definition" : "http://hl7.org/fhir/SearchParameter/MedicationStatement-code",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-code",
         "type" : "token"
       },
       {

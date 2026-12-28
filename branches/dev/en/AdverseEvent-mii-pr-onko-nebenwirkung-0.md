@@ -52,14 +52,14 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
   "event" : {
     "coding" : [{
       "system" : "https://www.meddra.org",
-      "code" : "10016256",
-      "display" : "Fatigue"
+      "code" : "10016256"
     },
     {
       "system" : "http://snomed.info/sct",
       "code" : "84229001",
       "display" : "Fatigue"
-    }]
+    }],
+    "text" : "Fatigue"
   },
   "subject" : {
     "reference" : "Patient/example"

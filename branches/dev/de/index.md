@@ -30,12 +30,12 @@ Der onkologische Basisdatensatz enthält Wertelisten, die primär durch ADT/GEKI
 
 ### Zielgruppen
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Softwareentwickler:innen und Systemarchitekt:innen, die FHIR-basierte Lösungen bauen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Hinweise für Forschende](researcher-guidance.md).

@@ -23,13 +23,13 @@
     <coding>
       <system value="https://www.meddra.org"/>
       <code value="10052015"/>
-      <display value="Zytokin-Freisetzungs-Syndrom"/>
     </coding>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="891589671000119104"/>
       <display value="Cytokine release syndrome"/>
     </coding>
+    <text value="Zytokin-Freisetzungs-Syndrom"/>
   </event>
   <subject>
     <reference value="Patient/PatientKimMusterperson"/>

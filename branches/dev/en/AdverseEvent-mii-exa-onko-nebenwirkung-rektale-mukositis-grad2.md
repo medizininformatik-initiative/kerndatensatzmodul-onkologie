@@ -54,9 +54,9 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
   "event" : {
     "coding" : [{
       "system" : "https://www.meddra.org",
-      "code" : "10063190",
-      "display" : "Rektale Mukositis"
-    }]
+      "code" : "10063190"
+    }],
+    "text" : "Rektale Mukositis"
   },
   "subject" : {
     "reference" : "Patient/PatientKimMusterperson"

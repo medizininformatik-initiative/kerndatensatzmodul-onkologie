@@ -45,7 +45,9 @@ HER2/neu determination is a multi-step process:
 * **Negative**: HER2/CEP17 ratio <2.0 and HER2 copy number <4.0 per cell
 * **Equivocal**: Borderline findings that require retesting
 
-## The Molecular Tumor Board module offers more fine-grained profiles for representing the IHC and ISH data points within a molecular pathology findings report.
+The Molecular Tumor Board module offers more fine-grained profiles for representing the IHC and ISH data points within a molecular pathology findings report.
+
+-------
 
 ### Links to other resources
 

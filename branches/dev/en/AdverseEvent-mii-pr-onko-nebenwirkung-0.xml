@@ -23,13 +23,13 @@
     <coding>
       <system value="https://www.meddra.org"/>
       <code value="10016256"/>
-      <display value="Fatigue"/>
     </coding>
     <coding>
       <system value="http://snomed.info/sct"/>
       <code value="84229001"/>
       <display value="Fatigue"/>
     </coding>
+    <text value="Fatigue"/>
   </event>
   <subject>
     <reference value="Patient/example"/>

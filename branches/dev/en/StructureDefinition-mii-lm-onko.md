@@ -1039,6 +1039,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
     {
       "id" : "mii-lm-onko.WeitereKlassifikationen",
       "path" : "mii-lm-onko.WeitereKlassifikationen",
+      "short" : "Weitere Klassifikationen",
+      "definition" : "Hämatoonkologische und sonstige Klassifikationen, die nicht über TNM abgebildet werden (oBDS Kapitel 9).",
       "min" : 0,
       "max" : "*",
       "type" : [{

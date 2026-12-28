@@ -981,7 +981,7 @@
         "valueString" : "Procedure"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-onko-strahlentherapie-nuklearmedizin-1"
+        "reference" : "Procedure/mii-exa-onko-strahlentherapie-strahlentherapie-1"
       },
       "name" : "Example radiation therapy",
       "description" : "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy",
@@ -993,9 +993,9 @@
         "valueString" : "Procedure"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-onko-strahlentherapie-strahlentherapie-1"
+        "reference" : "Procedure/mii-exa-onko-strahlentherapie-nuklearmedizin-1"
       },
-      "name" : "Example radiation therapy",
+      "name" : "Example radiation therapy (nuclear medicine)",
       "description" : "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie"
     },
@@ -3167,7 +3167,7 @@
         "reference" : "AdverseEvent/mii-exa-onko-nebenwirkung-anaemie-grad3"
       },
       "name" : "MII EXA Onkologie Nebenwirkung Anämie CTCAE Grad 3",
-      "description" : "Anämie CTCAE Grad 3 (MedDRA 10002272, deutsches Display aus dem Supplement) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap.",
+      "description" : "Anämie CTCAE Grad 3 (MedDRA 10002272) unter systemischer Therapie — mit SNOMED-CT-Zweitkodierung aus der ConceptMap.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-nebenwirkung-adverse-event"
     },
     {
@@ -3259,7 +3259,7 @@
         "reference" : "Observation/mii-exa-onko-tumormarker-cea"
       },
       "name" : "MII EXA Onkologie Tumormarker CEA",
-      "description" : "CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster <LOINC>_<Meldungs-ID> für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus.",
+      "description" : "CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster LOINC-Code_Meldungs-ID für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker"
     },
     {
@@ -5191,7 +5191,7 @@
         "reference" : "ValueSet/mii-vs-onko-systemische-therapie-substanzen"
       },
       "name" : "MII VS Onkologie Systemische Therapie Substanzen",
-      "description" : "Validated ATC codes for substances of systemic therapy, based on the oBDS implementation guide. Generated automatically and validated against the MII terminology server.",
+      "description" : "ATC codes for substances of systemic therapy, based on the oBDS implementation guide: the union of the yearly value sets for ATC-DE 2018 to 2026, so that codes of earlier ATC versions remain valid for historical data.",
       "exampleBoolean" : false
     },
     {
@@ -8217,7 +8217,7 @@
       "reference" : {
         "reference" : "Observation/mii-exa-onko-ascending-colon-tnm-m"
       },
-      "name" : "TNM M-Kategorie - cM0",
+      "name" : "TNM M-Kategorie - cM0 (Colon ascendens)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie"
     },
     {
@@ -8239,7 +8239,7 @@
       "reference" : {
         "reference" : "Observation/mii-exa-onko-ascending-colon-tnm-n"
       },
-      "name" : "TNM N-Kategorie - pN1",
+      "name" : "TNM N-Kategorie - pN1 (Colon ascendens)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie"
     },
     {
@@ -8261,7 +8261,7 @@
       "reference" : {
         "reference" : "Observation/mii-exa-onko-ascending-colon-tnm-t"
       },
-      "name" : "TNM T-Kategorie - pT3",
+      "name" : "TNM T-Kategorie - pT3 (Colon ascendens)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie"
     },
     {
