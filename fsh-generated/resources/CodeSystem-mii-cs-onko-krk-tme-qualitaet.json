@@ -4,8 +4,25 @@
   "content": "complete",
   "name": "MII_CS_Onko_KRK_TME_Qualitaet",
   "id": "mii-cs-onko-krk-tme-qualitaet",
-  "title": "MII CS Onkologie TME Qualität",
-  "description": "oBDS-spezifisches Codesystem TME-Präparat, basierend auf der S3-Leitlinie Mammakarzinom v",
+  "title": "MII CS Onkologie KRK TME Qualität",
+  "description": "oBDS-specific code system for the quality of the TME specimen (total mesorectal excision) in rectal carcinoma, grade 1 (good) to grade 3 (poor).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für die Qualität des TME-Präparats (totale mesorektale Exzision) beim Rektumkarzinom, Grad 1 (gut) bis Grad 3 (schlecht)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet",
   "concept": [
     {
@@ -41,7 +58,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -63,7 +80,8 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
+  "date": "2026-12-28",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -80,6 +98,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -87,7 +106,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-28"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",

@@ -5,7 +5,24 @@
   "name": "MedDRAFragment",
   "id": "meddra",
   "title": "MedDRA (Fragment, nur Codes)",
-  "description": "Fragment des MedDRA-Systems (https://www.meddra.org): ausschliesslich die in diesem Modul verwendeten Code-IDs der CTCAE-v4.03-Terme, ohne Terms und ohne Hierarchie (MedDRA-Lizenz). Displays und deutsche Bezeichnungen liefert das Supplement mii-cs-onko-nebenwirkung-meddra-de.",
+  "description": "Fragment of the MedDRA system (https://www.meddra.org): only the code IDs of the CTCAE v4.03 terms used in this module, without terms and without hierarchy (MedDRA license). Displays and German designations are supplied by the supplement mii-cs-onko-nebenwirkung-meddra-de.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Fragment des MedDRA-Systems (https://www.meddra.org): ausschliesslich die in diesem Modul verwendeten Code-IDs der CTCAE-v4.03-Terme, ohne Terms und ohne Hierarchie (MedDRA-Lizenz). Displays und deutsche Bezeichnungen liefert das Supplement mii-cs-onko-nebenwirkung-meddra-de."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.meddra.org",
   "concept": [
     {

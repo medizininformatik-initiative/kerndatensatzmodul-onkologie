@@ -1,7 +1,8 @@
 Extension: MII_EX_Onko_Operation_Urgency
 Id: mii-ex-onko-operation-urgency
-Title: "MII EX Onko Operation Urgency"
-Description: "Modalität der Eingriffsdurchführung (Art des Eingriffs) im Rahmen des oBDS (KR6)"
+Title: "MII EX Onkologie Operation Urgency"
+Description: "Modality of performing the procedure (type of procedure, e.g. elective or emergency) as defined in the oBDS (KR6)."
+* insert Translation(^description, de-DE, [[Modalität der Eingriffsdurchführung (Art des Eingriffs, z. B. elektiv oder Notfall) im Rahmen des oBDS (KR6).]])
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-urgency"
 * insert PR_CS_VS_Version
 * insert Publisher

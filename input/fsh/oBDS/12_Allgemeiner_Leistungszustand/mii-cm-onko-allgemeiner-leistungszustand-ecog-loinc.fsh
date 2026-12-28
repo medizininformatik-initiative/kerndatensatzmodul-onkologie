@@ -1,9 +1,12 @@
 Instance: mii-cm-onko-allgemeiner-leistungszustand-ecog-loinc
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "Mapping oBDS ECOG zu LOINC"
-Description: "Mapping der oBDS-Codes für ECOG Performance Status zu LOINC Answer List LL529-9"
+Title: "MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC"
+Description: "Mapping of the oBDS codes for the ECOG performance status to the LOINC answer list LL529-9."
+* insert Translation(description, de-DE, [[Mapping der oBDS-Codes für den ECOG Performance Status zur LOINC Answer List LL529-9.]])
 * insert OnkoCRMIConceptMap
+* name = "MII_CM_Onko_Allgemeiner_Leistungszustand_ECOG_LOINC"
+* date = "2026-12-28"
 * status = #active
 * experimental = false
 * insert Version
@@ -16,6 +19,7 @@ Description: "Mapping der oBDS-Codes für ECOG Performance Status zu LOINC Answe
 * targetCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc"
 
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog"
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://loinc.org"
 
 * group[=].element[+].code = #0

@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Operation_Komplikationen
 Id: mii-cs-onko-operation-komplikation
 Title: "MII CS Onkologie Operation Komplikationen"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Komplikationen während der OP"
+Description: "oBDS-specific code system for classifying complications of the surgical procedure."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation von Komplikationen der Operation.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation"
 * ^status = #active

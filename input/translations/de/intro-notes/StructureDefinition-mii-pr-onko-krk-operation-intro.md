@@ -9,7 +9,7 @@ Das Profil basiert auf einer FHIR Procedure-Ressource und verwendet mehrere spez
 Die KRK-Operation ist ein zentraler therapeutischer Eingriff:
 - verweist über `Procedure.subject` auf den Patienten (Patient-Ressource)
 - kann über `Procedure.encounter` mit einem spezifischen Behandlungsfall verknüpft werden
-- steht in Bezug zur Primärdiagnose über `Procedure.reasonReference`
+- steht in Bezug zur Diagnose Primärtumor über `Procedure.reasonReference`
 - kann mit Specimen-Ressourcen für die pathologische Aufarbeitung verknüpft werden
 
 ---
@@ -42,7 +42,7 @@ Mapping Datensatz zu FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) zu FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Operation-Procedure.page.md gate=B -->
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Präoperative Drahtmarkierung Mamma](StructureDefinition-mii-pr-onko-krk-operation.html).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie KRK Operation](StructureDefinition-mii-pr-onko-krk-operation.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Beispiele**

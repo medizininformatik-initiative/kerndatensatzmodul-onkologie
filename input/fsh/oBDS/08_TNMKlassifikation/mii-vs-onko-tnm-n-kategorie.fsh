@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_TNM_N_Kategorie
 Id: mii-vs-onko-tnm-n-kategorie
 Title: "MII VS Onkologie TNM N Kategorie"
-Description: "Codes für Codes zur Differenzierung der TNM N-Kategorie als entweder klinisch (cN) oder pathologisch (pN)"
+Description: "Codes that distinguish the TNM N category as either clinical (cN) or pathological (pN)."
+* insert Translation(^description, de-DE, [[Codes zur Differenzierung der TNM N-Kategorie als entweder klinisch (cN) oder pathologisch (pN).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-n-kategorie"
 * ^status = #active

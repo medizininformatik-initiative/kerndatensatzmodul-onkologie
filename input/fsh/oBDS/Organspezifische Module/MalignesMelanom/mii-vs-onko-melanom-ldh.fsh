@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Melanom_LDH
 Id: mii-vs-onko-melanom-ldh
 Title: "MII VS Onkologie Melanom LDH"
-Description: "Value Set für Laktatdehydrogenase (LDH) Laborwerte beim Malignen Melanom"
+Description: "Value set of LOINC codes for lactate dehydrogenase (LDH) laboratory values in malignant melanoma."
+* insert Translation(^description, de-DE, [[Value Set der LOINC-Codes für Laborwerte der Laktatdehydrogenase (LDH) beim malignen Melanom.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Allgemeiner_Leistungszustand_Karnofsky
 Id: mii-cs-onko-allgemeiner-leistungszustand-karnofsky
 Title: "MII CS Onkologie Allgemeiner Leistungszustand Karnofsky"
-Description: "oBDS-spezifisches Codesystem für den Allgemeinen Leistungszustand nach Karnofsky"
+Description: "oBDS-specific code system for the general performance status according to Karnofsky."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für den allgemeinen Leistungszustand nach Karnofsky.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky"
 * ^status = #active

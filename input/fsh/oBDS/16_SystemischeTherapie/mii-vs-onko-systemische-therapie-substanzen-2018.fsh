@@ -10,7 +10,8 @@
 ValueSet: MII_VS_Onko_Systemische_Therapie_Substanzen_2018
 Id: mii-vs-onko-systemische-therapie-substanzen-2018
 Title: "MII VS Onkologie Systemische Therapie Substanzen ATC 2018"
-Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2018. Für historische Datenvalidierung."
+Description: "ATC codes for substances of systemic therapy, validated against ATC-DE version 2018. For validating historical data."
+* insert Translation(^description, de-DE, [[ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2018. Für historische Datenvalidierung.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2018"
 * ^status = #active
@@ -51,8 +52,6 @@ Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert geg
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XX27 "Arsentrioxid"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#P01BE03 "Artesunat"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XX02 "Asparaginase"
-* include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC32 "Atezolizumab"
-* include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC31 "Avelumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XE17 "Axitinib"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01BC07 "Azacitidin"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L04AX01 "Azathioprin"
@@ -80,7 +79,6 @@ Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert geg
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#V03AF04 "Calciumlevofolinat"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC06 "Cetuximab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC24 "Daratumumab"
-* include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC28 "Durvalumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC26 "Inotuzumab ozogamicin"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#L01XC11 "Ipilimumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2018#V03AF06 "Natriumfolinat"

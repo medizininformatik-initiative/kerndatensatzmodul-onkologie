@@ -2,7 +2,8 @@ Logical: MII_LM_Onko
 Parent: Element
 Id: mii-lm-onko
 Title: "MII LM Onkologie"
-Description: "MII LogicalModel Modul Onkologie"
+Description: "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module."
+* insert Translation(^description, de-DE, [[Logisches Modell des MII-Kerndatensatzmoduls Onkologie. Es bildet die Inhalte des onkologischen Basisdatensatzes (oBDS) fachlich ab und ist die Grundlage für die FHIR-Profile dieses Moduls.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMILogicalModel
@@ -54,7 +55,7 @@ Description: "MII LogicalModel Modul Onkologie"
   * TNMSKategorie 0..1 code "TNM S-Kategorie" "Serumtumormarker."
   * TNMSKategorie ^code = $SCT#399424006 "Serum tumor marker category (observable entity)"
   * UICCStadium 0..1 code "UICC Stadium" "Stadium nach aktuell gültiger TNM-Klassifikation."
-* WeitereKlassifikationen 0..* BackboneElement ""
+* WeitereKlassifikationen 0..* BackboneElement "Weitere Klassifikationen" "Hämatoonkologische und sonstige Klassifikationen, die nicht über TNM abgebildet werden (oBDS Kapitel 9)."
   * WeitereKlassifikationDatum 1..1 date "Hämatoonkologische und sonstige Klassifikationen Datum" "Gibt an, auf welches Datum sich die Klassifikation bezieht."
   * WeitereKlassifikationName 1..1 string "Hämatoonkologische und sonstige Klassifikationen Name" "Name der hämatologischen oder sonstigen Klassifikation. Art der Klassifikation."
   * WeitereKlassifikationEinstufung 1..1 code "Hämatoonkologische und sonstige Klassifikationen Einstufung" "Einstufung gemäß der verwendeten hämatoonkologischen oder sonstigen Klassifikationen."

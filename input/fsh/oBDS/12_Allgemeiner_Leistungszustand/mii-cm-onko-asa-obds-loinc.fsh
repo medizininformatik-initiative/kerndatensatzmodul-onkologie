@@ -2,11 +2,13 @@ Instance: mii-cm-onko-asa-obds-loinc
 InstanceOf: ConceptMap
 Usage: #definition
 * insert OnkoCRMIConceptMap
+* date = "2026-12-28"
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-asa-obds-loinc"
 * name = "MII_CM_Onko_ASA_oBDS_LOINC"
 * title = "MII CM Onkologie ASA oBDS zu LOINC"
-* description = "Mapping von oBDS ASA-Klassifikation (ursprünglich KR9, generalisiert für alle onkologischen Indikationen) zu LOINC ASA Physical Status"
+* description = "Mapping of the oBDS ASA classification (originally KR9, generalized for all oncological indications) to the LOINC ASA Physical Status."
+* insert Translation(description, de-DE, [[Mapping der oBDS-ASA-Klassifikation (ursprünglich KR9, generalisiert für alle onkologischen Indikationen) zu LOINC ASA Physical Status.]])
 * status = #active
 * experimental = false
 
@@ -71,3 +73,5 @@ Usage: #definition
     * target[+]
       * equivalence = #unmatched
       * comment = "Kein entsprechender LOINC-Code für 'Unbekannt' verfügbar"
+// group defined with indented rules above; pin the source version here
+* insert CMSourceVersionOnko(group[0])

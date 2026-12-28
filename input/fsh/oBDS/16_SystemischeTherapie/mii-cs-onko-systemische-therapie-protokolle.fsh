@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Systemische_Therapie_Protokolle
 Id: mii-cs-onko-systemische-therapie-protokolle
 Title: "MII CS Onkologie Systemische Therapie Protokolle"
-Description: "oBDS-spezifisches Codesystem für Protokolle systemischer Therapien"
+Description: "oBDS-specific code system for protocols of systemic therapies."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für Protokolle systemischer Therapien.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle"
 * ^status = #active

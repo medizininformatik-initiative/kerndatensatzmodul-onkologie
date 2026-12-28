@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_ASA_oBDS
 Id: mii-cs-onko-asa-obds
 Title: "MII CS Onkologie ASA-Klassifikation oBDS"
-Description: "oBDS-basiertes CodeSystem für ASA-Klassifikation (ursprünglich KR9 aus Kolorektales Karzinom Modul, generalisiert für alle onkologischen Indikationen)"
+Description: "oBDS-based code system for the ASA classification (originally KR9 from the colorectal carcinoma module, generalized for all oncological indications)."
+* insert Translation(^description, de-DE, [[oBDS-basiertes Codesystem für die ASA-Klassifikation (ursprünglich KR9 aus dem Modul Kolorektales Karzinom, generalisiert für alle onkologischen Indikationen).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds"
 * ^status = #active

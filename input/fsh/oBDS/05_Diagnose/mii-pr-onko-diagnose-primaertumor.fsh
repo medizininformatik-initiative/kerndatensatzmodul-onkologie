@@ -2,14 +2,14 @@ Profile: MII_PR_Onko_Diagnose_Primaertumor
 Parent: https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose
 Id: mii-pr-onko-diagnose-primaertumor
 Title: "MII PR Onkologie Diagnose Primärtumor"
-Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose."
+Description: "This profile describes the diagnosis of the primary tumor (or of the primary hematologic or myeloid neoplastic disease) and is based on the MII core data set module Diagnosis."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK
 * ^status = #active
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
 * insert Translation(^title, de-DE, Onkologische Diagnose im Rahmen einer onkologischen Erkrankung)
-* insert Translation(^description, de-DE, Diagnose des Primärtumors bzw. der primären hämatologisch-myeloneoplastischen Erkrankung im Rahmen einer onkologischen Erkrankung\, basierend auf dem MII KDS Modul Diagnose)
 * meta.profile 0..* MS
 // Tumor-ID (Tumoridentität) — bündelt alle Ressourcen eines Tumors, ermöglicht Zuordnung bei Mehrfachtumoren
 * identifier 0..* MS
@@ -73,6 +73,7 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 * bodySite.coding[icd-o-3].system 1.. MS
 * bodySite.coding[icd-o-3].system = $ICDO3
 * bodySite.coding[icd-o-3].code 1.. MS
+* bodySite.coding[icd-o-3].version 1.. MS
 // Binding auf coding-Ebene (nicht .code): Bei nacktem code kann der Validator das
 // System nicht bestimmen, sobald das VS mehrere Versions-Kanten hat (Union 2014+2019).
 * bodySite.coding[icd-o-3] from MII_VS_Onko_ICDO3_Topographie (required)
@@ -80,12 +81,16 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 * insert Translation(bodySite.coding[icd-o-3] ^short, de-DE, ICD-O-Topographie )
 * insert Translation(bodySite.coding[icd-o-3] ^definition, de-DE, Topographie des Primärtumors nach ICD-O-3 nach 5.4 oBDS 2021 )
 
-* evidence 0..1 MS
-* evidence.detail MS
-* evidence.detail only Reference(MII_PR_Onko_Liste_Evidenz_Erstdiagnose)
-* insert Label (evidence.detail, Evidenz für Erstdiagnose, Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen)
+// HDB-678 (Ballot 2027): Die für die Erstdiagnose ausschlaggebenden Beobachtungen
+// und Befunde werden direkt in evidence.detail referenziert. Die bisherige
+// Zwischen-Ressource List (Profil Evidenz Erstdiagnose) ist retired, als Ziel
+// für Bestandsdaten aber weiter zulässig.
+* evidence 0..* MS
+* evidence.detail 0..* MS
+* evidence.detail only Reference(Observation or DiagnosticReport or MII_PR_Onko_Liste_Evidenz_Erstdiagnose)
+* insert Label (evidence.detail, Evidenz für Erstdiagnose, Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig)
 * insert Translation(evidence.detail ^short, de-DE, Evidenz für Erstdiagnose  )
-* insert Translation(evidence.detail ^definition, de-DE, Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen)
+* insert Translation(evidence.detail ^definition, de-DE, Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig)
 
 * extension MS
 * extension ^slicing.discriminator.type = #value
@@ -94,7 +99,6 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 * extension contains
     MII_EX_Onko_Histology_Morphology_Behavior_ICDO3 named morphology-behavior-icdo3 0..* MS and
     http://hl7.org/fhir/StructureDefinition/condition-occurredFollowing named occurredFollowing 0..* MS and
-    http://hl7.org/fhir/StructureDefinition/condition-dueTo named dueTo 0..* MS and
     MII_EX_Onko_Transformation_Von named transformationVon 0..* MS
 * insert Label (extension[morphology-behavior-icdo3], ICD-O-Morphologie, Morphologie des Primärtumors nach ICD-O-3 nach 6.3 oBDS)
 * insert Translation(extension[morphology-behavior-icdo3] ^short, de-DE, ICD-O-Morphologie)
@@ -118,15 +122,25 @@ Description: "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der 
 // Sekundärmalignome (t-AML nach Chemotherapie, radiogenes Sarkom nach Radiatio).
 // NICHT Teil des oBDS — über die Registermeldung hinausgehender FHIR-Mehrwert,
 // daher ohne oBDS-Mapping.
-* extension[dueTo] ^short = "Verursacht durch (therapieassoziierte Sekundärmalignome)"
-* extension[dueTo] ^definition = "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite."
-* insert Translation(extension[dueTo] ^short, de-DE, Verursacht durch — therapieassoziierte Sekundärmalignome)
-* extension[dueTo].valueReference only Reference(MII_PR_Onko_Strahlentherapie or MII_PR_Onko_Systemische_Therapie or MII_PR_Onko_Systemische_Therapie_Medikation or MII_PR_Onko_Diagnose_Primaertumor or MII_PR_Onko_Fruehere_Tumorerkrankung)
+// Der Slice kommt seit Basis 2027.0.0 aus dem Elternprofil (Diagnose:
+// extension[Ursache] auf condition-dueTo). Ein eigener zweiter Slice auf
+// dieselbe URL ließ jede Instanz auf beide Slices passen — deshalb wird hier
+// der geerbte Slice eingeschränkt statt ein neuer angelegt.
+* extension[Ursache] MS
+* extension[Ursache] ^short = "Verursacht durch (therapieassoziierte Sekundärmalignome)"
+* extension[Ursache] ^definition = "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite."
+* insert Translation(extension[Ursache] ^short, de-DE, Verursacht durch — therapieassoziierte Sekundärmalignome)
+* extension[Ursache].valueReference only Reference(MII_PR_Onko_Strahlentherapie or MII_PR_Onko_Systemische_Therapie or MII_PR_Onko_Systemische_Therapie_Medikation or MII_PR_Onko_Diagnose_Primaertumor or MII_PR_Onko_Fruehere_Tumorerkrankung)
 * extension[transformationVon] ^short = "Transformation aus registriertem Primärtumor"
 * extension[transformationVon] ^definition = "Kennzeichnet diese Diagnose als Transformation aus einem bereits registrierten Primärtumor derselben Tumor-Linie — für Konstellationen, in denen das Krebsregister-Regelwerk eine neue Tumor-Entität führt (z. B. MDS → sekundäre AML, ZNS-Tumor /0 → /3). Die CUP-Auflösung nach der Best-Of-Regel (Manual Kap. 6.2) ist davon abzugrenzen: Dort wird dieselbe Entität aktualisiert (Tumor-ID und Diagnosedatum bleiben erhalten), es entsteht keine zweite Diagnose-Ressource."
 * insert Translation(extension[transformationVon] ^short, de-DE, Transformation aus registriertem Primärtumor)
 
+// HDB-694: Definition gemäß Manual der Tumordokumentation (Plattform §65c,
+// Tumorzuordnung). Das Datum ist nicht an die Histologie gebunden.
 * extension[Feststellungsdatum] 1..1 MS
+* extension[Feststellungsdatum] ^short = "Diagnosedatum"
+* extension[Feststellungsdatum] ^definition = "Datum der Erstdiagnose gemäß oBDS 5.6: der Zeitpunkt, an dem der Tumor erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde. Nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs. Ab wann eine Diagnose hinreichend klinisch gesichert ist, liegt im Ermessen der Behandelnden; das Datum fällt daher nicht zwingend mit der histologischen Sicherung zusammen. Verdachtsdiagnosen werden nicht gemeldet. Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der ENCR-Empfehlung zum Inzidenzdatum von 2022 bestimmt (Manual der Tumordokumentation, Plattform §65c, Tumorzuordnung)."
+* insert Translation(extension[Feststellungsdatum] ^short, de-DE, Diagnosedatum)
 
 
 Mapping: FHIR-oBDS-Diagnose

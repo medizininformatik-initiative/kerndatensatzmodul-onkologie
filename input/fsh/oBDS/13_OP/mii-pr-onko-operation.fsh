@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Operation
 Parent: $mii-procedure 
 Id: mii-pr-onko-operation
 Title: "MII PR Onkologie Operation"
-Description: "Operation nach OPS inklusive Intention, Datum und Komplikationen:"
+Description: "Surgical procedure coded with OPS, including intention, date and complications."
+* insert Translation(^description, de-DE, [[Operation nach OPS inklusive Intention, Datum und Komplikationen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

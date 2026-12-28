@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Residualstatus
 Parent: Observation 
 Id: mii-pr-onko-residualstatus
 Title: "MII PR Onkologie Residualstatus"
-Description: "Umfang eines Residualtumors nach einer Therapie"
+Description: "Residual status: extent of a residual tumor after a therapy."
+* insert Translation(^description, de-DE, [[Residualstatus: Umfang eines Residualtumors nach einer Therapie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -53,6 +54,8 @@ Description: "Umfang eines Residualtumors nach einer Therapie"
 * insert Translation(valueCodeableConcept.coding ^short, de-DE, Globaler Residualstatus )
 * insert Translation(valueCodeableConcept.coding ^definition, de-DE, Globaler Residualstatus nach 10.2 oBDS 2021. Der lokale Residualstatus von Operationen wird direkt an der Operation kodiert.)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Residualstatus
 Id: oBDS

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Tod
 Parent: Observation
 Id: mii-pr-onko-tod
 Title: "MII PR Onkologie Tod"
-Description: "Tumorbedingter Tod"
+Description: "This profile describes the death of a patient according to oBDS, in particular whether the death was tumor-related, together with the cause of death."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Tod einer Patientin oder eines Patienten nach oBDS, insbesondere ob der Tod tumorbedingt war, sowie die Todesursache.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

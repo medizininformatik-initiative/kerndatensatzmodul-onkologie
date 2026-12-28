@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_KRK_Abstand_Circumferelle_Resektionsrand
 Id: mii-vs-onko-krk-abstand-circumferelle-resektionsrand
 Title: "MII VS Onkologie KRK Abstand Circumferelle Resektionsrand"
-Description: "Value Set für semantische Kodierung des oBDS-Abstand des Tumorrandes zur circumferellen Resektionsrand im Kolorektalen Karzinom"
+Description: "Value set for the semantic coding of the oBDS distance of the tumor margin to the circumferential resection margin in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Value Set für die semantische Kodierung des oBDS-Abstands des Tumorrandes zum circumferentiellen Resektionsrand beim kolorektalen Karzinom.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

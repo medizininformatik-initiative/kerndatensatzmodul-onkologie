@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Therapie_Ende_Grund
 Id: mii-cs-onko-therapie-ende-grund
-Title: "MII CS Onkologie Strahlentherapie Ende Grund"
-Description: "oBDS-spezifisches Codesystem für Klassifikation des Grundes der Beendigung der Strahlentherapie oder der systemischen Therapie"
+Title: "MII CS Onkologie Therapie Ende Grund"
+Description: "oBDS-specific code system for classifying the reason for ending radiotherapy or systemic therapy."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation des Grundes der Beendigung der Strahlentherapie oder der systemischen Therapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund"
 * ^status = #active

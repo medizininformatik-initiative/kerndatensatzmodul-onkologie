@@ -52,6 +52,14 @@ why() {
       echo "announces the TEMPLATE repo's SemVer releases; a module announces its own CalVer release via the module release workflow";;
     .github/workflows/release-demo.yml)
       echo "renders the TEMPLATE repo's Pages demo from a SemVer tag; a module has no demo — its Pages surface is the gated formal-publication output";;
+    .github/workflows/ci_dotnet_validation.yml|.github/workflows/ci_java_validation.yml)
+      echo "MII reusable validation workflow hosted by the TEMPLATE repo for every module; the module's validation.yml calls it there by SHA pin, so a local copy would only go stale";;
+    .github/workflows/ci_sync_scripts.yml|.github/workflows/ci_sync_ig_template.yml)
+      echo "reusable sync workflow hosted by the TEMPLATE repo for every module; the module's sync-scripts.yml / sync-ig-template.yml call it there by SHA pin, so a local copy would only go stale";;
+    .github/actions/zts-packages)
+      echo "ZTS packages action hosted by the TEMPLATE repo for every module; the module's workflows use it there by SHA pin, so a local copy would only go stale";;
+    .github/actions/su-termserv-proxy)
+      echo "SU-TermServ proxy action hosted by the TEMPLATE repo for every module; the module's workflows use it there by SHA pin, so a local copy would only go stale";;
     CHANGELOG.md)
       echo "the template's Release-Please-generated SemVer changelog; a module keeps its own release notes";;
     *) echo "conflicts with a module's own release process";;
@@ -105,9 +113,11 @@ print_checklist() {
    comments — the module does NOT build until they are all replaced:
      - sushi-config.yaml   ({{MODULE_SLUG}}, {{MODULE_NAME}}, {{MODULE_TITLE}},
                             {{MODULE_DESCRIPTION}}, {{CALVER_VERSION}}, dates, …)
-     - ig.ini              (the {{MODULE_SLUG}} in the ig path; LEAVE
-                            `template = #ig-template` as it is until the MII
-                            template package is published — see
+     - ig.ini              (the {{MODULE_SLUG}} in the ig path; LEAVE the
+                            `template =` line as it is — the repository-URL
+                            default, with `#ig-template` as the vendored
+                            offline fallback — until the MII template package
+                            is published; see
                             docs/recipes/switch-template-to-published.md)
      - publication-request.json, .github/workflows/go-publish.yml
        ({{GITHUB_ORG}}, {{REPO_NAME}}, canonical, …)
@@ -119,19 +129,25 @@ print_checklist() {
    Actions". Then set the repository variable PAGES_ACTIONS_ENABLED=true only
    once that is done (the publication workflow checks it).
 
-3. Terminology (optional): to build against the MII SU-TermServ, add the
+3. Delete merged branches automatically: Settings → General → Pull Requests →
+   "Automatically delete head branches". Branch previews on gh-pages are full
+   IGs, and cleanup-gh-pages.yml removes one only once its branch is gone;
+   without this, gh-pages grows past the 1 GB GitHub Pages limit and every
+   Pages build fails.
+
+4. Terminology (optional): to build against the MII SU-TermServ, add the
    repository secrets SU_TERMSERV_CLIENT_CERT / SU_TERMSERV_CLIENT_KEY /
    SU_TERMSERV_CLIENT_PASSWORD. Without them the build falls back to the
    public HL7 server https://tx.fhir.org (it does not hard-fail).
 
-4. Release announcements (optional): add ZULIP_API_KEY to announce your
+5. Release announcements (optional): add ZULIP_API_KEY to announce your
    module's CalVer releases to the MII Zulip.
 
-5. CI pipeline toggles are ON by default. To require CI as a merge gate, add the
+6. CI pipeline toggles are ON by default. To require CI as a merge gate, add the
    relevant checks (e.g. convention-check, the IG preview build) as required
    status checks under Settings → Branches once they have run once.
 
-6. Verify the branch model: `main` (stable, default) and `dev` (integration)
+7. Verify the branch model: `main` (stable, default) and `dev` (integration)
    both exist and are protected. Open your first change as a PR into `dev`.
 EOF
   if [ "$applied" = 1 ]; then
@@ -169,10 +185,20 @@ main() {
   # never fire — and if it somehow did, it would write to the module's gh-pages.
   # Its own `endsWith(github.repository, …)` job guard is the second line of
   # defence; this removal is the first.
-  local REMOVE=".github/workflows/release-please.yml .github/workflows/notify-zulip.yml .github/workflows/release-demo.yml release-please-config.json .release-please-manifest.json CHANGELOG.md"
+  # ci_dotnet_validation.yml / ci_java_validation.yml are the MII reusable
+  # validation workflows this repository hosts for every module. A module
+  # calls them here by SHA pin; a copy inside the module would only go stale.
+  # ci_sync_scripts.yml / ci_sync_ig_template.yml are the reusable syncs
+  # (ADR 0016); the module's sync-scripts.yml / sync-ig-template.yml call them
+  # here by SHA pin, for the same reason.
+  # .github/actions/zts-packages installs FHIR packages that exist only on the
+  # BfArM ZTS (#55); modules use it here by SHA pin, for the same reason.
+  # .github/actions/su-termserv-proxy is the SU-TermServ proxy action (#50);
+  # modules use it here by SHA pin as well.
+  local REMOVE=".github/workflows/release-please.yml .github/workflows/notify-zulip.yml .github/workflows/release-demo.yml .github/workflows/ci_dotnet_validation.yml .github/workflows/ci_java_validation.yml .github/workflows/ci_build.yml .github/workflows/ci_sync_scripts.yml .github/workflows/ci_sync_ig_template.yml .github/actions/zts-packages .github/actions/su-termserv-proxy release-please-config.json .release-please-manifest.json CHANGELOG.md docs/adr .github/workflows/pr-title.yml"
   # NEVER: module content, build input, and PROPAGATED tooling that a
   # module keeps. A removal target colliding here is a bug → hard abort.
-  local NEVER="input sushi-config.yaml ig.ini publication-request.json advisor.json qc scripts skills skills-lock.json .claude .agents AGENTS.md LICENSE README.md CONTRIBUTING.md docs/recipes/first-run-setup.md .devcontainer .editorconfig .gitignore .github/dependabot.yml .github/CODEOWNERS .github/ISSUE_TEMPLATE .github/workflows/go-publish.yml .github/workflows/convention-check.yml .github/workflows/security-scan.yml .github/workflows/dependency-check.yml scripts/convention-check.mjs scripts/convention-check.test.mjs scripts/language-model-check.sh"
+  local NEVER="input sushi-config.yaml ig.ini publication-request.json advisor.json qc scripts skills .claude .agents AGENTS.md LICENSE README.md CONTRIBUTING.md docs/recipes/first-run-setup.md .devcontainer .editorconfig .gitignore .github/dependabot.yml .github/CODEOWNERS .github/ISSUE_TEMPLATE .github/workflows/go-publish.yml .github/workflows/convention-check.yml .github/workflows/security-scan.yml .github/workflows/dependency-check.yml .github/workflows/sync-scripts.yml scripts/sync-scripts.sh scripts/convention-check.mjs scripts/convention-check.test.mjs scripts/language-model-check.sh"
 
   git rev-parse --is-inside-work-tree >/dev/null 2>&1 || { echo "ERROR: not inside a git repository." >&2; return 1; }
 

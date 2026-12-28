@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Prostata_Anzahl_Stanzen
 Parent: Observation
 Id: mii-pr-onko-prostate-anzahl-stanzen
 Title: "MII PR Onkologie Prostata Anzahl Stanzen"
-Description: "Dieses Profil beschreibt die Anzahl Stanzen einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates in der Onkologie"
+Description: "This profile describes the number of cores of a prostate biopsy or of a prostate excision specimen."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Anzahl der Stanzen einer Prostata-Biopsie oder eines Prostata-Exzisionspräparates.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

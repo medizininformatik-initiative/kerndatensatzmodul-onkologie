@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Mamma_Rezeptorstatus_Leitlinie
 Id: mii-cs-onko-mamma-rezeptorstatus-leitlinie
-Title: "MII CS Onkologie Mamma Rezeptorstatus"
-Description: "oBDS-spezifisches Codesystem Mamma-Rezeptorstatus, basierend auf der S3-Leitlinie Mammakarzinom v5.02 Abschnitt 4.5.4"
+Title: "MII CS Onkologie Mamma Rezeptorstatus Leitlinie"
+Description: "Code system for the hormone receptor status in breast carcinoma, based on the German S3 guideline on breast carcinoma v5.02, section 4.5.4."
+* insert Translation(^description, de-DE, [[Codesystem für den Mamma-Rezeptorstatus, basierend auf der S3-Leitlinie Mammakarzinom v5.02, Abschnitt 4.5.4.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie"
 * ^status = #active

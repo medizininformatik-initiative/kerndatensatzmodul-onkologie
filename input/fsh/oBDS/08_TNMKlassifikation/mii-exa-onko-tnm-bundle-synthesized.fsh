@@ -80,7 +80,7 @@ Usage: #example
 * effectiveDateTime = "2024-01-11"
 * method = $mii-cs-onko-tnm-version#8 "8. Auflage"
 * valueCodeableConcept.coding[uicc] = $UICC#N2 "N2"
-* valueCodeableConcept.coding[snomed-ct] = $SCT#1353044001 "Union for International Cancer Control cN2 (qualifier value)"
+* valueCodeableConcept.coding[snomed-ct] = $SCT#1353047008 "Union for International Cancer Control cN2 (qualifier value)"
 
 // cM0 is reused later by the synthesized stage (M not reassessed at OP)
 Instance: mii-exa-onko-tnm-synth-meldung1-m-cM0

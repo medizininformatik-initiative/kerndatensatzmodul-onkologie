@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Weitere_Klassifikationen
 Id: mii-vs-onko-weitere-klassifikationen
-Title: "MII Value Set Onkologie - Weitere Klassifikationen"
+Title: "MII VS Onkologie Weitere Klassifikationen"
 Description: "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors."
+* insert Translation(^description, de-DE, [[Umfassende Sammlung der in der Onkologie neben der TNM-Klassifikation verwendeten Staging-Systeme und Klassifikationsschemata. Dazu gehören AJCC, FIGO, hämatologische Klassifikationen und spezialisierte organspezifische Systeme. Basiert auf mCODE STU4 und dem deutschen oBDS-Katalog. Deckt entitätsspezifische Klassifikationen (z. B. FIGO für gynäkologische Tumoren), hämatologische Klassifikationen und WHO-Klassifikationen für ZNS-Tumoren ab.]])
 * ^status = #active
 * ^experimental = false
 * insert Publisher
@@ -16,15 +17,15 @@ Description: "Comprehensive collection of cancer staging systems and classificat
 * $SCT#443830009 "American Joint Commission on Cancer, Cancer Staging Manual, 7th edition neoplasm staging system (tumor staging)"
 * $SCT#897275008 "American Joint Commission on Cancer, Cancer Staging Manual, 8th edition tumor staging system"
 * $SCT#254381008 "American Urological Association staging system for prostate cancer"
-* $SCT#254373007 "Ann Arbor Hodgkin's disease tumor staging system"
+* $SCT#254373007 "Ann Arbor Hodgkin disease tumor staging system"
 * $SCT#254372002 "Ann Arbor lymphoma staging system"
-* $SCT#254374001 "Ann Arbor non-Hodgkin's lymphoma tumour staging system"
+* $SCT#254374001 "Ann Arbor non-Hodgkin lymphoma tumor staging system"
 * $SCT#254361007 "Astler-Coller staging system"
 * $SCT#1149164009 "ACPS (Australian Clinico-pathological Staging) System for colorectal cancer"
 * $SCT#1149099005 "Binet staging classification for chronic lymphocytic leukaemia"
 * $SCT#385346008 "Breslow system for melanoma staging (tumor staging)"
 * $SCT#385345007 "Clark system for melanoma staging (tumor staging)"
-* $SCT#254375000 "Cotswolds Hodgkin's disease tumor staging system"
+* $SCT#254375000 "Cotswolds Hodgkin disease tumor staging system"
 * $SCT#254360008 "Dukes staging system"
 * $SCT#254379006 "Indiana University testicular tumour staging system"
 * $SCT#254386003 "Federation Internationale de gynecologie et d'obstetrique staging of ovarian malignancy"

@@ -1,17 +1,22 @@
 Instance: mii-cm-onko-krk-stoma-obds-sct
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "Mapping oBDS Stoma-Anzeichnung zu SNOMED CT"
-Description: "Mapping der oBDS-Codes für präoperative Stoma-Anzeichnung zu SNOMED CT"
+Title: "MII CM Onkologie KRK Stoma-Anzeichnung oBDS zu SNOMED CT"
+Description: "Mapping of the oBDS codes for the preoperative stoma marking to SNOMED CT."
+* insert Translation(description, de-DE, [[Mapping der oBDS-Codes für die präoperative Stoma-Anzeichnung zu SNOMED CT.]])
 * insert OnkoCRMIConceptMap
+* name = "MII_CM_Onko_KRK_Stoma_oBDS_SCT"
+* date = "2026-12-28"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true
 * insert Version
 
 * sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-stoma-anzeichnung"
+* targetUri = "http://snomed.info/sct?fhir_vs"
 
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung"
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct"
 * group[=].targetVersion = "http://snomed.info/sct/900000000000207008/version/20250701"
 

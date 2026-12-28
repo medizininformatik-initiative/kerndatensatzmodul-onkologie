@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_ICDO3_Morphologie
 Id: mii-vs-onko-icdo3-morphologie
 Title: "MII VS Onkologie ICD-O-3 Morphologie"
-Description: "Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung"
+Description: "Codes for the histological morphology and behavior of a neoplasm according to ICD-O-3, independent of the edition."
+* insert Translation(^description, de-DE, [[Codes für histologische Morphologie und Verhalten einer neoplastischen Veränderung gemäß ICD-O-3, unabhängig von der Ausgabe.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-morphologie"
 * ^status = #active

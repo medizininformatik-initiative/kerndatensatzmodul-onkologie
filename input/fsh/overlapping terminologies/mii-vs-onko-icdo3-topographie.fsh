@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_ICDO3_Topographie
 Id: mii-vs-onko-icdo3-topographie
 Title: "MII VS Onkologie ICD-O-3 Topographie"
-Description: "Codes für Topographie einer neoplastischen Veränderung"
+Description: "Codes for the topography of a neoplasm according to ICD-O-3, independent of the edition."
+* insert Translation(^description, de-DE, [[Codes für die Topographie einer neoplastischen Veränderung gemäß ICD-O-3, unabhängig von der Ausgabe.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-topographie"
 * ^status = #active

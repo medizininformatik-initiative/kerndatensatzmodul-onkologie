@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_KRK_Operationstyp
 Id: mii-cs-onko-krk-operationstyp
 Title: "MII CS Onkologie KRK Operationstyp"
-Description: "oBDS-spezifisches Codesystem TME-Präparat, basierend auf der S3-Leitlinie Mammakarzinom v"
+Description: "Code system for the type of rectal surgery in colorectal carcinoma (total or partial mesorectal excision, local excision, other, unknown). Supplements the oBDS, which does not contain these codes in full."
+* insert Translation(^description, de-DE, [[Codesystem für den Operationstyp beim Rektumkarzinom (totale oder partielle mesorektale Exzision, lokale Exzision, andere, unbekannt). Ergänzt den oBDS, der diese Codes nicht vollständig enthält.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 //* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-operationstyp"
 * ^status = #active

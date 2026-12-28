@@ -4,7 +4,8 @@
 ValueSet: MII_VS_Onko_Mamma_Her2neu_IHC_Score
 Id: mii-vs-onko-mamma-her2neu-ihc-score
 Title: "MII VS Onkologie Mamma Her2neu IHC Score"
-Description: "HER2-Score der Immunhistochemie (0, 1+, 2+, 3+, Indeterminate). Enumerierte Fassung der LOINC-Answer-List LL4396-9."
+Description: "HER2 score of the immunohistochemistry (0, 1+, 2+, 3+, Indeterminate). Enumerated version of the LOINC answer list LL4396-9."
+* insert Translation(^description, de-DE, [[HER2-Score der Immunhistochemie (0, 1+, 2+, 3+, Indeterminate). Enumerierte Fassung der LOINC-Answer-List LL4396-9.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

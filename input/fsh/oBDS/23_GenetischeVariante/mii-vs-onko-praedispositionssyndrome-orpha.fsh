@@ -23,7 +23,8 @@
 ValueSet: MII_VS_Onko_Praedispositionssyndrome_ORPHA
 Id: mii-vs-onko-praedispositionssyndrome-orpha
 Title: "MII VS Onkologie Krebsprädispositionssyndrome ORPHA"
-Description: "Krebsprädispositionssyndrome der §65c-Liste (Manual Plus, Krebsprädispositionssyndrom und -gen) als Orphanet-Codes. Begleitartefakt ohne Profil-Binding (Andockung an die genetischen Profile folgt mit dem Konzept für genetische Marker); 15 genspezifische Prädispositionen der Quell-Liste haben kein Orphanet-Konzept und sind über das Gen-ValueSet mii-vs-onko-praedispositionsgene-hgnc adressierbar. Projektseitige Code-Auflösung ohne Gewähr; fachliche Prüfung vor Produktivnutzung erforderlich."
+Description: "Cancer predisposition syndromes of the section 65c list (Manual Plus, cancer predisposition syndrome and gene) as Orphanet codes. Companion artifact without a profile binding (it will be attached to the genetic profiles with the concept for genetic markers); 15 gene-specific predispositions of the source list have no Orphanet concept and can be addressed with the gene value set mii-vs-onko-praedispositionsgene-hgnc. Project-internal code resolution without warranty; expert review is required before productive use."
+* insert Translation(^description, de-DE, [[Krebsprädispositionssyndrome der §65c-Liste (Manual Plus, Krebsprädispositionssyndrom und -gen) als Orphanet-Codes. Begleitartefakt ohne Profil-Binding (Andockung an die genetischen Profile folgt mit dem Konzept für genetische Marker); 15 genspezifische Prädispositionen der Quell-Liste haben kein Orphanet-Konzept und sind über das Gen-ValueSet mii-vs-onko-praedispositionsgene-hgnc adressierbar. Projektseitige Code-Auflösung ohne Gewähr; fachliche Prüfung vor Produktivnutzung erforderlich.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

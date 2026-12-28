@@ -18,6 +18,20 @@ Der oBDS erwartet die Kodierung der Diagnose via ICD-10 sowie die Kodierung der 
 
 Weitere histologische Untersuchungen mit abweichenden Morphologien im Therapieverlauf SOLLEN über das Histologie-Profil erfasst werden. 
 
+### Begriffe
+
+Die Begriffe werden im gesamten IG einheitlich so verwendet (Ballot HDB-692):
+
+| Begriff | Bedeutung |
+|---|---|
+| **Primärtumor** | Der ursprüngliche Tumor einer onkologischen Erkrankung, von dem Metastasen ausgehen können. Im oBDS wird jeder Primärtumor als eigene Tumorerkrankung mit eigener Tumor-ID dokumentiert; ein Zweittumor ist ein eigener Primärtumor. |
+| **Diagnose Primärtumor** | Das Profil `MII_PR_Onko_Diagnose_Primaertumor` bzw. die Condition-Ressource dazu. Sie steht für die onkologische Erkrankung insgesamt und wird auch für hämatologische Neoplasien ohne soliden Tumor verwendet. Alle Beobachtungen, Prozeduren und Tumorkonferenzen verweisen auf sie. |
+| **Erstdiagnose** | Der Zeitpunkt, an dem die Erkrankung erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde (oBDS 5.6, siehe Abschnitt Diagnosedatum). Kein eigenes Profil, sondern ein Zeitpunkt im Verlauf der Diagnose Primärtumor. Beobachtungen aus der Diagnosemeldung werden über `evidence.detail` referenziert. |
+| **Frühere Tumorerkrankung** | Anamnestisch bekannte, nicht im selben System registrierte Tumorerkrankung (oBDS 5.9), eigenes Profil. |
+| **Verlaufshistologie** | Histologische Untersuchung nach der Erstdiagnose aus Pathologie- oder Verlaufsmeldungen, als Observation am Verlauf modelliert. Die Histologie der Erstdiagnose steht direkt in der Diagnose Primärtumor. |
+
+Der Begriff *Primärdiagnose* wird nicht mehr verwendet: Er stammt aus dem mCODE-Begriff *primary diagnosis* (die gerade im Fokus stehende Diagnose) und war mehrdeutig.
+
 ### Bezüge zu früheren Tumorerkrankungen: zwei Achsen
 
 Eine onkologische Diagnose kann auf zweierlei Weise mit einer früheren
@@ -79,17 +93,26 @@ Beide Extensions sind kombinierbar (eine Transformation trat immer auch zeitlich
 
 ### Verknüpfungen zu anderen Ressourcen
 Die onkologische Diagnose ist das zentrale Kernelement des Basisdatensatzes. Alle fallbezogenen Beobachtungen sind direkt oder indirekt damit verknüpft: 
-- alle Beobachtungen verweisen über `Observation.focus` auf die Primärdiagnose
-- die Tumorkonferenz-Ressource verweist über `CarePlan.addresses` auf die Primärdiagnose
-- alle Prozeduren (OP, Strahlentherapie, Systemische Therapie) verweisen über `reasonReference` auf die Primärdiagnose
+- alle Beobachtungen verweisen über `Observation.focus` auf die Diagnose Primärtumor
+- die Tumorkonferenz-Ressource verweist über `CarePlan.addresses` auf die Diagnose Primärtumor
+- alle Prozeduren (OP, Strahlentherapie, Systemische Therapie) verweisen über `reasonReference` auf die Diagnose Primärtumor
 
 ---
+
+### Diagnosedatum (Feststellungsdatum)
+
+`extension[Feststellungsdatum]` (HL7-Standard-Extension `condition-assertedDate`, vererbt aus dem MII-Basisprofil Diagnose) trägt das **Datum der Erstdiagnose nach oBDS 5.6**. Das Manual der Tumordokumentation ([Plattform §65c, Tumorzuordnung](https://plattform65c.atlassian.net/wiki/spaces/Dokumentat/pages/75366552/Tumorzuordnung)) definiert es als den Zeitpunkt, an dem der Tumor **erstmals hinreichend sicher klinisch oder histologisch** festgestellt wurde. Daraus folgt (Ballot HDB-694):
+
+* Es ist **nicht zwingend das Datum der histologischen Sicherung**. Eine klinisch hinreichend gesicherte Diagnose trägt das klinische Datum; ab wann sie als gesichert gilt, liegt im Ermessen der Behandelnden. Die Art der Sicherung steht unabhängig davon in `verificationStatus.coding[Diagnosesicherung]`.
+* Es ist nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs; Verdachtsdiagnosen werden nicht gemeldet.
+* Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der [ENCR-Empfehlung zur Festlegung des Inzidenzdatums (2022)](https://encr.eu/sites/default/files/Recommendations/ENCR%20Recommendation%20DOI_Mar2022_DE_2022-11-29.pdf) bestimmt.
+* Da Krebsregister Meldungen verschiedener Melder zu demselben Tumor zusammenführen, können Meldungen unterschiedliche Diagnosedaten tragen. Das Profil bildet den diagnostischen Prozess nicht als Kette von Conditions ab; maßgeblich ist das vom Register konsolidierte Datum.
 
 ### Zeitliche Zuordnung im Verlauf
 Im oBDS ist eine Zuordung der Beobachtungen als wichtig für die Erstdiagnosestellung dadurch gegeben, dass diese Teil der Diagnosemeldung sind. Spätere Meldungen können dann bsw. als Verlaufs-, Pathologie- oder Todesmeldung gemacht werden. 
 
 Beobachtungen, die nach Stellung der Erstdiagnose  gemacht werden, verweisen in der vorliegenden Profilierung auf eine "Verlauf"-Observation-Ressource mit einem eigenen Datum. 
-Die Beobachtungen, die zum Zeitpunkt der Erstdiagnosestellung bekannt sind, sind von besonderem Interesse für prognostische Forschungsfragen. Um diese Datenpunkte leichter zu identifizieren, **SOLLEN** alle Beobachtungen aus der oBDS-Diagnosemeldung in einer FHIR-Liste mit dem Profil "Evidenz Erstdiagnose" über `evidence.detail` referenziert werden. 
+Die Beobachtungen, die zum Zeitpunkt der Erstdiagnosestellung bekannt sind, sind von besonderem Interesse für prognostische Forschungsfragen. Um diese Datenpunkte leichter zu identifizieren, **SOLLEN** alle Beobachtungen und Befunde aus der oBDS-Diagnosemeldung direkt über `evidence.detail` referenziert werden (Observation oder DiagnosticReport, 0..*). Die bis v2027.0.0-ballot.1 vorgesehene Zwischen-Ressource List (Profil „Evidenz Erstdiagnose") ist seit Ballot-Kommentar HDB-678 retired: Sie brachte gegenüber den direkten Referenzen keinen Mehrwert und wurde nicht genutzt. Für Bestandsdaten bleibt eine List als Ziel von `evidence.detail` zulässig. Die Suche läuft weiterhin über den Suchparameter `evidence-detail`.
 
 ---
 

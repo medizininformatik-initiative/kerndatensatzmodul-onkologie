@@ -42,12 +42,13 @@ HER2/neu determination is a multi-step process:
 - **Equivocal**: Borderline findings that require retesting
 
 The Molecular Tumor Board module offers more fine-grained profiles for representing the IHC and ISH data points within a molecular pathology findings report.
+
 ---
 
 ### Links to other resources
 
 The profile is closely linked to other oncology resources:
-- refers via `Observation.focus` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+- refers via `Observation.focus` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific treatment case
 
@@ -112,7 +113,7 @@ Mapping dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Mamma/Mamma-Her2neu-Status-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Mamma Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**

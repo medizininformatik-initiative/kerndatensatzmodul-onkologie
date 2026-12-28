@@ -8,7 +8,7 @@
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CapabilityStatement/mii-cps-onko-capabilitystatement",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -29,6 +29,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -36,7 +37,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-28"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -116,7 +117,7 @@
     }
   ],
   "name": "MII_CPS_Onkology_CapabilityStatement",
-  "title": "MII CPS Onkology CapabilityStatement",
+  "title": "MII CPS Onkologie CapabilityStatement",
   "status": "active",
   "experimental": false,
   "date": "2025-12-04",
@@ -131,7 +132,24 @@
       ]
     }
   ],
-  "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik Initiative zu implementieren.",
+  "description": "This CapabilityStatement describes all mandatory interactions that a conformant system must support in order to implement the Oncology module of the Medical Informatics Initiative.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul Onkologie der Medizininformatik-Initiative zu implementieren."
+          }
+        ]
+      }
+    ]
+  },
   "jurisdiction": [
     {
       "coding": [
@@ -635,9 +653,7 @@
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-residualstatus",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fernmetastasen",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog-quantity",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-karnofsky-quantity",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-asa-klassifikation",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-verlauf",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tod",
@@ -667,22 +683,6 @@
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorgroesse"
           ],
           "_supportedProfile": [
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
-                }
-              ]
-            },
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
-                }
-              ]
-            },
             {
               "extension": [
                 {
@@ -1388,7 +1388,7 @@
               "extension": [
                 {
                   "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
+                  "valueCode": "MAY"
                 }
               ]
             }
@@ -1826,7 +1826,7 @@
             },
             {
               "name": "strahlentherapie-stellung",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-stellungzurop",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-ext-strahlentherapie-stellungzurop",
               "type": "token",
               "extension": [
                 {
@@ -1837,7 +1837,7 @@
             },
             {
               "name": "bestrahlung-applikationsart",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-applikationsart",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-applikationsart",
               "type": "token",
               "extension": [
                 {
@@ -1848,18 +1848,7 @@
             },
             {
               "name": "bestrahlung-strahlenart",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-strahlenart",
-              "type": "token",
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
-                }
-              ]
-            },
-            {
-              "name": "bestrahlung-zielgebiet",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-zielgebiet",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-strahlenart",
               "type": "token",
               "extension": [
                 {
@@ -1870,7 +1859,7 @@
             },
             {
               "name": "bestrahlung-zielgebiet-lateralitaet",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-lateralitaet",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-lateralitaet",
               "type": "token",
               "extension": [
                 {
@@ -1914,7 +1903,7 @@
             },
             {
               "name": "systemischetherapie-intention",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-systemischetherapie-ext-intention",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-systemischetherapie-intention",
               "type": "token",
               "extension": [
                 {
@@ -1925,7 +1914,7 @@
             },
             {
               "name": "systemischetherapie-stellung",
-              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-systemischetherapie-ext-stellungzurop",
+              "definition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-ext-systemischetherapie-stellungzurop",
               "type": "token",
               "extension": [
                 {
@@ -2014,7 +2003,7 @@
             },
             {
               "name": "event",
-              "definition": "http://hl7.org/fhir/SearchParameter/event",
+              "definition": "http://hl7.org/fhir/SearchParameter/AdverseEvent-event",
               "type": "token",
               "extension": [
                 {
@@ -2047,7 +2036,7 @@
             },
             {
               "name": "seriousness",
-              "definition": "http://hl7.org/fhir/SearchParameter/seriousness",
+              "definition": "http://hl7.org/fhir/SearchParameter/AdverseEvent-seriousness",
               "type": "token",
               "extension": [
                 {
@@ -2169,7 +2158,7 @@
             },
             {
               "name": "code",
-              "definition": "http://hl7.org/fhir/SearchParameter/MedicationStatement-code",
+              "definition": "http://hl7.org/fhir/SearchParameter/clinical-code",
               "type": "token",
               "extension": [
                 {
@@ -2224,20 +2213,11 @@
           "profile": "http://hl7.org/fhir/StructureDefinition/CarePlan",
           "supportedProfile": [
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz",
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz-detailed-recommendations",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-operation",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation",
             "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-kombinationstherapie"
           ],
           "_supportedProfile": [
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
-                }
-              ]
-            },
             {
               "extension": [
                 {

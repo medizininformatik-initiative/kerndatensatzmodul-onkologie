@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_KRK_Stoma_Anzeichnung
 Id: mii-cs-onko-krk-stoma-anzeichnung
 Title: "MII CS Onkologie KRK Stoma Anzeichnung"
-Description: "oBDS-basiertes Codesystem für die präoperative Anzeichnung der Stoma-Position beim Rektumkarzinom"
+Description: "oBDS-based code system for the preoperative marking of the stoma position in rectal carcinoma."
+* insert Translation(^description, de-DE, [[oBDS-basiertes Codesystem für die präoperative Anzeichnung der Stoma-Position beim Rektumkarzinom.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^status = #active
 * ^experimental = false

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Studienteilnahme
 Parent: Observation
 Id: mii-pr-onko-studienteilnahme
 Title: "MII PR Onkologie Studienteilnahme"
-Description: "Dieses Profil beschreibt Studienteilnahmen in der Onkologie"
+Description: "This profile describes the participation of a patient in clinical studies in oncology."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt Studienteilnahmen in der Onkologie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

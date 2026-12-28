@@ -5,7 +5,8 @@
 CodeSystem: RadElement
 Id: radelement
 Title: "RSNA RadElement Common Data Elements (Fragment)"
-Description: "Fragment des RSNA-RadElement-Systems (Common Data Elements, https://www.radelement.org). Enthält nur die im MII-Modul Onkologie verwendeten Datenelemente. Quelle: RSNA RadElement API."
+Description: "Fragment of the RSNA RadElement system (Common Data Elements, https://www.radelement.org). Contains only the data elements used in the MII module Oncology. Source: RSNA RadElement API."
+* insert Translation(^description, de-DE, [[Fragment des RSNA-RadElement-Systems (Common Data Elements, https://www.radelement.org). Enthält nur die im MII-Modul Onkologie verwendeten Datenelemente. Quelle: RSNA RadElement API.]])
 * ^url = "https://radelement.org"
 * ^status = #active
 * ^experimental = false

@@ -27,7 +27,7 @@ Title: "MII EXA Onkologie Diagnose CUP (C80.0)"
 * category[onkologie] = $SCT#55342001 "Neoplastic disease"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 // Tumor-ID: bleibt bei späterer CUP-Auflösung IDENTISCH (gleiche Tumor-Entität)
-* identifier.system = "https://dizmusterstadt.example.org/fhir/sid/tumor-id"
+* identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id"
 * identifier.value = "TUMOR-CUP-0815"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus.coding[condition-ver-status] = $condition-ver-status#confirmed
@@ -42,6 +42,7 @@ Title: "MII EXA Onkologie Diagnose CUP (C80.0)"
 * recordedDate = "2026-02-11"
 // ICD-O-Topographie C80.9 — bewusst ≠ ICD-10-Code C80.0 (Asymmetrie korrekt, s.o.)
 * bodySite.coding[icd-o-3] = $ICDO3#C80.9 "Unbekannte Primärlokalisation"
+* bodySite.coding[icd-o-3].version = "2019"
 * extension[Feststellungsdatum].valueDateTime = 2026-02-11
 
 // ── TNM: cTX cNX cM1 ─────────────────────────────────────────────────────────
@@ -188,7 +189,7 @@ Title: "MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand 
 * category[onkologie] = $SCT#55342001 "Neoplastic disease"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 // Tumor-ID: UNVERÄNDERT — dieselbe Tumor-Entität
-* identifier.system = "https://dizmusterstadt.example.org/fhir/sid/tumor-id"
+* identifier.system = "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id"
 * identifier.value = "TUMOR-CUP-0815"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus.coding[condition-ver-status] = $condition-ver-status#confirmed
@@ -204,4 +205,5 @@ Title: "MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand 
 * recordedDate = "2026-02-11"
 // GEÄNDERT: Topographie auf den identifizierten Primärtumor
 * bodySite.coding[icd-o-3] = $ICDO3#C25.9 "Pankreas o.n.A."
+* bodySite.coding[icd-o-3].version = "2019"
 * extension[Feststellungsdatum].valueDateTime = 2026-02-11

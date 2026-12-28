@@ -10,7 +10,8 @@
 ValueSet: MII_VS_Onko_Systemische_Therapie_Substanzen_2025
 Id: mii-vs-onko-systemische-therapie-substanzen-2025
 Title: "MII VS Onkologie Systemische Therapie Substanzen ATC 2025"
-Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2025. Für historische Datenvalidierung."
+Description: "ATC codes for substances of systemic therapy, validated against ATC-DE version 2025. For validating historical data."
+* insert Translation(^description, de-DE, [[ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2025. Für historische Datenvalidierung.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2025"
 * ^status = #active

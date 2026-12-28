@@ -40,10 +40,27 @@ which are **human-gated**.
 ### CalVer format
 
 `YYYY.n.n` — for example `2027.0.0`, then `2027.0.1` for a patch in the same
-sequence, then `2027.0.0` for the next annual sequence. A pre-release adds a
-suffix: `2027.0.0-rc.1`, `2027.0.0-draft.1` (valid SemVer prerelease
-identifiers; the module-release workflow marks any tag containing `-` as a
-prerelease, and the preview build labels itself `2027.0.0-draft.1` this way).
+sequence, then `2028.0.0` for the next annual sequence.
+
+A pre-release adds a suffix. [ADR 0002](adr/0002-release-systems-semver-and-calver.md)
+fixes the labels; their order is also their SemVer order, so registries and
+tools sort them chronologically:
+
+| Phase | Version |
+| --- | --- |
+| Working versions, including candidates before the ballot | `2027.0.0-alpha.1`, `-alpha.2`, … |
+| Version under comment | `2027.0.0-ballot.1`, `-ballot.2`, … |
+| Release candidate for the December decision | `2027.0.0-rc.1`, `-rc.2`, … |
+| Release | `2027.0.0` |
+
+- Number every pre-release, from `.1`, and separate the counter with a dot:
+  `rc.10` sorts after `rc.2`, but `rc10` sorts before `rc2`.
+- One label per version, no combinations: `ballot.rc1` sorts *after* `ballot`.
+- Versions already published under other names stay as they are. The scheme
+  still sorts after them: `2027.0.0-rc.1` comes after `2027.0.0-ballot.rc3`.
+- The module-release workflow marks any tag containing `-` as a prerelease.
+  The version comparison in the preview relabels the previous preview
+  internally as `2027.0.0-draft.0`; that label is never published.
 
 - **Tag** = the version prefixed with `v`: `v2026.0.1` (the basis precedent —
   `kerndatensatz-basis` tags `v2026.0.0` / `v2026.0.1` on `main`).
@@ -231,7 +248,7 @@ gated **`go-publish.yml`** in step 8.
 
 1. Open the **draft** release the automation created.
 2. Edit the notes; remove the `<!-- DELETE START/END -->` blocks.
-3. Attach the module's `package.tgz` (from the `module-release-build` artifact
+3. The module's package is attached automatically as `<package-id>-<version>.tgz` (from the `module-release-build` artifact
    the `build` job uploaded).
 4. Change the release from **draft** to **published**.
 
@@ -271,6 +288,12 @@ published**. Do that through the gated
 
 - [ ] Verify the release is visible on GitHub.
 - [ ] Run `go-publish` (dry run → publish) and submit the IG-registry PR.
+- [ ] Publish the package to the Simplifier registry: Actions →
+      **"Publish package to Simplifier"** (`publish-simplifier.yml`) — it
+      downloads the package.tgz of the formal Pages publication and pushes
+      exactly that artifact. Never Firely Bake (its status filter drops draft
+      terminology). Requires the `SIMPLIFIER_*` secrets **and** publish rights
+      of that account in the module's Simplifier project (docs/secrets.md).
 - [ ] Announce to any other relevant stakeholders.
 - [ ] Update the MII
       [CDS Modules version overview](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/%C3%9Cbersicht-%C3%BCber-Versionen-der-Kerndatensatz%E2%80%90Module).

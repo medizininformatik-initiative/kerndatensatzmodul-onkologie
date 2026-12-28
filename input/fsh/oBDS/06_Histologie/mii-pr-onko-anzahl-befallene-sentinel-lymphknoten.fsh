@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Anzahl_Befallene_Sentinel_Lymphknoten
 Parent: Observation
 Id: mii-pr-onko-anzahl-befallene-sentinel-lymphknoten
 Title: "MII PR Onkologie Anzahl der befallenen Sentinel-Lymphknoten"
-Description: "Histologie: Anzahl der befallenen Sentinel-Lymphknoten. Gibt an, wie viele Sentinel-Lymphknoten befallen sind."
+Description: "Histology: number of involved sentinel lymph nodes. States how many sentinel lymph nodes are involved."
+* insert Translation(^description, de-DE, [[Histologie: Anzahl der befallenen Sentinel-Lymphknoten. Gibt an, wie viele Sentinel-Lymphknoten befallen sind.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -57,6 +58,8 @@ Description: "Histologie: Anzahl der befallenen Sentinel-Lymphknoten. Gibt an, w
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Histologie-Anzahl-Befallene-Sentinel-Lymphknoten
 Id: oBDS

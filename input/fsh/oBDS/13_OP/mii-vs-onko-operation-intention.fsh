@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Operation_Intention
 Id: mii-vs-onko-operation-intention
 Title: "MII VS Onkologie Operation Intention"
-Description: "Value Set für oBDS-Codes für Klassifikation von Intention der OP"
+Description: "Value set of oBDS codes for classifying the intention of surgery."
+* insert Translation(^description, de-DE, [[Value Set für oBDS-Codes für die Klassifikation der Intention der OP.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-operation-intention"
 * ^status = #active
@@ -9,9 +10,9 @@ Description: "Value Set für oBDS-Codes für Klassifikation von Intention der OP
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet
-* $mii-cs-onko-intention#K "kurativ"
-* $mii-cs-onko-intention#P "palliativ"
-* $mii-cs-onko-intention#D "diagnostisch"
-* $mii-cs-onko-intention#R "Revision/Komplikation"
-* $mii-cs-onko-intention#S "Sonstiges"
-* $mii-cs-onko-intention#X "fehlende Angabe"
+* insert OnkoCode($mii-cs-onko-intention, K, "kurativ")
+* insert OnkoCode($mii-cs-onko-intention, P, "palliativ")
+* insert OnkoCode($mii-cs-onko-intention, D, "diagnostisch")
+* insert OnkoCode($mii-cs-onko-intention, R, "Revision/Komplikation")
+* insert OnkoCode($mii-cs-onko-intention, S, "Sonstiges")
+* insert OnkoCode($mii-cs-onko-intention, X, "fehlende Angabe")

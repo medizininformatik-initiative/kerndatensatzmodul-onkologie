@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_m_Symbol
 Parent: Observation
 Id: mii-pr-onko-tnm-m-symbol
 Title: "MII PR Onkologie TNM m-Symbol"
-Description: "DEPRECATED seit v2027: Die Angabe multipler Primärtumoren (UICC-m-Suffix, oBDS 8.10) erfolgt jetzt als Component multipleTumoren an der T-Kategorie (mii-pr-onko-tnm-t-kategorie) — das Suffix ist T-exklusiv und gehört an die Kategorie, nicht als eigene Observation daneben. Bestandsdaten bleiben lesbar; für Neuimplementierungen ist die Component zu verwenden. Ursprüngliche Beschreibung: TNM-Klassifikation: TNM m-Symbol. Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk."
+Description: "DEPRECATED since v2027: multiple primary tumors (UICC m suffix, oBDS 8.10) are now recorded as the component multipleTumoren on the T category (mii-pr-onko-tnm-t-kategorie) - the suffix is exclusive to T and belongs on the category, not in a separate observation next to it. Legacy data remain readable; new implementations are to use the component. Original description: TNM classification: TNM m symbol. Indicates the presence of multiple primary tumors in one anatomical site."
+* insert Translation(^description, de-DE, [[DEPRECATED seit v2027: Die Angabe multipler Primärtumoren (UICC-m-Suffix, oBDS 8.10) erfolgt jetzt als Component multipleTumoren an der T-Kategorie (mii-pr-onko-tnm-t-kategorie) — das Suffix ist T-exklusiv und gehört an die Kategorie, nicht als eigene Observation daneben. Bestandsdaten bleiben lesbar; für Neuimplementierungen ist die Component zu verwenden. Ursprüngliche Beschreibung: TNM-Klassifikation: TNM m-Symbol. Kennzeichnet Vorhandensein multipler Primärtumoren in einem anatomischen Bezirk.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

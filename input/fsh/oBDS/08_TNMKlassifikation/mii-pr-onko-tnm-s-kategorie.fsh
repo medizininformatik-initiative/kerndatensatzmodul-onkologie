@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_S_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-s-kategorie
 Title: "MII PR Onkologie TNM S-Kategorie"
-Description: "TNM-Klassifikation: TNM S-Kategorie. Serumtumormarker."
+Description: "TNM classification: TNM S category. Serum tumor markers."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM S-Kategorie. Serumtumormarker.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

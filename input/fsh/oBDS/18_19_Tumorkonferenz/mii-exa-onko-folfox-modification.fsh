@@ -26,7 +26,7 @@
 Instance: mii-exa-onko-ascending-colon-cancer-diagnosis
 InstanceOf: MII_PR_Onko_Diagnose_Primaertumor
 Usage: #example
-Title: "Kolonkarzinom Primärdiagnose - Colon ascendens"
+Title: "Kolonkarzinom Diagnose Primärtumor - Colon ascendens"
 Description: "Stage III ascending colon adenocarcinoma, diagnosed January 2024"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
@@ -38,7 +38,7 @@ Description: "Stage III ascending colon adenocarcinoma, diagnosed January 2024"
 // MedicationRequests scheitern (profile-Diskriminator mit resolve()).
 // Explizite Indizes: Slice-Name + indexfreie Pfade verschmelzen in SUSHI
 // sonst zu EINEM category-Element (encounter-diagnosis ging verloren).
-* category[0].coding[0] = http://terminology.hl7.org/CodeSystem/condition-category#encounter-diagnosis
+* category[0].coding[0] = http://terminology.hl7.org/CodeSystem/condition-category#encounter-diagnosis "Encounter Diagnosis"
 * category[1] = $SCT#55342001 "Neoplastic disease"
 * code.coding[icd10-gm] = $ICD10GM#C18.2 "Bösartige Neubildung: Colon ascendens"
 * code.coding[icd10-gm].version = "2024"
@@ -80,7 +80,7 @@ Description: "Laparoscopic right hemicolectomy with lymph node dissection"
 Instance: mii-exa-onko-ascending-colon-tnm-t
 InstanceOf: MII_PR_Onko_TNM_T_Kategorie
 Usage: #example
-Title: "TNM T-Kategorie - pT3"
+Title: "TNM T-Kategorie - pT3 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie)
 * status = #final
 * code = $SCT#384625004 "pT category (observable entity)"
@@ -96,7 +96,7 @@ Title: "TNM T-Kategorie - pT3"
 Instance: mii-exa-onko-ascending-colon-tnm-n
 InstanceOf: MII_PR_Onko_TNM_N_Kategorie
 Usage: #example
-Title: "TNM N-Kategorie - pN1"
+Title: "TNM N-Kategorie - pN1 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie)
 * status = #final
 * code = $SCT#371494008 "pN category (observable entity)"
@@ -112,7 +112,7 @@ Title: "TNM N-Kategorie - pN1"
 Instance: mii-exa-onko-ascending-colon-tnm-m
 InstanceOf: MII_PR_Onko_TNM_M_Kategorie
 Usage: #example
-Title: "TNM M-Kategorie - cM0"
+Title: "TNM M-Kategorie - cM0 (Colon ascendens)"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie)
 * status = #final
 * code = $SCT#399387003 "cM category (observable entity)"
@@ -215,6 +215,7 @@ Description: "Fluorouracil recommendation - completed for all 12 cycles"
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -233,6 +234,7 @@ Description: "Leucovorin recommendation - completed for all 12 cycles"
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -253,6 +255,7 @@ Description: "Oxaliplatin recommendation - stopped after cycle 6 due to grade 3 
 * authoredOn = "2024-03-05"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-ascending-colon-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"
@@ -282,7 +285,7 @@ Description: "First phase: Full FOLFOX4 protocol for 6 cycles before dose modifi
 * extension[StellungZurOp].valueCodeableConcept.coding.code = #A
 * extension[StellungZurOp].valueCodeableConcept.coding.display = "Adjuvant"
 * category = $SCT#18629005	// Administration of drug or medicament
-* code.coding[systemische_therapie_art].system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art"
+* code.coding[systemische_therapie_art].system = $mii-cs-onko-therapie-typ
 * code.coding[systemische_therapie_art].code = #CH
 * code.coding[systemische_therapie_art].display = "Chemotherapie"
 * code.coding[ops].system = "http://fhir.de/CodeSystem/bfarm/ops"
@@ -312,6 +315,7 @@ Description: "Fluorouracil administered during FOLFOX4 phase"
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -332,6 +336,7 @@ Description: "Leucovorin administered during FOLFOX4 phase"
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -354,6 +359,7 @@ Description: "Oxaliplatin administered for 6 cycles, then discontinued due to ne
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-folfox-phase1)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"
@@ -383,7 +389,6 @@ Description: "Grade 3 peripheral neuropathy caused by oxaliplatin, leading to tr
 * severity.coding.display = "Severe"
 * event.coding.system = "https://www.meddra.org"
 * event.coding.code = #10034620
-* event.coding.display = "Peripheral sensory neuropathy"
 * event.text = "Oxaliplatin-induced peripheral neuropathy, grade 3 (CTCAE v5.0)"
 * suspectEntity.instance = Reference(mii-exa-onko-modification-oxaliplatin-phase1)
 * suspectEntity.causality.assessment.coding.system = "http://terminology.hl7.org/CodeSystem/adverse-event-causality-assess"
@@ -415,7 +420,7 @@ Description: "Second phase: Modified protocol with 5-FU + Leucovorin only (no Ox
 * extension[StellungZurOp].valueCodeableConcept.coding.code = #A
 * extension[StellungZurOp].valueCodeableConcept.coding.display = "Adjuvant"
 * category = $SCT#18629005	// Administration of drug or medicament
-* code.coding[systemische_therapie_art].system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art"
+* code.coding[systemische_therapie_art].system = $mii-cs-onko-therapie-typ
 * code.coding[systemische_therapie_art].code = #CH
 * code.coding[systemische_therapie_art].display = "Chemotherapie"
 * code.coding[ops].system = "http://fhir.de/CodeSystem/bfarm/ops"
@@ -445,6 +450,7 @@ Description: "Fluorouracil continued for cycles 7-12 as part of modified LV5FU2 
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-lv5fu2-phase2)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -465,6 +471,7 @@ Description: "Leucovorin continued for cycles 7-12 as part of modified LV5FU2 pr
 * partOf[systemischeTherapie] = Reference(mii-exa-onko-lv5fu2-phase2)
 * basedOn = Reference(mii-exa-onko-tumorkonferenz-folfox-modification)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"

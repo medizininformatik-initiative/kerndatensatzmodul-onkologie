@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Systemische_Therapie_Substanzen_UNII
 Id: mii-vs-onko-systemische-therapie-substanzen-unii
 Title: "MII VS Onkologie Systemische Therapie Substanzen (UNII)"
-Description: "UNII-Codes für Substanzen der systemischen Therapie ohne ATC-Code. Ergänzung zum ATC-basierten Haupt-ValueSet für neuere und experimentelle onkologische Wirkstoffe."
+Description: "UNII codes for substances of systemic therapy without an ATC code. Supplements the ATC-based main value set for newer and experimental oncological agents."
+* insert Translation(^description, de-DE, [[UNII-Codes für Substanzen der systemischen Therapie ohne ATC-Code. Ergänzung zum ATC-basierten Haupt-ValueSet für neuere und experimentelle onkologische Wirkstoffe.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-unii"
 * ^status = #active

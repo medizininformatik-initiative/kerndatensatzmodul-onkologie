@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Prostata_Gleason_Score_Gesamt
 Parent: Observation
 Id: mii-pr-onko-prostate-gleason-score-gesamt
 Title: "MII PR Onkologie Prostata Gleason Score Gesamt"
-Description: "Dieses Profil beschreibt den Gleason-Gesamtscore als Summe aus primärem und sekundärem Pattern. Es wird verwendet, wenn im Befund nur das Score-Ergebnis dokumentiert ist und keine Aufschlüsselung in Primär-/Sekundär-Pattern und keine ISUP Grade Group vorliegt. Für die detaillierte Dokumentation mit Grade Group ist MII_PR_Onko_Prostata_Gleason_Grade_Group zu verwenden, für die einzelnen Patterns MII_PR_Onko_Prostata_Gleason_Pattern."
+Description: "This profile describes the total Gleason score as the sum of the primary and the secondary pattern. It is used when the report documents only the score result, without a breakdown into primary and secondary pattern and without an ISUP grade group. For detailed documentation with grade group, MII_PR_Onko_Prostata_Gleason_Grade_Group is to be used; for the individual patterns, MII_PR_Onko_Prostata_Gleason_Pattern."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Gleason-Gesamtscore als Summe aus primärem und sekundärem Pattern. Es wird verwendet, wenn im Befund nur das Score-Ergebnis dokumentiert ist und keine Aufschlüsselung in Primär-/Sekundär-Pattern und keine ISUP Grade Group vorliegt. Für die detaillierte Dokumentation mit Grade Group ist MII_PR_Onko_Prostata_Gleason_Grade_Group zu verwenden, für die einzelnen Patterns MII_PR_Onko_Prostata_Gleason_Pattern.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

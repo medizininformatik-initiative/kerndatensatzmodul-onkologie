@@ -20,7 +20,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -142,7 +142,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-28"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_Onko_Diagnose_Primaertumor",
   "title": "MII PR Onkologie Diagnose Primärtumor",
   "_title": {
@@ -174,6 +174,7 @@
   },
   "status": "active",
   "experimental": false,
+  "date": "2026-12-28",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -185,7 +186,7 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose.",
+  "description": "This profile describes the diagnosis of the primary tumor (or of the primary hematologic or myeloid neoplastic disease) and is based on the MII core data set module Diagnosis.",
   "_description": {
     "extension": [
       {
@@ -197,7 +198,7 @@
           },
           {
             "url": "content",
-            "valueString": "Diagnose des Primärtumors bzw. der primären hämatologisch-myeloneoplastischen Erkrankung im Rahmen einer onkologischen Erkrankung, basierend auf dem MII KDS Modul Diagnose"
+            "valueString": "Dieses Profil beschreibt die Diagnose des Primärtumors (bzw. der primären hämatologisch-myeloneoplastischen Erkrankung) und basiert auf dem MII KDS Modul Diagnose."
           }
         ]
       }
@@ -246,12 +247,115 @@
         "id": "Condition.extension:Feststellungsdatum",
         "path": "Condition.extension",
         "sliceName": "Feststellungsdatum",
+        "short": "Diagnosedatum",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Diagnosedatum"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Asserted date"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            }
+          ]
+        },
+        "definition": "Datum der Erstdiagnose gemäß oBDS 5.6: der Zeitpunkt, an dem der Tumor erstmals hinreichend sicher klinisch oder histologisch festgestellt wurde. Nicht das Untersuchungsdatum im Verlauf und nicht das Diagnosedatum eines Rezidivs. Ab wann eine Diagnose hinreichend klinisch gesichert ist, liegt im Ermessen der Behandelnden; das Datum fällt daher nicht zwingend mit der histologischen Sicherung zusammen. Verdachtsdiagnosen werden nicht gemeldet. Ist das Datum nicht exakt dokumentiert, wird es näherungsweise nach der ENCR-Empfehlung zum Inzidenzdatum von 2022 bestimmt (Manual der Tumordokumentation, Plattform §65c, Tumorzuordnung).",
         "min": 1,
         "mapping": [
           {
             "identity": "oBDS",
             "map": "5.6",
             "comment": "Primärtumor Diagnosedatum"
+          }
+        ]
+      },
+      {
+        "id": "Condition.extension:Ursache",
+        "path": "Condition.extension",
+        "sliceName": "Ursache",
+        "short": "Verursacht durch (therapieassoziierte Sekundärmalignome)",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Verursacht durch — therapieassoziierte Sekundärmalignome"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Cause of the condition"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            }
+          ]
+        },
+        "definition": "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite.",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.extension:Ursache.value[x]",
+        "path": "Condition.extension.value[x]",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "type",
+              "path": "$this"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        }
+      },
+      {
+        "id": "Condition.extension:Ursache.value[x]:valueReference",
+        "path": "Condition.extension.value[x]",
+        "sliceName": "valueReference",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Reference",
+            "targetProfile": [
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie",
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie",
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation",
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor",
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung"
+            ]
           }
         ]
       },
@@ -393,74 +497,6 @@
             "identity": "oBDS",
             "map": "5.9",
             "comment": "Frühere Tumorerkrankungen"
-          }
-        ]
-      },
-      {
-        "id": "Condition.extension:dueTo",
-        "path": "Condition.extension",
-        "sliceName": "dueTo",
-        "short": "Verursacht durch (therapieassoziierte Sekundärmalignome)",
-        "_short": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "de-DE"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Verursacht durch — therapieassoziierte Sekundärmalignome"
-                }
-              ]
-            }
-          ]
-        },
-        "definition": "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite.",
-        "min": 0,
-        "max": "*",
-        "type": [
-          {
-            "code": "Extension",
-            "profile": [
-              "http://hl7.org/fhir/StructureDefinition/condition-dueTo"
-            ]
-          }
-        ],
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.extension:dueTo.value[x]",
-        "path": "Condition.extension.value[x]",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "type",
-              "path": "$this"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Condition.extension:dueTo.value[x]:valueReference",
-        "path": "Condition.extension.value[x]",
-        "sliceName": "valueReference",
-        "min": 0,
-        "max": "1",
-        "type": [
-          {
-            "code": "Reference",
-            "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie",
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie",
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie-medikation",
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor",
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung"
-            ]
           }
         ]
       },
@@ -670,8 +706,8 @@
           {
             "key": "onko-icd-meldepflicht",
             "severity": "warning",
-            "human": "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für eine onkologische Primärdiagnose.",
-            "expression": "$this.memberOf('https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icd10-meldepflichtige-tumoren')",
+            "human": "Der ICD-10-GM-Code sollte aus der Menge der krebsregister-meldepflichtigen Neubildungen stammen (C00-C97, D00-D09, D32-D33, D35.2-D35.4, D37-D48). Andere Codes sind zulässig, aber untypisch für die Diagnose eines Primärtumors.",
+            "expression": "code.matches('^(C[0-8][0-9]|C9[0-7]|D0[0-9]|D3[23]|D35[.][2-4]|D3[7-9]|D4[0-8])')",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
           }
         ]
@@ -835,6 +871,8 @@
       {
         "id": "Condition.bodySite.coding:icd-o-3.version",
         "path": "Condition.bodySite.coding.version",
+        "min": 1,
+        "mustSupport": true,
         "mapping": [
           {
             "identity": "oBDS",
@@ -871,7 +909,6 @@
       {
         "id": "Condition.evidence",
         "path": "Condition.evidence",
-        "max": "1",
         "mustSupport": true
       },
       {
@@ -895,7 +932,7 @@
             }
           ]
         },
-        "definition": "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen",
+        "definition": "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig",
         "_definition": {
           "extension": [
             {
@@ -907,7 +944,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Liste aller für die Erstdiagnose ausschlaggebenden Beobachtungen"
+                  "valueString": "Beobachtungen und Befunde aus der oBDS-Diagnosemeldung - die zum Zeitpunkt der Erstdiagnose bekannten Datenpunkte - direkt referenziert. Eine List nach dem retired-Profil Evidenz Erstdiagnose ist nur noch für Bestandsdaten zulässig"
                 }
               ]
             }
@@ -917,6 +954,8 @@
           {
             "code": "Reference",
             "targetProfile": [
+              "http://hl7.org/fhir/StructureDefinition/Observation",
+              "http://hl7.org/fhir/StructureDefinition/DiagnosticReport",
               "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-liste-evidenz-erstdiagnose"
             ]
           }

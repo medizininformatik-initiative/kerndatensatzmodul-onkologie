@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Mamma_Rezeptorstatus_oBDS
 Id: mii-vs-onko-mamma-rezeptorstatus-obds
 Title: "MII VS Onkologie Mamma Rezeptorstatus oBDS"
-Description: "Value Set für oBDS-Rezeptorstatus Mamma"
+Description: "Value set for the hormone receptor status in breast carcinoma according to oBDS (positive, negative, unknown), coded with LOINC answer codes."
+* insert Translation(^description, de-DE, [[Value Set für den Mamma-Rezeptorstatus nach oBDS (positiv, negativ, unbekannt), kodiert mit LOINC-Answer-Codes.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

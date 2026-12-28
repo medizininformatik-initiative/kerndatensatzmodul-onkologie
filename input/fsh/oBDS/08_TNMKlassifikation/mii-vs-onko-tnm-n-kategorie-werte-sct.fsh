@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_TNM_N_Kategorie_Werte_SCT
 Id: mii-vs-onko-tnm-n-kategorie-werte-sct
 Title: "MII VS Onkologie TNM N Kategorie Werte SNOMED CT"
-Description: "SNOMED CT Codes für die TNM N-Kategorie (alle Präfix-Kombinationen: cN, pN, ycN, ypN, rcN, rpN)."
+Description: "SNOMED CT codes for the TNM N category (all prefix combinations: cN, pN, ycN, ypN, rcN, rpN)."
+* insert Translation(^description, de-DE, [[SNOMED CT Codes für die TNM N-Kategorie (alle Präfix-Kombinationen: cN, pN, ycN, ypN, rcN, rpN).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-n-kategorie-werte-sct"
 * ^status = #active

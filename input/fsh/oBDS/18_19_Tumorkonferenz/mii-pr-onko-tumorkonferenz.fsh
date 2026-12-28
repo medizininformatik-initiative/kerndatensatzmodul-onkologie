@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Tumorkonferenz
 Parent: CarePlan
 Id: mii-pr-onko-tumorkonferenz
 Title: "MII PR Onkologie Tumorkonferenz"
-Description: "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen"
+Description: "This profile describes the tumor board and its therapy recommendations."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfehlungen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -36,8 +37,15 @@ Description: "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfeh
 // die Referenz zu Tumorerkrankung
 * addresses MS
 * addresses only Reference(MII_PR_Onko_Diagnose_Primaertumor)
-// Referenz zu relevanten Verlaufs-Stagings oder anderen Observationen
+// Referenz zu relevanten Verlaufs-Stagings oder anderen Observationen.
+// HDB-680: Zielprofile benannt - primär die Verlauf-Observation (zuletzt
+// strukturiert dokumentierter Zustand zum Zeitpunkt der Konferenz), darunter
+// hängende TNM-Klassifikationen (auch synthetisiert) und Befunde; weitere
+// Observations/DiagnosticReports bleiben zulässig.
 * supportingInfo MS
+* supportingInfo only Reference(MII_PR_Onko_Verlauf or MII_PR_Onko_TNM_Klassifikation or MII_PR_Onko_TNM_Klassifikation_Synthetisiert or MII_PR_Onko_Befund or Observation or DiagnosticReport)
+* insert Label(supportingInfo, Besprochener Zustand, Grundlage der Konferenz: vorzugsweise die Verlauf-Observation mit dem zuletzt strukturiert dokumentierten Zustand; außerdem TNM-Klassifikationen - auch synthetisiert - und Befunde. Weitere Observations und DiagnosticReports sind zulässig)
+* insert Translation(supportingInfo ^short, de-DE, Besprochener Zustand)
 
 * activity 0..* MS
 
@@ -90,6 +98,9 @@ Description: "Dieses Profil beschreibt die Tumorkonferenz und die Therapieempfeh
 * activity[extended].progress MS
 * activity[extended].progress ^short = "Progress notes for recommendation implementation"
 
+// Must Support an den Slices, konsistent zum Slicing-Element
+* activity[obds] MS
+* activity[extended] MS
 
 Mapping: FHIR-oBDS-Therapieplanung-Tumorkonferenz
 Id: oBDS

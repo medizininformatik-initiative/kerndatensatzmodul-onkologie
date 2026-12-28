@@ -10,7 +10,7 @@ Das Profil basiert auf einer FHIR Observation-Ressource und verwendet LOINC zur 
 
 Die Abstandsmessung zur Anokutanlinie ist eine wichtige diagnostische Beobachtung:
 
-- verweist über `Observation.focus` auf die Primärdiagnose ([MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.html))
+- verweist über `Observation.focus` auf die Diagnose Primärtumor ([MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.html))
 - verweist über `Observation.subject` auf den Patienten (Patient-Ressource)
 - kann über `Observation.encounter` mit einem spezifischen Behandlungsfall verknüpft werden
 
@@ -37,7 +37,7 @@ Mapping Datensatz zu FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) zu FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Abstand-Tumor-Anokutanlinie-Observation.page.md gate=B -->
-> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html).
+> Die oBDS-Mappings sind in der Artefaktdarstellung des Profils hinterlegt: [MII PR Onkologie KRK Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Beispiele**

@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Anzahl_Untersuchte_Sentinel_Lymphknoten
 Parent: Observation
 Id: mii-pr-onko-anzahl-untersuchte-sentinel-lymphknoten
 Title: "MII PR Onkologie Anzahl der untersuchten Sentinel-Lymphknoten"
-Description: "Histologie: Anzahl der untersuchten Sentinel-Lymphknoten. Gibt an, wie viele Sentinel-Lymphknoten untersucht wurden."
+Description: "Histology: number of examined sentinel lymph nodes. States how many sentinel lymph nodes were examined."
+* insert Translation(^description, de-DE, [[Histologie: Anzahl der untersuchten Sentinel-Lymphknoten. Gibt an, wie viele Sentinel-Lymphknoten untersucht wurden.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -57,6 +58,9 @@ Description: "Histologie: Anzahl der untersuchten Sentinel-Lymphknoten. Gibt an,
 // Referenz zu Primärtumor
 * focus MS
 * focus only Reference(MII_PR_Onko_Diagnose_Primaertumor)
+
+// Must Support an den Slices, konsistent zum Slicing-Element
+* code.coding[snomed] MS
 
 Mapping: FHIR-oBDS-Histologie-Anzahl-Untersuchte-Sentinel-Lymphknoten
 Id: oBDS

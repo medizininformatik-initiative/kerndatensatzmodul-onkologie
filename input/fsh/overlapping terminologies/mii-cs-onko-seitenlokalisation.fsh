@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Seitenlokalisation
 Id: mii-cs-onko-seitenlokalisation
-Title: "MII CS Onkologie Primärtumor Seitenlokalisation"
-Description: "Codes für Seitenlokalisation, d.h. organspezifische Angabe der betroffenen Seite."
+Title: "MII CS Onkologie Seitenlokalisation"
+Description: "Code system for laterality, i.e. the organ-specific statement of the affected side."
+* insert Translation(^description, de-DE, [[Codesystem für die Seitenlokalisation, d. h. die organspezifische Angabe der betroffenen Seite.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation"
 * ^status = #active

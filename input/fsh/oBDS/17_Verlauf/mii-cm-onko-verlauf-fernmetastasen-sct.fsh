@@ -4,21 +4,23 @@ Usage: #definition
 * insert OnkoCRMIConceptMap
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-verlauf-fernmetastasen-sct"
-* name = "MII CM Onko Verlauf Fernmetastasen SCT Mapping"
-* title = "MII CM Onko Verlauf Fernmetastasen SNOMED Mapping"
+* name = "MII_CM_Onko_Verlauf_Fernmetastasen_SCT"
+* title = "MII CM Onkologie Verlauf Fernmetastasen SNOMED Mapping"
 * status = #active
 * insert SNOMEDCopyrightForInstance
 * experimental = true
 * date = "2024-04-10"
-* description = "Mapping Verlauf Fernmetastasen Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+* description = "Mapping of the codes for the assessment of distant metastases in the course of treatment to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401. It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. The target codes have not been re-verified against newer SNOMED releases; individual concepts may have been inactivated or replaced in the meantime. Before use in production systems, an expert review and a check against the SNOMED version in use are required."
+* insert Translation(description, de-DE, [[Mapping Verlauf Fernmetastasen Codes zu SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.]])
 * purpose = "Technical mapping to transform oBDS-Data into SNOMED"
-* sourceUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/"
-* targetUri[+] = "http://snomed.info/sct/900000000000207008/version/20240401"
+* sourceCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-verlauf-fernmetastasen"
+* targetUri = "http://snomed.info/sct?fhir_vs"
 * group[+].source = $mii-cs-onko-verlauf-fernmetastasen
+* insert CMSourceVersionOnko(group[=])
 * group[=].target = "http://snomed.info/sct/900000000000207008/version/20240401"
 
 * group[=].element[+].code = #K
-* group[=].element[=].display = "kein Fernmetastasen nachweisbar"
+* group[=].element[=].display = "keine Fernmetastasen nachweisbar"
 * group[=].element[=].target.code = #261985008
 * group[=].element[=].target.display = "No metastases (tumor staging)"
 * group[=].element[=].target.equivalence = #equivalent
@@ -31,10 +33,10 @@ Usage: #definition
 * group[=].element[=].target.equivalence = #narrower
 * group[=].element[=].target.comment = "Kodierung für neu aufgetretene Fernmetastasen"
 
-* group[=].element[+].target.code = #263855007
-* group[=].element[=].target.display = "Relapse phase (qualifier value)"
-* group[=].element[=].target.equivalence = #narrower
-* group[=].element[=].target.comment = "Kodierung für Metastasenrezidiv"
+* group[=].element[=].target[+].code = #263855007
+* group[=].element[=].target[=].display = "Relapse phase (qualifier value)"
+* group[=].element[=].target[=].equivalence = #narrower
+* group[=].element[=].target[=].comment = "Kodierung für Metastasenrezidiv"
 
 * group[=].element[+].code = #T
 * group[=].element[=].display = "Fernmetastasen Residuen"

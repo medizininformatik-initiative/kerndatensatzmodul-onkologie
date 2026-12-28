@@ -3,7 +3,7 @@
   "id": "mii-exa-onko-trastuzumab-therapie",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0-ballot.1"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0"
     ]
   },
   "extension": [
@@ -28,7 +28,7 @@
         "display": "Applikation von Medikamenten, Liste 1: Trastuzumab, intravenös"
       },
       {
-        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art",
+        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
         "code": "ZS"
       }
     ],

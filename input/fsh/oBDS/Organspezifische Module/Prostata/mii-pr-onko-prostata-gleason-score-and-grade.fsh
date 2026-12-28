@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Prostata_Gleason_Grade_Group
 Parent: Observation
 Id: mii-pr-onko-prostate-gleason-grade-group
 Title: "MII PR Onkologie Prostata Gleason Grade Group"
-Description: "Dieses Profil beschreibt einen Gleasonscore in der Onkologie"
+Description: "This profile describes the Gleason score together with the ISUP grade group in prostate carcinoma. If only the total score is documented without a grade group, MII_PR_Onko_Prostata_Gleason_Score_Gesamt is to be used."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Gleason-Score zusammen mit der ISUP Grade Group beim Prostatakarzinom. Liegt nur das Score-Ergebnis ohne Grade Group vor, ist MII_PR_Onko_Prostata_Gleason_Score_Gesamt zu verwenden.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

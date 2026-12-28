@@ -4,7 +4,8 @@
 ValueSet: MII_VS_Onko_Allgemeiner_Leistungszustand_Karnofsky_LOINC
 Id: mii-vs-onko-allgemeiner-leistungszustand-karnofsky-loinc
 Title: "MII VS Onkologie Allgemeiner Leistungszustand Karnofsky LOINC"
-Description: "LOINC-Answer-Codes für den Karnofsky Performance Status. Enumerierte Fassung der LOINC-Answer-List LL4986-7."
+Description: "LOINC answer codes for the Karnofsky performance status. Enumerated version of the LOINC answer list LL4986-7."
+* insert Translation(^description, de-DE, [[LOINC-Answer-Codes für den Karnofsky Performance Status. Enumerierte Fassung der LOINC-Answer-List LL4986-7.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

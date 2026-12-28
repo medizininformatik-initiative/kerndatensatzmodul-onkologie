@@ -2,23 +2,14 @@ Profile: MII_PR_Onko_Fruehere_Tumorerkrankung
 Parent: Condition
 Id: mii-pr-onko-fruehere-tumorerkrankung
 Title: "MII PR Onkologie Frühere Tumorerkrankung"
-Description: "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen."
+Description: "This profile describes earlier tumor diseases from the patient history that were diagnosed or treated at an earlier point in time. It is based on FHIR Condition because historical data are often available as free text only."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt frühere Tumorerkrankungen, die in der Anamnese zu einem früheren Zeitpunkt diagnostiziert/behandelt wurden. Basiert auf FHIR Condition, da historische Daten oft nur als Freitext vorliegen.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
 * ^status = #active
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung"
 * insert Translation(^title, de-DE, Frühere Tumorerkrankung)
-
-// Category - oncology
-* category 1..* MS
-* category ^slicing.discriminator.type = #pattern
-* category ^slicing.discriminator.path = "$this"
-* category ^slicing.rules = #open
-* category contains oncology 1..1 MS
-* category[oncology] = $SCT#394593009 "Medical oncology (qualifier value)"
-* category[oncology] ^short = "Kategorisierung als onkologische Diagnose"
-* insert Translation(category[oncology] ^short, de-DE, Kategorisierung als onkologische Diagnose)
 
 // Basic elements
 * meta.profile 0..* MS
@@ -30,6 +21,12 @@ Description: "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der An
 // Diagnosen über Condition?category suchbar. Das extensible-Kern-Binding
 // (problem-list-item/encounter-diagnosis) bleibt gewahrt - weitere Categories
 // sind zulässig (rules #open), "Onkologie" ist dort nicht abgedeckt.
+// HDB-1006 (2027-Ballot): identisch mit Diagnose Primärtumor. Der frühere
+// zweite Slice "Medical oncology" (SCT 394593009) entfiel - er war kein
+// Unterscheidungsmerkmal, sondern nur ein zweiter Onkologie-Marker. Die
+// Abgrenzung zur aktuellen Diagnose läuft über das Profil (meta.profile),
+// die Verweisrichtung (occurredFollowing) und clinicalStatus.
+* category 1..* MS
 * category ^slicing.discriminator.type = #pattern
 * category ^slicing.discriminator.path = "$this"
 * category ^slicing.rules = #open
@@ -72,6 +69,7 @@ Description: "Dieses Profil beschreibt frühere Tumorerkrankungen, die in der An
 * bodySite.coding[icd-o-3].system 1.. MS
 * bodySite.coding[icd-o-3].system = $ICDO3
 * bodySite.coding[icd-o-3].code 1.. MS
+* bodySite.coding[icd-o-3].version 1.. MS
 // Binding auf coding-Ebene (nicht .code): Bei nacktem code kann der Validator das
 // System nicht bestimmen, sobald das VS mehrere Versions-Kanten hat (Union 2014+2019).
 * bodySite.coding[icd-o-3] from MII_VS_Onko_ICDO3_Topographie (required)

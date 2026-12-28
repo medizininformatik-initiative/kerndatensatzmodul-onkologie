@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_Klassifikation
 Parent: Observation
 Id: mii-pr-onko-tnm-klassifikation
 Title: "MII PR Onkologie TNM-Klassifikation"
-Description: "TNM-Klassifikation: Grouper-Profil für Komponenten der TNM-Klassifikation."
+Description: "TNM classification: grouper profile for the components of the TNM classification."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: Grouper-Profil für Komponenten der TNM-Klassifikation.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

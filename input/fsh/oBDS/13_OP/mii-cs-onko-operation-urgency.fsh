@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Operation_Urgency
 Id: mii-cs-onko-operation-urgency
 Title: "MII CS Onkologie Operation Urgency"
-Description: "oBDS-basiertes Codesystem für die Modalität der Eingriffsdurchführung (Art des Eingriffs KR6)"
+Description: "oBDS-based code system for the modality of performing the procedure (type of procedure, KR6)."
+* insert Translation(^description, de-DE, [[oBDS-basiertes Codesystem für die Modalität der Eingriffsdurchführung (Art des Eingriffs, KR6).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^status = #active
 * ^experimental = false

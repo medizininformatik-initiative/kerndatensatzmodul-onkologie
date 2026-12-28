@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Strahlentherapie_Zielgebiet
 Id: mii-cs-onko-strahlentherapie-zielgebiet
 Title: "MII CS Onkologie Strahlentherapie Zielgebiet"
-Description: "oBDS-spezifisches Codesystem für Klassifikation von Zielgebiet von Strahlentherapie"
+Description: "oBDS-specific code system for classifying the target region of radiotherapy."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die Klassifikation des Zielgebiets der Strahlentherapie.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet"
 * ^status = #active
@@ -10,7 +11,6 @@ Description: "oBDS-spezifisches Codesystem für Klassifikation von Zielgebiet vo
 * insert PR_CS_VS_Version
 * insert OnkoCRMICodeSystem
 * ^caseSensitive = true
-* ^valueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-zielgebiet"
 * ^content = #complete
 // Bereich: ZNS
 * #1.1 "Ganzhirn (Neurokranium, inklusive Meningen)"

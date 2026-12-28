@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Mamma_Menopausenstatus
 Id: mii-pr-onko-mamma-menopause-status
 Parent: Observation
-Title: "MII PR Onkologie Menopausenstatus Mamma"
-Description: "Dieses Profil beschreibt den (prätherapeutischen) Menopausenstatus einer Patientin mit Mamma-Karzinom in der Onkologie"
+Title: "MII PR Onkologie Mamma Menopausenstatus"
+Description: "This profile describes the (pre-therapeutic) menopausal status of a patient with breast carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den (prätherapeutischen) Menopausenstatus einer Patientin mit Mammakarzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

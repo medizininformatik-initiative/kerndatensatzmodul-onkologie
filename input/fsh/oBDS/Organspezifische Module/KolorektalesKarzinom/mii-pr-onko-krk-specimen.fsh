@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_KRK_Specimen
 Parent: MII_PR_Onko_Specimen
 Id: mii-pr-onko-krk-specimen
-Title: "MII PR Onkologie Specimen"
-Description: "Histologie: Dieses Profil beschreibt eine Gewebeprobe in der Onkologie."
+Title: "MII PR Onkologie KRK Specimen"
+Description: "Histology: this profile describes a tissue specimen in colorectal carcinoma. It specializes the general specimen profile with the quality of the TME specimen."
+* insert Translation(^description, de-DE, [[Histologie: Dieses Profil beschreibt eine Gewebeprobe beim kolorektalen Karzinom. Es spezialisiert das allgemeine Specimen-Profil um die Qualität des TME-Präparats.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

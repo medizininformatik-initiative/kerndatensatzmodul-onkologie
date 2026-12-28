@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Prostata_Clavien_Dindo
 Parent: Observation 
 Id: mii-pr-onko-prostate-clavien-dindo
-Title: "MII PR Onkologie Clavien Dindo"
-Description: "Dieses Profil beschreibt den Clavien-Dindo-Score für die Prostatektomie in der Onkologie"
+Title: "MII PR Onkologie Prostata Clavien Dindo"
+Description: "This profile describes the Clavien-Dindo grade of postoperative complications after prostatectomy."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Clavien-Dindo-Grad postoperativer Komplikationen nach Prostatektomie.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

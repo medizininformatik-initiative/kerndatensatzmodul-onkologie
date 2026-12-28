@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_TNM_V_Kategorie
 Parent: Observation
 Id: mii-pr-onko-tnm-v-kategorie
 Title: "MII PR Onkologie TNM V-Kategorie"
-Description: "TNM-Klassifikation: TNM V-Kategorie. Veneninvasion."
+Description: "TNM classification: TNM V category. Venous invasion."
+* insert Translation(^description, de-DE, [[TNM-Klassifikation: TNM V-Kategorie. Veneninvasion.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

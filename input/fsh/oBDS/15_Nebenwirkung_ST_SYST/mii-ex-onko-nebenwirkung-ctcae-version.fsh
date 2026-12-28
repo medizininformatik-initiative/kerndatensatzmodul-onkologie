@@ -2,7 +2,8 @@
 Extension: MII_EX_Onko_Nebenwirkung_CTCAE_Version
 Id: mii-ex-onko-nebenwirkung-ctcae-version
 Title: "MII EX Onkologie Nebenwirkung CTCAE-Version"
-Description: "Version des CTCAE-Katalogs, aus dem die Nebenwirkungsart stammt (oBDS 15.3). Nicht zu verwechseln mit der MedDRA-Version in event.coding[meddra].version: Die CTCAE fuehrt ihre Terme mit MedDRA-Codes, CTCAE v4.03 basiert auf MedDRA v12.0."
+Description: "Version of the CTCAE catalogue from which the type of adverse event is taken (oBDS 15.3). Not to be confused with the MedDRA version in event.coding[meddra].version: CTCAE carries its terms with MedDRA codes; CTCAE v4.03 is based on MedDRA v12.0."
+* insert Translation(^description, de-DE, [[Version des CTCAE-Katalogs, aus dem die Nebenwirkungsart stammt (oBDS 15.3). Nicht zu verwechseln mit der MedDRA-Version in event.coding[meddra].version: Die CTCAE fuehrt ihre Terme mit MedDRA-Codes, CTCAE v4.03 basiert auf MedDRA v12.0.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIExtension

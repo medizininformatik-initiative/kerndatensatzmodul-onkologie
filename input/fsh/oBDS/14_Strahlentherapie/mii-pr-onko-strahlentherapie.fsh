@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Strahlentherapie
 Parent: MII_PR_Prozedur_Procedure
 Id: mii-pr-onko-strahlentherapie
 Title: "MII PR Onkologie Strahlentherapie"
-Description: "Strahlentherapie. Dieses Profil beschreibt eine Strahlentherapie in der Onkologie."
+Description: "Radiotherapy: this profile describes a radiotherapy in oncology as a whole, including intention and relation to surgery; the individual irradiations are recorded as separate procedures."
+* insert Translation(^description, de-DE, [[Strahlentherapie: Dieses Profil beschreibt eine Strahlentherapie in der Onkologie als Ganzes, einschließlich Intention und Stellung zur OP; die einzelnen Bestrahlungen werden als eigene Prozeduren erfasst.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

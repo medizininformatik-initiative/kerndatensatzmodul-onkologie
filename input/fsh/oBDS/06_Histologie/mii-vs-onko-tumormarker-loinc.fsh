@@ -8,7 +8,8 @@
 ValueSet: MII_VS_Onko_Tumormarker_LOINC
 Id: mii-vs-onko-tumormarker-loinc
 Title: "MII VS Onkologie Tumormarker LOINC"
-Description: "Kuratierte LOINC-Codes der in der Onkologie gebraeuchlichen Tumormarker (Serum-/Plasma- bzw. Urin-Bestimmungen). Verwendung als Auswahlliste fuer Observation.code im Profil MII_PR_Onko_Tumormarker (Ableitung des KDS-Moduls Laborbefund). Die Liste ist nicht abschliessend gemeint: Weitere Laborwerte werden ueber das KDS-Modul Laborbefund abgebildet."
+Description: "Curated LOINC codes of the tumor markers commonly used in oncology (serum/plasma and urine measurements). Used as a pick list for Observation.code in the profile MII_PR_Onko_Tumormarker (derived from the core data set module Laboratory Findings). The list is not meant to be exhaustive: further laboratory values are represented with the core data set module Laboratory Findings."
+* insert Translation(^description, de-DE, [[Kuratierte LOINC-Codes der in der Onkologie gebraeuchlichen Tumormarker (Serum-/Plasma- bzw. Urin-Bestimmungen). Verwendung als Auswahlliste fuer Observation.code im Profil MII_PR_Onko_Tumormarker (Ableitung des KDS-Moduls Laborbefund). Die Liste ist nicht abschliessend gemeint: Weitere Laborwerte werden ueber das KDS-Modul Laborbefund abgebildet.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

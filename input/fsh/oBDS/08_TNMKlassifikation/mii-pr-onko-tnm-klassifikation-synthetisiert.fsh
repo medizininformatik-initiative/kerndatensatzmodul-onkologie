@@ -25,7 +25,8 @@ Profile: MII_PR_Onko_TNM_Klassifikation_Synthetisiert
 Parent: MII_PR_Onko_TNM_Klassifikation
 Id: mii-pr-onko-tnm-klassifikation-synthetisiert
 Title: "MII PR Onkologie TNM-Klassifikation (synthetisiert)"
-Description: "Synthetisierte TNM-Klassifikation: Aggregat aus mehreren Meldungs-bezogenen TNM-Klassifikationen, das den Stand zum Entscheidungszeitpunkt (z. B. Tumorkonferenz) zusammenfasst. UICC-Regeln zur Stage-Auswahl (pTNM > cTNM, jüngste Bewertung innerhalb derselben Krankheitsphase, r-Präfix als Bruchpunkt) werden vom erzeugenden System angewendet. Provenienz wird über derivedFrom auf die Quell-Klassifikationen abgebildet."
+Description: "Synthesized TNM classification: an aggregate of several report-related TNM classifications that summarizes the state at the time of a decision (e.g. tumor board). UICC rules for stage selection (pTNM > cTNM, most recent assessment within the same disease phase, r prefix as breakpoint) are applied by the generating system. Provenance is represented by derivedFrom references to the source classifications."
+* insert Translation(^description, de-DE, [[Synthetisierte TNM-Klassifikation: Aggregat aus mehreren Meldungs-bezogenen TNM-Klassifikationen, das den Stand zum Entscheidungszeitpunkt (z. B. Tumorkonferenz) zusammenfasst. UICC-Regeln zur Stage-Auswahl (pTNM > cTNM, jüngste Bewertung innerhalb derselben Krankheitsphase, r-Präfix als Bruchpunkt) werden vom erzeugenden System angewendet. Provenienz wird über derivedFrom auf die Quell-Klassifikationen abgebildet.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_KRK_Abstand_Anokutan
 Parent: Observation
 Id: mii-pr-onko-krk-abstand-anokutan
-Title: "MII PR Onkologie Abstand Anokutan"
-Description: "Dieses Profil beschreibt den Abstand des Tumorunterrandes zur Anokutanlinie im Kolorektalen Karzinom"
+Title: "MII PR Onkologie KRK Abstand Anokutan"
+Description: "This profile describes the distance of the lower tumor margin to the anocutaneous line in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den Abstand des Tumorunterrandes zur Anokutanlinie beim kolorektalen Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

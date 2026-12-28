@@ -2,7 +2,8 @@
 ValueSet: MII_VS_Onko_Nebenwirkung_Art
 Id: mii-vs-onko-nebenwirkung-art
 Title: "MII VS Onkologie Nebenwirkung nach CTCAE Art"
-Description: "Alle MedDRA-Codes der CTCAE v4.03 (Art der Nebenwirkung). Deutsche/englische Displays via CodeSystem-Supplements mii-cs-onko-nebenwirkung-meddra-de/-en."
+Description: "All MedDRA codes of CTCAE v4.03 (type of adverse event). German and English displays via the code system supplements mii-cs-onko-nebenwirkung-meddra-de/-en."
+* insert Translation(^description, de-DE, [[Alle MedDRA-Codes der CTCAE v4.03 (Art der Nebenwirkung). Deutsche/englische Displays via CodeSystem-Supplements mii-cs-onko-nebenwirkung-meddra-de/-en.]])
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert OnkoCRMIValueSet

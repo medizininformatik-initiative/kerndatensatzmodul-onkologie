@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Fernmetastasen
 Parent: Observation 
 Id: mii-pr-onko-fernmetastasen
 Title: "MII PR Onkologie Fernmetastasen"
-Description: "OBDS Beschreibung von Fernmetastasen (Lokalisation und Datum)"
+Description: "Description of distant metastases according to oBDS (site and date)."
+* insert Translation(^description, de-DE, [[Beschreibung von Fernmetastasen nach oBDS (Lokalisation und Datum).]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile
@@ -57,6 +58,7 @@ Description: "OBDS Beschreibung von Fernmetastasen (Lokalisation und Datum)"
     icd-o-3 0..1 MS and
     snomed 0..1 MS
 * bodySite.coding[icd-o-3].system = $ICDO3
+* bodySite.coding[icd-o-3].version 1.. MS
 * bodySite.coding[icd-o-3] from mii-vs-onko-icdo3-topographie (extensible)
 * bodySite.coding[snomed].system = $SCT
 * bodySite.coding[snomed] from mii-vs-onko-koerperstruktur-sct (extensible)

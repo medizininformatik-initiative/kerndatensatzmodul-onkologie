@@ -1,4 +1,4 @@
-# sushi-config des MII KDS-Moduls Onkologie — auf Basis des mii-kds-module-template v0.11.1
+# sushi-config des MII KDS-Moduls Onkologie — auf Basis des mii-kds-module-template v1.0.0
 # (Template-Platzhalter-Banner nach Ausfüllen entfernt; Doku: docs/ und Template-Repo)
 id: mii-ig-onko-de
 # Canonical pattern per the MII convention:
@@ -19,17 +19,17 @@ description: "FHIR profiles for representing oncological data based on the Germa
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n (e.g. 2026.0.1) per the MII Module Release
 # Workflow — NOT SemVer. Only the template tooling repos use SemVer.
-version: "2027.0.0-ballot.1"
+version: "2027.0.0"
 # packageId pattern per the MII naming convention:
 # de.medizininformatikinitiative.kerndatensatz.<slug> (for example,
 # kerndatensatz-basis uses de.medizininformatikinitiative.kerndatensatz.base).
 packageId: de.medizininformatikinitiative.kerndatensatz.onkologie
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2022+"
-releaseLabel: ballot
+releaseLabel: release
 license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 # Must equal the publication date; go-publish.yml validates this.
-date: "2026-09-15"
+date: "2026-12-28"
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 # NUM-DIZ takes over IG development and maintenance when MII funding ends
 # (end-2026), so NUM-DIZ is the publisher shown in the footer's
@@ -55,7 +55,7 @@ extension:
   # Date this release was approved by whoever governs the module
   # (for example, kerndatensatz-basis records 2024-03-07).
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-09-15"
+    valueDate: "2026-12-28"
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -64,6 +64,9 @@ extension:
     valueCodeableConcept:
       coding:
         - system: http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes
+          # Pinned: hl7.fhir.uv.extensions.r4 5.2.0 ships an older copy of this
+          # CodeSystem (version 5.2.0, no 'package'); the validator would pick it.
+          version: 3.0.0
           code: package
           display: Package
   # Package provenance: must repeat packageId, version, and canonical.
@@ -72,7 +75,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.onkologie
       - url: version
-        valueString: "2027.0.0-ballot.1"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-onko
   # Year this release sequence became effective
@@ -165,7 +168,7 @@ dependencies:
   # German base profiles (kerndatensatz-basis pins the same 1.5.4).
   de.basisprofil.r4: 1.6.0
   # MII cross-module meta package (kerndatensatz-basis pins the same 2026.0.0).
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # R5→R4 cross-version extensions (kerndatensatz-basis pins the same 0.1.0).
   # basis needs it for R5 extensions — for example Encounter.plannedStartDate;
   # remove it if your module defines no R5 cross-version extensions.
@@ -173,13 +176,12 @@ dependencies:
   # Canonical Resource Management Infrastructure — required by the CRMI
   # profiles claimed under meta.profile above (kerndatensatz-basis pins the
   # same 2.0.0).
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # ── Modul-Dependencies (Quelle: sushi-config v2026.0.3; floating Pins lt. fhirpkg.lock.json 2026-03-28 aufgelöst) ──
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
   # Explizit (transitiv ohnehin via molgen): benötigt, damit SUSHI die
   # Basiskette der molgen-variante auflösen kann (Reference-Typprüfung, agi).
   hl7.fhir.uv.genomics-reporting: 3.0.0
@@ -197,10 +199,10 @@ dependencies:
   # when this pin drifts from what the pinned meta package ships (meta
   # 2026.0.0 pins none yet), and the Monday dependency check proposes newer
   # releases like for every other pin.
-  hl7.terminology.r4: 7.3.0
+  hl7.terminology.r4: 7.5.0
   # HL7 Extensions Pack — same rationale and same drift watch as
   # hl7.terminology.r4 above.
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 #
 #
 # The pages property corresponds to IG.definition.page. SUSHI can

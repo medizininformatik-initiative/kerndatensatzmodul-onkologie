@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Melanom_Breslow_Tiefe
 Parent: Observation
 Id: mii-pr-onko-melanom-breslow-tiefe
 Title: "MII PR Onkologie Melanom Breslow Tiefe"
-Description: "Dieses Profil beschreibt die Breslow-Tumordicke beim Malignen Melanom der Haut"
+Description: "This profile describes the Breslow tumor thickness in malignant melanoma of the skin."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt die Breslow-Tumordicke beim malignen Melanom der Haut.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

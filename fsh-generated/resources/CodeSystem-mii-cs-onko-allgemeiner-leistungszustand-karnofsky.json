@@ -5,7 +5,24 @@
   "name": "MII_CS_Onko_Allgemeiner_Leistungszustand_Karnofsky",
   "id": "mii-cs-onko-allgemeiner-leistungszustand-karnofsky",
   "title": "MII CS Onkologie Allgemeiner Leistungszustand Karnofsky",
-  "description": "oBDS-spezifisches Codesystem für den Allgemeinen Leistungszustand nach Karnofsky",
+  "description": "oBDS-specific code system for the general performance status according to Karnofsky.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "oBDS-spezifisches Codesystem für den allgemeinen Leistungszustand nach Karnofsky."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky",
   "concept": [
     {
@@ -73,7 +90,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -95,7 +112,8 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
+  "date": "2026-12-28",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -112,6 +130,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -119,7 +138,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-28"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",

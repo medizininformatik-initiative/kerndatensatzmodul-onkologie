@@ -10,7 +10,8 @@
 ValueSet: MII_VS_Onko_Systemische_Therapie_Substanzen_2023
 Id: mii-vs-onko-systemische-therapie-substanzen-2023
 Title: "MII VS Onkologie Systemische Therapie Substanzen ATC 2023"
-Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2023. Für historische Datenvalidierung."
+Description: "ATC codes for substances of systemic therapy, validated against ATC-DE version 2023. For validating historical data."
+* insert Translation(^description, de-DE, [[ATC-Codes für Substanzen der systemischen Therapie, validiert gegen ATC-DE Version 2023. Für historische Datenvalidierung.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-systemische-therapie-substanzen-2023"
 * ^status = #active
@@ -268,7 +269,6 @@ Description: "ATC-Codes für Substanzen der systemischen Therapie, validiert geg
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX09 "Mogamulizumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L03AA03 "Molgramostim"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX24 "Teclistamab"
-* include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FX25 "Mosunetuzumab"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L01FB02 "Moxetumomab pasudotox"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L04AA02 "Muromonab-CD3"
 * include http://fhir.de/CodeSystem/bfarm/atc|2023#L04AA06 "Mycophenolsäure"

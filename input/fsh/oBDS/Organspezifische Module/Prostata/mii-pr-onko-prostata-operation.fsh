@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_Prostata_Operation
 Parent: MII_PR_Onko_Operation
 Id: mii-pr-onko-prostata-operation
-Title: "MII PR Onko Prostata Operation"
-Description: "Prostata-spezifische Operation. Dieses Profil spezialisiert die allgemeine onkologische Operation für Prostata-spezifische Eingriffe mit einem required Binding zu einem ValueSet basierend auf SNOMED CT 118877007 und dessen Kindern."
+Title: "MII PR Onkologie Prostata Operation"
+Description: "Prostate-specific surgery. This profile specializes the general oncological surgery profile for prostate-specific procedures with a required binding to a value set based on SNOMED CT 118877007 and its descendants."
+* insert Translation(^description, de-DE, [[Prostata-spezifische Operation. Dieses Profil spezialisiert die allgemeine onkologische Operation für Prostata-spezifische Eingriffe mit einem required Binding zu einem ValueSet basierend auf SNOMED CT 118877007 und dessen Kindern.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK

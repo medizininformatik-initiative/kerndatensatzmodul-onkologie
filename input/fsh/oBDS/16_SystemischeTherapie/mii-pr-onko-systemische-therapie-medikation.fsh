@@ -2,7 +2,8 @@ Profile: MII_PR_Onko_Systemische_Therapie_Medikation
 Parent: https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement
 Id: mii-pr-onko-systemische-therapie-medikation
 Title: "MII PR Onkologie Systemische Therapie Medikation"
-Description: "Medikation der Systemische Therapie. Dieses Profil beschreibt die konkreten Medikationen, die im Rahmen der systemische Therapie für den oBDS dokumentiert werden.  Da im oBDS systemische und abwartende Therapie in einem Feld gruppiert sind, werden die Daten für die Systemische und abwartende Therapie sowohl über eine FHIR-Prozedur (systemisch und abwartend) als auch als FHIR-Medikation abgedeckt. "
+Description: "Medication of the systemic therapy. This profile describes the specific medications documented for the oBDS in the context of a systemic therapy. Because the oBDS groups systemic therapy and watchful waiting in one field, the data are covered both by a FHIR Procedure (systemic therapy and watchful waiting) and by FHIR medication resources."
+* insert Translation(^description, de-DE, [[Medikation der systemischen Therapie. Dieses Profil beschreibt die konkreten Medikationen, die im Rahmen der systemischen Therapie für den oBDS dokumentiert werden. Da im oBDS systemische und abwartende Therapie in einem Feld gruppiert sind, werden die Daten für die systemische und abwartende Therapie sowohl über eine FHIR-Prozedur (systemisch und abwartend) als auch als FHIR-Medikation abgedeckt.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfileUK
@@ -58,7 +59,7 @@ Description: "Medikation der Systemische Therapie. Dieses Profil beschreibt die 
 * note MS // 
 * note.text MS 
 * note.text ^short = "Protokoll"
-* note.text ^definition = "Protokoll der systemischen Medikation. Bei Angabe eines Schemas sind alle Wirkstoffe in einzelnen Ressourcen unter MedicationStatement.medication[x] gesondert zu kodieren "
+* note.text ^definition = "Protokoll der systemischen Medikation. Bei Angabe eines Schemas sind alle Wirkstoffe in einzelnen Ressourcen unter MedicationStatement.medication[x] gesondert zu kodieren"
 * insert Translation(note.text ^short, de-DE, Protokoll der systemischen Medikation)
 * insert Translation(note.text ^definition, de-DE, Protokoll der systemischen Medikation gemäß 16.4 oBDS 2021. )
 

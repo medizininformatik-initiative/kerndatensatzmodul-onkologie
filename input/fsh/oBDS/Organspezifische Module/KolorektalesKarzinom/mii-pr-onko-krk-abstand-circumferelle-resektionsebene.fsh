@@ -1,8 +1,9 @@
 Profile: MII_PR_Onko_KRK_Abstand_Circumferelle_Resektionsebene
 Parent: Observation
 Id: mii-pr-onko-krk-abstand-circumferelle-resektionsebene
-Title: "MII PR Onkologie Abstand Circumferelle Resektionsebene"
-Description: "Dieses Profil beschreibt den minimalen Abstand des Tumorrandes zur circumferellen Dissektionlinie beim Kolorektalen Karzinom"
+Title: "MII PR Onkologie KRK Abstand Circumferelle Resektionsebene"
+Description: "This profile describes the minimal distance of the tumor margin to the circumferential resection margin in colorectal carcinoma."
+* insert Translation(^description, de-DE, [[Dieses Profil beschreibt den minimalen Abstand des Tumorrandes zur circumferentiellen Resektionsebene beim kolorektalen Karzinom.]])
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert OnkoCRMIProfile

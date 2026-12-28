@@ -61,7 +61,7 @@ Description: "Ambulanter Kontakt, unter dem die FOLFOX-Chemotherapie appliziert 
 Instance: mii-exa-onko-colorectal-cancer-diagnosis
 InstanceOf: MII_PR_Onko_Diagnose_Primaertumor
 Usage: #example
-Title: "Kolonkarzinom Primärdiagnose"
+Title: "Kolonkarzinom Diagnose Primärtumor"
 Description: "Stage III sigmoid colon adenocarcinoma, diagnosed January 2024"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor"
@@ -367,6 +367,7 @@ Title: "FOLFOX - Fluorouracil MedicationRequest"
 * authoredOn = "2024-03-10"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-colorectal-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -383,6 +384,7 @@ Title: "FOLFOX - Folinsäure MedicationRequest"
 * authoredOn = "2024-03-10"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-colorectal-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -399,6 +401,7 @@ Title: "FOLFOX - Oxaliplatin MedicationRequest"
 * authoredOn = "2024-03-10"
 * reasonReference[Primaertumor] = Reference(mii-exa-onko-colorectal-cancer-diagnosis)
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"
@@ -436,7 +439,7 @@ Description: "Actual FOLFOX chemotherapy given, linked back to tumor board recom
 * category = $SCT#277132007	"Therapeutic procedure"
 
 // Art der systemischen Therapie - Chemotherapie
-* code.coding[systemische_therapie_art].system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art"
+* code.coding[systemische_therapie_art].system = $mii-cs-onko-therapie-typ
 * code.coding[systemische_therapie_art].code = #CH
 * code.coding[systemische_therapie_art].display = "Chemotherapie"
 
@@ -487,6 +490,7 @@ Description: "5-Fluorouracil medication statement as part of FOLFOX4 protocol"
 
 // Medication coding with ATC
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01BC02
 * medicationCodeableConcept.coding[atcClassDe].display = "Fluorouracil"
 * medicationCodeableConcept.text = "5-Fluorouracil (5-FU)"
@@ -517,6 +521,7 @@ Description: "Folinic acid (Leucovorin) medication statement as part of FOLFOX4 
 
 // Medication coding with ATC
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #V03AF03
 * medicationCodeableConcept.coding[atcClassDe].display = "Calciumfolinat"
 * medicationCodeableConcept.text = "Leucovorin (Folinsäure)"
@@ -547,6 +552,7 @@ Description: "Oxaliplatin medication statement as part of FOLFOX4 protocol"
 
 // Medication coding with ATC
 * medicationCodeableConcept.coding[atcClassDe].system = "http://fhir.de/CodeSystem/bfarm/atc"
+* medicationCodeableConcept.coding[atcClassDe].version = "2026"
 * medicationCodeableConcept.coding[atcClassDe].code = #L01XA03
 * medicationCodeableConcept.coding[atcClassDe].display = "Oxaliplatin"
 * medicationCodeableConcept.text = "Oxaliplatin"

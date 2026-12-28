@@ -3,8 +3,25 @@
   "status": "active",
   "name": "MII_VS_Onko_Weitere_Klassifikationen_Auspraegungen",
   "id": "mii-vs-onko-weitere-klassifikationen-auspraegungen",
-  "title": "MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen",
-  "description": "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors.",
+  "title": "MII VS Onkologie Weitere Klassifikationen Ausprägungen",
+  "description": "Value set of the result values (stages, risk groups, scores) of the further classifications used in oncology beyond TNM, e.g. Binet, Ann Arbor and ISS. The classification systems themselves are listed in MII_VS_Onko_Weitere_Klassifikationen.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Value Set der Ausprägungen (Stadien, Risikogruppen, Scores) der weiteren in der Onkologie verwendeten Klassifikationen neben TNM, z. B. Binet, Ann Arbor und ISS. Die Klassifikationssysteme selbst sind in MII_VS_Onko_Weitere_Klassifikationen aufgeführt."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen-auspraegungen",
   "experimental": false,
   "publisher": "Medizininformatik Initiative",
@@ -18,7 +35,8 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
+  "date": "2026-12-28",
   "meta": {
     "profile": [
       "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
@@ -39,7 +57,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -69,6 +87,7 @@
           {
             "code": "package",
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "display": "Package"
           }
         ]
@@ -76,7 +95,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-15"
+      "valueDate": "2026-12-28"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -174,6 +193,7 @@
     "include": [
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -184,6 +204,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -194,6 +215,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -204,6 +226,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -214,6 +237,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -224,6 +248,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -234,6 +259,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -244,6 +270,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -254,6 +281,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -264,6 +292,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -274,6 +303,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -284,6 +314,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -294,6 +325,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -304,6 +336,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -314,6 +347,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -324,6 +358,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -334,6 +369,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -344,6 +380,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -354,6 +391,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -364,6 +402,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",
@@ -374,6 +413,7 @@
       },
       {
         "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
+        "version": "2027.0.0",
         "filter": [
           {
             "property": "concept",

@@ -4,7 +4,8 @@
 Extension: MII_EX_Onko_TNM_a_Praefix
 Id: mii-ex-onko-tnm-a-praefix
 Title: "MII EX Onkologie TNM a-Präfix"
-Description: "Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert."
+Description: "Marks a TNM T, N or M category that was determined only in the course of an autopsy (UICC a prefix). To be used as a modifierExtension because the a prefix changes the interpretation of the category value."
+* insert Translation(^description, de-DE, [[Kennzeichnet eine TNM T-, N- oder M-Kategorie, deren Feststellung erst im Rahmen einer Autopsie erfolgte (UICC a-Präfix). Als modifierExtension zu verwenden, da das a-Präfix die Interpretation des Kategorie-Wertes verändert.]])
 * insert PR_CS_VS_Version
 * insert OnkoCRMIExtension
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-tnm-a-praefix"

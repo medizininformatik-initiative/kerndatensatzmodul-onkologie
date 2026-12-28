@@ -1,7 +1,8 @@
 ValueSet: MII_VS_Onko_Mamma_Intraoperatives_Imaging_Praeparat
 Id: mii-vs-onko-mamma-intraoperatives-imaging-praeparat
 Title: "MII VS Onkologie Mamma Intraoperatives Imaging Präparat"
-Description: "Value Set für intraoperatives Imaging des Präparats nach Exzision bei Mamma-Karzinom"
+Description: "Value set for intraoperative imaging of the specimen after excision in breast carcinoma."
+* insert Translation(^description, de-DE, [[Value Set für das intraoperative Imaging des Präparats nach Exzision beim Mammakarzinom.]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^status = #active
 * ^experimental = false

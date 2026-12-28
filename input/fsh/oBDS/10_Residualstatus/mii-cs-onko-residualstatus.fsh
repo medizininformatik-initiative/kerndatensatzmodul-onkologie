@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_Onko_Residualstatus
 Id: mii-cs-onko-residualstatus
 Title: "MII CS Onkologie Residualstatus"
-Description: "oBDS-spezifisches Codesystem für R-Klassifikation"
+Description: "oBDS-specific code system for the R classification (residual tumor status)."
+* insert Translation(^description, de-DE, [[oBDS-spezifisches Codesystem für die R-Klassifikation (Residualstatus).]])
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus"
 * ^status = #active
