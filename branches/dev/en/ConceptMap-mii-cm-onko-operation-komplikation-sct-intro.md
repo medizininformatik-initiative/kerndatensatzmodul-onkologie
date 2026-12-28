@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page ConceptMap-mii-cm-onko-operation-komplikation-sct-intro.md (de) -->
 The complications are assigned directly at the time of surgery. If a code
 cannot be represented with this list, the complication should be coded using
 ICD-10.
@@ -7,3 +6,5 @@ ICD-10.
 > The complete mapping table (oBDS coding ↔ SNOMED CT with equivalence level
 > and comments) is generated from the ConceptMap below this introduction.
 {: .ig-highlight .ig-highlight-grey}
+
+<!-- TODO:REVIEW machine translation of source page ConceptMap-mii-cm-onko-operation-komplikation-sct-intro.md (de) -->

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky-intro.md (de) -->
 ### Context
 This profile describes the general performance status of a patient in oncology according to Karnofsky.
 
@@ -53,3 +52,5 @@ The following ConceptMap is available for translating between oBDS and LOINC cod
 
 <!-- TODO:REVIEW the source page references mii-exa-onko-allgemeiner-leistungszustand-1; only mii-exa-onko-allgemeiner-leistungszustand-karnofsky exists in the repository -->
 [mii-exa-onko-allgemeiner-leistungszustand-karnofsky](Observation-mii-exa-onko-allgemeiner-leistungszustand-karnofsky.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky-intro.md (de) -->

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-weitere-klassifikationen-intro.md (de) -->
 This profile describes further tumour classifications besides TNM.
 
 ### Delimitation: staging, grading and risk assessment
@@ -104,3 +103,5 @@ The profile uses a **preferred binding** to the value set `MII_VS_Onko_Weitere_K
 [mii-exa-onko-weitere-klassifikationen-3](Observation-mii-exa-onko-weitere-klassifikationen-3.html)
 
 [mii-exa-onko-weitere-klassifikationen-4](Observation-mii-exa-onko-weitere-klassifikationen-4.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-weitere-klassifikationen-intro.md (de) -->

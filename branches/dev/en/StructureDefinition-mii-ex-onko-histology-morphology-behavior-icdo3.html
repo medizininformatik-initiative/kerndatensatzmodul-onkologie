@@ -454,9 +454,6 @@
 
 <div style="display:inline-block" markdown="1">
 
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-histology-morphology-behavior-icdo3-intro.md (de) -->
-<!-- TODO:REVIEW The source page carried the heading "Extensions von Operation"; it does not match this extension (presumed copy-paste error) and was therefore not carried over. -->
-
 <ul>
   <li>This extension replaces the former ICD-O-3 slice in the MII diagnosis.</li>
   <li>The original profiling built on the ICD-O-3 slice of the <code class="language-plaintext highlighter-rouge">Condition.code</code> element. At the same time, the <code class="language-plaintext highlighter-rouge">Condition.code</code> field also carries the ICD-10 coding of the oncological diagnosis. During the comment period it was noted, however, that an ICD-O-3 morphology describes a clinically different concept than an ICD-10-coded diagnosis. Representing both in the same CodeableConcept therefore conflicts with common FHIR modelling conventions. For this reason, modelling as an extension - comparable to mCode - was chosen. Representing the ICD-O-3 topography via <code class="language-plaintext highlighter-rouge">Condition.bodySite</code> is not affected by this. Further histologies recorded during follow-up are still to be represented via the follow-up histology profile (Observation.bodySite and Observation.valueCodeableConcept); the present extension is not used there.</li>
@@ -466,6 +463,9 @@
 <blockquote class="ig-highlight ig-highlight-grey">
   <p>The follow-up histology profile is described in the artefact view: <a href="StructureDefinition-mii-pr-onko-histologie-icdo3.html">MII PR Onkologie Histologie ICD-O-3</a>.</p>
 </blockquote>
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-histology-morphology-behavior-icdo3-intro.md (de) -->
+<!-- TODO:REVIEW The source page carried the heading "Extensions von Operation"; it does not match this extension (presumed copy-paste error) and was therefore not carried over. -->
 
 
 </div>
@@ -1230,7 +1230,7 @@ Summary
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 16:37:00 +0000">
+  <span title="2026-12-28 18:20:00 +0000">
     2026-12-28
   </span>
 

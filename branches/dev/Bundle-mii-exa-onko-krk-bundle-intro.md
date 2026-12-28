@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-krk-bundle-intro.md (de) -->
-
 ### Content
 
 The **KRK bundle example** demonstrates the structured assembly of all colorectal-cancer-specific FHIR resources in a single transaction bundle. This bundle shows the practical use of the KRK profiles and how they link to one another in a realistic clinical scenario of a rectal carcinoma.
@@ -175,3 +173,5 @@ The bundle shows the practical use of various terminologies:
 - Stoma marking: [mii-exa-onko-krk-stoma-markierung](Procedure-mii-exa-onko-krk-stoma-markierung.html)
 - KRK operation: [mii-exa-onko-krk-operation](Procedure-mii-exa-onko-krk-operation.html)
 - KRK specimen: [mii-exa-onko-krk-specimen](Specimen-mii-exa-onko-krk-specimen.html)
+
+<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-krk-bundle-intro.md (de) -->

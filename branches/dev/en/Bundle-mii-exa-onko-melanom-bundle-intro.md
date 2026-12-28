@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-melanom-bundle-intro.md (de) -->
-
 ### Content
 
 The **Melanom bundle example** demonstrates the structured assembly of all melanoma-specific FHIR resources in a single transaction bundle. This bundle shows the practical use of the melanoma profiles and how they link to one another in a realistic clinical scenario of a malignant melanoma of the skin.
@@ -149,3 +147,5 @@ The bundle shows the practical use of various terminologies:
 - Ulceration: [mii-exa-onko-melanom-ulzeration](Observation-mii-exa-onko-melanom-ulzeration.html)
 - LDH: [mii-exa-onko-melanom-ldh](Observation-mii-exa-onko-melanom-ldh.html)
 - Excision on the upper arm: [mii-exa-onko-melanom-exzision-oberarm](Procedure-mii-exa-onko-melanom-exzision-oberarm.html)
+
+<!-- TODO:REVIEW machine translation of source page Bundle-mii-exa-onko-melanom-bundle-intro.md (de) -->

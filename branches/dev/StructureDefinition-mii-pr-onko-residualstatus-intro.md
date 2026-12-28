@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-residualstatus-intro.md (de) -->
 This profile describes the overall status of the tumour residue after (surgical) therapy in oncology.
 
 Depending on the procedures performed, the oBDS data set provides for either a local or a global determination of the residual status.
@@ -11,3 +10,5 @@ Because of the direct relationship, the assessment of the local residual status 
 **Examples**
 
 [mii-exa-onko-residualstatus-1](Observation-mii-exa-onko-residualstatus-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-residualstatus-intro.md (de) -->

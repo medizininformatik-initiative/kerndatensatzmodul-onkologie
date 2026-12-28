@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-nebenwirkung-adverse-event-intro.md (de) -->
-
 This profile describes the adverse event of radiotherapy and systemic therapy in oncology.
 
 The type of adverse event can be described either as a CTCAE term or as a medDRA number.
@@ -32,3 +30,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 Adverse event without MedDRA coding:
 
 [mii-pr-onko-nebenwirkung-text](AdverseEvent-mii-pr-onko-nebenwirkung-text.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-nebenwirkung-adverse-event-intro.md (de) -->

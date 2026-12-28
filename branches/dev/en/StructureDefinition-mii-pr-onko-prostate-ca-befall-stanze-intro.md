@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze-intro.md (de) -->
 ### Content
 
 This profile describes the percentage involvement of the most affected core
@@ -37,3 +36,5 @@ the observation:
 ### Example
 
 - [Example instance carcinoma involvement of core](Observation-mii-exa-onko-prostata-ca-befall-stanze-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze-intro.md (de) -->

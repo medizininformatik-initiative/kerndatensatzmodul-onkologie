@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-m-kategorie-intro.md (de) -->
 This profile describes the M category of the TNM classification. The M category codes the absence or presence of distant metastases and is coded entity-specifically.
 
 > **UICC prefixes y/r/a (modifierExtension):** The prefixes y (during/after multimodal
@@ -19,3 +18,5 @@ This profile describes the M category of the TNM classification. The M category 
 [mii-exa-onko-tnm-m-kategorie-cM1](Observation-mii-exa-onko-tnm-m-kategorie-cM1.html)
 
 [mii-exa-onko-tnm-m-kategorie-M0](Observation-mii-exa-onko-tnm-m-kategorie-M0.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-m-kategorie-intro.md (de) -->

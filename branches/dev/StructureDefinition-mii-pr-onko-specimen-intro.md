@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-specimen-intro.md (de) -->
 This profile describes a biospecimen in the context of oncology.
 
 The two data points of an individual biospecimen that are relevant for the oBDS are:
@@ -16,3 +15,5 @@ In that case the following data points must be given in addition to the two data
 **Examples**
 
 [mii-exa-onko-specimen-1](Specimen-mii-exa-onko-specimen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-specimen-intro.md (de) -->

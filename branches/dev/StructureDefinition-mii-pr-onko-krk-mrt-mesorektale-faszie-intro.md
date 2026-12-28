@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie-intro.md (de) -->
-
 ### Content
 This profile describes the distance to the mesorectal fascia on imaging (MRI/CT) in colorectal carcinoma according to oBDS KR5 (MRI/thin-slice CT performed, with distance to the mesorectal fascia). This preoperative imaging assessment is essential for therapy planning in rectal carcinomas and for assessing local tumor spread.
 
@@ -50,3 +48,5 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 **Examples**
 
 [mii-exa-onko-krk-abstand-mesorektale-fascie](Observation-mii-exa-onko-krk-abstand-mesorektale-fascie.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-mrt-mesorektale-faszie-intro.md (de) -->

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-klassifikation-intro.md (de) -->
 This profile is the grouping profile for a TNM classification in oncology.
 
 The profile carries the reference date and serves as the anchor point for all further individual TNM observations at that point in time. The element `hasMember` contains references to all associated individual TNM observations.
@@ -64,3 +63,5 @@ dedicated Observation profiles for y, r, a and (m). They are **deprecated** as o
 v2027 (`status = retired`); the prefixes y/r/a are carried as `modifierExtension`
 on the categories, the m suffix as a component of the T category. Legacy data remains readable; new implementations should
 use the modifier extensions.
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tnm-klassifikation-intro.md (de) -->

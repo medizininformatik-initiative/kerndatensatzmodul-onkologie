@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-abstand-anokutan-intro.md (de) -->
-
 ### Content
 
 This profile describes the distance from the lower tumour margin to the anal verge in colorectal cancer according to oBDS KR1. This measurement is of particular importance for therapy planning in rectal cancer, since it influences the surgical strategy and the sphincter-preserving operative approach.
@@ -45,3 +43,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-krk-abstand-tumor-anokutanlinie](Observation-mii-exa-onko-krk-abstand-tumor-anokutanlinie.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-abstand-anokutan-intro.md (de) -->

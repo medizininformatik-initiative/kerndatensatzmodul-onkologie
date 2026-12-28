@@ -426,8 +426,6 @@
 
 <div style="display:inline-block" markdown="1">
 
-<!-- TODO:REVIEW Die Quellseite trug die Ueberschrift "Extensions von Operation"; sie passt inhaltlich nicht zu dieser Extension (mutmasslicher Copy-Paste-Fehler) und wurde daher nicht uebernommen. -->
-
 <ul>
   <li>Diese Extension ersetzt den vorherigen ICD-O-3-Slice in der MII-Diagnose.</li>
   <li>In der ursprünglichen Profilierung wurde auf dem ICD-O-3-Slice des <code class="language-plaintext highlighter-rouge">Condition.code</code>-Elements aufgebaut. Gleichzeitig enthält das <code class="language-plaintext highlighter-rouge">Condition.code</code>-Feld auch die ICD-10-Kodierung der onkologischen Diagnose. In der Kommentierungsphase wurde jedoch angemerkt, dass eine ICD-O-3-Morphologie ein inhaltlich anderes klinisches Konzept beschreibt als eine ICD-10-kodierte Diagnose. Eine Darstellung im gleichen CodeableConcept widerspricht daher gängigen FHIR-Modellierungskonventionen. Daher wurde sich für eine Modellierung als Extension vergleichbar mit mCode entschieden. Die Abbildung der ICD-O-3-Topographie über <code class="language-plaintext highlighter-rouge">Condition.bodySite</code> ist davon nicht beeinträchtigt. Weitere Histologien, die im Rahmen einer Verlaufskontrolle vorgenommen werden, sollen weiterhin über das Verlaufshistologieprofil (Observation.bodySite und Observation.valueCodeableConcept) abgebildet werden; die vorliegende Extension findet darin keine Verwendung.</li>
@@ -437,6 +435,8 @@
 <blockquote class="ig-highlight ig-highlight-grey">
   <p>Das Verlaufshistologieprofil ist in der Artefaktdarstellung beschrieben: <a href="StructureDefinition-mii-pr-onko-histologie-icdo3.html">MII PR Onkologie Histologie ICD-O-3</a>.</p>
 </blockquote>
+
+<!-- TODO:REVIEW Die Quellseite trug die Ueberschrift "Extensions von Operation"; sie passt inhaltlich nicht zu dieser Extension (mutmasslicher Copy-Paste-Fehler) und wurde daher nicht uebernommen. -->
 
 
 </div>
@@ -1201,7 +1201,7 @@ Summary
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 16:37:00 +0000">
+  <span title="2026-12-28 18:20:00 +0000">
     2026-12-28
   </span>
 

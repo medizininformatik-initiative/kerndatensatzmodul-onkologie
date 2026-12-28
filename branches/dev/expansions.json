@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "a1857434-679b-4d67-ade9-776bd58bb8a9",
+  "id" : "3a6e71a3-c82b-46d8-9da2-5cdca366e9b8",
   "meta" : {
-    "lastUpdated" : "2026-12-28T16:37:23.940+00:00"
+    "lastUpdated" : "2026-12-28T18:20:07.221+00:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -852,7 +852,7 @@
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td>Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;, &quot;display&quot;: &quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;display value=&quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td>Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td>Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;, &quot;display&quot;: &quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;display value=&quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td>Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;, &quot;display&quot;: &quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;display value=&quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td>Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;, &quot;display&quot;: &quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;display value=&quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td>Unbekannt</td><td/><td><span title=\"EQUIVALENT\">~</span>261665006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;, &quot;display&quot;: &quot;Unbekannt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;display value=&quot;Unbekannt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td>Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;, &quot;display&quot;: &quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;display value=&quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td>Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td>Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;, &quot;display&quot;: &quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;display value=&quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td>Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;, &quot;display&quot;: &quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;display value=&quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td>Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;, &quot;display&quot;: &quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;display value=&quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td>Unbekannt</td><td><span title=\"EQUIVALENT\">~</span>261665006</td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;, &quot;display&quot;: &quot;Unbekannt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;display value=&quot;Unbekannt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
       },
       "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog",
       "version" : "2027.0.0",
@@ -873,8 +873,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:dd31c5d2-7e4a-4410-9368-28b188472030",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:bbc49692-dded-4d30-99f1-e873892c2fd4",
+        "timestamp" : "2026-12-28T18:23:37+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -1141,7 +1141,7 @@
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td>Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;, &quot;display&quot;: &quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;display value=&quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td>Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td>Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;, &quot;display&quot;: &quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;display value=&quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td>Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;, &quot;display&quot;: &quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;display value=&quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td>Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;, &quot;display&quot;: &quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;display value=&quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td>Unbekannt</td><td/><td><span title=\"EQUIVALENT\">~</span>261665006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;, &quot;display&quot;: &quot;Unbekannt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;display value=&quot;Unbekannt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td>Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;, &quot;display&quot;: &quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;display value=&quot;Normale, uneingeschränkte Aktivität wie vor der Erkrankung (90 - 100 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td>Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;Einschränkung bei körperlicher Anstrengung, aber gehfähig; leichte körperliche Arbeit bzw. Arbeit im Sitzen (z. B. leichte Hausarbeit oder Büroarbeit) möglich (70 - 80 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td>Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;, &quot;display&quot;: &quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;display value=&quot;Gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig; kann mehr als 50 % der Wachzeit aufstehen (50 - 60 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td>Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;, &quot;display&quot;: &quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;display value=&quot;Nur begrenzte Selbstversorgung möglich; ist 50 % oder mehr der Wachzeit an Bett oder Stuhl gebunden (30  40 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td>Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)</td><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;, &quot;display&quot;: &quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;display value=&quot;Völlig pflegebedürftig, keinerlei Selbstversorgung möglich; völlig an Bett oder Stuhl gebunden (10 - 20 % nach Karnofsky)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td>Unbekannt</td><td><span title=\"EQUIVALENT\">~</span>261665006</td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;, &quot;display&quot;: &quot;Unbekannt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;display value=&quot;Unbekannt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
       },
       "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog",
       "version" : "2027.0.0",
@@ -1162,8 +1162,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:dd31c5d2-7e4a-4410-9368-28b188472030",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:bbc49692-dded-4d30-99f1-e873892c2fd4",
+        "timestamp" : "2026-12-28T18:23:37+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -1430,7 +1430,7 @@
       },
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td/><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td/><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td/><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td/><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td/><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td/><td/><td><span title=\"EQUIVALENT\">~</span>261665006</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html\">codesystem MII CS Onkologie Allgemeiner Leistungszustand ECOG v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 6 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b><a href=\"https://browser.ihtsdotools.org/\">MII CM Onkologie Allgemeiner Leistungszustand SNOMED Mapping</a></b></td><td><b><a href=\"ValueSet-mii-vs-onko-allgemeiner-leistungszustand-ecog-loinc.html\">MII CM Onkologie Allgemeiner Leistungszustand ECOG zu LOINC</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-0\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-0\">0</a></td><td/><td><span title=\"EQUIVALENT\">~</span>425389002</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9622-7/\">LA9622-7</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;0&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;0&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-1\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-1\">1</a></td><td/><td><span title=\"EQUIVALENT\">~</span>422512005</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9623-5/\">LA9623-5</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-2\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-2\">2</a></td><td/><td><span title=\"EQUIVALENT\">~</span>422894000</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9624-3/\">LA9624-3</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-3\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-3\">3</a></td><td/><td><span title=\"EQUIVALENT\">~</span>423053003</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9625-0/\">LA9625-0</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;3&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;3&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-4\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-4\">4</a></td><td/><td><span title=\"EQUIVALENT\">~</span>423237006</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://loinc.org/LA9626-8/\">LA9626-8</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;4&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;4&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog-U\"> </a><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-onko-allgemeiner-leistungszustand-ecog.html#mii-cs-onko-allgemeiner-leistungszustand-ecog-U\">U</a></td><td/><td><span title=\"EQUIVALENT\">~</span>261665006</td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;U&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;U&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
       },
       "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-ecog",
       "version" : "2027.0.0",
@@ -1451,8 +1451,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c974ce7e-48fc-4775-8743-8445cc57a505",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:622a106a-9ab1-475e-9fcf-67dcc12acc9d",
+        "timestamp" : "2026-12-28T18:23:37+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -2625,8 +2625,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:63a901a5-6b2a-45bb-84fd-58c75cd1d71d",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:73fc281e-cc55-47d0-9984-f47b6f80e66e",
+        "timestamp" : "2026-12-28T18:23:37+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -2939,8 +2939,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:63a901a5-6b2a-45bb-84fd-58c75cd1d71d",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:73fc281e-cc55-47d0-9984-f47b6f80e66e",
+        "timestamp" : "2026-12-28T18:23:37+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -3253,8 +3253,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d78ef169-29e4-49ef-bf2a-1bfbbb7c019d",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:4936449b-634c-48a6-8dab-e51e1bba9992",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -4372,8 +4372,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:063e266b-0be8-4b13-b280-a71c99d65eda",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:602f17f5-1062-439d-80a8-f44c323a7801",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -4666,8 +4666,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:063e266b-0be8-4b13-b280-a71c99d65eda",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:602f17f5-1062-439d-80a8-f44c323a7801",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -4960,8 +4960,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:00b502aa-5cb7-40fd-9f2e-c4d5ddfb0b4d",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:aefdd92e-dbcd-4bfd-a1b3-198903368682",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -5247,8 +5247,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ed9aad29-ff5d-4d4f-b9ea-fcc3e8bd6c7f",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:d908cfb3-b3bb-4035-b47a-cbd9938a361f",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -5541,8 +5541,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ed9aad29-ff5d-4d4f-b9ea-fcc3e8bd6c7f",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:d908cfb3-b3bb-4035-b47a-cbd9938a361f",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -5835,8 +5835,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:62788e13-fe10-4035-b45e-b3f1df7e49c0",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:064c5986-0324-4802-85f7-785900957954",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -6122,8 +6122,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:cb5fb34b-0c9d-4253-9a89-53e0a6fc0cba",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:be26c28b-e959-4b71-afa5-a64f85e008cd",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -6441,8 +6441,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:cb5fb34b-0c9d-4253-9a89-53e0a6fc0cba",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:be26c28b-e959-4b71-afa5-a64f85e008cd",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -6760,8 +6760,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:3371e729-e752-417f-b461-b0cbb563d4a1",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:de267aa4-ee31-4f78-91da-6cf5cc5c1d12",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -7067,8 +7067,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d9b1872b-1a1a-4c8b-9fd0-e30143607179",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:e587447d-9c03-43bd-b471-66340521f605",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -7356,8 +7356,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d9b1872b-1a1a-4c8b-9fd0-e30143607179",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:e587447d-9c03-43bd-b471-66340521f605",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -7645,8 +7645,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6e3122c8-e912-4dc8-afe1-2ded3617f7a8",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:dba6ac0d-c2d4-4409-be41-b46e94957a8d",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -7928,8 +7928,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:021ca350-c2ed-4a6f-ad55-1779d6117fc0",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:26db49f1-2726-4421-9a9a-b0c1808ec12c",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -8222,8 +8222,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:021ca350-c2ed-4a6f-ad55-1779d6117fc0",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:26db49f1-2726-4421-9a9a-b0c1808ec12c",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -8516,8 +8516,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:31b9b633-a40e-4b1c-9f02-37de496ae27c",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:0f54288c-d2e0-4dea-b732-0562c97afffa",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -8803,8 +8803,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b18d012d-3a51-4a6e-831e-cdd33cee80ab",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:9d49ddbb-202e-466a-83bd-f89be855b45a",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -9127,8 +9127,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b18d012d-3a51-4a6e-831e-cdd33cee80ab",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:9d49ddbb-202e-466a-83bd-f89be855b45a",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -9451,8 +9451,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:0abccef4-f4e3-4566-b32b-b94b1c779bf6",
-        "timestamp" : "2026-12-28T16:40:50+00:00",
+        "identifier" : "urn:uuid:e52aa846-d8d8-44e1-8f61-d339f90fdfce",
+        "timestamp" : "2026-12-28T18:23:38+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -106119,8 +106119,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ce379278-110f-45e3-a6f6-c889f9204b84",
-        "timestamp" : "2026-12-28T16:40:52+00:00",
+        "identifier" : "urn:uuid:ba2562f8-a08f-4d12-8391-725c081bba20",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -106413,8 +106413,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ce379278-110f-45e3-a6f6-c889f9204b84",
-        "timestamp" : "2026-12-28T16:40:52+00:00",
+        "identifier" : "urn:uuid:ba2562f8-a08f-4d12-8391-725c081bba20",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -106707,8 +106707,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d3f1ddef-8e69-4ec9-a8f1-ea1307b0768c",
-        "timestamp" : "2026-12-28T16:40:52+00:00",
+        "identifier" : "urn:uuid:cd263653-c4f9-45fb-8a26-2626b3156b52",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -125636,8 +125636,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c763a5e4-77ee-40c3-8110-01441d147b8a",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:7b05cfff-8dbe-4408-b45b-398f5487287c",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -125915,8 +125915,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c763a5e4-77ee-40c3-8110-01441d147b8a",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:7b05cfff-8dbe-4408-b45b-398f5487287c",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -126194,8 +126194,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:9f3e8d11-c969-4de2-bc89-e8e53a81cc10",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:9f88f559-9074-4fd2-8d95-77d192d20306",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -126469,8 +126469,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:86fb80e2-2cb1-4351-9cc1-50499896b3f7",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:a5373b64-16a6-450f-86d8-dae4ed723af3",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -126743,8 +126743,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:86fb80e2-2cb1-4351-9cc1-50499896b3f7",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:a5373b64-16a6-450f-86d8-dae4ed723af3",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -127017,8 +127017,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:098dceb5-8e39-46d2-bf64-ee7b7c5ad19c",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:0bbc1e56-c09f-45a6-8eec-8205f363813c",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -127288,8 +127288,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:62117514-d134-4e18-9ff0-179dbe5abaf4",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:62fe6477-733d-495a-92cf-64ba94167f90",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -127572,8 +127572,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:62117514-d134-4e18-9ff0-179dbe5abaf4",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:62fe6477-733d-495a-92cf-64ba94167f90",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -127856,8 +127856,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:7dff4c86-26b4-4e2f-a44c-111f7a2fc8ca",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:3e21c1b5-6862-4e0f-bc32-2b1a314a31fe",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -128924,8 +128924,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2f9673aa-7091-4a86-8dd5-8c29d6472176",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:79f6c49e-a3e0-4b61-afa4-812fa0900784",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -129198,8 +129198,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2f9673aa-7091-4a86-8dd5-8c29d6472176",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:79f6c49e-a3e0-4b61-afa4-812fa0900784",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -129472,8 +129472,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ec54cb97-a757-4ab4-827f-061796bda72b",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:026f5c0c-2eb2-4442-85ce-866f249af545",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -131315,8 +131315,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e9e8afce-ecdc-414c-a1aa-cd8b993d6cd7",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:d25c9acb-f360-494e-aa00-385e55d36b5c",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -131599,8 +131599,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e9e8afce-ecdc-414c-a1aa-cd8b993d6cd7",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:d25c9acb-f360-494e-aa00-385e55d36b5c",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -131883,8 +131883,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2e2cf096-da91-4432-a4d1-0c6c193828c8",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:c2f78742-43f8-46d0-b4fc-8bc97960e3fa",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -132162,8 +132162,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:02edf262-2adc-4701-81d6-311725c3bfd8",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:89aab4ce-4721-4206-959c-3bf3739291b9",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -132436,8 +132436,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:02edf262-2adc-4701-81d6-311725c3bfd8",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:89aab4ce-4721-4206-959c-3bf3739291b9",
+        "timestamp" : "2026-12-28T18:23:40+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -132710,8 +132710,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:691dec57-c0e2-4df5-accf-3942fb8e8611",
-        "timestamp" : "2026-12-28T16:40:53+00:00",
+        "identifier" : "urn:uuid:8c387d56-c3e0-439e-a561-0f736996034d",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -144339,8 +144339,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4429c16a-7b06-4c13-ad88-77416cd54d81",
-        "timestamp" : "2026-12-28T16:40:54+00:00",
+        "identifier" : "urn:uuid:59548c6c-52ad-41ac-93f8-177477366002",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -144613,8 +144613,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4429c16a-7b06-4c13-ad88-77416cd54d81",
-        "timestamp" : "2026-12-28T16:40:54+00:00",
+        "identifier" : "urn:uuid:59548c6c-52ad-41ac-93f8-177477366002",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -144887,8 +144887,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:31ffd62d-70eb-4309-ac21-87d533a2b5b0",
-        "timestamp" : "2026-12-28T16:40:54+00:00",
+        "identifier" : "urn:uuid:2513dfa5-c4d1-4264-91f5-2411a6e3e890",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -148793,8 +148793,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:99f092c1-2a81-4b20-9934-74382335791a",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:5a2e83ee-e3da-4350-8c66-b782c52d580e",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -149066,8 +149066,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:99f092c1-2a81-4b20-9934-74382335791a",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:5a2e83ee-e3da-4350-8c66-b782c52d580e",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -149339,8 +149339,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e7a7bbca-7940-47e1-8997-67901bfe6bb4",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:b160f5be-5b8e-4389-96e8-ca211f41fb79",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -149609,8 +149609,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:1a8a916f-04da-4399-95d7-9e1082513321",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:0e76cb3d-aa5d-47a7-bef8-0b293555158a",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 790,
         "offset" : 0,
         "parameter" : [{
@@ -153031,8 +153031,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:1a8a916f-04da-4399-95d7-9e1082513321",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:0e76cb3d-aa5d-47a7-bef8-0b293555158a",
+        "timestamp" : "2026-12-28T18:23:41+00:00",
         "total" : 790,
         "offset" : 0,
         "parameter" : [{
@@ -156453,8 +156453,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:308e3680-4aed-47cd-873d-a5bb60b01416",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:9050f988-2607-46a8-98bd-26678ecd3e76",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 790,
         "offset" : 0,
         "parameter" : [{
@@ -159875,8 +159875,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:62da892f-8987-49db-80bd-4250cecfa895",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:6156d926-62de-4734-86c8-f7dc292df752",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -160168,8 +160168,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:62da892f-8987-49db-80bd-4250cecfa895",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:6156d926-62de-4734-86c8-f7dc292df752",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -160461,8 +160461,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4d6d3485-69ab-4378-aeb1-736eab0a788d",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:71d7a1f6-6f71-48dd-bdf7-0a88f0833672",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -160748,8 +160748,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d46ceff5-747e-405e-b674-fb18857df736",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:01a02817-407a-46ad-8e7e-038d7270a359",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -161027,8 +161027,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d46ceff5-747e-405e-b674-fb18857df736",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:01a02817-407a-46ad-8e7e-038d7270a359",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -161306,8 +161306,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:0a174d20-177e-402a-930f-8a270ffdca19",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:e24af6ce-4a29-4837-b20d-415d163ac8cc",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -161581,8 +161581,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f3ec035c-a871-4211-94bb-780ef37096f8",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:bfe0dc58-cc4b-4d87-b844-f9c979fd8442",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -161870,8 +161870,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f3ec035c-a871-4211-94bb-780ef37096f8",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:bfe0dc58-cc4b-4d87-b844-f9c979fd8442",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -162159,8 +162159,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e6f4be66-03eb-4de2-9a85-9a663da12b42",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:cd7d0011-0f36-43ff-b2f9-e1f7fede4d10",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -162442,8 +162442,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c2994201-c32e-480a-bee5-04de7e0ebd55",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:3a621e7b-7798-4b6c-aac2-6b5e7896d9b0",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 79,
         "offset" : 0,
         "parameter" : [{
@@ -163096,8 +163096,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c2994201-c32e-480a-bee5-04de7e0ebd55",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:3a621e7b-7798-4b6c-aac2-6b5e7896d9b0",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 79,
         "offset" : 0,
         "parameter" : [{
@@ -163750,8 +163750,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6973e3c9-d822-46d8-b87a-15e992d7f284",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:517cd451-72a0-4dda-ab9f-c633a0759411",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 79,
         "offset" : 0,
         "parameter" : [{
@@ -164325,8 +164325,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a5d8e705-0dff-44cd-baac-e1cfc39c2eda",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:cedafb4b-98e4-4081-90ea-37d5c0879595",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -164599,8 +164599,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a5d8e705-0dff-44cd-baac-e1cfc39c2eda",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:cedafb4b-98e4-4081-90ea-37d5c0879595",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -164873,8 +164873,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4763966b-0af3-44a8-ae23-1397a6f5b17c",
-        "timestamp" : "2026-12-28T16:40:55+00:00",
+        "identifier" : "urn:uuid:8546c745-5e7a-41f9-aac8-167ef54d960b",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -173553,8 +173553,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:293d7558-3b99-4d6b-9539-22c0f9bccfb8",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:12ce234b-6d3f-4df0-8f8f-726e6ed27f21",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -173872,8 +173872,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:293d7558-3b99-4d6b-9539-22c0f9bccfb8",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:12ce234b-6d3f-4df0-8f8f-726e6ed27f21",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -174191,8 +174191,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c4a64855-844d-4597-8b70-54d1c6207625",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:a39cee91-8dfe-4f6a-8cd7-95115cd8f2e5",
+        "timestamp" : "2026-12-28T18:23:42+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -183003,8 +183003,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:674774f9-347e-4e80-8b0d-4d55e79d031d",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:41caf716-1f11-4648-a590-b6483253265b",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -183277,8 +183277,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:674774f9-347e-4e80-8b0d-4d55e79d031d",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:41caf716-1f11-4648-a590-b6483253265b",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -183551,8 +183551,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:9a477d05-cbbc-4ffb-bd9b-baef33bdc254",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:20412b88-7213-4c0c-b628-e9b07a4f1409",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -184623,8 +184623,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:617c9221-68f1-41a1-bc08-0ebe391ca527",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:5a29e4fa-e391-4fac-86e3-4a5365f715c2",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -184912,8 +184912,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:617c9221-68f1-41a1-bc08-0ebe391ca527",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:5a29e4fa-e391-4fac-86e3-4a5365f715c2",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -185201,8 +185201,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e5a43d8c-9f0c-4803-af5d-fe15c8da60c5",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:82a80fe2-bb44-4d06-815b-20d7b60af83b",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -185484,8 +185484,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:436c40d6-8bc2-400f-81b8-f63d68521721",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:8b2b4119-6a62-4d70-8511-2bf551746577",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -185878,8 +185878,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:436c40d6-8bc2-400f-81b8-f63d68521721",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:8b2b4119-6a62-4d70-8511-2bf551746577",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -186272,8 +186272,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ca630eba-c35a-4dc2-9299-5245d6278ffd",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:25facea2-03c0-464b-9f80-ce74ce1522af",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -186639,8 +186639,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:04d16709-0fff-488f-9660-b7a08fe1143e",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:e205441b-c740-423f-8992-1b07ea803cd8",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -186923,8 +186923,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:04d16709-0fff-488f-9660-b7a08fe1143e",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:e205441b-c740-423f-8992-1b07ea803cd8",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -187207,8 +187207,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:53219571-e21b-4564-bc9c-e92c48d12e24",
-        "timestamp" : "2026-12-28T16:40:56+00:00",
+        "identifier" : "urn:uuid:9eec9859-c6c0-4461-91a8-9e440517b7f6",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -187486,8 +187486,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:092dba9a-01ec-48b2-a2a0-0f50caae40c0",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:8fa1d3ec-8d32-45a3-b3dc-16b9eade7262",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -187785,8 +187785,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:092dba9a-01ec-48b2-a2a0-0f50caae40c0",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:8fa1d3ec-8d32-45a3-b3dc-16b9eade7262",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -188084,8 +188084,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c582c825-5136-4d0b-aae1-76b26599206c",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:43c175b7-abb8-4d6e-b45c-9dddd28d57c4",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -188375,8 +188375,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:13f5d8f4-c617-4bb5-990f-6dfaae1ef4bc",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:bf4d7d6d-5693-4be1-83bc-bf7ea68ff991",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -188659,8 +188659,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:13f5d8f4-c617-4bb5-990f-6dfaae1ef4bc",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:bf4d7d6d-5693-4be1-83bc-bf7ea68ff991",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -188943,8 +188943,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ededcaad-8177-4665-8530-b71517a90e3e",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:afa4a729-a6dd-4fc1-93b7-87203252f178",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -189222,8 +189222,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:0bc4bae0-7a5c-42b6-bf2f-af875ab68b8b",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:7d2c4c58-b7d3-4d82-a328-bb6bf7b0733d",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -189511,8 +189511,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:0bc4bae0-7a5c-42b6-bf2f-af875ab68b8b",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:7d2c4c58-b7d3-4d82-a328-bb6bf7b0733d",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -189800,8 +189800,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6ea69cb6-5362-4a67-842e-73c757d74f0f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:b8ee9525-d3c7-4736-9e5d-55e4e8e165fb",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -190083,8 +190083,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:922b8aa6-725d-4e38-94a0-1f90a80a3701",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:33dcd730-f882-4853-8f88-8ec376589d79",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 18,
         "offset" : 0,
         "parameter" : [{
@@ -190432,8 +190432,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:922b8aa6-725d-4e38-94a0-1f90a80a3701",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:33dcd730-f882-4853-8f88-8ec376589d79",
+        "timestamp" : "2026-12-28T18:23:43+00:00",
         "total" : 18,
         "offset" : 0,
         "parameter" : [{
@@ -190781,8 +190781,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d1d8bd20-6b15-4556-9962-2b46bfd04faf",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:671ae5b0-15aa-4bca-9e0a-c9c7e4bac382",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 18,
         "offset" : 0,
         "parameter" : [{
@@ -191112,8 +191112,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c9f834d1-2400-4de0-8f05-f39581eea39f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:3f6d6db3-548f-41d5-8a67-4cba7f0a191a",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 248,
         "offset" : 0,
         "parameter" : [{
@@ -192635,8 +192635,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c9f834d1-2400-4de0-8f05-f39581eea39f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:3f6d6db3-548f-41d5-8a67-4cba7f0a191a",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 248,
         "offset" : 0,
         "parameter" : [{
@@ -194158,8 +194158,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:66cfccf9-3535-4b8e-8e0f-79b688f015c3",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:01d198b6-e05a-4577-b4c3-d2b7c21ac35d",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 248,
         "offset" : 0,
         "parameter" : [{
@@ -195433,8 +195433,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:977a6c45-71af-4a47-a888-56a5a43faa2f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:ea701b81-3fb6-44d6-b68d-53a18a955f7a",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -195707,8 +195707,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:977a6c45-71af-4a47-a888-56a5a43faa2f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:ea701b81-3fb6-44d6-b68d-53a18a955f7a",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -195981,8 +195981,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:553f5c8e-110e-4db2-a567-2f22d7b90ac6",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:3ad1c8f0-ef65-47d0-9eb2-94552a5435a5",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -196252,8 +196252,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:742daf4a-1d35-4b5d-8c94-8f5861aa80e7",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:1f5ccf21-7177-4b5e-b1e7-7fa225c36391",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -196576,8 +196576,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:742daf4a-1d35-4b5d-8c94-8f5861aa80e7",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:1f5ccf21-7177-4b5e-b1e7-7fa225c36391",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -196900,8 +196900,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:904de6fd-ba21-436b-89d2-3e13b971bdcf",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:350e9144-9110-4cd0-b08f-f30f38de9775",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 13,
         "offset" : 0,
         "parameter" : [{
@@ -197211,8 +197211,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4b913687-d4f6-4965-a691-a7d46b575c64",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:a3ea6567-b08c-44de-9c16-221e1a8a3de8",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -197515,8 +197515,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:4b913687-d4f6-4965-a691-a7d46b575c64",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:a3ea6567-b08c-44de-9c16-221e1a8a3de8",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -197819,8 +197819,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:162be7dd-6086-463f-9756-4cd25ce3925b",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:a84edc57-356b-44bb-9f0d-9624d8cc9dd4",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -198114,8 +198114,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:36224471-3bee-43f2-a0f4-6ae239b8d8da",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:e6c8097c-6ecd-4f47-a33a-8e02c82740a9",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -198393,8 +198393,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:36224471-3bee-43f2-a0f4-6ae239b8d8da",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:e6c8097c-6ecd-4f47-a33a-8e02c82740a9",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -198672,8 +198672,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:621dac01-1283-429b-826d-b9651e753c6f",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:e3aa2d34-f53a-4bd0-872f-0eebbc596a64",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -198947,8 +198947,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b44f0007-5988-4af5-9773-4b9559e2d4be",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:1c7de8ea-2c5f-4e00-b476-06dc506da288",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 164,
         "offset" : 0,
         "parameter" : [{
@@ -200026,8 +200026,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b44f0007-5988-4af5-9773-4b9559e2d4be",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:1c7de8ea-2c5f-4e00-b476-06dc506da288",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 164,
         "offset" : 0,
         "parameter" : [{
@@ -201105,8 +201105,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:7862e8d9-dd8c-4b52-aac1-31c1b018a66d",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:91ab2537-08cc-41df-940a-5d9b2b8ed3f3",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 164,
         "offset" : 0,
         "parameter" : [{
@@ -202020,8 +202020,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ded0fe60-2d46-4855-a55a-8c0e3a7b64d9",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:16572c1f-d321-46c8-a672-b4ba014ac784",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -202304,8 +202304,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ded0fe60-2d46-4855-a55a-8c0e3a7b64d9",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:16572c1f-d321-46c8-a672-b4ba014ac784",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -202588,8 +202588,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f08d19ae-38a1-43c7-b323-221f129f3885",
-        "timestamp" : "2026-12-28T16:40:57+00:00",
+        "identifier" : "urn:uuid:b40b0c27-ec54-4ab1-9837-c97fd5904e18",
+        "timestamp" : "2026-12-28T18:23:44+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -262975,8 +262975,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:aeb17128-a189-4f9b-9a54-f6c6bd1efe05",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:dd3f2dd5-169d-47d4-bde4-0ec067b04b61",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 545,
         "offset" : 0,
         "parameter" : [{
@@ -266063,8 +266063,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:aeb17128-a189-4f9b-9a54-f6c6bd1efe05",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:dd3f2dd5-169d-47d4-bde4-0ec067b04b61",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 545,
         "offset" : 0,
         "parameter" : [{
@@ -269151,8 +269151,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:754f8ff8-7da3-44b3-984e-f63c7e406269",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:d49ad90a-32ed-4ea8-a7ae-b5c53d4746f0",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 545,
         "offset" : 0,
         "parameter" : [{
@@ -271694,8 +271694,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b6b3ef58-2cf8-4b7c-b9da-a37278508577",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:fa1030ac-22a4-4b14-b982-1b37b8a71298",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -272003,8 +272003,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b6b3ef58-2cf8-4b7c-b9da-a37278508577",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:fa1030ac-22a4-4b14-b982-1b37b8a71298",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -272312,8 +272312,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:af22635f-9d06-4d28-8aaf-40051ae660c7",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:eb035571-e24f-4fa4-b758-cb795be14440",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -272611,8 +272611,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:3aa1589b-d3e1-4aaf-8a7f-d8e2bcd3aac3",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:e5e28a83-86ea-4964-97b3-16591cd421a6",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -272900,8 +272900,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:3aa1589b-d3e1-4aaf-8a7f-d8e2bcd3aac3",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:e5e28a83-86ea-4964-97b3-16591cd421a6",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -273189,8 +273189,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:9e574139-b6c6-4311-a4ae-0f8cfe12eb00",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:c3050c22-bea9-496b-bcae-ac463cb34227",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -273472,8 +273472,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:02a1ec5b-7388-4ec9-a08c-1ee6b42b08c9",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:371a9d84-d2a4-45da-8aaa-545d6a99b0d8",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -273811,8 +273811,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:02a1ec5b-7388-4ec9-a08c-1ee6b42b08c9",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:371a9d84-d2a4-45da-8aaa-545d6a99b0d8",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -274150,8 +274150,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:272255b6-3bd3-40d7-86e5-092d6502d82b",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:b9aaf4e7-d378-481a-9ea5-40d6a11dbe20",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -274473,8 +274473,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f8a021b7-f61e-4ae9-a325-1d7e287c8853",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:ab156595-5068-40bd-ab9a-1b4a6b95ad1b",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -274747,8 +274747,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f8a021b7-f61e-4ae9-a325-1d7e287c8853",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:ab156595-5068-40bd-ab9a-1b4a6b95ad1b",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -275021,8 +275021,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:cf296395-e64d-4d90-8854-434d3b50baf1",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:9fff20ec-06fa-43a0-b266-3122cd1658f1",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -275292,8 +275292,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6af7654e-0e11-42fb-a122-23b03d11a4ef",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:d3b20e05-47eb-4e2b-9845-12ed1394fc7a",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -275631,8 +275631,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6af7654e-0e11-42fb-a122-23b03d11a4ef",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:d3b20e05-47eb-4e2b-9845-12ed1394fc7a",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -275970,8 +275970,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:baeb2412-09c4-491a-9ed5-be0a34b54aff",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:75b8c526-ce84-4f1b-a1e5-995be5d1f9e0",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 16,
         "offset" : 0,
         "parameter" : [{
@@ -276293,8 +276293,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:fe374460-66f4-4eb8-a0b0-282754b5c56d",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:7a07810d-64ed-46aa-b783-b2b9bd8545c8",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -276572,8 +276572,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:fe374460-66f4-4eb8-a0b0-282754b5c56d",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:7a07810d-64ed-46aa-b783-b2b9bd8545c8",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -276851,8 +276851,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ced09094-910d-46e3-bcee-fe6e561ed13e",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:05849c01-1ebb-4177-b03b-b79507dc4a25",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -277126,8 +277126,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a6063087-0b66-4e1f-81bb-c9b3d5c46cf8",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:9035b2fa-f8ca-4fc9-80df-657bb93e021e",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -277400,8 +277400,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a6063087-0b66-4e1f-81bb-c9b3d5c46cf8",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:9035b2fa-f8ca-4fc9-80df-657bb93e021e",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -277674,8 +277674,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b608cc63-6bed-4cff-bad4-c24d09533cd2",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:9ed64518-85e1-412d-b3b1-645d70192d75",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -277945,8 +277945,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b22aa8df-d140-4421-8fc2-2f10c20571c4",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:7b17fcff-1e51-4d0a-89ea-7863e011cc90",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -278224,8 +278224,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:b22aa8df-d140-4421-8fc2-2f10c20571c4",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:7b17fcff-1e51-4d0a-89ea-7863e011cc90",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -278503,8 +278503,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:511e27fd-451f-473f-9518-8f46e51a1e8e",
-        "timestamp" : "2026-12-28T16:40:59+00:00",
+        "identifier" : "urn:uuid:f76a753f-f427-4418-a02a-208bf3563413",
+        "timestamp" : "2026-12-28T18:23:46+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -279567,8 +279567,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:820895be-a658-42c0-88e6-7f564eacfbaa",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:20202fd7-82ad-463b-8a22-ff5e03469c70",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -279841,8 +279841,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:820895be-a658-42c0-88e6-7f564eacfbaa",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:20202fd7-82ad-463b-8a22-ff5e03469c70",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -280115,8 +280115,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ba1c00ae-61d8-450f-9852-7a2eab6b9b60",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:d58cbb92-6679-4f1f-ade2-0947bf2b5833",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -282165,8 +282165,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:fe43439a-f2bb-4ea8-a49a-3828d052913d",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:6201287a-4404-4163-bd8b-1d75a89e11ee",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -282469,8 +282469,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:fe43439a-f2bb-4ea8-a49a-3828d052913d",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:6201287a-4404-4163-bd8b-1d75a89e11ee",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -282773,8 +282773,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:d167faf5-c0f9-4f6f-8ea2-6c0f6c4cadf1",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:ca2d2217-8ef0-4a37-b6cb-0371cb25d11f",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -283842,8 +283842,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2c7c7419-c034-4c46-b0a3-a37c85b89912",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:4e00ce7b-7b1e-42e3-a13f-8e19eacbd984",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -284151,8 +284151,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2c7c7419-c034-4c46-b0a3-a37c85b89912",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:4e00ce7b-7b1e-42e3-a13f-8e19eacbd984",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -284460,8 +284460,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:8c7fd545-ff86-448b-b7c4-44dfa29a1e79",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:0835abb5-7b1a-4778-bec8-d0f07b26107b",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -287558,8 +287558,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ec7a4558-8b8f-449e-b532-549f81f48935",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:8cea1cbe-b6bb-4e99-b942-73162d37ac25",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 15,
         "offset" : 0,
         "parameter" : [{
@@ -287892,8 +287892,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:ec7a4558-8b8f-449e-b532-549f81f48935",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:8cea1cbe-b6bb-4e99-b942-73162d37ac25",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 15,
         "offset" : 0,
         "parameter" : [{
@@ -288226,8 +288226,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:28bb7199-ca32-4c7d-a26b-2a6960e47759",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:2b365e5a-d51e-40a5-9df2-031398b99074",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 15,
         "offset" : 0,
         "parameter" : [{
@@ -289319,8 +289319,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e944e58e-467c-4b99-895e-43812528767a",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:9c736020-12ed-4360-9852-fd1028e6e669",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -289593,8 +289593,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:e944e58e-467c-4b99-895e-43812528767a",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:9c736020-12ed-4360-9852-fd1028e6e669",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -289867,8 +289867,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:c122a39d-69c7-4474-96f7-8c2a69ef1137",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:8ce87fe4-46a8-43f0-8b04-24c444f21eba",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -290138,8 +290138,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:9053a907-52e9-4ae2-96d2-165f4587f3cf",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:a9432d78-edcd-4b38-8b27-d46aac7a677a",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -290422,8 +290422,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:9053a907-52e9-4ae2-96d2-165f4587f3cf",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:a9432d78-edcd-4b38-8b27-d46aac7a677a",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -290706,8 +290706,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:7b8a4db8-6feb-428d-9ea8-9ba9362c1ebf",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:cafcb8c4-a1dd-4e1f-8fe3-bbfa81997ae7",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -290985,8 +290985,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:8c12a4d9-2f5d-4d78-8c00-fce890ac61e7",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:7613dae5-d32f-415a-91d4-f01b04e7de24",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -291249,8 +291249,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:8c12a4d9-2f5d-4d78-8c00-fce890ac61e7",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:7613dae5-d32f-415a-91d4-f01b04e7de24",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -291513,8 +291513,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:5ec3d3c9-4fc2-45f5-baf4-58e21931e04b",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:6e5e81fc-30b3-4797-a22a-c4d201237834",
+        "timestamp" : "2026-12-28T18:23:47+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -296195,8 +296195,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:faee617d-5f10-4ccf-ab59-4349aae33f2c",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:f6962923-2fd4-49dd-9c26-9ac047f27b7e",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -296669,8 +296669,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:faee617d-5f10-4ccf-ab59-4349aae33f2c",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:f6962923-2fd4-49dd-9c26-9ac047f27b7e",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -297143,8 +297143,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:405fadea-df01-4790-971e-13286b2fad04",
-        "timestamp" : "2026-12-28T16:41:00+00:00",
+        "identifier" : "urn:uuid:4924c748-f8b7-41f2-aece-5daa38f1cd14",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -298348,8 +298348,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6e615cde-1275-427a-b293-26a4898af866",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:b40defc6-8ce9-4e16-bf3d-8489f9a1f991",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 35,
         "offset" : 0,
         "parameter" : [{
@@ -298782,8 +298782,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6e615cde-1275-427a-b293-26a4898af866",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:b40defc6-8ce9-4e16-bf3d-8489f9a1f991",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 35,
         "offset" : 0,
         "parameter" : [{
@@ -299216,8 +299216,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:60e8ec6d-7e46-455a-af8d-e8a97945f222",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:40b441b3-7fe4-428a-aaed-581c3f0a70d0",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 35,
         "offset" : 0,
         "parameter" : [{
@@ -299615,8 +299615,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a333884c-0135-4173-89de-50ec5600a782",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:77100f0d-be6d-4f2f-8a0b-1bbc64e9e845",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 139,
         "offset" : 0,
         "parameter" : [{
@@ -300569,8 +300569,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:a333884c-0135-4173-89de-50ec5600a782",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:77100f0d-be6d-4f2f-8a0b-1bbc64e9e845",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 139,
         "offset" : 0,
         "parameter" : [{
@@ -301523,8 +301523,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:560b0d8f-14f5-4c48-95a9-802234a69ae9",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:b46df3d8-54a0-4b42-9703-0ab2ac456f95",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 139,
         "offset" : 0,
         "parameter" : [{
@@ -302338,8 +302338,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:3285752b-5351-4a83-babc-1f654f030913",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:0297f13a-44ea-4632-bc19-81cf0e916f65",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -302617,8 +302617,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:3285752b-5351-4a83-babc-1f654f030913",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:0297f13a-44ea-4632-bc19-81cf0e916f65",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -302896,8 +302896,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:96b6ab04-0a96-4638-bb64-930ae0ada61b",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:8d58cbc1-12bf-430f-9471-028d707d565b",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -303171,8 +303171,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6eb17580-ccbf-45fb-9f45-1749e9796577",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:0f1d3846-f117-4d2d-aa45-87de8a718057",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -303475,8 +303475,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6eb17580-ccbf-45fb-9f45-1749e9796577",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:0f1d3846-f117-4d2d-aa45-87de8a718057",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -303779,8 +303779,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:8ca80df0-ecf8-43eb-9ce6-b948de46f08a",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:f46a5f4e-b1fe-4716-9c16-d9884895ec42",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -304074,8 +304074,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:522b2750-b1b2-4d6f-bab3-eec97e655e33",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:7fb206fd-bf90-4b6b-b1cd-a2ce80548930",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -304348,8 +304348,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:522b2750-b1b2-4d6f-bab3-eec97e655e33",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:7fb206fd-bf90-4b6b-b1cd-a2ce80548930",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -304622,8 +304622,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:7c4ec0ae-27b4-438f-a5ce-8b39662eaa51",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:4367d214-e77d-469f-b6b5-eca9eb8052cb",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -306339,8 +306339,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2c01f6dc-4733-4deb-9411-a2ff4a254e2d",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:6800630d-32b0-4144-9ab2-605428baf4a4",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -306638,8 +306638,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2c01f6dc-4733-4deb-9411-a2ff4a254e2d",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:6800630d-32b0-4144-9ab2-605428baf4a4",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -306937,8 +306937,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:695aa446-87ec-4e60-999d-4890f6a481f4",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:76810dfe-21ac-4f83-bed3-f2c65007e9c4",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -307228,8 +307228,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:cbe0fa0d-5d03-46bf-a9f7-52d8a8d9e246",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:c7b032a8-f952-493b-9243-333e94941403",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -307537,8 +307537,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:cbe0fa0d-5d03-46bf-a9f7-52d8a8d9e246",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:c7b032a8-f952-493b-9243-333e94941403",
+        "timestamp" : "2026-12-28T18:23:48+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -307846,8 +307846,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:7531af8c-e252-4ced-9344-10b78566ad84",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:1989e3f9-2a97-4684-be1d-d3b4b4f9a8e7",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -308145,8 +308145,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6ff7cea9-aa4e-46a0-9bed-6910545a247e",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:3b80b48c-e346-4bfb-97b4-b6049470416b",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -308444,8 +308444,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:6ff7cea9-aa4e-46a0-9bed-6910545a247e",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:3b80b48c-e346-4bfb-97b4-b6049470416b",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -308743,8 +308743,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:8253df20-9912-4129-9a64-75af1f70f3a7",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:d064f000-d4a6-4716-926d-c4cb9a6603df",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -309034,8 +309034,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:574ecf74-aad7-4d60-827f-be85480d0b8a",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:b8d05ecb-ca0c-4f76-858a-3126c8732366",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -309333,8 +309333,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:574ecf74-aad7-4d60-827f-be85480d0b8a",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:b8d05ecb-ca0c-4f76-858a-3126c8732366",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -309632,8 +309632,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:f3c91f9f-4fa2-4a34-ba68-d19ee76fd3bc",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:78794be3-be21-4836-8af6-ca329f5c0288",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -309922,8 +309922,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:078ff4dc-0ffd-40ad-a2a8-1c60961645e7",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:e4e6cc09-a976-4106-8671-c3d2f58a69cc",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 223,
         "offset" : 0,
         "parameter" : [{
@@ -311307,8 +311307,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:078ff4dc-0ffd-40ad-a2a8-1c60961645e7",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:e4e6cc09-a976-4106-8671-c3d2f58a69cc",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 223,
         "offset" : 0,
         "parameter" : [{
@@ -312692,8 +312692,8 @@
         "start" : "2027"
       },
       "expansion" : {
-        "identifier" : "urn:uuid:2fbe95dc-42bf-4d58-9ac4-86587f01f196",
-        "timestamp" : "2026-12-28T16:41:01+00:00",
+        "identifier" : "urn:uuid:d587a258-6ee4-4e54-bc68-bf23f71a40a2",
+        "timestamp" : "2026-12-28T18:23:49+00:00",
         "total" : 223,
         "offset" : 0,
         "parameter" : [{
