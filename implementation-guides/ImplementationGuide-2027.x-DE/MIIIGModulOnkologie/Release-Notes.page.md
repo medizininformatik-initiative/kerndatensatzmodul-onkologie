@@ -6,7 +6,7 @@ topic: ReleaseNotes
 ## {{page-title}}
 Hier sind alle Änderungen aufgelistet. 
 
-## Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)
+## Änderungen v2027.0.0 (veröffentlicht 28.12.2026)
 
 ### ⚠️ Breaking Changes
 

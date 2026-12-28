@@ -5,7 +5,7 @@ All changes to this module are listed here. The complete, detailed release
 history is maintained in the German edition of this page; the current release
 cycle is translated in full below.
 
-### Changes since v2027.0.0-ballot.1 (unreleased)
+### Changes v2027.0.0 (released 2026-12-28)
 
 #### Further Improvements
 - **Dependencies raised to the released meta package**: `kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0 and, in lockstep with what it ships, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0 and `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1. The generated profiles, extensions and terminology resources are unchanged; only the dependency list of the ImplementationGuide resource differs. The other KDS modules this module depends on are still on their ballot packages.

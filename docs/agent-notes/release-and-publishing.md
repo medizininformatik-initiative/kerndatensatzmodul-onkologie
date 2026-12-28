@@ -8,7 +8,7 @@ specific to the Onkologie module and the history of the former development guide
 
 - Releases `YYYY.0.n` (`2025.0.0`, `2026.0.3`), release candidates `YYYY.0.0-rc.X`, ballot versions
   `YYYY.0.0-ballot` / `-ballot.1`, template preview builds label themselves `YYYY.0.0-draft.n`.
-- Current line: `2027.0.0-ballot.1` (ballot candidate of the 2027 line, moved to the HL7 IG Publisher,
+- Current line: `2027.0.0` (release of the 2027 line after the ballot `2027.0.0-ballot.1`, moved to the HL7 IG Publisher,
   nine breaking changes: TNM prefixes as modifierExtension, mandatory oncology flag on the diagnosis,
   Gleason slicing, CTCAE version as its own extension, MedDRA to SNOMED CT mapping for all 790 CTCAE
   terms, Tumormarker profile, CRMI metadata module-wide; see the `description` in `package.json`).
@@ -16,7 +16,7 @@ specific to the Onkologie module and the history of the former development guide
   `-ballot.1` version. Expected during a ballot, must be green on a `release/**` branch.
 - Published history: 2025.0.0 (first official release), 2026.0.0-rc.1 to rc.10, 2026.0.0, 2026.0.1,
   2026.0.2, 2026.0.3; the allowed list in `qc/custom.rules.yaml` `version-filled` mirrors this and
-  must be extended on each bump (it lists `2027.0.0-ballot.rc1`, not the actual `2027.0.0-ballot.1`).
+  must be extended on each bump (latest entries: `2027.0.0-ballot.1`, `2027.0.0`).
 
 ## Where the version lives
 

@@ -1,7 +1,7 @@
 
 Hier sind alle Änderungen aufgelistet. 
 
-## Änderungen seit v2027.0.0-ballot.1 (noch nicht veröffentlicht)
+## Änderungen v2027.0.0 (veröffentlicht 28.12.2026)
 
 ### Weitere Verbesserungen
 - **Abhängigkeiten auf das veröffentlichte Meta-Package gehoben**: `kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0 und, im Gleichschritt mit dessen eigenen Pins, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1. Die generierten Profile, Extensions und Terminologie-Ressourcen sind unverändert; nur die Abhängigkeitsliste der ImplementationGuide-Ressource unterscheidet sich. Die übrigen KDS-Module, von denen dieses Modul abhängt, liegen weiterhin auf ihren Ballot-Packages.
