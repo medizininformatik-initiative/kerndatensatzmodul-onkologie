@@ -71,7 +71,7 @@ build:
   sushi_command: "sushi ."
 
   # IG Publisher command (if used)
-  ig_publisher_command: "./_genonce.sh"
+  ig_publisher_command: "scripts/build-local.sh"
 
   # Firely Bake configuration file
   bake_config: "package.bake.yaml"
@@ -303,7 +303,7 @@ validation:
   # Validation commands
   commands:
     sushi: "sushi ."
-    ig_publisher: "./_genonce.sh"
+    ig_publisher: "scripts/build-local.sh"
     firely_terminal: "fhir validate output/ --version 4.0.1 --tx https://termserv.mii.medizininformatik-initiative.de/fhir"
 
   # Known acceptable error categories

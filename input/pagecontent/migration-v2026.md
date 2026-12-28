@@ -150,7 +150,7 @@ correction.
 professionally admissible profiles: `Verlauf.hasMember` (only the seven
 defined members instead of any Observation),
 `AdverseEvent.suspectEntity.instance` (radiotherapy / systemic therapy /
-medication), `Condition.extension:dueTo.valueReference`,
+medication), `Condition.extension:Ursache.valueReference`,
 `Residualstatus.partOf` (operation), `TNM-synthetisiert.device` (Device) and
 `Tumorkonferenz.activity[extended].reference` (the three therapy
 recommendation profiles).

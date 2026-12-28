@@ -36,7 +36,7 @@ R4_Condition <|---- Fruehere_Tumorerkrankung
 object Ursache_dueTo #EEEEEE {
     + Ziel offen: Condition | Procedure | MedicationStatement | Immunization
 }
-05_Diagnose ..> "0..*" Ursache_dueTo : extension[dueTo] (Ziel offen)
+05_Diagnose ..> "0..*" Ursache_dueTo : extension[Ursache] (Ziel offen)
 
 object Evidenz_Erstdiagnose #EEEEEE {
     + Observation | DiagnosticReport aus der Diagnosemeldung

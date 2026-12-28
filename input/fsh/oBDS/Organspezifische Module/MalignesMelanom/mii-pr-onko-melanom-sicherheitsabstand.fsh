@@ -53,7 +53,7 @@ Description: "This profile describes the minimal safety margin to the primary tu
 Invariant: mii-onko-melanom-sicherheitsabstand-1
 Description: "Entweder muss valueQuantity oder dataAbsentReason vorhanden sein"
 Severity: #error
-Expression: "valueQuantity.exists() or dataAbsentReason.exists()"
+Expression: "value.ofType(Quantity).exists() or dataAbsentReason.exists()"
 
 Mapping: FHIR-oBDS-Melanom-Sicherheitsabstand
 Id: oBDS

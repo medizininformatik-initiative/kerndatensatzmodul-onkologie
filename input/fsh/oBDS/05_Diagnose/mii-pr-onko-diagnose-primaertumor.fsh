@@ -99,7 +99,6 @@ Description: "This profile describes the diagnosis of the primary tumor (or of t
 * extension contains
     MII_EX_Onko_Histology_Morphology_Behavior_ICDO3 named morphology-behavior-icdo3 0..* MS and
     http://hl7.org/fhir/StructureDefinition/condition-occurredFollowing named occurredFollowing 0..* MS and
-    http://hl7.org/fhir/StructureDefinition/condition-dueTo named dueTo 0..* MS and
     MII_EX_Onko_Transformation_Von named transformationVon 0..* MS
 * insert Label (extension[morphology-behavior-icdo3], ICD-O-Morphologie, Morphologie des Primärtumors nach ICD-O-3 nach 6.3 oBDS)
 * insert Translation(extension[morphology-behavior-icdo3] ^short, de-DE, ICD-O-Morphologie)
@@ -123,10 +122,15 @@ Description: "This profile describes the diagnosis of the primary tumor (or of t
 // Sekundärmalignome (t-AML nach Chemotherapie, radiogenes Sarkom nach Radiatio).
 // NICHT Teil des oBDS — über die Registermeldung hinausgehender FHIR-Mehrwert,
 // daher ohne oBDS-Mapping.
-* extension[dueTo] ^short = "Verursacht durch (therapieassoziierte Sekundärmalignome)"
-* extension[dueTo] ^definition = "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite."
-* insert Translation(extension[dueTo] ^short, de-DE, Verursacht durch — therapieassoziierte Sekundärmalignome)
-* extension[dueTo].valueReference only Reference(MII_PR_Onko_Strahlentherapie or MII_PR_Onko_Systemische_Therapie or MII_PR_Onko_Systemische_Therapie_Medikation or MII_PR_Onko_Diagnose_Primaertumor or MII_PR_Onko_Fruehere_Tumorerkrankung)
+// Der Slice kommt seit Basis 2027.0.0 aus dem Elternprofil (Diagnose:
+// extension[Ursache] auf condition-dueTo). Ein eigener zweiter Slice auf
+// dieselbe URL ließ jede Instanz auf beide Slices passen — deshalb wird hier
+// der geerbte Slice eingeschränkt statt ein neuer angelegt.
+* extension[Ursache] MS
+* extension[Ursache] ^short = "Verursacht durch (therapieassoziierte Sekundärmalignome)"
+* extension[Ursache] ^definition = "Verursachung dieser Diagnose durch eine frühere Erkrankung oder Therapie (HL7-Standardextension condition-dueTo) — z. B. therapiebedingte myeloische Neoplasie (9920/3) nach Chemotherapie (Verweis auf MedicationStatement) oder radiogenes Sarkom nach Strahlentherapie (Verweis auf Procedure). Nicht Teil des oBDS; Abgrenzung zu transformationVon (Linien-Kontinuität) siehe IG-Seite."
+* insert Translation(extension[Ursache] ^short, de-DE, Verursacht durch — therapieassoziierte Sekundärmalignome)
+* extension[Ursache].valueReference only Reference(MII_PR_Onko_Strahlentherapie or MII_PR_Onko_Systemische_Therapie or MII_PR_Onko_Systemische_Therapie_Medikation or MII_PR_Onko_Diagnose_Primaertumor or MII_PR_Onko_Fruehere_Tumorerkrankung)
 * extension[transformationVon] ^short = "Transformation aus registriertem Primärtumor"
 * extension[transformationVon] ^definition = "Kennzeichnet diese Diagnose als Transformation aus einem bereits registrierten Primärtumor derselben Tumor-Linie — für Konstellationen, in denen das Krebsregister-Regelwerk eine neue Tumor-Entität führt (z. B. MDS → sekundäre AML, ZNS-Tumor /0 → /3). Die CUP-Auflösung nach der Best-Of-Regel (Manual Kap. 6.2) ist davon abzugrenzen: Dort wird dieselbe Entität aktualisiert (Tumor-ID und Diagnosedatum bleiben erhalten), es entsteht keine zweite Diagnose-Ressource."
 * insert Translation(extension[transformationVon] ^short, de-DE, Transformation aus registriertem Primärtumor)

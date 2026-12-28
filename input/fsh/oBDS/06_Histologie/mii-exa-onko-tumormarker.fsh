@@ -14,7 +14,7 @@ Instance: mii-exa-onko-tumormarker-cea
 InstanceOf: MII_PR_Onko_Tumormarker
 Usage: #example
 Title: "MII EXA Onkologie Tumormarker CEA"
-Description: "CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster <LOINC>_<Meldungs-ID> für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus."
+Description: "CEA-Bestimmung im Rahmen einer onkologischen Erkrankung. Zeigt das Identifier-Muster LOINC-Code_Meldungs-ID für Registerdaten ohne Labor-Auftragsnummer sowie den Diagnosebezug über focus."
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumormarker)
 * identifier[analyseBefundCode].type = http://terminology.hl7.org/CodeSystem/v2-0203#OBI
 * identifier[analyseBefundCode].system = "https://www.medizininformatik-initiative.de/fhir/sid/onko-tumormarker-befunde"

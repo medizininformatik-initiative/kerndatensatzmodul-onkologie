@@ -1,7 +1,7 @@
 Instance: mii-exa-onko-strahlentherapie-nuklearmedizin-1
 InstanceOf: MII_PR_Onko_Strahlentherapie
 Usage: #example
-Title: "Example radiation therapy"
+Title: "Example radiation therapy (nuclear medicine)"
 Description: "Example radiation therapy conformant with MII Prozedur as bracket for radiation and nuclear therapy"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie)
 * subject = Reference(Patient/example)

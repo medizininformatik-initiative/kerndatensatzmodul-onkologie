@@ -153,7 +153,7 @@ inhaltliche Korrektur.
 zulässigen Profile eingeschränkt: `Verlauf.hasMember` (nur die sieben
 definierten Mitglieder statt beliebiger Observation),
 `AdverseEvent.suspectEntity.instance` (Strahlentherapie / Systemische Therapie
-/ Medikation), `Condition.extension:dueTo.valueReference`,
+/ Medikation), `Condition.extension:Ursache.valueReference`,
 `Residualstatus.partOf` (Operation), `TNM-synthetisiert.device` (Device) und
 `Tumorkonferenz.activity[extended].reference` (die drei
 Therapieempfehlungs-Profile).
