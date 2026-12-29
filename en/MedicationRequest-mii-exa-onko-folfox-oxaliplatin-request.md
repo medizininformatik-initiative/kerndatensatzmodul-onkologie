@@ -1,8 +1,4 @@
-# FOLFOX - Oxaliplatin MedicationRequest - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX - Oxaliplatin MedicationRequest**
+# FOLFOX - Oxaliplatin MedicationRequest - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example MedicationRequest: FOLFOX - Oxaliplatin MedicationRequest
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0
 
 **status**: Active
 
@@ -35,13 +31,14 @@ Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mi
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-onko-folfox-oxaliplatin-request",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XA03",
       "display" : "Oxaliplatin"
     }],

@@ -1,8 +1,4 @@
-# MedicationRequest - Oxaliplatin (abgebrochen wegen Neuropathie) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MedicationRequest - Oxaliplatin (abgebrochen wegen Neuropathie)**
+# MedicationRequest - Oxaliplatin (abgebrochen wegen Neuropathie) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel MedicationRequest: MedicationRequest - Oxaliplatin (abgebrochen wegen Neuropathie)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.md) version: 2027.0.0
 
 **status**: Stopped
 
@@ -44,7 +40,7 @@ Administered for cycles 1-6 only. Stopped due to cumulative neurotoxicity.
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-onko-modification-oxaliplatin-request",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-therapieempfehlung-medikation|2027.0.0"]
   },
   "status" : "stopped",
   "statusReason" : {
@@ -59,6 +55,7 @@ Administered for cycles 1-6 only. Stopped due to cumulative neurotoxicity.
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XA03",
       "display" : "Oxaliplatin"
     }],

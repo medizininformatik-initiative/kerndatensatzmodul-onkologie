@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>ICD-O: Revisionen und Validierung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1</title>
+    <title>ICD-O: Revisionen und Validierung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"10.1"}
     h3,h4,h5,h6{--heading-prefix:"10.1"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Onkologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -249,18 +252,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/icd-o-terminologie.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/icd-o-terminologie.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -271,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='code-systems.html'><b>CodeSystems</b></a></li><li><b>ICD-O: Revisionen und Validierung</b></li>
@@ -294,11 +299,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Onkologie (v2027.0.0-ballot.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Kerndatensatz-Modul Onkologie (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>ICD-O: Revisionen und Validierung</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -317,7 +330,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#überleitung-von-bestandsdaten" id="markdown-toc-überleitung-von-bestandsdaten">Überleitung von Bestandsdaten</a></li>
   <li><a href="#validierung-revisionen-sind-getrennte-codesystem-ressourcen" id="markdown-toc-validierung-revisionen-sind-getrennte-codesystem-ressourcen">Validierung: Revisionen sind getrennte CodeSystem-Ressourcen</a></li>
   <li><a href="#technische-artefakte" id="markdown-toc-technische-artefakte">Technische Artefakte</a></li>
-  <li><a href="#ausblick-icd-o-4" id="markdown-toc-ausblick-icd-o-4">Ausblick: ICD-O-4</a></li>
+  <li><a href="#icd-o-4-neue-struktur-und-änderungen-gegenüber-icd-o-32" id="markdown-toc-icd-o-4-neue-struktur-und-änderungen-gegenüber-icd-o-32">ICD-O-4: neue Struktur und Änderungen gegenüber ICD-O-3.2</a></li>
 </ul>
 
 </div>
@@ -349,27 +362,38 @@ nebeneinander vorkommen:</p>
       <th>Revision</th>
       <th>Deutsche Ausgabe</th>
       <th>Entspricht</th>
+      <th>oBDS <code class="language-plaintext highlighter-rouge">ICD_O_Version</code></th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>Erstausgabe</td>
+      <td>2003</td>
+      <td>ICD-O-3 (2000)</td>
+      <td><code class="language-plaintext highlighter-rouge">31</code></td>
+      <td>Altdaten vor 2014 (seit 11/2026 auf dem MII-Terminologieserver, Ballot-Kommentar HDB-1005)</td>
+    </tr>
+    <tr>
       <td>Erste Revision</td>
       <td>2014</td>
       <td>ICD-O-3.1</td>
+      <td><code class="language-plaintext highlighter-rouge">32</code></td>
       <td>in Krebsregister-Bestandsdaten weit verbreitet</td>
     </tr>
     <tr>
       <td>Zweite Revision</td>
       <td>2019</td>
       <td>ICD-O-3.2</td>
+      <td><code class="language-plaintext highlighter-rouge">33</code></td>
       <td>aktuelle Ausgabe (Publikation abgeschlossen 12/2020)</td>
     </tr>
   </tbody>
 </table>
 
 <p>Die Zweite Revision unterscheidet sich substanziell (Morphologie-Achse:
-<strong>124 neue</strong> und <strong>56 gestrichene</strong> Codes bei ~1.080 unveränderten; 55 davon serververifiziert, zusätzlich 8153/1 gemäß amtlicher Aktualisierungsliste vom 29.01.2021):</p>
+<strong>124 neue</strong> und <strong>56 gestrichene</strong> Codes bei ~1.080 unveränderten; 55 davon
+im Server-Diff, dazu <code class="language-plaintext highlighter-rouge">8153/1</code>, siehe Hinweis unten):</p>
 
 <ul>
   <li><strong>Neue Codes</strong> betreffen v. a. molekular definierte Entitäten (z. B. <code class="language-plaintext highlighter-rouge">8023/3</code>
@@ -383,12 +407,16 @@ Hämangioperizytom <code class="language-plaintext highlighter-rouge">9150/x</co
 kleinzelliges lymphozytisches Lymphom <code class="language-plaintext highlighter-rouge">9670/3</code> → CLL/SLL <code class="language-plaintext highlighter-rouge">9823/3</code>.</li>
   <li><strong>Entfallene Syndrom-Konzepte</strong> ohne Nachfolger (Meningeomatose <code class="language-plaintext highlighter-rouge">9530/1</code>,
 Neurofibromatose <code class="language-plaintext highlighter-rouge">9540/1</code>): hier sind die Einzeltumoren zu codieren.</li>
+  <li><strong>Code-Wiederverwendung</strong>: <code class="language-plaintext highlighter-rouge">8832/3</code> bleibt als Code bestehen, bezeichnet aber
+in 3.2 nicht mehr das Dermatofibrosarkom o.n.A. (jetzt <code class="language-plaintext highlighter-rouge">8832/1</code>), sondern
+das fibrosarkomatöse Dermatofibrosarcoma protuberans. Ein reiner Mengen-Diff
+übersieht solche Fälle; die Transitions-ConceptMap führt ihn explizit.</li>
 </ul>
 
 <h3 id="überleitung-von-bestandsdaten">Überleitung von Bestandsdaten</h3>
 
-<p>Die ConceptMap <strong><code class="language-plaintext highlighter-rouge">mii-cm-onko-icdo3-transitions-2019</code></strong> dokumentiert alle 55
-Umsteiger der Morphologie-Achse mit Äquivalenzgrad (analog zu den
+<p>Die ConceptMap <strong><code class="language-plaintext highlighter-rouge">mii-cm-onko-icdo3-transitions-2019</code></strong> dokumentiert alle 57
+Umsteiger der Morphologie-Achse (56 Streichungen und die Wiederverwendung <code class="language-plaintext highlighter-rouge">8832/3</code>) mit Äquivalenzgrad (analog zu den
 ATC-Transitions-ConceptMaps der Systemischen Therapie):</p>
 
 <ul>
@@ -408,7 +436,7 @@ fachliche Einzelfallprüfung.</p>
 <p>Auf dem MII-Terminologieserver liegt die ICD-O-3 — wie ICD-10-GM, OPS und ATC —
 als <strong>getrennte CodeSystem-Ressourcen je Revisionsstand</strong> unter einer
 kanonischen URL (<code class="language-plaintext highlighter-rouge">http://terminology.hl7.org/CodeSystem/icd-o-3</code>, Versionen
-<code class="language-plaintext highlighter-rouge">2014</code> und <code class="language-plaintext highlighter-rouge">2019</code>). Daraus folgen zwei Regeln:</p>
+<code class="language-plaintext highlighter-rouge">2003</code>, <code class="language-plaintext highlighter-rouge">2014</code> und <code class="language-plaintext highlighter-rouge">2019</code>). Daraus folgen zwei Regeln:</p>
 
 <ol>
   <li><strong>ValueSet-Filter müssen versions-gepinnt sein.</strong> Ungepinnte
@@ -416,14 +444,48 @@ kanonischen URL (<code class="language-plaintext highlighter-rouge">http://termi
 der Versions-Ambiguität — <code class="language-plaintext highlighter-rouge">$validate-code</code> mit <code class="language-plaintext highlighter-rouge">systemVersion=2014</code> lieferte
 dann fälschlich <em>not-in-valueset</em>, obwohl der Code in beiden Revisionen
 existiert. Alle ICD-O-ValueSets dieses Moduls pinnen daher ihre Includes.</li>
-  <li><strong>Instanzen SOLLEN <code class="language-plaintext highlighter-rouge">coding.version</code> angeben</strong> (<code class="language-plaintext highlighter-rouge">"2014"</code> bzw. <code class="language-plaintext highlighter-rouge">"2019"</code>),
-damit Validierung und Auswertung den Revisionsstand kennen.</li>
+  <li><strong>Instanzen MÜSSEN <code class="language-plaintext highlighter-rouge">coding.version</code> angeben</strong> (<code class="language-plaintext highlighter-rouge">"2003"</code>, <code class="language-plaintext highlighter-rouge">"2014"</code> oder
+<code class="language-plaintext highlighter-rouge">"2019"</code>, der Versionsstring des Terminologieservers, nicht der
+oBDS-Schlüssel 31/32/33 und nicht das BfArM-<code class="language-plaintext highlighter-rouge">3.2</code>). Die Profile setzen
+<code class="language-plaintext highlighter-rouge">coding.version</code> an allen ICD-O-Slices (Topographie, Morphologie-Extension,
+Histologie) auf <code class="language-plaintext highlighter-rouge">1..1 MS</code>, analog zur ICD-10-GM-Version im Basismodul.
+Grund: Mit drei Editionen unter einer URL ist ein Code ohne Version nicht
+eindeutig (z. B. <code class="language-plaintext highlighter-rouge">8153/1</code> nur bis 2014), oBDS liefert die Version ohnehin als
+Pflichtfeld, und versionslose <code class="language-plaintext highlighter-rouge">$validate-code</code>-Aufrufe haben sich auf dem
+Terminologieserver als fragil erwiesen.</li>
 </ol>
 
-<p>Das Binding der Profile zeigt auf die <strong>Union-ValueSets</strong> beider Revisionen:
-Bestandsdaten der Ersten Revision (einschließlich der in 3.2 gestrichenen
-Codes) und aktuelle Daten validieren damit gleichermaßen. Für revisionsscharfe
+<p>Das Binding der Profile zeigt auf die <strong>Union-ValueSets</strong> aller drei Ausgaben
+(2003, 2014, 2019): Bestandsdaten der Erstausgabe und der Ersten Revision
+(einschließlich der in 3.2 gestrichenen Codes) und aktuelle Daten validieren
+damit gleichermaßen. Für revisionsscharfe
 Prüfungen (Data Quality, ETL) stehen die Jahres-ValueSets bereit.</p>
+
+<h4 id="bekannte-abweichung-81531-gastrinom-ona">Bekannte Abweichung: <code class="language-plaintext highlighter-rouge">8153/1</code> Gastrinom o.n.A.</h4>
+
+<p>Die amtliche Aktualisierungsliste des BfArM (Stand 29.01.2021) streicht
+<code class="language-plaintext highlighter-rouge">8153/1</code> in der Zweiten Revision (Aufgehen in <code class="language-plaintext highlighter-rouge">8153/3</code>). Die ClaML-Datei
+desselben Stands, das daraus erzeugte FHIR-Package des BfArM
+(<code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code> 2019.0.0) und folglich auch die Version <code class="language-plaintext highlighter-rouge">2019</code>
+auf dem MII-Terminologieserver führen den Code jedoch weiterhin als aktives
+Konzept. Es ist die einzige Abweichung zwischen Aktualisierungsliste und
+ClaML (Abgleich aller 180 Änderungen am 09.11.2026). Die Transitions-ConceptMap
+folgt der Aktualisierungsliste; eine Klärung beim BfArM ist angefragt. Bis
+dahin validiert <code class="language-plaintext highlighter-rouge">8153/1</code> mit <code class="language-plaintext highlighter-rouge">coding.version = "2019"</code> auf dem
+Terminologieserver ohne Beanstandung.</p>
+
+<h4 id="das-fhir-package-des-bfarm">Das FHIR-Package des BfArM</h4>
+
+<p>Das BfArM veröffentlicht die Zweite Revision auch als FHIR-Package
+<code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code> (2019.0.0, Stand 30.07.2025). Es verwendet dieselbe
+kanonische URL, aber die Version <strong><code class="language-plaintext highlighter-rouge">3.2</code></strong> statt <code class="language-plaintext highlighter-rouge">2019</code>. Das Basis-CodeSystem
+enthält nur Codes und Hierarchie ohne Displays; die deutschen Bezeichnungen
+liegen als Designations im Supplement
+<code class="language-plaintext highlighter-rouge">https://terminologien.bfarm.de/fhir/CodeSystem/icdo-translation</code>. Die
+mitgelieferten ValueSets filtern mit <code class="language-plaintext highlighter-rouge">descendent-of M</code> bzw. <code class="language-plaintext highlighter-rouge">T</code> und zusätzlich
+<code class="language-plaintext highlighter-rouge">classKind = category</code>, schließen also die Blöcke aus. Wer dieses Package statt
+des MII-Terminologieservers nutzt, muss <code class="language-plaintext highlighter-rouge">coding.version = "3.2"</code> auf <code class="language-plaintext highlighter-rouge">"2019"</code>
+abbilden (Tabelle oben) und das Supplement mitladen, sonst fehlen die Displays.</p>
 
 <h3 id="technische-artefakte">Technische Artefakte</h3>
 
@@ -438,12 +500,12 @@ Prüfungen (Data Quality, ETL) stehen die Jahres-ValueSets bereit.</p>
   <tbody>
     <tr>
       <td><a href="ValueSet-mii-vs-onko-icdo3-morphologie.html"><code class="language-plaintext highlighter-rouge">mii-vs-onko-icdo3-morphologie</code></a></td>
-      <td>Morphologie, Union 2014 + 2019</td>
+      <td>Morphologie, Union 2003 + 2014 + 2019</td>
       <td>Profil-Binding (tolerant für Bestands- und Neudaten)</td>
     </tr>
     <tr>
       <td><a href="ValueSet-mii-vs-onko-icdo3-topographie.html"><code class="language-plaintext highlighter-rouge">mii-vs-onko-icdo3-topographie</code></a></td>
-      <td>Topographie, Union 2014 + 2019</td>
+      <td>Topographie, Union 2003 + 2014 + 2019</td>
       <td>Profil-Binding</td>
     </tr>
     <tr>
@@ -458,23 +520,168 @@ Prüfungen (Data Quality, ETL) stehen die Jahres-ValueSets bereit.</p>
     </tr>
     <tr>
       <td><a href="ConceptMap-mii-cm-onko-icdo3-transitions-2019.html"><code class="language-plaintext highlighter-rouge">mii-cm-onko-icdo3-transitions-2019</code></a></td>
-      <td>56 Morphologie-Umsteiger 3.1 → 3.2</td>
+      <td>57 Morphologie-Umsteiger 3.1 → 3.2</td>
       <td>Migration von Bestandsdaten</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="ausblick-icd-o-4">Ausblick: ICD-O-4</h3>
+<h3 id="icd-o-4-neue-struktur-und-änderungen-gegenüber-icd-o-32">ICD-O-4: neue Struktur und Änderungen gegenüber ICD-O-3.2</h3>
 
-<p>Die IARC hat die finalen Tabellen der <strong>ICD-O-4</strong> Anfang 2026 veröffentlicht
-(WHO Classification of Tumours Online): neue Morphologie-Struktur mit
-<strong>fünfstelligen</strong> Morphologie-Codes auf Basis der 5. Auflage der WHO Blue
-Books, harmonisiert mit der ICD-11. Das Buch ist in Vorbereitung; eine deutsche
-Ausgabe des BfArM sowie ein Umstellungsfahrplan der Krebsregister stehen noch
-aus. Sobald eine deutsche ICD-O-4 publiziert ist, wird sie nach dem hier
-etablierten Muster integriert: revisionsspezifisches ValueSet plus
-Transitions-ConceptMap — wobei der Wechsel auf fünfstellige Codes ein
-strukturell größerer Schritt wird als die bisherigen Revisionen.</p>
+<p>Die IARC hat die <strong>ICD-O-4</strong> Anfang 2026 vorgestellt (Znaor et al., <em>Cancer
+Epidemiology</em>, online 22.01.2026) und die finalen Topographie- und
+Morphologie-Tabellen im Juli 2026 über <em>WHO Classification of Tumours Online</em>
+veröffentlicht. Die ICD-O-4 basiert auf der 5. Auflage der WHO Blue Books
+(einschließlich der molekular definierten Entitäten) und ist mit der ICD-11
+harmonisiert. Das Buch ist bei der WHO in Vorbereitung; eine <strong>deutsche
+Ausgabe des BfArM</strong> sowie ein Umstellungsfahrplan der Krebsregister und des
+oBDS stehen noch aus. Die folgende Beschreibung beruht auf der Auswertung der
+englischen IARC-Tabellen (<code class="language-plaintext highlighter-rouge">ICD-O-4.xlsx</code>, <code class="language-plaintext highlighter-rouge">Morphology_annexes.xlsx</code>,
+<code class="language-plaintext highlighter-rouge">Topography_annexes.xlsx</code>, Stand 16.07.2026); die Zahlen sind daraus abgeleitet
+und keine offiziellen IARC-Angaben.</p>
+
+<h4 id="morphologie-fünfstellige-codes">Morphologie: fünfstellige Codes</h4>
+
+<p>Der Morphologie-Code wird von <code class="language-plaintext highlighter-rouge">XXXX/B</code> auf <strong><code class="language-plaintext highlighter-rouge">XXXXY/B</code></strong> erweitert:</p>
+
+<ul>
+  <li>Die ersten vier Stellen entsprechen dem bisherigen ICD-O-3-Code, die
+Dignitätsziffer <code class="language-plaintext highlighter-rouge">/B</code> bleibt unverändert (<code class="language-plaintext highlighter-rouge">/0</code>, <code class="language-plaintext highlighter-rouge">/1</code>, <code class="language-plaintext highlighter-rouge">/2</code>, <code class="language-plaintext highlighter-rouge">/3</code>, <code class="language-plaintext highlighter-rouge">/6</code>, <code class="language-plaintext highlighter-rouge">/9</code>).</li>
+  <li>Die <strong>fünfte Stelle <code class="language-plaintext highlighter-rouge">Y</code></strong> unterscheidet Entitäten, die in ICD-O-3 unter einem
+Code als <em>related terms</em> zusammengefasst waren. <code class="language-plaintext highlighter-rouge">Y = 0</code> ist der generische
+Nachfolger des ICD-O-3-Codes (<code class="language-plaintext highlighter-rouge">8140/3</code> → <code class="language-plaintext highlighter-rouge">81400/3</code>); <code class="language-plaintext highlighter-rouge">1</code>–<code class="language-plaintext highlighter-rouge">9</code> sind
+Subentitäten. Sind die Ziffern erschöpft, folgen <strong>Buchstaben</strong> (<code class="language-plaintext highlighter-rouge">A</code>–<code class="language-plaintext highlighter-rouge">K</code>,
+ohne <code class="language-plaintext highlighter-rouge">I</code>), z. B. <code class="language-plaintext highlighter-rouge">8140A/3</code>…<code class="language-plaintext highlighter-rouge">8140G/3</code>, <code class="language-plaintext highlighter-rouge">9680A/3</code>…<code class="language-plaintext highlighter-rouge">9680K/3</code>. Der Code ist damit
+alphanumerisch und nicht mehr rein numerisch.</li>
+  <li>Umfang: rund <strong>2.390 Codes</strong> (ICD-O-3.2: 1.143) auf 842 Vierstellern; etwa die
+Hälfte der Codes hat eine fünfte Stelle ≠ 0. Am stärksten aufgefächert sind
+<code class="language-plaintext highlighter-rouge">8770</code> (Spitz-/Melanozytentumoren, 34 Codes), <code class="language-plaintext highlighter-rouge">8140</code> (Adenokarzinome, 24),
+<code class="language-plaintext highlighter-rouge">8720</code> (Melanome, 24), <code class="language-plaintext highlighter-rouge">9680</code> (DLBCL, 21), <code class="language-plaintext highlighter-rouge">9120</code> (Hämangiome/Angiosarkome,
+19), <code class="language-plaintext highlighter-rouge">9385</code> (diffuse Gliome, 16).</li>
+  <li>Die Tabellenstruktur bleibt wie in ICD-O-3.2: Termebenen <em>Preferred</em>,
+<em>Synonym</em>, <em>Related</em>, Gruppenüberschriften (Ebene 1–3), Spalte <em>Code reference</em>
+mit Topographie-Einschränkung (z. B. <code class="language-plaintext highlighter-rouge">(C73.9)</code>), Markierung <code class="language-plaintext highlighter-rouge">[obs]</code> für
+veraltete Terme (455 Terme).</li>
+</ul>
+
+<p>Änderungen der Morphologie-Achse laut IARC-Anhängen:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Änderungstyp</th>
+      <th>Umfang</th>
+      <th>Beispiele</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Neue Vierstellerkombinationen (Stamm + Dignität neu)</td>
+      <td>109 Codes</td>
+      <td><code class="language-plaintext highlighter-rouge">80040/1</code> Spindelzelltumor mit unsicherem malignem Potenzial, <code class="language-plaintext highlighter-rouge">80850/2</code> HPV-assoziiertes Plattenepithelkarzinom in situ</td>
+    </tr>
+    <tr>
+      <td>Neue Subcodes (fünfte Stelle ≠ 0 unter bestehendem Stamm)</td>
+      <td>1.175 Codes</td>
+      <td><code class="language-plaintext highlighter-rouge">80202/3</code> anaplastisches Schilddrüsenkarzinom, <code class="language-plaintext highlighter-rouge">88421/3</code> pulmonales myxoides Sarkom mit EWSR1::CREB1</td>
+    </tr>
+    <tr>
+      <td>Gestrichene ICD-O-3.2-Codes</td>
+      <td>29 Codes</td>
+      <td>28 davon „Terms moved" in einen anderen Stamm, <code class="language-plaintext highlighter-rouge">8150/0</code> ersatzlos (kein benigner pankreatischer NET mehr)</td>
+    </tr>
+    <tr>
+      <td>Stammwechsel (Terme unter neuem Viersteller)</td>
+      <td>19 → 17 Codes</td>
+      <td><code class="language-plaintext highlighter-rouge">8042/3</code>, <code class="language-plaintext highlighter-rouge">8043/3</code>, <code class="language-plaintext highlighter-rouge">8044/3</code> → <code class="language-plaintext highlighter-rouge">80410/3</code> (kleinzellige Varianten zusammengelegt), <code class="language-plaintext highlighter-rouge">8081/2</code> Bowen → <code class="language-plaintext highlighter-rouge">80700/2</code>, <code class="language-plaintext highlighter-rouge">9440/3</code> diffuses Mittelliniengliom → <code class="language-plaintext highlighter-rouge">93850/3</code>, <code class="language-plaintext highlighter-rouge">9727/3</code> → <code class="language-plaintext highlighter-rouge">98350/3</code>, <code class="language-plaintext highlighter-rouge">9014</code>/<code class="language-plaintext highlighter-rouge">9015</code> Adenofibrome → <code class="language-plaintext highlighter-rouge">8441</code>/<code class="language-plaintext highlighter-rouge">8442</code>/<code class="language-plaintext highlighter-rouge">8472</code></td>
+    </tr>
+    <tr>
+      <td>Dignitätswechsel</td>
+      <td>48 Terme, 24 Codes</td>
+      <td><code class="language-plaintext highlighter-rouge">0 → 3</code> (16): Hypophysenadenome <code class="language-plaintext highlighter-rouge">8271/0</code>, <code class="language-plaintext highlighter-rouge">8272/0</code>, <code class="language-plaintext highlighter-rouge">8280/0</code>, <code class="language-plaintext highlighter-rouge">8281/0</code>, <code class="language-plaintext highlighter-rouge">8300/0</code> werden PitNET <code class="language-plaintext highlighter-rouge">/3</code>; <code class="language-plaintext highlighter-rouge">1 → 3</code> (10): Apudom <code class="language-plaintext highlighter-rouge">8248/1</code>, Chondrosarkom Grad 1 <code class="language-plaintext highlighter-rouge">9222/1</code>, melanotisches Schwannom <code class="language-plaintext highlighter-rouge">9560/1</code> → <code class="language-plaintext highlighter-rouge">95401/3</code>; <code class="language-plaintext highlighter-rouge">3 → 1</code> (7): Keratoakanthom <code class="language-plaintext highlighter-rouge">8071/3</code> → <code class="language-plaintext highlighter-rouge">80710/1</code>, eosinophiles Granulom <code class="language-plaintext highlighter-rouge">9751/3</code> → <code class="language-plaintext highlighter-rouge">97510/1</code>; <code class="language-plaintext highlighter-rouge">0 → 1</code> (10): Pankreas-Mikroadenom <code class="language-plaintext highlighter-rouge">8150/0</code> → <code class="language-plaintext highlighter-rouge">81500/1</code>; <code class="language-plaintext highlighter-rouge">3 → 0</code>: Zylindrom <code class="language-plaintext highlighter-rouge">8200/3</code> → <code class="language-plaintext highlighter-rouge">82000/0</code>; <code class="language-plaintext highlighter-rouge">1 → 2</code>: <code class="language-plaintext highlighter-rouge">8480/1</code> → <code class="language-plaintext highlighter-rouge">84800/2</code></td>
+    </tr>
+    <tr>
+      <td>Neue Terme</td>
+      <td>1.848 Terme an 1.301 Codes</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Geänderte Terme</td>
+      <td>935 Terme</td>
+      <td>540× US- → WHO-Schreibweise (<em>tumor</em> → <em>tumour</em>, <em>leukemia</em> → <em>leukaemia</em>), 130× WHO-Stil, 120× Ergänzung „NOS", 23× genomische Nomenklatur (Fusionen jetzt <code class="language-plaintext highlighter-rouge">BCR::ABL1</code> statt <code class="language-plaintext highlighter-rouge">BCR-ABL1</code>)</td>
+    </tr>
+    <tr>
+      <td>Gestrichene Terme</td>
+      <td>23 Terme</td>
+      <td>mehrdeutige oder nicht mehr anerkannte Begriffe, z. B. <em>Bronchial adenoma, NOS</em>, <em>Diffuse astrocytoma, IDH-wildtype</em></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Überleitung ICD-O-3.2 → ICD-O-4.</strong> Für 1.105 der 1.143 Codes der Zweiten
+Revision ist der Nachfolger der Code mit angehängter <code class="language-plaintext highlighter-rouge">0</code> bei gleicher
+Dignität. 38 Codes lassen sich nicht so überleiten: 27 wurden gestrichen oder
+unter einen anderen Stamm verschoben (siehe Tabelle), 11 wurden <strong>innerhalb
+ihres Stamms umnummeriert</strong>, weil die Stelle <code class="language-plaintext highlighter-rouge">0</code> an eine andere Entität ging
+(<code class="language-plaintext highlighter-rouge">8121/1</code> → <code class="language-plaintext highlighter-rouge">81211/1</code>, <code class="language-plaintext highlighter-rouge">8163/2</code> → <code class="language-plaintext highlighter-rouge">81631/2</code>, <code class="language-plaintext highlighter-rouge">8261/2</code> → <code class="language-plaintext highlighter-rouge">82611/2</code>,
+<code class="language-plaintext highlighter-rouge">8263/2</code> → <code class="language-plaintext highlighter-rouge">82632/2</code>, <code class="language-plaintext highlighter-rouge">8453/2</code> → <code class="language-plaintext highlighter-rouge">84531/2</code>, <code class="language-plaintext highlighter-rouge">8453/3</code> → <code class="language-plaintext highlighter-rouge">84531/3</code>,
+<code class="language-plaintext highlighter-rouge">8631/0</code> → <code class="language-plaintext highlighter-rouge">86311/0</code>, <code class="language-plaintext highlighter-rouge">8631/3</code> → <code class="language-plaintext highlighter-rouge">86311/3</code>, <code class="language-plaintext highlighter-rouge">9538/3</code> → <code class="language-plaintext highlighter-rouge">95383/3</code>,
+<code class="language-plaintext highlighter-rouge">9591/1</code> → <code class="language-plaintext highlighter-rouge">95911/1</code>, <code class="language-plaintext highlighter-rouge">8210/2</code> → <code class="language-plaintext highlighter-rouge">82111/2</code>). Dazu kommen die Dignitätswechsel,
+bei denen der angehängte Code zwar existiert, aber eine andere Dignität trägt.
+Ein naives Anhängen der <code class="language-plaintext highlighter-rouge">0</code> ist deshalb als ETL-Regel nicht ausreichend; die
+Überleitung braucht eine ConceptMap nach dem Muster von
+<code class="language-plaintext highlighter-rouge">mii-cm-onko-icdo3-transitions-2019</code>.</p>
+
+<h4 id="topographie-stammcodes-unverändert-optionale-vierte-stelle">Topographie: Stammcodes unverändert, optionale vierte Stelle</h4>
+
+<p>Die dreistelligen Topographie-Codes mit einer Dezimalstelle (<code class="language-plaintext highlighter-rouge">C00.0</code>–<code class="language-plaintext highlighter-rouge">C80.9</code>,
+337 Codes) bleiben erhalten. Neu sind:</p>
+
+<ul>
+  <li><strong>Optionale vierstellige Codes</strong> <code class="language-plaintext highlighter-rouge">CXX.YZ</code> (381 Codes) für ausgewählte
+Lokalisationen; <code class="language-plaintext highlighter-rouge">Z = 0</code> ist der Standard, 44 Codes haben <code class="language-plaintext highlighter-rouge">Z ≠ 0</code>:
+Zäkum/Ileozäkalklappe (<code class="language-plaintext highlighter-rouge">C18.01</code>, <code class="language-plaintext highlighter-rouge">C18.02</code>), Weichteile und periphere Nerven
+nach Rumpf/Extremität/Viszera (<code class="language-plaintext highlighter-rouge">C47.31</code>–<code class="language-plaintext highlighter-rouge">C47.53</code>, <code class="language-plaintext highlighter-rouge">C49.31</code>–<code class="language-plaintext highlighter-rouge">C49.52</code>), Urethra
+(<code class="language-plaintext highlighter-rouge">C68.02</code> Littré-Drüse, <code class="language-plaintext highlighter-rouge">C68.03</code> prostatische Urethra), Auge (<code class="language-plaintext highlighter-rouge">C69.4x</code>,
+<code class="language-plaintext highlighter-rouge">C69.5x</code>), Hirnstamm (<code class="language-plaintext highlighter-rouge">C71.70</code>), Schilddrüse/Ductus thyreoglossus
+(<code class="language-plaintext highlighter-rouge">C73.90</code>), <code class="language-plaintext highlighter-rouge">C76.01</code> <em>Head and neck neoplasm, primary site unknown</em>.</li>
+  <li><strong>Neue Codes</strong> durch Ausgliederung: <code class="language-plaintext highlighter-rouge">C06.3</code> kleine Speicheldrüse (aus <code class="language-plaintext highlighter-rouge">C06.9</code>),
+<code class="language-plaintext highlighter-rouge">C16.7</code> ösophagogastraler Übergang (aus <code class="language-plaintext highlighter-rouge">C16.0</code>), <code class="language-plaintext highlighter-rouge">C21.3</code> perianale Haut
+(aus <code class="language-plaintext highlighter-rouge">C44.5</code>), <code class="language-plaintext highlighter-rouge">C24.1</code> Sphinkter Oddi, <code class="language-plaintext highlighter-rouge">C24.2</code> distaler, <code class="language-plaintext highlighter-rouge">C24.3</code> perihilärer
+(Klatskin) und <code class="language-plaintext highlighter-rouge">C24.4</code> Ductus cysticus (alle aus <code class="language-plaintext highlighter-rouge">C24.0</code>), <code class="language-plaintext highlighter-rouge">C68.1</code>
+Skene-Drüse; <code class="language-plaintext highlighter-rouge">C71.0</code> übernimmt Suprasellärregion, Corpus callosum und
+Tapetum aus <code class="language-plaintext highlighter-rouge">C71.8</code>/<code class="language-plaintext highlighter-rouge">C71.9</code>.</li>
+  <li><strong>Termänderungen</strong>: WHO-Schreibweise (<em>caecum</em>, <em>oesophagus</em>, <em>coeliac</em>),
+<code class="language-plaintext highlighter-rouge">C80.9</code> heißt jetzt <em>Primary site unspecified</em>, daneben <code class="language-plaintext highlighter-rouge">C80.0</code>/<code class="language-plaintext highlighter-rouge">C80.00</code>
+<em>Primary site unknown, so stated</em>; <code class="language-plaintext highlighter-rouge">C72.4</code> erhält <em>Vestibulocochlear nerve</em>.</li>
+  <li>Neue Darstellungsebenen <em>Related list</em>/<em>Bullet</em> für Aufzählungen
+(„Skin of: cheek, chin, …").</li>
+</ul>
+
+<h4 id="folgen-für-obds-und-dieses-modul">Folgen für oBDS und dieses Modul</h4>
+
+<ul>
+  <li><strong>oBDS</strong>: Das XSD (v3.0.5) erzwingt für <code class="language-plaintext highlighter-rouge">Morphologie_ICD_O/Code</code> das Muster
+<code class="language-plaintext highlighter-rouge">\d\d\d\d/\d</code> und kennt als <code class="language-plaintext highlighter-rouge">Version</code> nur <code class="language-plaintext highlighter-rouge">31</code>, <code class="language-plaintext highlighter-rouge">32</code>, <code class="language-plaintext highlighter-rouge">33</code>; fünfstellige,
+alphanumerische Codes sind damit nicht meldbar. Die Topographie
+(<code class="language-plaintext highlighter-rouge">C\d\d\.\d(\d)?</code>) lässt die optionale vierte Stelle bereits zu.</li>
+  <li><strong>FHIR</strong>: Die ICD-O-3-Artefakte dieses Moduls (Extension
+<code class="language-plaintext highlighter-rouge">mii-ex-onko-histology-morphology-behavior-icdo3</code>, ValueSets
+<code class="language-plaintext highlighter-rouge">mii-vs-onko-icdo3-*</code>, Canonical <code class="language-plaintext highlighter-rouge">http://terminology.hl7.org/CodeSystem/icd-o-3</code>)
+sind im Namen und im <code class="language-plaintext highlighter-rouge">system</code> an die dritte Edition gebunden. Für die
+ICD-O-4 wird ein eigenes CodeSystem (Canonical noch nicht festgelegt), eigene
+revisionsscharfe ValueSets sowie eine Transitions-ConceptMap <code class="language-plaintext highlighter-rouge">3.2 → 4</code> nach
+dem oben etablierten Muster benötigt; ein Union-ValueSet über Editionen hinweg
+ist wegen der abweichenden Code-Syntax nicht sinnvoll. Validierungs- und
+ETL-Regeln, die auf vier Ziffern plus Dignität prüfen, müssen auf das
+alphanumerische Muster <code class="language-plaintext highlighter-rouge">[0-9]{4}[0-9A-K]/[0-9]</code> erweitert werden.</li>
+  <li><strong>Zeitplan</strong>: offen. Die Aufnahme der ICD-O-4 in das oBDS ist wegen des
+geänderten Code-Musters nicht als Patch der 3.0.x-Linie möglich und wird
+voraussichtlich mit einer <strong>oBDS-Version 4.0</strong> erfolgen; ein Termin ist nicht
+bekannt. Bis zur deutschen Ausgabe und zur oBDS-Anpassung bleibt die ICD-O-3
+(Zweite Revision) verbindlich; dieses Modul nimmt keine ICD-O-4-Artefakte
+vorweg.</li>
+</ul>
 
 
 
@@ -490,9 +697,11 @@ strukturell größerer Schritt wird als die bisherigen Revisionen.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -500,8 +709,12 @@ strukturell größerer Schritt wird als die bisherigen Revisionen.</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Sep 15, 2026 07:11+0000">2026-09-15</span>
+          Package de.medizininformatikinitiative.kerndatensatz.onkologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-29 09:38:00 +0000">
+    2026-12-29
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -511,9 +724,8 @@ strukturell größerer Schritt wird als die bisherigen Revisionen.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -524,10 +736,25 @@ strukturell größerer Schritt wird als die bisherigen Revisionen.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

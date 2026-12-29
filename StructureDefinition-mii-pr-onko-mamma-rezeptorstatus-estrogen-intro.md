@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen-intro.md (de) -->
-
 ### Content
 
 The **estrogen receptor status profile** documents the diagnostic estrogen receptor status of a pathologically examined specimen in breast cancer. This profile enables the detailed recording of both the quantitative measured values (proportion of positive cells, staining intensity) and the interpreted results according to various definitions.
@@ -11,7 +9,7 @@ The estrogen receptor status is a key prognostic and predictive biomarker in bre
 ### Links to other resources
 
 The profile is closely linked to other oncology resources:
-- references the primary diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
+- references the primary tumour diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
 - references the patient via `Observation.subject` (Patient resource)
 - can be linked to a specific treatment case via `Observation.encounter`
 
@@ -67,9 +65,11 @@ Mapping of dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Mamma/Mamma-Estrogen-Rezeptorstatus-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Mamma Rezeptorstatus Estrogen](StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
 
 [mii-exa-onko-mamma-rezeptorstatus-estrogen-1](Observation-mii-exa-onko-mamma-rezeptorstatus-estrogen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-rezeptorstatus-estrogen-intro.md (de) -->

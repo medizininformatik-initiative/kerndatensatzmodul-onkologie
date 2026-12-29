@@ -1,8 +1,4 @@
-# Frühere Tumorerkrankung Prostata - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Frühere Tumorerkrankung Prostata**
+# Frühere Tumorerkrankung Prostata - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: Frühere Tumorerkrankung Prostata
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-onko-fruehere-tumorerkrankung.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2018-03-15
 
@@ -20,7 +16,7 @@ Profile: [MII PR Onkologie Frühere Tumorerkrankung](StructureDefinition-mii-pr-
 
 **verificationStatus**: Confirmed
 
-**category**: Medical oncology (qualifier value), Neoplastic disease
+**category**: Neoplastic disease
 
 **code**: Prostatakarzinom
 
@@ -46,7 +42,7 @@ Z.n. radikaler Prostatektomie 2018, PSA aktuell <0.1 ng/ml
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-fruehere-tumorerkrankung-prostata",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-fruehere-tumorerkrankung|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -67,13 +63,6 @@ Z.n. radikaler Prostatektomie 2018, PSA aktuell <0.1 ng/ml
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "394593009",
-      "display" : "Medical oncology (qualifier value)"
-    }]
-  },
-  {
-    "coding" : [{
-      "system" : "http://snomed.info/sct",
       "code" : "55342001",
       "display" : "Neoplastic disease"
     }]
@@ -90,6 +79,7 @@ Z.n. radikaler Prostatektomie 2018, PSA aktuell <0.1 ng/ml
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C61.9",
       "display" : "Prostata"
     }]

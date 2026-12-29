@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose MDS (Ursprungsdiagnose) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose MDS (Ursprungsdiagnose)**
+# MII EXA Onkologie Diagnose MDS (Ursprungsdiagnose) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: MII EXA Onkologie Diagnose MDS (Ursprungsdiagnose)
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2023-03-10
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Refraktäre Anämie mit Ringsideroblasten
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Myelodysplastisches Syndrom mit Blastenüberschuss
 
 **clinicalStatus**: Active
 
@@ -24,7 +20,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **category**: Neoplastic disease
 
-**code**: Myelodysplastisches Syndrom: Refraktäre Anämie mit Ringsideroblasten
+**code**: Refraktäre Anämie mit Blastenüberschuss [RAEB]
 
 **bodySite**: Knochenmark
 
@@ -41,7 +37,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-mds",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -54,7 +50,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
         "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
         "version" : "2019",
         "code" : "9983/3",
-        "display" : "Refraktäre Anämie mit Ringsideroblasten"
+        "display" : "Myelodysplastisches Syndrom mit Blastenüberschuss"
       }]
     }
   }],
@@ -87,12 +83,13 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
       "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
       "version" : "2023",
       "code" : "D46.2",
-      "display" : "Myelodysplastisches Syndrom: Refraktäre Anämie mit Ringsideroblasten"
+      "display" : "Refraktäre Anämie mit Blastenüberschuss [RAEB]"
     }]
   },
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C42.1",
       "display" : "Knochenmark"
     }]

@@ -40,7 +40,7 @@
       <Condition>
         <id value="mii-exa-onko-tnm-bundle-legacy-diagnose"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -93,7 +93,7 @@
       <Observation>
         <id value="mii-exa-onko-tnm-bundle-legacy-t-cT2"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-t-kategorie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -142,12 +142,12 @@
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2"/>
     <resource>
       <Observation>
-        <id value="mii-exa-onko-tnm-bundle-legacy-n-cN3"/>
+        <id value="mii-exa-onko-tnm-bundle-legacy-n-cN2"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-n-kategorie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -177,8 +177,8 @@
         <valueCodeableConcept>
           <coding>
             <system value="https://www.uicc.org/resources/tnm"/>
-            <code value="N3"/>
-            <display value="N3"/>
+            <code value="N2"/>
+            <display value="N2"/>
           </coding>
         </valueCodeableConcept>
         <method>
@@ -201,7 +201,7 @@
       <Observation>
         <id value="mii-exa-onko-tnm-bundle-legacy-m-cM0"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -250,12 +250,12 @@
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/Observation/mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0"/>
     <resource>
       <Observation>
-        <id value="mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN3cM0"/>
+        <id value="mii-exa-onko-tnm-bundle-legacy-klassifikation-cT2cN2cM0"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -294,7 +294,7 @@
           <reference value="Observation/mii-exa-onko-tnm-bundle-legacy-t-cT2"/>
         </hasMember>
         <hasMember>
-          <reference value="Observation/mii-exa-onko-tnm-bundle-legacy-n-cN3"/>
+          <reference value="Observation/mii-exa-onko-tnm-bundle-legacy-n-cN2"/>
         </hasMember>
         <hasMember>
           <reference value="Observation/mii-exa-onko-tnm-bundle-legacy-m-cM0"/>

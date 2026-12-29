@@ -1,8 +1,4 @@
-# Beispiel Strahlentherapie oBDS 2014 - Mamma mit Lymphknoten (3.1.+) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Strahlentherapie oBDS 2014 - Mamma mit Lymphknoten (3.1.+)**
+# Beispiel Strahlentherapie oBDS 2014 - Mamma mit Lymphknoten (3.1.+) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Beispiel Strahlentherapie oBDS 2014 - Mamma mit Lymphknoten (3.1.+)
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.md) version: 2027.0.0
 
-**MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis**: 50 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis**: 50 Gy (Details: UCUM codeGy = 'Gy')
 
-**MII EX Onko Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
+**MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis**: 2 Gy (Details: UCUM codeGy = 'Gy')
 
 **status**: Completed
 
@@ -43,7 +39,7 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-2014-mamma-mit-lk",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis",

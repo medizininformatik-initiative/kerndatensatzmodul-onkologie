@@ -1,8 +1,4 @@
-# mii-exa-onko-tnm-klassifikation-TisN0M0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tnm-klassifikation-TisN0M0**
+# mii-exa-onko-tnm-klassifikation-TisN0M0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-tnm-klassifikation-TisN0M0
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +37,7 @@ Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-t
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-tnm-klassifikation-TisN0M0",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-klassifikation|2027.0.0"]
   },
   "status" : "final",
   "code" : {

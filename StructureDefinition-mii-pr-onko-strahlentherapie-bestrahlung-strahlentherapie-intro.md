@@ -1,9 +1,7 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie-intro.md (de) -->
-
 This profile describes individual irradiations within radiotherapy in oncology. This profile describes radiotherapy in the narrower sense; brachytherapies and systemic nuclear medicine procedures are represented via the Nuclear Medicine Therapies profile.
 The radiotherapy profile for oncology is based on the MII procedure module.
 
-#### Implementation recommendation
+### Implementation recommendation
 The points listed above result in the following coding recommendation for oBDS radiotherapy:
 - Category as SNOMED code
     - Category for radiotherapy `1287742003 | Radiotherapy (procedure)`
@@ -46,9 +44,11 @@ Mapping of dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Strahlentherapie/Bestrahlungstherapie-Procedure.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Strahlentherapie Bestrahlung](StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
 
 [mii-exa-onko-strahlentherapie-strahlentherapie-1](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-strahlentherapie-bestrahlung-strahlentherapie-intro.md (de) -->

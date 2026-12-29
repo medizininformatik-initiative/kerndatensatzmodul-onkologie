@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-gleason-patterns-intro.md (de) -->
-
 ### Content
 This profile describes the individual Gleason patterns (primary, secondary, tertiary) in the histopathological grading of prostate carcinoma. The Gleason patterns form the basis for calculating the Gleason score and are decisive for prognosis assessment.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource; `Observation.code` uses a m
 
 ### Links to other resources
 The Gleason patterns are important histopathological observations:
-- references the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
+- references the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
 - references the patient (Patient resource) via `Observation.subject`
 - can be linked to a specific treatment case via `Observation.encounter`
 - can be linked to the corresponding biopsy Procedure via `Observation.partOf`
@@ -53,3 +51,5 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 [mii-exa-onko-prostata-gleason-pattern-primary-1](Observation-mii-exa-onko-prostata-gleason-pattern-primary-1.html)
 
 [mii-exa-onko-prostata-gleason-pattern-secondary-1](Observation-mii-exa-onko-prostata-gleason-pattern-secondary-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-gleason-patterns-intro.md (de) -->

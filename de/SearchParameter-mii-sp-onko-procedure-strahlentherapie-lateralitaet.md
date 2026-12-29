@@ -1,18 +1,6 @@
-# mii-sp-onko-procedure-strahlentherapie-lateralitaet - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-procedure-strahlentherapie-lateralitaet**
+# mii-sp-onko-procedure-strahlentherapie-lateralitaet - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## SearchParameter: mii-sp-onko-procedure-strahlentherapie-lateralitaet (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-lateralitaet | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2025-05-17 | *Maschinenlesbarer Name*:MII_SP_Procedure_Strahlentherapie_Lateralitaet |
-
- 
-SearchParameter for Procedure.bodySite.extension:Seitenlokalisation 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -59,6 +47,7 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -66,7 +55,7 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -146,8 +135,8 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-strahlentherapie-lateralitaet",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Procedure_Strahlentherapie_Lateralitaet",
+  "version" : "2027.0.0",
+  "name" : "MII_SP_Onko_Procedure_Strahlentherapie_Lateralitaet",
   "status" : "active",
   "experimental" : true,
   "date" : "2025-05-17",
@@ -159,7 +148,20 @@ SearchParameter for Procedure.bodySite.extension:Seitenlokalisation
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation",
+  "description" : "SearchParameter for Procedure.bodySite.extension:Seitenlokalisation: search for irradiations by the laterality of the target region.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Procedure.bodySite.extension:Seitenlokalisation: Suche nach Bestrahlungen über die Seitenlokalisation des Zielgebiets."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

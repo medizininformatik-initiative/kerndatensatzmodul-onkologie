@@ -1,18 +1,6 @@
-# mii-sp-onko-observation-tnm-cp-praefix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-onko-observation-tnm-cp-praefix**
+# mii-sp-onko-observation-tnm-cp-praefix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## SearchParameter: mii-sp-onko-observation-tnm-cp-praefix 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-cp-praefix | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-08-25 | *Computable Name*:MII_SP_Observation_TNM_cp_Praefix |
-
- 
-SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`). 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -59,6 +47,7 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -66,7 +55,7 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -146,8 +135,8 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-observation-tnm-cp-praefix",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Observation_TNM_cp_Praefix",
+  "version" : "2027.0.0",
+  "name" : "MII_SP_Onko_Observation_TNM_cp_Praefix",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-08-25",
@@ -159,7 +148,20 @@ SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt g
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`).",
+  "description" : "SearchParameter for Observation.code.extension[cp-praefix]. The extension applies equally to T, N and M categories; the category is distinguished by the category code of the Observation (combination with the SearchParameter `code`).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Observation.code.extension[cp-praefix]. Die Extension gilt gleichermaßen für T-, N- und M-Kategorien; die Unterscheidung der Kategorie erfolgt über den Kategorie-Code der Observation (Kombination mit dem SearchParameter `code`)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

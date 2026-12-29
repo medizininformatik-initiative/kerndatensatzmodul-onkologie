@@ -1,18 +1,6 @@
-# MII VS Onkologie KRK MRT Mesorektale Faszie Status - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Onkologie KRK MRT Mesorektale Faszie Status**
+# MII VS Onkologie KRK MRT Mesorektale Faszie Status - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ValueSet: MII VS Onkologie KRK MRT Mesorektale Faszie Status 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-mrt-mesorektale-faszie-status | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_Onko_KRK_MRT_Mesorektale_Faszie_Status |
-
- 
-Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur mesorektalen Faszie beim Kolorektalen Karzinom (KR5) 
 
  **References** 
 
@@ -48,7 +36,7 @@ Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -78,14 +66,11 @@ Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +145,22 @@ Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-krk-mrt-mesorektale-faszie-status",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Onko_KRK_MRT_Mesorektale_Faszie_Status",
   "title" : "MII VS Onkologie KRK MRT Mesorektale Faszie Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur mesorektalen Faszie beim Kolorektalen Karzinom (KR5)",
+  "description" : "Value set for the semantic coding of the oBDS status of the MRI/CT examination of the mesorectal fascia in colorectal carcinoma (KR5).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Value Set für die semantische Kodierung des oBDS-Status der MRT/CT-Untersuchung zur mesorektalen Faszie beim kolorektalen Karzinom (KR5)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +192,8 @@ Value Set für semantische Kodierung des oBDS-Status der MRT/CT Untersuchung zur
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status",
+      "version" : "2027.0.0"
     }]
   }
 }

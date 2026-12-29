@@ -1,10 +1,6 @@
-# Example radiation therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# Example radiation therapy (nuclear medicine) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Example radiation therapy**
-
-## Beispiel Procedure: Example radiation therapy
+## Beispiel Procedure: Example radiation therapy (nuclear medicine)
 
 -------
 
@@ -12,17 +8,17 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0
 
-**MII EX Onko Strahlentherapie Intention**: palliativ
+**MII EX Onkologie Strahlentherapie Intention**: palliativ
 
-**MII EX Onko Strahlentherapie Stellung zur OP**: adjuvant
+**MII EX Onkologie Strahlentherapie Stellung zur OP**: adjuvant
 
 **status**: Completed
 
 **category**: Radionuclide therapy
 
-**code**: Nuklearmedizinische Therapie
+**code**: Therapie mit offenen Radionukliden
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -37,7 +33,7 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-nuklearmedizin-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
@@ -69,7 +65,8 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2019",
-      "code" : "8-53"
+      "code" : "8-530",
+      "display" : "Therapie mit offenen Radionukliden"
     }]
   },
   "subject" : {

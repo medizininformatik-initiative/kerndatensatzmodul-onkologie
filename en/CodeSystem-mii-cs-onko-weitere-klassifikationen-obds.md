@@ -1,22 +1,10 @@
-# MII CodeSystem Onkologie - Weitere Klassifikationen oBDS - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CS Onkologie Weitere Klassifikationen oBDS - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CodeSystem Onkologie - Weitere Klassifikationen oBDS**
-
-## CodeSystem: MII CodeSystem Onkologie - Weitere Klassifikationen oBDS 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_CS_Onko_Weitere_Klassifikationen_OBDS |
-
- 
-oBDS-specific classification systems and scoring systems not yet covered by international terminologies (SNOMED CT, NCI Thesaurus). These codes supplement the existing ValueSet for additional classifications. Research required: Check if SNOMED CT or LOINC codes exist for these scoring systems before using oBDS-specific codes. 
+## CodeSystem: MII CS Onkologie Weitere Klassifikationen oBDS 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [MII Value Set Onkologie - Weitere Klassifikationen - Auspraegungen](ValueSet-mii-vs-onko-weitere-klassifikationen-auspraegungen.md)
+* [MII VS Onkologie Weitere Klassifikationen Ausprägungen](ValueSet-mii-vs-onko-weitere-klassifikationen-auspraegungen.md)
 
 -------
 
@@ -42,7 +30,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -66,14 +54,11 @@ This Code system is referenced in the definition of the following value sets:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -148,18 +133,22 @@ This Code system is referenced in the definition of the following value sets:
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Onko_Weitere_Klassifikationen_OBDS",
-  "title" : "MII CodeSystem Onkologie - Weitere Klassifikationen oBDS",
+  "title" : "MII CS Onkologie Weitere Klassifikationen oBDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -169,6 +158,19 @@ This Code system is referenced in the definition of the following value sets:
     }]
   }],
   "description" : "oBDS-specific classification systems and scoring systems not yet covered by international terminologies (SNOMED CT, NCI Thesaurus). These codes supplement the existing ValueSet for additional classifications. Research required: Check if SNOMED CT or LOINC codes exist for these scoring systems before using oBDS-specific codes.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifische Klassifikations- und Scoring-Systeme, die noch nicht durch internationale Terminologien (SNOMED CT, NCI Thesaurus) abgedeckt sind. Diese Codes ergänzen das bestehende ValueSet für weitere Klassifikationen. Recherche erforderlich: Vor der Verwendung oBDS-spezifischer Codes ist zu prüfen, ob für diese Scoring-Systeme SNOMED-CT- oder LOINC-Codes existieren."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -177,6 +179,7 @@ This Code system is referenced in the definition of the following value sets:
     }]
   }],
   "caseSensitive" : true,
+  "hierarchyMeaning" : "grouped-by",
   "content" : "complete",
   "count" : 219,
   "concept" : [{

@@ -1,18 +1,6 @@
-# MII VS Onkologie TNM T Kategorie Werte - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie TNM T Kategorie Werte**
+# MII VS Onkologie TNM T Kategorie Werte - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ValueSet: MII VS Onkologie TNM T Kategorie Werte 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-t-kategorie-werte | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_Onko_TNM_T_Kategorie_Werte |
-
- 
-Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage. 
 
  **References** 
 
@@ -48,7 +36,7 @@ Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikatio
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -78,14 +66,11 @@ Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikatio
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +145,22 @@ Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikatio
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-t-kategorie-werte",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Onko_TNM_T_Kategorie_Werte",
   "title" : "MII VS Onkologie TNM T Kategorie Werte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikatio
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage.",
+  "description" : "The value set contains the TNM T category codes from the UICC TNM Classification of Malignant Tumours, eighth edition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikation maligner Tumoren Achte Auflage."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -191,6 +193,7 @@ Das ValueSet enthält die TNM T-Kategorie Codes aus der UICC TNM - Klassifikatio
   "compose" : {
     "include" : [{
       "system" : "https://www.uicc.org/resources/tnm",
+      "version" : "2027.0.0",
       "concept" : [{
         "code" : "TX",
         "display" : "TX"

@@ -1,8 +1,4 @@
-# MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4**
+# MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example AdverseEvent: MII EXA Onkologie Nebenwirkung Cytokine-Release-Syndrom CTCAE Grad 4
 
@@ -58,14 +54,14 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
   "event" : {
     "coding" : [{
       "system" : "https://www.meddra.org",
-      "code" : "10052015",
-      "display" : "Zytokin-Freisetzungs-Syndrom"
+      "code" : "10052015"
     },
     {
       "system" : "http://snomed.info/sct",
-      "code" : "710027002",
+      "code" : "891589671000119104",
       "display" : "Cytokine release syndrome"
-    }]
+    }],
+    "text" : "Zytokin-Freisetzungs-Syndrom"
   },
   "subject" : {
     "reference" : "Patient/PatientKimMusterperson"

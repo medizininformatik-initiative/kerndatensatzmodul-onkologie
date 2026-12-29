@@ -1,8 +1,4 @@
-# FOLFOX Kontakt Sigmaresektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX Kontakt Sigmaresektion**
+# FOLFOX Kontakt Sigmaresektion - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Encounter: FOLFOX Kontakt Sigmaresektion
 
@@ -14,7 +10,7 @@
 
 **status**: Finished
 
-**class**: [ActCode: IMP](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
+**class**: [ActCode: IMP](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
 
 **subject**: [Hans Schmidt Male, DoB: 1959-03-15 ( https://www.medizininformatik-initiative.de/fhir/sid/patienten#FOLFOX-2024-001)](Patient-mii-exa-onko-folfox-patient.md)
 

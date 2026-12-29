@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)**
+# MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: MII EXA Onkologie Diagnose sekundäre AML (Transformation aus MDS)
 
@@ -12,15 +8,15 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2025-06-02
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Akute myeloische Leukämie mit myelodysplasieassoziierten Veränderungen
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Akute myeloische Leukämie mit Myelodysplasie-ähnlichen Veränderungen
 
-**MII EX Onkologie Transformation von**: [Condition Myelodysplastisches Syndrom: Refraktäre Anämie mit Ringsideroblasten](Condition-mii-exa-onko-diagnose-mds.md)
+**MII EX Onkologie Transformation von**: [Condition Refraktäre Anämie mit Blastenüberschuss [RAEB]](Condition-mii-exa-onko-diagnose-mds.md)
 
-**Condition Occurred Following**: [Condition Myelodysplastisches Syndrom: Refraktäre Anämie mit Ringsideroblasten](Condition-mii-exa-onko-diagnose-mds.md)
+**Condition Occurred Following**: [Condition Refraktäre Anämie mit Blastenüberschuss [RAEB]](Condition-mii-exa-onko-diagnose-mds.md)
 
 **clinicalStatus**: Active
 
@@ -45,7 +41,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-aml-transformation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -58,7 +54,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
         "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
         "version" : "2019",
         "code" : "9895/3",
-        "display" : "Akute myeloische Leukämie mit myelodysplasieassoziierten Veränderungen"
+        "display" : "Akute myeloische Leukämie mit Myelodysplasie-ähnlichen Veränderungen"
       }]
     }
   },
@@ -109,6 +105,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C42.1",
       "display" : "Knochenmark"
     }]

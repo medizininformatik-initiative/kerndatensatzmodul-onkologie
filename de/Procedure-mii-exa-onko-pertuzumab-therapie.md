@@ -1,8 +1,4 @@
-# mii-exa-onko-pertuzumab-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-pertuzumab-therapie**
+# mii-exa-onko-pertuzumab-therapie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: mii-exa-onko-pertuzumab-therapie
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**basedOn**: [CarePlan: status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
+**basedOn**: [CarePlan: status = active; intent = plan; category = Molekulares Tumorboard; created = 2024-01-15](CarePlan-mii-exa-onko-tumorkonferenz-molekular.md)
 
 **status**: Preparation
 
@@ -37,7 +33,7 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-pertuzumab-therapie",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",
@@ -66,7 +62,7 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
       "display" : "Mittelgradig komplexe und intensive Blockchemotherapie"
     },
     {
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art",
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
       "code" : "ZS"
     }],
     "text" : "Pertuzumab"

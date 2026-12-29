@@ -1,8 +1,4 @@
-# Prostata Operation TURP Beispiel - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Prostata Operation TURP Beispiel**
+# Prostata Operation TURP Beispiel - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: Prostata Operation TURP Beispiel
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onko Prostata Operation](StructureDefinition-mii-pr-onko-prostata-operation.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Prostata Operation](StructureDefinition-mii-pr-onko-prostata-operation.md) version: 2027.0.0
 
-**MII EX Onko Operation Intention**: diagnostisch
+**MII EX Onkologie Operation Intention**: diagnostisch
 
 **status**: Completed
 
@@ -39,7 +35,7 @@ Profile: [MII PR Onko Prostata Operation](StructureDefinition-mii-pr-onko-prosta
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-prostata-operation-turp",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostata-operation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostata-operation|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-intention",

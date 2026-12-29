@@ -1,7 +1,4 @@
-# Therapy Goals - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Therapy Goals**
+# Therapy Goals - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Therapy Goals
 
@@ -11,14 +8,14 @@ That gap is addressed by a separate specification:
 
 > **[Implementierungsleitfaden Therapieziele Onkologie](https://bih-cei.github.io/TherapiezieleOnkologie/)** (BIH-CEI, developed within the BIH-CEI / gematik oncology cooperation, currently 1.0.0-ballot)
 
-#### What the Therapieziele specification covers
+### What the Therapieziele specification covers
 
 * **OnkoCarePlan** — the oncological care plan carrying the therapy intention, the addressed tumour disease and the link to treatment lines.
 * **OnkoBehandlungsepisode** — treatment episodes whose type distinguishes systemic therapy lines (following the **EnLiST** line model), locoregional treatment, diagnostics and surveillance.
 * **OnkoTherapyGoal** — the structured therapy goal with a coded goal type (cure, prolongation of life, symptom control, quality of life).
 * **OnkoTherapyIntent** — the therapy intention (curative, neoadjuvant, adjuvant, maintenance, palliative, supportive) as an extension.
 
-#### How this relates to the module
+### How this relates to the module
 
 The two specifications look at the same course of treatment from two sides, and they touch where this module already records intention-like facts:
 

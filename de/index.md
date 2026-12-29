@@ -1,14 +1,8 @@
-# Startseite - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ImplementationGuide/mii-ig-onko-de | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_IG_Onko_DE |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einführung
 
@@ -18,7 +12,7 @@ Das Modul Onkologie orientiert sich am **onkologischen Basisdatensatz (oBDS)**, 
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -36,12 +30,12 @@ Der onkologische Basisdatensatz enthält Wertelisten, die primär durch ADT/GEKI
 
 ### Zielgruppen
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Softwareentwickler:innen und Systemarchitekt:innen, die FHIR-basierte Lösungen bauen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Hinweise für Forschende](researcher-guidance.md).

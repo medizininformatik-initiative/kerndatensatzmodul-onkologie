@@ -1,10 +1,6 @@
-# TNM M-Kategorie - cM0 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# TNM M-Kategorie - cM0 (Colon ascendens) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TNM M-Kategorie - cM0**
-
-## Beispiel Observation: TNM M-Kategorie - cM0
+## Beispiel Observation: TNM M-Kategorie - cM0 (Colon ascendens)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-m-kategorie.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR Onkologie TNM M-Kategorie](StructureDefinition-mii-pr-onko-tnm-
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-ascending-colon-tnm-m",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-m-kategorie|2027.0.0"]
   },
   "status" : "final",
   "code" : {

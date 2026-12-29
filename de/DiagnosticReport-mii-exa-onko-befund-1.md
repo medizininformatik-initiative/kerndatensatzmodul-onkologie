@@ -1,8 +1,4 @@
-# mii-exa-onko-befund-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-befund-1**
+# mii-exa-onko-befund-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel DiagnosticReport: mii-exa-onko-befund-1
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Befund](StructureDefinition-mii-pr-onko-befund.md) version: 2027.0.0
 
-## Pathology report Cancer Narrative 
+### Pathology report Cancer Narrative 
 
 | | |
 | :--- | :--- |
@@ -33,7 +29,7 @@ Mäßig differenziertes invasiv duktales Karzinom (8500/3), Grading G2 an der re
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-onko-befund-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund|2027.0.0"]
   },
   "basedOn" : [{
     "reference" : "CarePlan/mii-exa-onko-tumorkonferenz-01"

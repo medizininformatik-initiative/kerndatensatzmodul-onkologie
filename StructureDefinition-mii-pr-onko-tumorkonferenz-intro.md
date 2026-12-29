@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tumorkonferenz-intro.md (de) -->
-
 This profile describes the tumor board and the therapy recommendations for both traditional and molecular tumor board workflows.
 The data fields have been part of the oBDS since version 2021 and are captured in two different modules. Since all the fields involved can be represented very well via the FHIR CarePlan resource, all the tumor board and therapy recommendation fields were combined in the tumor board profile.
 
@@ -23,7 +21,7 @@ For detailed molecular tumor boards with structured therapy protocols:
 
 Both slices share the common CarePlan elements:
 * **Patient reference**: `subject`
-* **Primary diagnosis reference**: `addresses`
+* **Primary tumour diagnosis reference**: `addresses`
 * **Tumor board category**: `category` according to oBDS 18.2
 * **Date**: `created` according to oBDS 18.1
 * **Additional information**: `supportingInfo` for relevant follow-up stagings
@@ -44,7 +42,7 @@ The CarePlan resource requires a mandatory specification of the `status` element
 #### For the extended slice (molecular tumor boards):
 Status tracking takes place in the referenced resources (RequestGroup, MedicationRequest, ServiceRequest). `activity.progress` can be used for narrative progress notes.
 
-Every tumor board with a therapy recommendation SHOULD be stored as a separate resource and reference the primary diagnosis via `CarePlan.addresses(Reference(Condition))`.
+Every tumor board with a therapy recommendation SHOULD be stored as a separate resource and reference the primary tumour diagnosis via `CarePlan.addresses(Reference(Condition))`.
 
 ### FHIR invariant management
 
@@ -109,3 +107,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 ### Mixed approach (both slices):
 
 [mii-exa-onko-tumorkonferenz-mixed-approach](CarePlan-mii-exa-onko-tumorkonferenz-mixed-approach.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tumorkonferenz-intro.md (de) -->

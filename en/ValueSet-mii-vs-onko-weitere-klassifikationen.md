@@ -1,19 +1,6 @@
-# MII Value Set Onkologie - Weitere Klassifikationen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII VS Onkologie Weitere Klassifikationen - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Value Set Onkologie - Weitere Klassifikationen**
-
-## ValueSet: MII Value Set Onkologie - Weitere Klassifikationen 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_Onko_Weitere_Klassifikationen |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors. 
+## ValueSet: MII VS Onkologie Weitere Klassifikationen 
 
  **References** 
 
@@ -49,7 +36,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -78,14 +65,11 @@ Comprehensive collection of cancer staging systems and classification schemes us
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +144,22 @@ Comprehensive collection of cancer staging systems and classification schemes us
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-weitere-klassifikationen",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Onko_Weitere_Klassifikationen",
-  "title" : "MII Value Set Onkologie - Weitere Klassifikationen",
+  "title" : "MII VS Onkologie Weitere Klassifikationen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -181,6 +169,19 @@ Comprehensive collection of cancer staging systems and classification schemes us
     }]
   }],
   "description" : "Comprehensive collection of cancer staging systems and classification schemes used in oncology beyond TNM classification. This includes AJCC, FIGO, hematological classifications, and specialized organ-specific systems. Based on mCODE STU4 and German oBDS catalogue. Covers entity-specific classifications (e.g., FIGO for gynecological tumors), hematological classifications, and WHO classifications for CNS tumors.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Umfassende Sammlung der in der Onkologie neben der TNM-Klassifikation verwendeten Staging-Systeme und Klassifikationsschemata. Dazu gehören AJCC, FIGO, hämatologische Klassifikationen und spezialisierte organspezifische Systeme. Basiert auf mCODE STU4 und dem deutschen oBDS-Katalog. Deckt entitätsspezifische Klassifikationen (z. B. FIGO für gynäkologische Tumoren), hämatologische Klassifikationen und WHO-Klassifikationen für ZNS-Tumoren ab."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -210,7 +211,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
       },
       {
         "code" : "254373007",
-        "display" : "Ann Arbor Hodgkin's disease tumor staging system"
+        "display" : "Ann Arbor Hodgkin disease tumor staging system"
       },
       {
         "code" : "254372002",
@@ -218,7 +219,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
       },
       {
         "code" : "254374001",
-        "display" : "Ann Arbor non-Hodgkin's lymphoma tumour staging system"
+        "display" : "Ann Arbor non-Hodgkin lymphoma tumor staging system"
       },
       {
         "code" : "254361007",
@@ -242,7 +243,7 @@ Comprehensive collection of cancer staging systems and classification schemes us
       },
       {
         "code" : "254375000",
-        "display" : "Cotswolds Hodgkin's disease tumor staging system"
+        "display" : "Cotswolds Hodgkin disease tumor staging system"
       },
       {
         "code" : "254360008",

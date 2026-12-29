@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tod-intro.md (de) -->
-
 This profile describes whether and when a patient died of tumor-related causes. It is part of the oBDS cancer registry dataset.
 
 The date of death can also be represented in the MII Kerndatensatz via the Patient resource, but has additionally been added here as an Observation for reasons of data structure and cohesion.
@@ -13,7 +11,7 @@ It includes:
 * a coding of the cause of death according to ICD-10 GM
 * an interpretation of the relationship between the tumor disease and the cause of death
 
-In the oBDS, the death report is transmitted as a standalone entity. Since there should only be one death report per patient, the FHIR profiling therefore does not include a direct link to the primary diagnosis or the individual follow-up stagings, but exclusively to the patient.
+In the oBDS, the death report is transmitted as a standalone entity. Since there should only be one death report per patient, the FHIR profiling therefore does not include a direct link to the primary tumour diagnosis or the individual follow-up stagings, but exclusively to the patient.
 
 ---
 
@@ -38,3 +36,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 [mii-exa-onko-tod-n](Observation-mii-exa-onko-tod-n.html)
 
 [mii-exa-onko-tod-u](Observation-mii-exa-onko-tod-u.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tod-intro.md (de) -->

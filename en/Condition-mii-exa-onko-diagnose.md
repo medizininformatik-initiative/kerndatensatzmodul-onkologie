@@ -1,8 +1,4 @@
-# mii-exa-onko-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-diagnose**
+# mii-exa-onko-diagnose - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: mii-exa-onko-diagnose
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2021-05-09
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Invasives duktales Karzinom o.n.A.
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Invasives duktales Karzinom o.n.A.
 
 **clinicalStatus**: Active
 
@@ -32,6 +28,12 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
 
 **recordedDate**: 2020-02-16
 
+> **evidence****detail**: [Observation Clinical TNM stage grouping](Observation-mii-exa-onko-tnm-klassifikation-TisN0M0.md)
+
+> **evidence****detail**: [Observation ECOG performance status](Observation-mii-exa-onko-allgemeiner-leistungszustand-ecog.md)
+
+> **evidence****detail**: [Diagnostic Report for 'Pathology report Cancer Narrative' for '->Kim Musterperson (no stated gender), DoB: 1956-03-14'](DiagnosticReport-mii-exa-onko-befund-1.md)
+
 
 
 ## Resource Content
@@ -41,7 +43,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -52,8 +54,9 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+        "version" : "2019",
         "code" : "8500/3",
-        "display" : "Infiltrating duct carcinoma, NOS"
+        "display" : "Invasives duktales Karzinom o.n.A."
       }],
       "text" : "Invasives duktales Karzinom o.n.A."
     }
@@ -106,6 +109,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
     },
     {
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C50.4",
       "display" : "Oberer äußerer Quadrant der Brust"
     }]
@@ -113,7 +117,22 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "subject" : {
     "reference" : "Patient/example"
   },
-  "recordedDate" : "2020-02-16"
+  "recordedDate" : "2020-02-16",
+  "evidence" : [{
+    "detail" : [{
+      "reference" : "Observation/mii-exa-onko-tnm-klassifikation-TisN0M0"
+    }]
+  },
+  {
+    "detail" : [{
+      "reference" : "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
+    }]
+  },
+  {
+    "detail" : [{
+      "reference" : "DiagnosticReport/mii-exa-onko-befund-1"
+    }]
+  }]
 }
 
 ```

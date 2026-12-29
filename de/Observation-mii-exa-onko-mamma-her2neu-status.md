@@ -1,8 +1,4 @@
-# MII EXA Onko Mamma Her2neu Status - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko Mamma Her2neu Status**
+# MII EXA Onko Mamma Her2neu Status - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: MII EXA Onko Mamma Her2neu Status
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Her2neu Status](StructureDefinition-mii-pr-onko-mamma-her2neu-status.md) version: 2027.0.0
 
 **status**: Final
 
@@ -42,7 +38,7 @@ Profile: [MII PR Onkologie Her2neu Status](StructureDefinition-mii-pr-onko-mamma
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-mamma-her2neu-status",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-her2neu-status|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-her2neu-status|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo)**
+# MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: MII EXA Onkologie Diagnose t-AML nach Chemotherapie (dueTo)
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2026-03-18
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Therapiebedingte myeloische Neoplasie
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Therapiebedingte myeloische Neoplasie
 
 **Condition Due To**: [MedicationStatement: status = completed; medication[x] = Cyclophosphamid; effective[x] = 2021-12-04 --> 2022-04-06; note = AC](MedicationStatement-mii-exa-onko-systemische-therapie-medikation1.md)
 
@@ -43,7 +39,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-taml-nach-chemo",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -101,6 +97,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C42.1",
       "display" : "Knochenmark"
     }]

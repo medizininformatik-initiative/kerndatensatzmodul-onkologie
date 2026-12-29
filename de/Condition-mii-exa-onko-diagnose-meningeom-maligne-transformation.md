@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3)**
+# MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: MII EXA Onkologie Diagnose malignes Meningeom (Transformation /0 → /3)
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2026-04-14
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Malignes Meningeom
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Malignes Meningeom
 
 **MII EX Onkologie Transformation von**: [Condition Gutartige Neubildung: Hirnhäute](Condition-mii-exa-onko-diagnose-meningeom-benigne.md)
 
@@ -43,7 +39,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-meningeom-maligne-transformation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -101,6 +97,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C70.0",
       "display" : "Hirnhäute"
     }]

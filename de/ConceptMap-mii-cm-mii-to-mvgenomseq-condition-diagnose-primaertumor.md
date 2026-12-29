@@ -1,15 +1,6 @@
-# mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor**
-
-## ConceptMap: mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor | *Version*:2027.0.0-ballot.1 |
-| Draft Stand: 2026-09-15 | *Maschinenlesbarer Name*: |
+## ConceptMap: MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq (Experimentell) 
 
 
 
@@ -31,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -55,14 +46,11 @@
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -137,16 +125,22 @@
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-mii-to-mvgenomseq-condition-diagnose-primaertumor",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
+  "name" : "MII_CM_Onko_MII_To_MVGenomSeq_Diagnose_Primaertumor",
+  "title" : "MII CM Onkologie Diagnose Primärtumor zu MVGenomSeq",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -155,6 +149,20 @@
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
+  "description" : "Draft: mapping of the profile Diagnose Primärtumor to the logical model of the model project genome sequencing (MVGenomSeq).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Entwurf: Abbildung des Profils Diagnose Primärtumor auf das logische Modell des Modellvorhabens Genomsequenzierung (MVGenomSeq)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-therapieempfehlung-medikation-intro.md (de) -->
-
 This profile describes a **medication therapy recommendation** within the context of the tumor board. It is based on FHIR MedicationRequest and is typically used as part of a combination therapy (RequestGroup) or as a standalone recommendation.
 
 ### Content
@@ -92,3 +90,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Tumorkonferenz/Therapieempfehlung-Medikation-MedicationRequest.page.md gate=B -->
 > The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Therapieempfehlung Medikation](StructureDefinition-mii-pr-onko-therapieempfehlung-medikation.html).
 {: .ig-highlight .ig-highlight-grey}
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-therapieempfehlung-medikation-intro.md (de) -->

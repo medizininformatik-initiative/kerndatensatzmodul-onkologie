@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose benignes Meningeom (Ursprungsdiagnose) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Diagnose benignes Meningeom (Ursprungsdiagnose)**
+# MII EXA Onkologie Diagnose benignes Meningeom (Ursprungsdiagnose) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Condition: MII EXA Onkologie Diagnose benignes Meningeom (Ursprungsdiagnose)
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2022-09-05
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Meningeom o.n.A.
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Meningeom o.n.A.
 
 **clinicalStatus**: Active
 
@@ -41,7 +37,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-diagnose-meningeom-benigne",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -93,6 +89,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C70.0",
       "display" : "Hirnhäute"
     }]

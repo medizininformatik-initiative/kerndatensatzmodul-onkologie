@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-clavien-dindo-intro.md (de) -->
-
 ### Content
 This profile describes the Clavien-Dindo score for prostatectomy in oncology. The Clavien-Dindo classification is a standardized system for assessing postoperative complications based on their severity and the therapy required.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses SNOMED CT to code t
 
 ### Links to other resources
 The Clavien-Dindo score is an important postoperative observation:
-- refers via `Observation.focus[Diagnose]` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+- refers via `Observation.focus[Diagnose]` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 - refers via `Observation.focus[Operation]` to the procedure performed (MII_PR_Onko_Operation)
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific treatment case
@@ -56,9 +54,11 @@ Mapping dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Prostata/Prostata-Clavien-Dindo-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
 
 [mii-exa-onko-prostata-surgical-complication-1](Observation-mii-exa-onko-prostata-surgical-complication-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-clavien-dindo-intro.md (de) -->

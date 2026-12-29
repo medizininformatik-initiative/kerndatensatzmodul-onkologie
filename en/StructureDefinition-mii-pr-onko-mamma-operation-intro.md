@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-operation-intro.md (de) -->
-
 ### Content
 
 The **Breast Operation profile** documents surgical procedures on the breast in the context of breast cancer treatment. This profile extends the general MII_PR_Onko_Operation profile with breast-specific aspects and enables the detailed capture of breast surgery procedures.
@@ -13,7 +11,7 @@ The profile supports both breast-conserving therapies and mastectomies as well a
 ### Links to other resources
 
 The profile is closely linked to other oncological resources:
-- references the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Procedure.reasonReference`
+- references the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Procedure.reasonReference`
 - references the patient (Patient resource) via `Procedure.subject`
 - can be linked to parent operations via `Procedure.partOf`
 - can be linked to a specific treatment case via `Procedure.encounter`
@@ -79,3 +77,5 @@ Mapping [Uniform Oncological Basic Dataset (oBDS)](https://basisdatensatz.de/bas
 **Examples**
 
 `mii-exa-onko-mamma-operation-1` <!-- TODO:REVIEW example instance no longer present in the module; check reference -->
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-mamma-operation-intro.md (de) -->

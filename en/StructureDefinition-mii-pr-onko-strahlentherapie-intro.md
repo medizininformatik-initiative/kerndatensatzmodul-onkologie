@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-strahlentherapie-intro.md (de) -->
-
 This profile describes a radiotherapy in oncology. The radiotherapy profile for oncology is based on the MII procedure module. It thus adopts the mandatory specification of OPS as the coding for the type of procedure. Since the details of the procedure are recorded in the individual radiation elements, the OPS for radiotherapy should be coded here.
 
 The MII procedure module already has an extension [intent of the procedure](https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht) with a binding to SNOMED CT codes. However, since the intention of radiotherapy in the oBDS is captured via an oBDS-specific answer set, the procedure was extended with an additional element "Intention". Likewise, the relationship to any surgeries (e.g. adjuvant/neoadjuvant) is captured via the extension element "Stellung".
@@ -175,3 +173,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 `mii-exa-onko-strahlentherapie` <!-- TODO:REVIEW Example instance no longer present in the module; check the reference -->
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-strahlentherapie-intro.md (de) -->

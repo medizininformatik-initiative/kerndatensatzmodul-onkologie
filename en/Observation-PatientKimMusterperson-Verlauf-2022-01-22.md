@@ -1,8 +1,4 @@
-# PatientKimMusterperson-Verlauf-2022-01-22 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Verlauf-2022-01-22**
+# PatientKimMusterperson-Verlauf-2022-01-22 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: PatientKimMusterperson-Verlauf-2022-01-22
 

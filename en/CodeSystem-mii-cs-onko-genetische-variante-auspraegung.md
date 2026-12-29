@@ -1,22 +1,10 @@
-# MII CS Onkologie Genetische Variante Ausprägung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Onkologie Genetische Variante Ausprägung**
+# MII CS Onkologie Genetische Variante Ausprägung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## CodeSystem: MII CS Onkologie Genetische Variante Ausprägung 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_CS_Onko_Genetische_Variante_Auspraegung |
-
- 
-oBDS-spezifisches Codesystem Konsequenz der genetischen Variante Ausprägung 
-
 This Code system is referenced in the definition of the following value sets:
 
-* [MII_VS Onkologie Genetische Variante Ausprägung](ValueSet-mii-vs-onko-genetische-variante-auspraegung.md)
+* [MII VS Onkologie Genetische Variante Ausprägung](ValueSet-mii-vs-onko-genetische-variante-auspraegung.md)
 
 -------
 
@@ -42,7 +30,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -67,14 +55,11 @@ This Code system is referenced in the definition of the following value sets:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -149,18 +134,22 @@ This Code system is referenced in the definition of the following value sets:
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Onko_Genetische_Variante_Auspraegung",
   "title" : "MII CS Onkologie Genetische Variante Ausprägung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -169,7 +158,20 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches Codesystem Konsequenz der genetischen Variante Ausprägung",
+  "description" : "oBDS-specific code system for the expression of a genetic variant (e.g. mutation, wild type).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches Codesystem für die Ausprägung einer genetischen Variante (z. B. Mutation, Wildtyp)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

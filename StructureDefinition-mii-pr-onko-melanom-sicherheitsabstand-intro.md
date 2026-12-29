@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand-intro.md (de) -->
-
 ### Content
 This profile describes the minimal safety margin to the primary tumor in malignant melanoma according to oBDS MM1. This measurement is performed after definitive surgical intervention and indicates the minimal distance of the melanoma to the nearest lateral surgical resection margin in the excision specimen. A value of 0 corresponds to a local R1 or R2 resection status.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses SNOMED CT for stand
 
 ### Links to other resources
 The safety margin measurement is an important surgical observation in melanoma:
-- refers via `Observation.focus` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+- refers via `Observation.focus` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific treatment case
 
@@ -48,3 +46,5 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Examples**
 
 [mii-exa-onko-melanom-sicherheitsabstand](Observation-mii-exa-onko-melanom-sicherheitsabstand.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-sicherheitsabstand-intro.md (de) -->

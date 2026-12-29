@@ -1,8 +1,4 @@
-# Tumorkonferenz - FOLFOX Empfehlung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Tumorkonferenz - FOLFOX Empfehlung**
+# Tumorkonferenz - FOLFOX Empfehlung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel CarePlan: Tumorkonferenz - FOLFOX Empfehlung
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumorkonferenz.md) version: 2027.0.0
 
 **identifier**: Tumorkonferenz_FOLFOX_Modification_001
 
@@ -44,7 +40,7 @@ Profile: [MII PR Onkologie Tumorkonferenz](StructureDefinition-mii-pr-onko-tumor
   "resourceType" : "CarePlan",
   "id" : "mii-exa-onko-tumorkonferenz-folfox-modification",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tumorkonferenz|2027.0.0"]
   },
   "identifier" : [{
     "value" : "Tumorkonferenz_FOLFOX_Modification_001"

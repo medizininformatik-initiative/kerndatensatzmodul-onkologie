@@ -1,17 +1,6 @@
-# MII EX Onkologie TNM ITC Suffix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Onkologie TNM ITC Suffix**
+# MII EX Onkologie TNM ITC Suffix - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Extension: MII EX Onkologie TNM ITC Suffix 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-tnm-itc-suffix | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_Onko_TNM_ITC_Suffix |
-
-Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -52,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -80,6 +69,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -87,7 +77,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -168,12 +158,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-tnm-itc-suffix",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Onko_TNM_ITC_Suffix",
   "title" : "MII EX Onkologie TNM ITC Suffix",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -182,7 +172,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe.",
+  "description" : "The extension gives TNM N and M categories the isolated tumor cells (ITC) suffixes.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,7 +208,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-onko-tnm-i
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX Onkologie TNM ITC Suffix",
-      "definition" : "Die Extension verleiht TNM N- und M-Kategorien isolierte Tumorzellen (ITC) Suffixe."
+      "definition" : "The extension gives TNM N and M categories the isolated tumor cells (ITC) suffixes."
     },
     {
       "id" : "Extension.extension",

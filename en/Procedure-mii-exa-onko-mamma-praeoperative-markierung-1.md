@@ -1,8 +1,4 @@
-# mii-exa-onko-mamma-praeoperative-markierung-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-mamma-praeoperative-markierung-1**
+# mii-exa-onko-mamma-praeoperative-markierung-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: mii-exa-onko-mamma-praeoperative-markierung-1
 
@@ -12,11 +8,9 @@
 
 -------
 
-Profile: [MII PR Onkologie Präoperative Markierung Mamma](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Mamma Präoperative Markierung](StructureDefinition-mii-pr-onko-mamma-praeoperative-markierung.md) version: 2027.0.0
 
 **status**: Completed
-
-**category**: Diagnostic procedure (procedure)
 
 **code**: Insertion of guide wire into breast using ultrasound guidance (procedure)
 
@@ -35,16 +29,9 @@ Profile: [MII PR Onkologie Präoperative Markierung Mamma](StructureDefinition-m
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-mamma-praeoperative-markierung-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-praeoperative-markierung|2027.0.0"]
   },
   "status" : "completed",
-  "category" : {
-    "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "103693007",
-      "display" : "Diagnostic procedure (procedure)"
-    }]
-  },
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",

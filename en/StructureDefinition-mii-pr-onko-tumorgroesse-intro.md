@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tumorgroesse-intro.md (de) -->
 This profile describes the tumour size in oncology, in particular in the context of breast carcinoma.
 In the breast module of the oBDS the tumour size is given as the maximum diameter of the tumour in its largest dimension, in millimetres. The profile covers the oBDS breast fields **M7** (tumour size of the invasive carcinoma) and **M8** (tumour size of the DCIS). The distinction between invasive and DCIS results from the linked Condition resource.
 
@@ -17,3 +16,5 @@ This profile is primarily designed for the **breast module** and maps to:
 **Examples**
 
 [mii-exa-onko-mamma-tumorgroesse-1](Observation-mii-exa-onko-mamma-tumorgroesse-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-tumorgroesse-intro.md (de) -->

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze-intro.md (de) -->
 ### Content
 
 This profile describes the percentage involvement of the most affected core
@@ -15,7 +14,7 @@ most affected biopsy core.
 The carcinoma involvement of the core is an important histopathological
 observation:
 
-- refers via `Observation.focus` to the primary diagnosis
+- refers via `Observation.focus` to the primary tumour diagnosis
   ([MII_PR_Onko_Diagnose_Primaertumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.html))
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific encounter
@@ -37,3 +36,5 @@ the observation:
 ### Example
 
 - [Example instance carcinoma involvement of core](Observation-mii-exa-onko-prostata-ca-befall-stanze-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-ca-befall-stanze-intro.md (de) -->

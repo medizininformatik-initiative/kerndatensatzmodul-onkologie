@@ -1,8 +1,4 @@
-# MII EXA Onko KRK Abstand Tumor Anokutanlinie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onko KRK Abstand Tumor Anokutanlinie**
+# MII EXA Onko KRK Abstand Tumor Anokutanlinie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: MII EXA Onko KRK Abstand Tumor Anokutanlinie
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.md)
+Profile: [MII PR Onkologie KRK Abstand Anokutan](StructureDefinition-mii-pr-onko-krk-abstand-anokutan.md)
 
 **status**: Final
 

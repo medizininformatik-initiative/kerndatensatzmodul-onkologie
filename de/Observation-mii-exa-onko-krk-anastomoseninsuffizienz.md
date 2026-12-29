@@ -1,8 +1,4 @@
-# MII EXA Onko KRK Anastomoseninsuffizienz - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onko KRK Anastomoseninsuffizienz**
+# MII EXA Onko KRK Anastomoseninsuffizienz - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: MII EXA Onko KRK Anastomoseninsuffizienz
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie KRK Anastomoseninsuffizienz](StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.md)
+Profil: [MII PR Onkologie KRK Anastomoseninsuffizienz](StructureDefinition-mii-pr-onko-krk-anastomoseninsuffizienz.md)
 
 **status**: Final
 

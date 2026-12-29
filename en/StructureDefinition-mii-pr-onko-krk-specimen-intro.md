@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-specimen-intro.md (de) -->
-
 ### Content
 This profile describes tissue samples (Specimens) in colorectal cancer that are taken as part of surgical interventions. It covers both the characterization of the tissue and specific pathological aspects such as TME quality (Total Mesorectal Excision) in rectal cancer.
 
@@ -49,9 +47,11 @@ Mapping dataset to FHIR
 Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Specimen.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-krk-specimen.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie KRK Specimen](StructureDefinition-mii-pr-onko-krk-specimen.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
 
 [mii-exa-onko-krk-specimen](Specimen-mii-exa-onko-krk-specimen.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-specimen-intro.md (de) -->

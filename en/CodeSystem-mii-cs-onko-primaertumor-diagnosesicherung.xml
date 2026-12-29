@@ -11,7 +11,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.onkologie"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot.1"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko"/>
@@ -23,7 +23,7 @@
   </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-onko-primaertumor-diagnosesicherung</b></p><a name="mii-cs-onko-primaertumor-diagnosesicherung"> </a><a name="hcmii-cs-onko-primaertumor-diagnosesicherung"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">0<a name="mii-cs-onko-primaertumor-diagnosesicherung-0"> </a></td><td>Totenschein</td><td/></tr><tr><td style="white-space:nowrap">1<a name="mii-cs-onko-primaertumor-diagnosesicherung-1"> </a></td><td>klinisch</td><td>Die Diagnose wurde vor dem Tode gestellt, jedoch ohne die folgenden Maßnahmen (Schlüsselnummern 2 - 7).</td></tr><tr><td style="white-space:nowrap">2<a name="mii-cs-onko-primaertumor-diagnosesicherung-2"> </a></td><td>klinische Diagnostik</td><td>Alle Untersuchungstechniken, einschließlich Röntgen, Endoskopie, bildgebender Verfahren, Ultraschall, explorativer Eingriffe (wie Laparotomie) und Autopsie, aber ohne Gewebsuntersuchung.</td></tr><tr><td style="white-space:nowrap">4<a name="mii-cs-onko-primaertumor-diagnosesicherung-4"> </a></td><td>spezifische Tumor-Marker</td><td>Zusätzlich biochemische und/oder immunologische Marker, die für einen bestimmten Tumorsitz spezifisch sind.</td></tr><tr><td style="white-space:nowrap">5<a name="mii-cs-onko-primaertumor-diagnosesicherung-5"> </a></td><td>Zytologie</td><td>Untersuchung von Zellen aus einem primären oder sekundären Sitz, einschließlich der aus durch Endoskopie oder durch Punktion gewonnenen Aspiraten; beinhaltet auch die mikroskopische Untersuchung peripheren Blutes und von Knochenmarkspunktaten.</td></tr><tr><td style="white-space:nowrap">6<a name="mii-cs-onko-primaertumor-diagnosesicherung-6"> </a></td><td>histologische Untersuchung einer Metastase</td><td>Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie.</td></tr><tr><td style="white-space:nowrap">7<a name="mii-cs-onko-primaertumor-diagnosesicherung-7"> </a></td><td>histologische Untersuchung eines Primärtumors</td><td>Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein.</td></tr><tr><td style="white-space:nowrap">7.1<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.461"> </a></td><td>histologische Untersuchung eines Primärtumors</td><td>Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein.</td></tr><tr><td style="white-space:nowrap">7.2<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.462"> </a></td><td>histologische Untersuchung einer Metastase</td><td>Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie.</td></tr><tr><td style="white-space:nowrap">7.3<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.463"> </a></td><td>Histologie der Autopsie</td><td>Histologische Untersuchung von Tumorgewebe gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien</td></tr><tr><td style="white-space:nowrap">8<a name="mii-cs-onko-primaertumor-diagnosesicherung-8"> </a></td><td>Zytogenetisch und/oder molekularer Test</td><td>Nachweis von tumorspezifischen genetischen Anomalien und genetischen Veränderungen im Tumor einschließlich Verfahren wie Karyotypisierung, FISH (Fluoreszenz in situ-Hybridisierung), PCR</td></tr><tr><td style="white-space:nowrap">9<a name="mii-cs-onko-primaertumor-diagnosesicherung-9"> </a></td><td>unbekannt</td><td/></tr></table></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-onko-primaertumor-diagnosesicherung</b></p><a name="mii-cs-onko-primaertumor-diagnosesicherung"> </a><a name="hcmii-cs-onko-primaertumor-diagnosesicherung"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>status</td><td>status</td><td>http://hl7.org/fhir/concept-properties#status</td><td>code</td><td>Status of the concept (active | deprecated | retired)</td></tr><tr><td>deprecationDate</td><td>deprecationDate</td><td>http://hl7.org/fhir/concept-properties#deprecationDate</td><td>dateTime</td><td>Date of the oBDS schema version that marks the code as deprecated</td></tr><tr><td>replaced-by</td><td>replaced-by</td><td>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/concept-properties#replaced-by</td><td>code</td><td>Successor code according to oBDS</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>Deprecated</b></td><td><b>status</b></td><td><b>deprecationDate</b></td><td><b>replaced-by</b></td></tr><tr><td style="white-space:nowrap">0<a name="mii-cs-onko-primaertumor-diagnosesicherung-0"> </a></td><td>Totenschein</td><td/><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">1<a name="mii-cs-onko-primaertumor-diagnosesicherung-1"> </a></td><td>klinisch</td><td>Die Diagnose wurde vor dem Tode gestellt, jedoch ohne die folgenden Maßnahmen (Schlüsselnummern 2 - 7).</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">2<a name="mii-cs-onko-primaertumor-diagnosesicherung-2"> </a></td><td>klinische Diagnostik</td><td>Alle Untersuchungstechniken, einschließlich Röntgen, Endoskopie, bildgebender Verfahren, Ultraschall, explorativer Eingriffe (wie Laparotomie) und Autopsie, aber ohne Gewebsuntersuchung.</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">4<a name="mii-cs-onko-primaertumor-diagnosesicherung-4"> </a></td><td>spezifische Tumor-Marker</td><td>Zusätzlich biochemische und/oder immunologische Marker, die für einen bestimmten Tumorsitz spezifisch sind.</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">5<a name="mii-cs-onko-primaertumor-diagnosesicherung-5"> </a></td><td>Zytologie</td><td>Untersuchung von Zellen aus einem primären oder sekundären Sitz, einschließlich der aus durch Endoskopie oder durch Punktion gewonnenen Aspiraten; beinhaltet auch die mikroskopische Untersuchung peripheren Blutes und von Knochenmarkspunktaten.</td><td/><td/><td/><td/></tr><tr style="background-color: #ffeeee"><td style="white-space:nowrap">6<a name="mii-cs-onko-primaertumor-diagnosesicherung-6"> </a></td><td>histologische Untersuchung einer Metastase</td><td>Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) durch 7.2 abgelöst, seit oBDS 3.0.3 (04.09.2024) im Schema ausdrücklich als veraltet gekennzeichnet. Für Altdaten weiterhin gültig, keine Umkodierung.</td><td>Deprecated</td><td>deprecated</td><td>2024-09-04</td><td>7.2</td></tr><tr style="background-color: #ffeeee"><td style="white-space:nowrap">7<a name="mii-cs-onko-primaertumor-diagnosesicherung-7"> </a></td><td>histologische Untersuchung eines Primärtumors</td><td>Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) als veraltet gekennzeichnet (dort noch mit Verweis auf 7.1, 7.2 oder 7.3), seit oBDS 3.0.3 (04.09.2024) eindeutig durch 7.1 abgelöst. Für Altdaten weiterhin gültig, keine Umkodierung.</td><td>Deprecated</td><td>deprecated</td><td>2023-10-17</td><td>7.1</td></tr><tr><td style="white-space:nowrap">7.1<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.461"> </a></td><td>histologische Untersuchung eines Primärtumors</td><td>Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein.</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">7.2<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.462"> </a></td><td>histologische Untersuchung einer Metastase</td><td>Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie.</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">7.3<a name="mii-cs-onko-primaertumor-diagnosesicherung-7.463"> </a></td><td>Histologie der Autopsie</td><td>Histologische Untersuchung von Tumorgewebe gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">8<a name="mii-cs-onko-primaertumor-diagnosesicherung-8"> </a></td><td>Zytogenetisch und/oder molekularer Test</td><td>Nachweis von tumorspezifischen genetischen Anomalien und genetischen Veränderungen im Tumor einschließlich Verfahren wie Karyotypisierung, FISH (Fluoreszenz in situ-Hybridisierung), PCR</td><td/><td/><td/><td/></tr><tr><td style="white-space:nowrap">9<a name="mii-cs-onko-primaertumor-diagnosesicherung-9"> </a></td><td>unbekannt</td><td/><td/><td/><td/><td/></tr></table></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -35,13 +35,11 @@
     <valueCodeableConcept>
       <coding>
         <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
         <code value="package"/>
         <display value="Package"/>
       </coding>
     </valueCodeableConcept>
-  </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-topic">
     <valueCodeableConcept>
@@ -107,18 +105,21 @@
       <display value="SemVer"/>
     </valueCoding>
   </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
+    <valueDate value="2026-12-29"/>
+  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
       <start value="2027"/>
     </valuePeriod>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.0"/>
   <name value="MII_CS_Onko_Primaertumor_Diagnosesicherung"/>
   <title value="MII CS Onkologie Primärtumor Diagnosesicherung"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-15T07:11:34+00:00"/>
+  <date value="2026-12-29"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -127,7 +128,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="Codes für Primärtumor Diagnosesicherung, d.h. die höchste erreichte Diagnosesicherheit der Diagnose."/>
+  <description value="Code system for the diagnostic confirmation of the primary tumor, i.e. the highest level of diagnostic certainty reached for the diagnosis. Codes 6 and 7 are marked as deprecated in the oBDS schema (successors 7.2 and 7.1) and carry the concept properties status = deprecated and replaced-by; they remain valid for legacy data and are not recoded."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -139,6 +140,24 @@
   <valueSet value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-primaertumor-diagnosesicherung"/>
   <content value="complete"/>
   <count value="12"/>
+  <property>
+    <code value="status"/>
+    <uri value="http://hl7.org/fhir/concept-properties#status"/>
+    <description value="Status of the concept (active | deprecated | retired)"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="deprecationDate"/>
+    <uri value="http://hl7.org/fhir/concept-properties#deprecationDate"/>
+    <description value="Date of the oBDS schema version that marks the code as deprecated"/>
+    <type value="dateTime"/>
+  </property>
+  <property>
+    <code value="replaced-by"/>
+    <uri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/concept-properties#replaced-by"/>
+    <description value="Successor code according to oBDS"/>
+    <type value="code"/>
+  </property>
   <concept>
     <code value="0"/>
     <display value="Totenschein"/>
@@ -166,12 +185,36 @@
   <concept>
     <code value="6"/>
     <display value="histologische Untersuchung einer Metastase"/>
-    <definition value="Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie."/>
+    <definition value="Histologische Untersuchung des Gewebes aus einer Metastase, inklusive der Untersuchung von Proben aus einer Autopsie. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) durch 7.2 abgelöst, seit oBDS 3.0.3 (04.09.2024) im Schema ausdrücklich als veraltet gekennzeichnet. Für Altdaten weiterhin gültig, keine Umkodierung."/>
+    <property>
+      <code value="status"/>
+      <valueCode value="deprecated"/>
+    </property>
+    <property>
+      <code value="deprecationDate"/>
+      <valueDateTime value="2024-09-04"/>
+    </property>
+    <property>
+      <code value="replaced-by"/>
+      <valueCode value="7.2"/>
+    </property>
   </concept>
   <concept>
     <code value="7"/>
     <display value="histologische Untersuchung eines Primärtumors"/>
-    <definition value="Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein."/>
+    <definition value="Histologische Untersuchung des Gewebes aus einem Primärtumor, gleich wie es gewonnen wurde; inklusive aller Schnitt-Techniken und Knochenmarksbiopsien; schließt auch die Untersuchung von Proben des Primärtumors aus einer Autopsie ein. Veraltet: regulär in ADT/GEKID 2.x (oBDS 2014) sowie oBDS 3.0.0 und 3.0.1; seit oBDS 3.0.2 (17.10.2023) als veraltet gekennzeichnet (dort noch mit Verweis auf 7.1, 7.2 oder 7.3), seit oBDS 3.0.3 (04.09.2024) eindeutig durch 7.1 abgelöst. Für Altdaten weiterhin gültig, keine Umkodierung."/>
+    <property>
+      <code value="status"/>
+      <valueCode value="deprecated"/>
+    </property>
+    <property>
+      <code value="deprecationDate"/>
+      <valueDateTime value="2023-10-17"/>
+    </property>
+    <property>
+      <code value="replaced-by"/>
+      <valueCode value="7.1"/>
+    </property>
   </concept>
   <concept>
     <code value="7.1"/>

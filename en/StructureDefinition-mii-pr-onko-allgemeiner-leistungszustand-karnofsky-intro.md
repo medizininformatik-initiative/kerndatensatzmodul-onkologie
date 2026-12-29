@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky-intro.md (de) -->
 ### Context
 This profile describes the general performance status of a patient in oncology according to Karnofsky.
 
@@ -33,6 +32,10 @@ Compared with the clinical literature, the oBDS mappings are shifted downwards b
 
 Implementers should be aware of these differences, in particular when converting between Karnofsky and ECOG or when exchanging data with international systems that may use other conversion tables.
 
+### Missing values
+
+As in the ECOG profile (ballot HDB-1001): `value[x]` is 0..1, `dataAbsentReason` is must-support, and exactly one of the two must be present (invariant `onko-leistungszustand-wert-oder-grund`). An unknown performance status is coded as oBDS value `U`; `dataAbsentReason = not-applicable` is reserved for the case that the Karnofsky scale is not applicable.
+
 ### LOINC support for international interoperability
 
 The profile supports optional LOINC coding in addition to the mandatory oBDS coding:
@@ -49,3 +52,5 @@ The following ConceptMap is available for translating between oBDS and LOINC cod
 
 <!-- TODO:REVIEW the source page references mii-exa-onko-allgemeiner-leistungszustand-1; only mii-exa-onko-allgemeiner-leistungszustand-karnofsky exists in the repository -->
 [mii-exa-onko-allgemeiner-leistungszustand-karnofsky](Observation-mii-exa-onko-allgemeiner-leistungszustand-karnofsky.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-allgemeiner-leistungszustand-karnofsky-intro.md (de) -->

@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen-intro.md (de) -->
-
 ### Content
 This profile describes the number of tumor-positive biopsy cores in the prostate biopsy. This information is decisive for risk assessment and therapy planning, as it reflects the extent of tumor spread within the prostate.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for coding. T
 
 ### Links to other resources
 The number of positive biopsy cores is an important biopsy parameter:
-- refers via `Observation.focus` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+- refers via `Observation.focus` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.partOf` to the corresponding biopsy procedure
 - is related to the total number of biopsy cores (separate Observation)
@@ -41,3 +39,5 @@ Mapping [Uniform Oncological Base Dataset (oBDS)](https://basisdatensatz.de/basi
 **Examples**
 
 [mii-exa-onko-prostata-anzahl-positiver-stanzen-1](Observation-mii-exa-onko-prostata-anzahl-positiver-stanzen-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-anzahl-positive-stanzen-intro.md (de) -->

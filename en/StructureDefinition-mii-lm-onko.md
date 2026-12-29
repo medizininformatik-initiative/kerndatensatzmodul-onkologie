@@ -1,18 +1,6 @@
-# MII LM Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Onkologie**
+# MII LM Onkologie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Logical Model: MII LM Onkologie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-lm-onko | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_LM_Onko |
-
- 
-MII LogicalModel Modul Onkologie 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -48,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -76,6 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -83,7 +72,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -164,12 +153,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-lm-onko",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Onko",
   "title" : "MII LM Onkologie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -178,7 +167,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "MII LogicalModel Modul Onkologie",
+  "description" : "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell des MII-Kerndatensatzmoduls Onkologie. Es bildet die Inhalte des onkologischen Basisdatensatzes (oBDS) fachlich ab und ist die Grundlage für die FHIR-Profile dieses Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -205,7 +207,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
       "id" : "mii-lm-onko",
       "path" : "mii-lm-onko",
       "short" : "MII LM Onkologie",
-      "definition" : "MII LogicalModel Modul Onkologie"
+      "definition" : "Logical model of the MII core data set module Oncology. It represents the content of the oncological basic data set (oBDS) in a domain-oriented form and is the basis for the FHIR profiles of this module."
     },
     {
       "id" : "mii-lm-onko.Diagnose",
@@ -1037,6 +1039,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-onko.csv),
     {
       "id" : "mii-lm-onko.WeitereKlassifikationen",
       "path" : "mii-lm-onko.WeitereKlassifikationen",
+      "short" : "Weitere Klassifikationen",
+      "definition" : "Hämatoonkologische und sonstige Klassifikationen, die nicht über TNM abgebildet werden (oBDS Kapitel 9).",
       "min" : 0,
       "max" : "*",
       "type" : [{

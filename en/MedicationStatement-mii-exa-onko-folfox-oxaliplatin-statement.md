@@ -1,8 +1,4 @@
-# FOLFOX - Oxaliplatin tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX - Oxaliplatin tatsächlich verabreicht**
+# FOLFOX - Oxaliplatin tatsächlich verabreicht - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example MedicationStatement: FOLFOX - Oxaliplatin tatsächlich verabreicht
 
@@ -54,6 +50,7 @@ FOLFOX4
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "L01XA03",
       "display" : "Oxaliplatin"
     }],

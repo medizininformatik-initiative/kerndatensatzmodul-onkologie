@@ -1,8 +1,4 @@
-# mii-exa-onko-tumorgroesse - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-tumorgroesse**
+# mii-exa-onko-tumorgroesse - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-tumorgroesse
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Tumorgröße](StructureDefinition-mii-pr-onko-tumorgroesse.md)
+Profil: [MII PR Onkologie Tumorgröße](StructureDefinition-mii-pr-onko-tumorgroesse.md)
 
 **status**: Final
 

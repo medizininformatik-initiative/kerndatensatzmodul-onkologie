@@ -1,8 +1,4 @@
-# Guidance for Implementers - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
+# Guidance for Implementers - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Guidance for Implementers
 
@@ -10,7 +6,7 @@
 
 The CDS module Oncology makes extensive use of the MII base modules:
 
-* The oncological primary diagnosis is based on the MII module [Diagnosis](https://simplifier.net/mii-basismodul-diagnose-2024).
+* The oncological primary tumour diagnosis is based on the MII module [Diagnosis](https://simplifier.net/mii-basismodul-diagnose-2024).
 * The therapy documentation of surgeries, radiotherapy and general information on systemic therapies is based on the MII module [Procedure](https://simplifier.net/mii-basismodul-prozedur-2024).
 * The specific coding of active substances as part of systemic therapy is based on the MII module [Medication](https://simplifier.net/mii-basismodul-medikation-2024).
 
@@ -57,9 +53,9 @@ The following tables are generated at build time via SQL directly from this IG's
 | | |
 | :--- | :--- |
 | Relationship | Count |
-| source-is-narrower-than-target | `80` |
-| source-is-broader-than-target | `60` |
-| equivalent | `1318` |
+| source-is-narrower-than-target | `92` |
+| source-is-broader-than-target | `65` |
+| equivalent | `1357` |
 
 **All mappings of the oBDS answer lists** (module-own code systems → SNOMED CT/LOINC; the year-versioned ATC/ICD-O transitions are described on [ATC](atc-terminologie.md) and [ICD-O](icd-o-terminologie.md)):
 
@@ -124,12 +120,6 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS grading | #2 | equivalent | SNOMED CT | #373377004 |
 | oBDS-CS grading | #3 | equivalent | SNOMED CT | #373373000 |
 | oBDS-CS grading | #4 | equivalent | SNOMED CT | #373374006 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #E | equivalent | SNOMED CT | #385656004 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #P | source-is-narrower-than-target | SNOMED CT | #419835002 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #S | source-is-narrower-than-target | SNOMED CT | #74964007 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #T | equivalent | SNOMED CT | #419099009 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #U | equivalent | SNOMED CT | #261665006 |
-| oBDS-CS https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-therapie-grund-ende | #V | equivalent | SNOMED CT | #183948000 |
 | oBDS-CS intention | #D | equivalent | SNOMED CT | #261004008 |
 | oBDS-CS intention | #K | equivalent | SNOMED CT | #373808002 |
 | oBDS-CS intention | #O | source-is-narrower-than-target | SNOMED CT | #373808002 |
@@ -148,12 +138,11 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS nebenwirkung-ctcae-grad | #3 | equivalent | SNOMED CT | #24484000 |
 | oBDS-CS nebenwirkung-ctcae-grad | #4 | equivalent | SNOMED CT | #442452003 |
 | oBDS-CS nebenwirkung-ctcae-grad | #5 | equivalent | SNOMED CT | #399166001 |
-| oBDS-CS operation-komplikation |  | source-is-broader-than-target | SNOMED CT | #405950009 |
-| oBDS-CS operation-komplikation |  | source-is-narrower-than-target | SNOMED CT | #128477000 |
-| oBDS-CS operation-komplikation |  | equivalent | SNOMED CT | #236090001 |
-| oBDS-CS operation-komplikation |  | source-is-broader-than-target | SNOMED CT | #60168000 |
 | oBDS-CS operation-komplikation | #ABD | source-is-narrower-than-target | SNOMED CT | #128477000 |
 | oBDS-CS operation-komplikation | #ABS | source-is-broader-than-target | SNOMED CT | #75100008 |
+| oBDS-CS operation-komplikation | #ABS | source-is-broader-than-target | SNOMED CT | #405950009 |
+| oBDS-CS operation-komplikation | #ABS | source-is-narrower-than-target | SNOMED CT | #128477000 |
+| oBDS-CS operation-komplikation | #AEE | source-is-narrower-than-target | SNOMED CT | #446953001 |
 | oBDS-CS operation-komplikation | #AEP | equivalent | SNOMED CT | #8635005 |
 | oBDS-CS operation-komplikation | #ALR | equivalent | SNOMED CT | #419076005 |
 | oBDS-CS operation-komplikation | #ANI | equivalent | SNOMED CT | #723189000 |
@@ -162,8 +151,10 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS operation-komplikation | #ASF | source-is-narrower-than-target | SNOMED CT | #128477000 |
 | oBDS-CS operation-komplikation | #BIF | equivalent | SNOMED CT | #53206008 |
 | oBDS-CS operation-komplikation | #BOG | equivalent | SNOMED CT | #37372002 |
+| oBDS-CS operation-komplikation | #BSI | source-is-broader-than-target | SNOMED CT | #1366730005 |
 | oBDS-CS operation-komplikation | #CHI | equivalent | SNOMED CT | #82403002 |
 | oBDS-CS operation-komplikation | #DAI | source-is-broader-than-target | SNOMED CT | #236091002 |
+| oBDS-CS operation-komplikation | #DAI | equivalent | SNOMED CT | #236090001 |
 | oBDS-CS operation-komplikation | #DEP | equivalent | SNOMED CT | #772133000 |
 | oBDS-CS operation-komplikation | #DIC | equivalent | SNOMED CT | #67406007 |
 | oBDS-CS operation-komplikation | #DLU | equivalent | SNOMED CT | #1163215007 |
@@ -185,7 +176,8 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS operation-komplikation | #IFV | equivalent | SNOMED CT | #234044007 |
 | oBDS-CS operation-komplikation | #KAS | equivalent | SNOMED CT | #89138009 |
 | oBDS-CS operation-komplikation | #KDS | equivalent | SNOMED CT | #26629001 |
-| oBDS-CS operation-komplikation | #KIM | equivalent | SNOMED CT | #19220005 |
+| oBDS-CS operation-komplikation | #KES | source-is-narrower-than-target | SNOMED CT | #302918009 |
+| oBDS-CS operation-komplikation | #KIM | equivalent | SNOMED CT | #1354666001 |
 | oBDS-CS operation-komplikation | #KRA | equivalent | SNOMED CT | #91175000 |
 | oBDS-CS operation-komplikation | #LEV | equivalent | SNOMED CT | #59927004 |
 | oBDS-CS operation-komplikation | #LOE | equivalent | SNOMED CT | #19242006 |
@@ -198,13 +190,15 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS operation-komplikation | #MYI | equivalent | SNOMED CT | #22298006 |
 | oBDS-CS operation-komplikation | #N | equivalent | SNOMED CT | #373067005 |
 | oBDS-CS operation-komplikation | #NAB | equivalent | SNOMED CT | #110265006 |
+| oBDS-CS operation-komplikation | #NIN | source-is-broader-than-target | SNOMED CT | #446953001 |
 | oBDS-CS operation-komplikation | #OES | equivalent | SNOMED CT | #16761005 |
 | oBDS-CS operation-komplikation | #OSM | source-is-broader-than-target | SNOMED CT | #274144001 |
+| oBDS-CS operation-komplikation | #OSM | source-is-broader-than-target | SNOMED CT | #60168000 |
 | oBDS-CS operation-komplikation | #PAB | equivalent | SNOMED CT | #6072007 |
 | oBDS-CS operation-komplikation | #PAE | equivalent | SNOMED CT | #59282003 |
 | oBDS-CS operation-komplikation | #PAF | equivalent | SNOMED CT | #25803005 |
 | oBDS-CS operation-komplikation | #PAV | equivalent | SNOMED CT | #399957001 |
-| oBDS-CS operation-komplikation | #PDA | equivalent | SNOMED CT | #1162567000 |
+| oBDS-CS operation-komplikation | #PDA | source-is-narrower-than-target | SNOMED CT | #235833007 |
 | oBDS-CS operation-komplikation | #PER | equivalent | SNOMED CT | #48661000 |
 | oBDS-CS operation-komplikation | #PEY | equivalent | SNOMED CT | #58554001 |
 | oBDS-CS operation-komplikation | #PIT | equivalent | SNOMED CT | #75694006 |
@@ -212,12 +206,13 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS operation-komplikation | #PLE | equivalent | SNOMED CT | #60046008 |
 | oBDS-CS operation-komplikation | #PMN | equivalent | SNOMED CT | #233604007 |
 | oBDS-CS operation-komplikation | #PNT | equivalent | SNOMED CT | #36118008 |
+| oBDS-CS operation-komplikation | #PPA | source-is-narrower-than-target | SNOMED CT | #44695005 |
 | oBDS-CS operation-komplikation | #RIN | equivalent | SNOMED CT | #409623005 |
 | oBDS-CS operation-komplikation | #RNB | equivalent | SNOMED CT | #308896002 |
 | oBDS-CS operation-komplikation | #RPA | source-is-broader-than-target | SNOMED CT | #1052240009 |
 | oBDS-CS operation-komplikation | #SES | equivalent | SNOMED CT | #76571007 |
 | oBDS-CS operation-komplikation | #SFH | equivalent | SNOMED CT | #76314005 |
-| oBDS-CS operation-komplikation | #SKI | source-is-narrower-than-target | SNOMED CT | #19220005 |
+| oBDS-CS operation-komplikation | #SKI | source-is-narrower-than-target | SNOMED CT | #1354666001 |
 | oBDS-CS operation-komplikation | #STK | equivalent | SNOMED CT | #302918009 |
 | oBDS-CS operation-komplikation | #TIA | equivalent | SNOMED CT | #266257000 |
 | oBDS-CS operation-komplikation | #TRZ | equivalent | SNOMED CT | #82545002 |
@@ -225,13 +220,13 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS operation-komplikation | #U | equivalent | SNOMED CT | #261665006 |
 | oBDS-CS operation-komplikation | #WSS | equivalent | SNOMED CT | #271618001 |
 | oBDS-CS operation-komplikation | #WUH | equivalent | SNOMED CT | #239160006 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #363680008 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #423827005 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #363679005 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #16310003 |
-| oBDS-CS primaertumor-diagnosesicherung |  | source-is-broader-than-target | SNOMED CT | #122458006 |
 | oBDS-CS primaertumor-diagnosesicherung | #1 | equivalent | SNOMED CT | #373795004 |
 | oBDS-CS primaertumor-diagnosesicherung | #2 | equivalent | SNOMED CT | #373796003 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #363680008 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #423827005 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #363679005 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #16310003 |
+| oBDS-CS primaertumor-diagnosesicherung | #2 | source-is-broader-than-target | SNOMED CT | #122458006 |
 | oBDS-CS primaertumor-diagnosesicherung | #4 | equivalent | SNOMED CT | #373797007 |
 | oBDS-CS primaertumor-diagnosesicherung | #5 | equivalent | SNOMED CT | #373798002 |
 | oBDS-CS primaertumor-diagnosesicherung | #6 | equivalent | SNOMED CT | #373799005 |
@@ -240,6 +235,10 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS primaertumor-diagnosesicherung | #7.2 | equivalent | SNOMED CT | #373799005 |
 | oBDS-CS primaertumor-diagnosesicherung | #8 | equivalent | SNOMED CT | #394804000 |
 | oBDS-CS primaertumor-diagnosesicherung | #9 | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS residualstatus | #R0 | equivalent | SNOMED CT | #1352526005 |
+| oBDS-CS residualstatus | #R1 | equivalent | SNOMED CT | #1352529003 |
+| oBDS-CS residualstatus | #R2 | equivalent | SNOMED CT | #1352528006 |
+| oBDS-CS residualstatus | #RX | equivalent | SNOMED CT | #1352527001 |
 | oBDS-CS seitenlokalisation | #B | equivalent | SNOMED CT | #51440002 |
 | oBDS-CS seitenlokalisation | #L | equivalent | SNOMED CT | #7771000 |
 | oBDS-CS seitenlokalisation | #M | equivalent | SNOMED CT | #260528009 |
@@ -255,11 +254,20 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS strahlentherapie-applikationsart | #KLDR | source-is-narrower-than-target | SNOMED CT | #384692006 |
 | oBDS-CS strahlentherapie-applikationsart | #KPDR | source-is-narrower-than-target | SNOMED CT | #384692006 |
 | oBDS-CS strahlentherapie-applikationsart | #M | source-is-narrower-than-target | SNOMED CT | #399315003 |
+| oBDS-CS strahlentherapie-applikationsart | #MPRRT | source-is-broader-than-target | SNOMED CT | #1103661000000108 |
+| oBDS-CS strahlentherapie-applikationsart | #MPSMA | source-is-broader-than-target | SNOMED CT | #1263784000 |
 | oBDS-CS strahlentherapie-applikationsart | #MRIT | equivalent | SNOMED CT | #118640001 |
 | oBDS-CS strahlentherapie-applikationsart | #MRJT | equivalent | SNOMED CT | #64291000052106 |
+| oBDS-CS strahlentherapie-applikationsart | #MSIRT | source-is-broader-than-target | SNOMED CT | #722183007 |
 | oBDS-CS strahlentherapie-applikationsart | #P | equivalent | SNOMED CT | #33195004 |
 | oBDS-CS strahlentherapie-applikationsart | #P-4D | equivalent | SNOMED CT | #721061000124106 |
 | oBDS-CS strahlentherapie-applikationsart | #P-ST | equivalent | SNOMED CT | #395096001 |
+| oBDS-CS strahlentherapie-applikationsart | #P-ST4D | source-is-narrower-than-target | SNOMED CT | #721061000124106 |
+| oBDS-CS strahlentherapie-applikationsart | #PRCJ | source-is-narrower-than-target | SNOMED CT | #703423002 |
+| oBDS-CS strahlentherapie-applikationsart | #PRCJ-4D | source-is-narrower-than-target | SNOMED CT | #703423002 |
+| oBDS-CS strahlentherapie-applikationsart | #PRCN-4D | source-is-narrower-than-target | SNOMED CT | #721061000124106 |
+| oBDS-CS strahlentherapie-applikationsart | #PRCN-ST | source-is-narrower-than-target | SNOMED CT | #395096001 |
+| oBDS-CS strahlentherapie-applikationsart | #PRCN-ST4D | source-is-narrower-than-target | SNOMED CT | #721061000124106 |
 | oBDS-CS strahlentherapie-applikationsart | #S | equivalent | SNOMED CT | #74964007 |
 | oBDS-CS strahlentherapie-boost | #J | equivalent | SNOMED CT | #445232009 |
 | oBDS-CS strahlentherapie-boost | #KON | source-is-narrower-than-target | SNOMED CT | #445232009 |
@@ -384,21 +392,29 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS studienteilnahme | #J | equivalent | SNOMED CT | #373066001 |
 | oBDS-CS studienteilnahme | #N | equivalent | SNOMED CT | #373067005 |
 | oBDS-CS studienteilnahme | #U | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS therapie-ende-grund | #A | source-is-narrower-than-target | SNOMED CT | #274512008 |
+| oBDS-CS therapie-ende-grund | #E | equivalent | SNOMED CT | #385656004 |
+| oBDS-CS therapie-ende-grund | #P | source-is-narrower-than-target | SNOMED CT | #419835002 |
+| oBDS-CS therapie-ende-grund | #S | source-is-narrower-than-target | SNOMED CT | #74964007 |
+| oBDS-CS therapie-ende-grund | #T | equivalent | SNOMED CT | #419099009 |
+| oBDS-CS therapie-ende-grund | #U | equivalent | SNOMED CT | #261665006 |
+| oBDS-CS therapie-ende-grund | #V | equivalent | SNOMED CT | #183948000 |
+| oBDS-CS therapie-ende-grund | #W | source-is-narrower-than-target | SNOMED CT | #182838006 |
 | oBDS-CS therapie-stellungzurop | #A | equivalent | SNOMED CT | #373846009 |
 | oBDS-CS therapie-stellungzurop | #I | equivalent | SNOMED CT | #277671009 |
 | oBDS-CS therapie-stellungzurop | #N | equivalent | SNOMED CT | #373847000 |
 | oBDS-CS therapie-stellungzurop | #S | equivalent | SNOMED CT | #74964007 |
 | oBDS-CS therapie-stellungzurop | #Z | equivalent | SNOMED CT | #260364009 |
-| oBDS-CS therapie-typ |  | source-is-broader-than-target | SNOMED CT | #1255831008 |
-| oBDS-CS therapie-typ |  | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #AS | equivalent | SNOMED CT | #424313000 |
 | oBDS-CS therapie-typ | #CH | equivalent | SNOMED CT | #367336001 |
 | oBDS-CS therapie-typ | #CI | equivalent | SNOMED CT | #897713009 |
 | oBDS-CS therapie-typ | #CIZ | source-is-broader-than-target | SNOMED CT | #897713009 |
+| oBDS-CS therapie-typ | #CIZ | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #CZ | equivalent | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #HO | equivalent | SNOMED CT | #169413002 |
 | oBDS-CS therapie-typ | #IM | equivalent | SNOMED CT | #76334006 |
 | oBDS-CS therapie-typ | #IZ | source-is-broader-than-target | SNOMED CT | #76334006 |
+| oBDS-CS therapie-typ | #IZ | source-is-broader-than-target | SNOMED CT | #1255831008 |
 | oBDS-CS therapie-typ | #KW | equivalent | SNOMED CT | #897016006 |
 | oBDS-CS therapie-typ | #OP | equivalent | SNOMED CT | #387713003 |
 | oBDS-CS therapie-typ | #SO | equivalent | SNOMED CT | #74964007 |
@@ -416,12 +432,12 @@ The following tables are generated at build time via SQL directly from this IG's
 | oBDS-CS tod | #J | source-is-narrower-than-target | SNOMED CT | #373066001 |
 | oBDS-CS tod | #N | source-is-narrower-than-target | SNOMED CT | #373067005 |
 | oBDS-CS tod | #U | source-is-narrower-than-target | SNOMED CT | #261665006 |
-| oBDS-CS verlauf-fernmetastasen |  | source-is-broader-than-target | SNOMED CT | #263855007 |
 | oBDS-CS verlauf-fernmetastasen | #F | equivalent | SNOMED CT | #64957009 |
 | oBDS-CS verlauf-fernmetastasen | #K | equivalent | SNOMED CT | #261985008 |
 | oBDS-CS verlauf-fernmetastasen | #N | equivalent | SNOMED CT | #260388006 |
 | oBDS-CS verlauf-fernmetastasen | #P | equivalent | SNOMED CT | #255314001 |
 | oBDS-CS verlauf-fernmetastasen | #R | source-is-broader-than-target | SNOMED CT | #7147002 |
+| oBDS-CS verlauf-fernmetastasen | #R | source-is-broader-than-target | SNOMED CT | #263855007 |
 | oBDS-CS verlauf-fernmetastasen | #T | equivalent | SNOMED CT | #65320000 |
 | oBDS-CS verlauf-fernmetastasen | #U | equivalent | SNOMED CT | #261665006 |
 | oBDS-CS verlauf-fernmetastasen | #X | equivalent | SNOMED CT | #1287211007 |

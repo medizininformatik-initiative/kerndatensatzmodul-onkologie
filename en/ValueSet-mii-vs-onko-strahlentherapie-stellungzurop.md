@@ -1,22 +1,10 @@
-# MII VS Onkologie Strahlentherapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Onkologie Strahlentherapie Stellung zur OP**
+# MII VS Onkologie Strahlentherapie Stellung zur OP - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## ValueSet: MII VS Onkologie Strahlentherapie Stellung zur OP 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-stellungzurop | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_Onko_Strahlentherapie_StellungZurOp |
-
- 
-oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP 
-
  **References** 
 
-* [MII EX Onko Strahlentherapie Stellung zur OP](StructureDefinition-mii-ex-onko-strahlentherapie-stellungzurop.md)
+* [MII EX Onkologie Strahlentherapie Stellung zur OP](StructureDefinition-mii-ex-onko-strahlentherapie-stellungzurop.md)
 
 ### Logical Definition (CLD)
 
@@ -48,7 +36,7 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -78,14 +66,11 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -160,18 +145,22 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-strahlentherapie-stellungzurop",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Onko_Strahlentherapie_StellungZurOp",
   "title" : "MII VS Onkologie Strahlentherapie Stellung zur OP",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -180,7 +169,20 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP",
+  "description" : "oBDS-specific value set for classifying the relation of radiotherapy to surgery (oBDS 14.3).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "oBDS-spezifisches ValueSet für die Klassifikation der Stellung der Strahlentherapie zur OP (oBDS 14.3)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +192,8 @@ oBDS-spezifisches ValueSet für Klassifikation von Stellung zur OP
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop",
+      "version" : "2027.0.0"
     }]
   }
 }

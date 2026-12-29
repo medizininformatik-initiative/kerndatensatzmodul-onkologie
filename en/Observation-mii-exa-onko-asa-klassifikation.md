@@ -1,8 +1,4 @@
-# mii-exa-onko-asa-klassifikation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-asa-klassifikation**
+# mii-exa-onko-asa-klassifikation - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-asa-klassifikation
 

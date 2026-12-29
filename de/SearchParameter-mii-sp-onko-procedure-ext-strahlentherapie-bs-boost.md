@@ -1,18 +1,6 @@
-# mii-sp-onko-procedure-ext-strahlentherapie-bs-boost - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-onko-procedure-ext-strahlentherapie-bs-boost**
+# mii-sp-onko-procedure-ext-strahlentherapie-bs-boost - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## SearchParameter: mii-sp-onko-procedure-ext-strahlentherapie-bs-boost (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-boost | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-04-15 | *Maschinenlesbarer Name*:MII_SP_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost |
-
- 
-SearchParameter for Procedure.extension:boost 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for Procedure.extension:boost
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -59,6 +47,7 @@ SearchParameter for Procedure.extension:boost
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -66,7 +55,7 @@ SearchParameter for Procedure.extension:boost
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -146,8 +135,8 @@ SearchParameter for Procedure.extension:boost
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-strahlentherapie-bs-boost",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_SP_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost",
+  "version" : "2027.0.0",
+  "name" : "MII_SP_Onko_Procedure_Extension_Strahlentherapie_Bestrahlung_Boost",
   "status" : "active",
   "experimental" : true,
   "date" : "2024-04-15",
@@ -159,7 +148,20 @@ SearchParameter for Procedure.extension:boost
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "SearchParameter for Procedure.extension:boost",
+  "description" : "SearchParameter for Procedure.extension:boost: search for irradiations by their boost.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "SearchParameter für Procedure.extension:boost: Suche nach Bestrahlungen über den Boost."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

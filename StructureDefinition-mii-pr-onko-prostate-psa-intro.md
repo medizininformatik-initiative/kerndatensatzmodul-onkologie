@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-psa-intro.md (de) -->
-
 ### Content
 This profile describes the PSA value (prostate-specific antigen) in patients with prostate carcinoma in oncology. The PSA value is a key tumor marker for diagnostics, follow-up, and therapy monitoring in prostate carcinoma.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for coding th
 
 ### Links to other resources
 The PSA value is an important tumor-specific observation:
-- references the primary diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
+- references the primary tumour diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
 - references the patient via `Observation.subject` (Patient resource)
 - can be linked to a specific treatment case via `Observation.encounter`
 
@@ -38,7 +36,7 @@ Mapping of dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/Prostata/Prostata-PSA-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Prostata PSA-Wert](StructureDefinition-mii-pr-onko-prostate-psa.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
@@ -46,3 +44,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 [mii-exa-onko-prostata-psa-diagnose-1](Observation-mii-exa-onko-prostata-psa-diagnose-1.html)
 
 [mii-exa-onko-prostata-psa-verlauf-1](Observation-mii-exa-onko-prostata-psa-verlauf-1.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-prostate-psa-intro.md (de) -->

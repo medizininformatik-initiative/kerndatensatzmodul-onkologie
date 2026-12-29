@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-ulzeration-intro.md (de) -->
-
 ### Content
 This profile describes ulceration in malignant melanoma of the skin according to oBDS MM4. Ulceration is an important histopathological criterion in melanoma and describes the presence of ulceration of the epidermis over the melanoma. The presence of ulceration is an independent prognostic factor and is required for TNM classification (in particular pT1b).
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for standardi
 
 ### Links to other resources
 The ulceration assessment is an important histopathological observation in melanoma:
-- refers via `Observation.focus` to the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
+- refers via `Observation.focus` to the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor)
 - refers via `Observation.subject` to the patient (Patient resource)
 - can be linked via `Observation.encounter` to a specific treatment case
 
@@ -50,3 +48,5 @@ Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensa
 **Examples**
 
 [mii-exa-onko-melanom-ulzeration](Observation-mii-exa-onko-melanom-ulzeration.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-melanom-ulzeration-intro.md (de) -->

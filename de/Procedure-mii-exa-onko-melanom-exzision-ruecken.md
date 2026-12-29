@@ -1,8 +1,4 @@
-# Melanom Exzision Rücken Beispiel - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Melanom Exzision Rücken Beispiel**
+# Melanom Exzision Rücken Beispiel - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Procedure: Melanom Exzision Rücken Beispiel
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Onko Melanom Exzision](StructureDefinition-mii-pr-onko-melanom-exzision.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Melanom Exzision](StructureDefinition-mii-pr-onko-melanom-exzision.md) version: 2027.0.0
 
-**MII EX Onko Operation Intention**: kurativ
+**MII EX Onkologie Operation Intention**: kurativ
 
 **status**: Completed
 
@@ -48,7 +44,7 @@ Nachexzision mit 2cm Sicherheitsabstand
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-melanom-exzision-ruecken",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-melanom-exzision|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-melanom-exzision|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-operation-intention",

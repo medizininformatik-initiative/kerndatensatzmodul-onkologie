@@ -1,8 +1,4 @@
-# mii-exa-onko-mamma-menopause-status-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-mamma-menopause-status-1**
+# mii-exa-onko-mamma-menopause-status-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-mamma-menopause-status-1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-onko-mamma-menopause-status.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Mamma Menopausenstatus](StructureDefinition-mii-pr-onko-mamma-menopause-status.md) version: 2027.0.0
 
 **status**: Final
 
@@ -21,6 +17,8 @@ Profile: [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-on
 **subject**: [Martha MammaCa (no stated gender), DoB Unknown](Patient-mii-exa-onko-mamma-bundle-patient.md)
 
 **focus**: [Condition Bösartige Neubildung: Unterer innerer Quadrant der Brustdrüse](Condition-mii-exa-onko-mamma-diagnose.md)
+
+**effective**: 2020-03-07
 
 **value**: Premenopausal state (finding)
 
@@ -33,7 +31,7 @@ Profile: [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-on
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-mamma-menopause-status-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-mamma-menopause-status|2027.0.0"]
   },
   "status" : "final",
   "code" : {
@@ -49,6 +47,7 @@ Profile: [MII PR Onkologie Menopausenstatus Mamma](StructureDefinition-mii-pr-on
   "focus" : [{
     "reference" : "Condition/mii-exa-onko-mamma-diagnose"
   }],
+  "effectiveDateTime" : "2020-03-07",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",

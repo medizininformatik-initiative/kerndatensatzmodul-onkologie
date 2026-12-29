@@ -1,8 +1,4 @@
-# PatientKimMusterperson-Specimen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Specimen-1**
+# PatientKimMusterperson-Specimen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Specimen: PatientKimMusterperson-Specimen-1
 

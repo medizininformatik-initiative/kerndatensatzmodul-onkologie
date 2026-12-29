@@ -1,7 +1,4 @@
-# Extensions - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Extensions**
+# Extensions - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Extensions
 
@@ -60,25 +57,25 @@ The radiation extensions capture all information relevant to individual radiatio
 
 The total dose indicates the total dose with which the target region was irradiated (including boost).
 
-> Structure and description: [MII EX Onko Strahlentherapie Bestrahlung Gesamtdosis](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis.md).
+> Structure and description: [MII EX Onkologie Strahlentherapie Bestrahlung Gesamtdosis](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-gesamtdosis.md).
 
 #### Single fraction dose
 
 The single fraction dose indicates the dose (most frequent dose, not boost) per day with which the target region was irradiated.
 
-> Structure and description: [MII EX Onko Strahlentherapie Bestrahlung Einzeldosis](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-einzeldosis.md).
+> Structure and description: [MII EX Onkologie Strahlentherapie Bestrahlung Einzeldosis](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-einzeldosis.md).
 
 #### Boost
 
 Indicates whether a boost was applied and, if so, which type of boost.
 
-> Structure and description: [MII EX Onko Strahlentherapie Bestrahlung Boost](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-boost.md).
+> Structure and description: [MII EX Onkologie Strahlentherapie Bestrahlung Boost](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-boost.md).
 
 #### Laterality
 
 Indicates the laterality of the target region. For bilateral irradiation of paired organs, the irradiations are to be reported individually.
 
-> Structure and description: [MII EX Onko Strahlentherapie Bestrahlung Seitenlokalisation](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation.md).
+> Structure and description: [MII EX Onkologie Strahlentherapie Bestrahlung Seitenlokalisation](StructureDefinition-mii-ex-onko-strahlentherapie-bestrahlung-seitenlokalisation.md).
 
 **Note: the former complex parent extension `mii-ex-onko-strahlentherapie-bestrahlung` has been superseded (commented out in FSH); the four individual extensions on the irradiation procedure profile apply.**
 

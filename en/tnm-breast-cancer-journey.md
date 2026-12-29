@@ -1,8 +1,4 @@
-# TNM Breast Cancer Journey (Example) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **TNM Breast Cancer Journey (Example)**
+# TNM Breast Cancer Journey (Example) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## TNM Breast Cancer Journey (Example)
 

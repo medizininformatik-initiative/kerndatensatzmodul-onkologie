@@ -1,8 +1,4 @@
-# FOLFOX4 Therapie - Phase 1 (Zyklen 1-6) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FOLFOX4 Therapie - Phase 1 (Zyklen 1-6)**
+# FOLFOX4 Therapie - Phase 1 (Zyklen 1-6) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: FOLFOX4 Therapie - Phase 1 (Zyklen 1-6)
 
@@ -14,9 +10,9 @@
 
 Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md)
 
-**MII EX Onko Systemische Therapie Intention**: Kurativ
+**MII EX Onkologie Systemische Therapie Intention**: Kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: Adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: Adjuvant
 
 **basedOn**: [CarePlan: identifier = Tumorkonferenz_FOLFOX_Modification_001; status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2024-03-05](CarePlan-mii-exa-onko-tumorkonferenz-folfox-modification.md)
 
@@ -94,7 +90,7 @@ Patient received 6 cycles of FOLFOX4. Treatment modified after cycle 6 due to se
       "display" : "Nicht komplexe Chemotherapie"
     },
     {
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-art",
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
       "code" : "CH",
       "display" : "Chemotherapie"
     }]

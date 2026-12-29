@@ -1,18 +1,6 @@
-# Mapping oBDS Karnofsky zu LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Mapping oBDS Karnofsky zu LOINC**
-
-## ConceptMap: Mapping oBDS Karnofsky zu LOINC 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*: |
-
- 
-Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL4986-7 
+## ConceptMap: MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC 
 
 
 
@@ -34,7 +22,7 @@ Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -58,14 +46,11 @@ Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -140,17 +125,22 @@ Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-allgemeiner-leistungszustand-karnofsky-loinc",
-  "version" : "2027.0.0-ballot.1",
-  "title" : "Mapping oBDS Karnofsky zu LOINC",
+  "version" : "2027.0.0",
+  "name" : "MII_CM_Onko_Allgemeiner_Leistungszustand_Karnofsky_LOINC",
+  "title" : "MII CM Onkologie Allgemeiner Leistungszustand Karnofsky zu LOINC",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -159,7 +149,20 @@ Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL4986-7",
+  "description" : "Mapping of the oBDS codes for the Karnofsky performance status to the LOINC answer list LL4986-7.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping der oBDS-Codes für den Karnofsky Performance Status zur LOINC Answer List LL4986-7."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -171,6 +174,7 @@ Mapping der oBDS-Codes für Karnofsky Performance Status zu LOINC Answer List LL
   "targetCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-allgemeiner-leistungszustand-karnofsky-loinc",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky",
+    "sourceVersion" : "2027.0.0",
     "target" : "http://loinc.org",
     "element" : [{
       "code" : "100%",

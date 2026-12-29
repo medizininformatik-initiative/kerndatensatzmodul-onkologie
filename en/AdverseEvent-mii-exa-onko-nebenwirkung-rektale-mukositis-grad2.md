@@ -1,8 +1,4 @@
-# MII EXA Onkologie Nebenwirkung Rektale Mukositis CTCAE Grad 2 (MedDRA-only) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Nebenwirkung Rektale Mukositis CTCAE Grad 2 (MedDRA-only)**
+# MII EXA Onkologie Nebenwirkung Rektale Mukositis CTCAE Grad 2 (MedDRA-only) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example AdverseEvent: MII EXA Onkologie Nebenwirkung Rektale Mukositis CTCAE Grad 2 (MedDRA-only)
 
@@ -31,7 +27,7 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
 | | |
 | :--- | :--- |
 | - | **Instance** |
-| * | [Procedure Strahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md) |
+| * | [Procedure Hochvoltstrahlentherapie](Procedure-mii-exa-onko-strahlentherapie-strahlentherapie-1.md) |
 
 
 
@@ -58,9 +54,9 @@ Profile: [MII PR Onkologie Nebenwirkung von Strahlentherapie und systemische The
   "event" : {
     "coding" : [{
       "system" : "https://www.meddra.org",
-      "code" : "10063190",
-      "display" : "Rektale Mukositis"
-    }]
+      "code" : "10063190"
+    }],
+    "text" : "Rektale Mukositis"
   },
   "subject" : {
     "reference" : "Patient/PatientKimMusterperson"

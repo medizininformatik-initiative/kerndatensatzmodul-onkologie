@@ -1,19 +1,6 @@
-# MII CM Onko Clincal TNM UICC SNOMED - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
+# MII CM Onkologie Clinical TNM UICC SNOMED Mapping - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CM Onko Clincal TNM UICC SNOMED**
-
-## ConceptMap: MII CM Onko Clincal TNM UICC SNOMED (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-tnm-uicc-sct-clinical | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2024-01-05 | *Maschinenlesbarer Name*:MII CM Onko Clincal TNM UICC SCT Mapping |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich. 
+## ConceptMap: MII CM Onkologie Clinical TNM UICC SNOMED Mapping (Experimentell) 
 
 Die Kodierungen für die UICC TNM Symbole werden hier dargestellt. Die UICC-Konzepte sind seit Anfang 2025 Teil der internationalen SNOMED-Distribution.
 
@@ -41,7 +28,7 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -65,14 +52,11 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -147,18 +131,22 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-29"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ConceptMap/mii-cm-onko-tnm-uicc-sct-clinical",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII CM Onko Clincal TNM UICC SCT Mapping",
-  "title" : "MII CM Onko Clincal TNM UICC SNOMED",
+  "version" : "2027.0.0",
+  "name" : "MII_CM_Onko_TNM_UICC_SCT_Clinical",
+  "title" : "MII CM Onkologie Clinical TNM UICC SNOMED Mapping",
   "status" : "active",
   "experimental" : true,
-  "date" : "2024-01-05",
+  "date" : "2026-11-04",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -167,7 +155,20 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Mapping clincal TNM UICC Codes zu SNOMED-CT STATUS DIESER ZUORDNUNG: 2024 erstellt, gegen SNOMED CT International 20240401. Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Die Zielcodes sind gegen neuere SNOMED-Releases nicht nachverifiziert; einzelne Konzepte koennen inzwischen inaktiviert oder ersetzt sein. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich.",
+  "description" : "Mapping of the clinical TNM UICC codes to SNOMED CT. STATUS OF THIS MAPPING: created in 2024 against SNOMED CT International 20240401; re-curated on 2026-11-04 against International 20261001 (all target concepts checked for activity, inactivated targets replaced, concepts published since 2024 added for previously unmapped values, broader and narrower concepts added with equivalence wider/narrower; ballot HDB-697: sourceCanonical/targetUri added, prefixes and the suffixes m/sn changed to the UICC prefix/suffix values). It is NEITHER OFFICIALLY ENDORSED NOR FINALLY QUALITY-ASSURED - it is a project-internal working state, not an agreed reference. Before use in production systems, an expert review and a check against the SNOMED version in use are required.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping clincal TNM UICC Codes zu SNOMED CT. STATUS DIESER ZUORDNUNG: 2024 erstellt gegen SNOMED CT International 20240401; am 2026-11-04 gegen International 20261001 nachkuratiert (alle Zielkonzepte auf Aktivitaet geprueft, inaktivierte Ziele ersetzt, seit 2024 neu veroeffentlichte Konzepte fuer bisher unbesetzte Werte ergaenzt, Ober-/Unterkonzepte mit equivalence wider/narrower nachgetragen; Ballot HDB-697: sourceCanonical/targetUri ergaenzt, Praefixe und Suffixe m/sn auf die UICC-Praefix-/Suffixwerte umgestellt). Sie ist WEDER OFFIZIELL ENDORSED NOCH FINAL QUALITAETSGESICHERT - es handelt sich um einen projektseitigen Arbeitsstand, nicht um eine abgestimmte Referenz. Vor einer Nutzung in Produktivsystemen sind fachliche Pruefung und ein Abgleich gegen die eingesetzte SNOMED-Version erforderlich."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -176,15 +177,19 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     }]
   }],
   "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
+  "sourceCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-tnm-uicc",
+  "targetUri" : "http://snomed.info/sct?fhir_vs=isa/1352503003",
   "group" : [{
     "source" : "https://www.uicc.org/resources/tnm",
-    "target" : "http://snomed.info/sct/900000000000207008/version/20240401",
+    "sourceVersion" : "2027.0.0",
+    "target" : "http://snomed.info/sct",
+    "targetVersion" : "http://snomed.info/sct/900000000000207008/version/20261001",
     "element" : [{
       "code" : "y",
       "display" : "y",
       "target" : [{
-        "code" : "421755005",
-        "display" : "Tumor staging descriptor y (tumor staging)",
+        "code" : "1380184000",
+        "display" : "y (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -192,8 +197,8 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "r",
       "display" : "r",
       "target" : [{
-        "code" : "421188008",
-        "display" : "Tumor staging descriptor r (tumor staging)",
+        "code" : "1380183006",
+        "display" : "r (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -201,8 +206,8 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "a",
       "display" : "a",
       "target" : [{
-        "code" : "421426001",
-        "display" : "Tumor staging descriptor a (tumor staging)",
+        "code" : "1380182001",
+        "display" : "a (UICC)",
         "equivalence" : "equivalent"
       }]
     },
@@ -210,21 +215,28 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "c",
       "display" : "c",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1397043001",
+        "display" : "Union for International Cancer Control c prefix (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20260601"
       }]
     },
     {
       "code" : "p",
       "display" : "p",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1397044007",
+        "display" : "Union for International Cancer Control p prefix (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20260601"
       }]
     },
     {
       "code" : "u",
       "display" : "u",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
       }]
     },
     {
@@ -303,14 +315,16 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "Tis(pu)",
       "display" : "Tis(pu)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
       }]
     },
     {
       "code" : "Tis(pd)",
       "display" : "Tis(pd)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
       }]
     },
     {
@@ -477,7 +491,7 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     },
     {
       "code" : "T2c",
-      "display" : "T2c2",
+      "display" : "T2c",
       "target" : [{
         "code" : "1352969009",
         "display" : "Union for International Cancer Control cT2c (qualifier value)",
@@ -531,7 +545,7 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     },
     {
       "code" : "T3d",
-      "display" : "Td3",
+      "display" : "T3d",
       "target" : [{
         "code" : "1352994005",
         "display" : "Union for International Cancer Control cT3d (qualifier value)",
@@ -603,72 +617,83 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
     },
     {
       "code" : "m",
-      "display" : "m",
+      "display" : "(m)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380157001",
+        "display" : "m (UICC)",
+        "equivalence" : "equivalent"
       }]
     },
     {
       "code" : "2",
-      "display" : "2",
+      "display" : "(2)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "3",
-      "display" : "3",
+      "display" : "(3)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "4",
-      "display" : "4",
+      "display" : "(4)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "5",
-      "display" : "5",
+      "display" : "(5)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "6",
-      "display" : "6",
+      "display" : "(6)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "7",
-      "display" : "7",
+      "display" : "(7)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "8",
-      "display" : "8",
+      "display" : "(8)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "9",
-      "display" : "9",
+      "display" : "(9)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
       "code" : "10",
-      "display" : "10",
+      "display" : "(10)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Zaehlwert (Anzahl multipler Primaertumoren zum Suffix m), kein terminologisches Konzept; gehoert in ein numerisches Element, nicht nach SNOMED CT"
       }]
     },
     {
@@ -702,7 +727,10 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "N1mi",
       "display" : "N1(mi)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1353045000",
+        "display" : "Union for International Cancer Control cN1mi (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20250101"
       }]
     },
     {
@@ -862,154 +890,207 @@ Die untenstehende Tabelle stellt ein mögliches Mapping auf die klinischen TNMs 
       "code" : "MX",
       "display" : "MX",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
       }]
     },
     {
       "code" : "i+",
-      "display" : "i+",
+      "display" : "(i+)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "i-",
-      "display" : "i-",
+      "display" : "(i-)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "mol+",
-      "display" : "mol+",
+      "display" : "(mol+)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "kein eigenstaendiges Suffix-Konzept; SNOMED CT praekoordiniert die Marker als UICC-Kategoriewerte (z. B. pN0(i+) 1352624001, pN0(mol+) 1352609005, pN1mi(sn)); Abbildung nur auf Kategorieebene moeglich (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "mol-",
-      "display" : "mol-",
+      "display" : "(mol-)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "Nur präkoordiniert verfügbar (z. B. pN0(mol-) 1380146006), kein Einzelwert für das Suffix."
       }]
     },
     {
       "code" : "sn",
-      "display" : "sn",
+      "display" : "(sn)",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380160008",
+        "display" : "sn (UICC)",
+        "equivalence" : "equivalent"
       }]
     },
     {
       "code" : "L0",
       "display" : "L0",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380127005",
+        "display" : "Union for International Cancer Control L0 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "L1",
       "display" : "L1",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380125002",
+        "display" : "Union for International Cancer Control L1 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "LX",
       "display" : "LX",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380126001",
+        "display" : "Union for International Cancer Control LX (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "V0",
       "display" : "V0",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380138005",
+        "display" : "Union for International Cancer Control V0 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "V1",
       "display" : "V1",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380137000",
+        "display" : "Union for International Cancer Control V1 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "V2",
       "display" : "V2",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380139002",
+        "display" : "Union for International Cancer Control V2 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "VX",
       "display" : "VX",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1380136009",
+        "display" : "Union for International Cancer Control VX (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20251101"
       }]
     },
     {
       "code" : "Pn0",
       "display" : "Pn0",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1386331003",
+        "display" : "Union for International Cancer Control Pn0 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20260201"
       }]
     },
     {
       "code" : "Pn1",
       "display" : "Pn1",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1386332005",
+        "display" : "Union for International Cancer Control Pn1 (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20260201"
       }]
     },
     {
       "code" : "PnX",
       "display" : "PnX",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "1386316007",
+        "display" : "Union for International Cancer Control PnX (qualifier value)",
+        "equivalence" : "equivalent",
+        "comment" : "ergaenzt 2026-11-04: Konzept seit SNOMED CT International 20260201"
       }]
     },
     {
       "code" : "S0",
       "display" : "S0",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "313139000",
+        "display" : "Serum tumor marker stage S0 (finding)",
+        "equivalence" : "equivalent",
+        "comment" : "Finding-Konzept (seit 2002), kein UICC Qualifier Value; semantisch gleich, fuer Bindings an Qualifier-Wertemengen aber ungeeignet (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "S1",
       "display" : "S1",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "313140003",
+        "display" : "Serum tumor marker stage S1 (finding)",
+        "equivalence" : "equivalent",
+        "comment" : "Finding-Konzept (seit 2002), kein UICC Qualifier Value; semantisch gleich, fuer Bindings an Qualifier-Wertemengen aber ungeeignet (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "S2",
       "display" : "S2",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "313141004",
+        "display" : "Serum tumor marker stage S2 (finding)",
+        "equivalence" : "equivalent",
+        "comment" : "Finding-Konzept (seit 2002), kein UICC Qualifier Value; semantisch gleich, fuer Bindings an Qualifier-Wertemengen aber ungeeignet (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "S3",
       "display" : "S3",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "313142006",
+        "display" : "Serum tumor marker stage S3 (finding)",
+        "equivalence" : "equivalent",
+        "comment" : "Finding-Konzept (seit 2002), kein UICC Qualifier Value; semantisch gleich, fuer Bindings an Qualifier-Wertemengen aber ungeeignet (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "SX",
       "display" : "SX",
       "target" : [{
-        "equivalence" : "unmatched"
+        "code" : "313138008",
+        "display" : "Serum tumor marker stage SX (finding)",
+        "equivalence" : "equivalent",
+        "comment" : "Finding-Konzept (seit 2002), kein UICC Qualifier Value; semantisch gleich, fuer Bindings an Qualifier-Wertemengen aber ungeeignet (Stand Intl 20261001)"
       }]
     },
     {
       "code" : "okk",
       "display" : "Stadium X",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "comment" : "in der UICC-Hierarchie von SNOMED CT International 20261001 (<<1352503003) nicht enthalten"
       }]
     },
     {

@@ -1,18 +1,6 @@
-# MII PR Onkologie TNM Pn-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Onkologie TNM Pn-Kategorie**
+# MII PR Onkologie TNM Pn-Kategorie - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Ressourcenprofil: MII PR Onkologie TNM Pn-Kategorie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-pn-kategorie | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Onko_TNM_Pn_Kategorie |
-
- 
-TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion. 
 
 Dieses Profil beschreibt die Pn-Kategorie der TNM-Klassifikation. Die Pn-Kategorie kodiert die perineurale Invasion.
 
@@ -24,9 +12,9 @@ Dieses Profil beschreibt die Pn-Kategorie der TNM-Klassifikation. Die Pn-Kategor
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
-* Examples for this Profile: [Observation/TNM-Pn-Observation-2](Observation-TNM-Pn-Observation-2.md), [Observation/mii-exa-onko-kim-klass3-Pn0](Observation-mii-exa-onko-kim-klass3-Pn0.md), [Observation/mii-exa-onko-tnm-journey-pn-kategorie-Pn0](Observation-mii-exa-onko-tnm-journey-pn-kategorie-Pn0.md) and [Observation/mii-exa-onko-tnm-pn-kategorie-Pn1](Observation-mii-exa-onko-tnm-pn-kategorie-Pn1.md)
-* CapabilityStatements using this Profile: [MII CPS Onkology CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
+* Refer to this Profil: [MII PR Onkologie TNM-Klassifikation](StructureDefinition-mii-pr-onko-tnm-klassifikation.md)
+* Examples for this Profil: [Observation/TNM-Pn-Observation-2](Observation-TNM-Pn-Observation-2.md), [Observation/mii-exa-onko-kim-klass3-Pn0](Observation-mii-exa-onko-kim-klass3-Pn0.md), [Observation/mii-exa-onko-tnm-journey-pn-kategorie-Pn0](Observation-mii-exa-onko-tnm-journey-pn-kategorie-Pn0.md) and [Observation/mii-exa-onko-tnm-pn-kategorie-Pn1](Observation-mii-exa-onko-tnm-pn-kategorie-Pn1.md)
+* CapabilityStatements using this Profil: [MII CPS Onkologie CapabilityStatement](CapabilityStatement-mii-cps-onko-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.onkologie|current/StructureDefinition/StructureDefinition-mii-pr-onko-tnm-pn-kategorie.json)
 
@@ -56,17 +44,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 1 element(4 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -88,17 +65,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 1 element(4 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 
  
 
@@ -124,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -152,6 +118,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -159,7 +126,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -240,12 +207,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-tnm-pn-kategorie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Onko_TNM_Pn_Kategorie",
   "title" : "MII PR Onkologie TNM Pn-Kategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T07:11:34+00:00",
+  "date" : "2026-12-29",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -254,7 +221,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-onko-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion.",
+  "description" : "TNM classification: TNM Pn category. Perineural invasion.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "TNM-Klassifikation: TNM Pn-Kategorie. Perineuralinvasion."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

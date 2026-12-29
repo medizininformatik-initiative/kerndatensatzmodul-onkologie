@@ -1,10 +1,8 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-studienteilnahme-intro.md (de) -->
-
 This profile describes whether and when a patient participated in a study.
 
 It includes:
 * a reference to Patient
-* a reference to the primary diagnosis
+* a reference to the primary tumour diagnosis
 * the Observation code "709491003 | Enrollment in clinical trial (procedure)" (SNOMED-CT)
 * the exact date of first enrollment in a study with ethics approval
 * the status of study participation (Yes, No, Unknown)
@@ -57,3 +55,5 @@ This example shows the documentation of study participation with a reference to 
 ResearchStudy resource:
 
 [mii-exa-onko-studie-prob](ResearchStudy-mii-exa-onko-studie-prob.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-studienteilnahme-intro.md (de) -->

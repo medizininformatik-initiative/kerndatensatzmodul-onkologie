@@ -1,8 +1,4 @@
-# MII EXA Onko KRK Stoma-Markierung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onko KRK Stoma-Markierung**
+# MII EXA Onko KRK Stoma-Markierung - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: MII EXA Onko KRK Stoma-Markierung
 

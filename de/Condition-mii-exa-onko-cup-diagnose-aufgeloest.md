@@ -1,8 +1,4 @@
-# MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource)**
+# MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: MII EXA Onkologie Diagnose CUP aufgelöst → Pankreaskarzinom (Zustand nach Update derselben Ressource)
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2026-02-11
 
-**MII EX Onko Histology Morphology Behavior ICDO3**: Adenokarzinom o.n.A.
+**MII EX Onkologie Histology Morphology Behavior ICDO3**: Adenokarzinom o.n.A.
 
-**identifier**: `https://dizmusterstadt.example.org/fhir/sid/tumor-id`/TUMOR-CUP-0815
+**identifier**: `https://www.medizininformatik-initiative.de/fhir/sid/tumor-id`/TUMOR-CUP-0815
 
 **clinicalStatus**: Active
 
@@ -43,7 +39,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "resourceType" : "Condition",
   "id" : "mii-exa-onko-cup-diagnose-aufgeloest",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -61,7 +57,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
     }
   }],
   "identifier" : [{
-    "system" : "https://dizmusterstadt.example.org/fhir/sid/tumor-id",
+    "system" : "https://www.medizininformatik-initiative.de/fhir/sid/tumor-id",
     "value" : "TUMOR-CUP-0815"
   }],
   "clinicalStatus" : {
@@ -99,6 +95,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C25.9",
       "display" : "Pankreas o.n.A."
     }]

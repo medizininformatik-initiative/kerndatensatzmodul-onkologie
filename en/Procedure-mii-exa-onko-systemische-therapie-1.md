@@ -1,8 +1,4 @@
-# Example systemic therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Example systemic therapy**
+# Example systemic therapy - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: Example systemic therapy
 
@@ -12,17 +8,17 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko-systemische-therapie.md) version: 2027.0.0
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: adjuvant
 
 **status**: Completed
 
 **category**: Chemotherapy (procedure)
 
-**code**: Chemotherapie
+**code**: Nicht komplexe Chemotherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -39,7 +35,7 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-systemische-therapie-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-systemische-therapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",
@@ -75,7 +71,8 @@ Profile: [MII PR Onkologie Systemische Therapie](StructureDefinition-mii-pr-onko
     {
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2021",
-      "code" : "8-52"
+      "code" : "8-542",
+      "display" : "Nicht komplexe Chemotherapie"
     }]
   },
   "subject" : {

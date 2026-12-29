@@ -1,14 +1,6 @@
-# Home - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ImplementationGuide/mii-ig-onko-de | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_IG_Onko_DE |
 
 ### Introduction
 
@@ -18,7 +10,7 @@ The Oncology module is based on the **German oncology base dataset (oBDS)**, whi
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -36,12 +28,12 @@ The oBDS contains value lists primarily defined by ADT/GEKID without a direct re
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).

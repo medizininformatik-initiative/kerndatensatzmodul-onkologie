@@ -1,8 +1,4 @@
-# PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-PrimaryDiagnosis-2**
+# PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Condition: PatientKimMusterperson-PrimaryDiagnosis-2
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
+Profil: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onko-diagnose-primaertumor.md)
 
 **Condition Asserted Date**: 2021-06-10
 
@@ -79,6 +75,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](StructureDefinition-mii-pr-onk
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C56.9",
       "display" : "Ovar"
     },

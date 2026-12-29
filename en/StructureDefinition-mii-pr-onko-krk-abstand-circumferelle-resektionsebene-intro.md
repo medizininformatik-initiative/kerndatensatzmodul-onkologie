@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene-intro.md (de) -->
-
 ### Content
 This profile describes the minimum distance of the tumor margin to the circumferential resection plane in colorectal carcinoma according to oBDS KR3. This measurement is an important prognostic factor and is determined both macroscopically and microscopically. A small circumferential resection margin is associated with an increased risk of local recurrence.
 
@@ -9,7 +7,7 @@ The profile is based on a FHIR Observation resource and uses a dedicated ValueSe
 
 ### Links to other resources
 The circumferential resection margin measurement is an important pathological observation:
-- references the primary diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
+- references the primary tumour diagnosis (MII_PR_Onko_Diagnose_Primaertumor) via `Observation.focus`
 - references the patient (Patient resource) via `Observation.subject`
 - can be linked to a specific treatment case via `Observation.encounter`
 
@@ -41,9 +39,11 @@ Mapping dataset to FHIR
 Mapping [Einheitlicher onkologischer Basisdatensatz (oBDS)](https://basisdatensatz.de/basisdatensatz) to FHIR
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Organspezifische-Module/KolorektalesKarzinom/KRK-Abstand-Circumferelle-Resektionsebene-Observation.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII PR Onkologie KRK Abstand Circumferelle Resektionsebene](StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene.html).
 {: .ig-highlight .ig-highlight-grey}
 
 **Examples**
 
 [mii-exa-onko-krk-abstand-circumferelle-resektionsebene](Observation-mii-exa-onko-krk-abstand-circumferelle-resektionsebene.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-krk-abstand-circumferelle-resektionsebene-intro.md (de) -->

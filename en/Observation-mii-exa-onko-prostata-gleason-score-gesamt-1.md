@@ -1,8 +1,4 @@
-# mii-exa-onko-prostata-gleason-score-gesamt-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-prostata-gleason-score-gesamt-1**
+# mii-exa-onko-prostata-gleason-score-gesamt-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Observation: mii-exa-onko-prostata-gleason-score-gesamt-1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Prostata Gleason Score Gesamt](StructureDefinition-mii-pr-onko-prostate-gleason-score-gesamt.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Prostata Gleason Score Gesamt](StructureDefinition-mii-pr-onko-prostate-gleason-score-gesamt.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR Onkologie Prostata Gleason Score Gesamt](StructureDefinition-mi
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-prostata-gleason-score-gesamt-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-gleason-score-gesamt|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-gleason-score-gesamt|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,8 +1,4 @@
-# mii-exa-onko-prostata-surgical-complication-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-prostata-surgical-complication-1**
+# mii-exa-onko-prostata-surgical-complication-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-prostata-surgical-complication-1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Prostata Clavien Dindo](StructureDefinition-mii-pr-onko-prostate-clavien-dindo.md) version: 2027.0.0
 
 **status**: Final
 
@@ -38,7 +34,7 @@ Profile: [MII PR Onkologie Clavien Dindo](StructureDefinition-mii-pr-onko-prosta
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-prostata-surgical-complication-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-clavien-dindo|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-clavien-dindo|2027.0.0"]
   },
   "status" : "final",
   "code" : {

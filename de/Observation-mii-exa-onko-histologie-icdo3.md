@@ -1,8 +1,4 @@
-# mii-exa-onko-histologie-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-onko-histologie-icdo3**
+# mii-exa-onko-histologie-icdo3 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Beispiel Observation: mii-exa-onko-histologie-icdo3
 
@@ -12,13 +8,15 @@
 
 -------
 
-Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) version: 2027.0.0-ballot.1
+Profil: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-histologie-icdo3.md) version: 2027.0.0
 
 **status**: Final
 
 **code**: Histology and Behavior ICD-O-3 Cancer
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
+
+**effective**: 2020-02-16
 
 **value**: Invasives duktales Karzinom o.n.A.
 
@@ -35,7 +33,7 @@ Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-h
   "resourceType" : "Observation",
   "id" : "mii-exa-onko-histologie-icdo3",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-histologie-icdo3|2027.0.0"]
   },
   "status" : "final",
   "code" : {
@@ -47,17 +45,20 @@ Profile: [MII PR Onkologie Histologie ICD-O-3](StructureDefinition-mii-pr-onko-h
   "subject" : {
     "reference" : "Patient/example"
   },
+  "effectiveDateTime" : "2020-02-16",
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "8500/3",
-      "display" : "Infiltrating duct carcinoma, NOS"
+      "display" : "Invasives duktales Karzinom o.n.A."
     }],
     "text" : "Invasives duktales Karzinom o.n.A."
   },
   "bodySite" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C50.4",
       "display" : "Oberer äußerer Quadrant der Brust"
     }]

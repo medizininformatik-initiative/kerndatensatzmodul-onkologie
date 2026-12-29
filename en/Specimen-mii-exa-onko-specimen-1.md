@@ -1,8 +1,4 @@
-# mii-exa-onko-specimen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-onko-specimen-1**
+# mii-exa-onko-specimen-1 - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Specimen: mii-exa-onko-specimen-1
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-specimen.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-specimen.md) version: 2027.0.0
 
 **accessionIdentifier**: 357532265
 
@@ -34,7 +30,7 @@ Profile: [MII PR Onkologie Specimen](StructureDefinition-mii-pr-onko-specimen.md
   "resourceType" : "Specimen",
   "id" : "mii-exa-onko-specimen-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen|2027.0.0"]
   },
   "accessionIdentifier" : {
     "value" : "357532265"

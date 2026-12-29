@@ -1,8 +1,4 @@
-# MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch)**
+# MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch) - MII IG Kerndatensatz-Modul Onkologie v2027.0.0
 
 ## Example Procedure: MII EXA Onkologie Strahlentherapie PCI bei SCLC (prophylaktisch)
 
@@ -12,17 +8,17 @@
 
 -------
 
-Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-strahlentherapie.md) version: 2027.0.0
 
-**MII EX Onko Strahlentherapie Intention**: kurativ
+**MII EX Onkologie Strahlentherapie Intention**: kurativ
 
-**MII EX Onko Strahlentherapie Stellung zur OP**: Sonstiges
+**MII EX Onkologie Strahlentherapie Stellung zur OP**: Sonstiges
 
 **status**: Completed
 
 **category**: Radiotherapy (procedure)
 
-**code**: Strahlentherapie
+**code**: Hochvoltstrahlentherapie
 
 **subject**: [Erika Beispiel Female, DoB: 1965-04-12](Patient-example.md)
 
@@ -37,7 +33,7 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
   "resourceType" : "Procedure",
   "id" : "mii-exa-onko-strahlentherapie-pci-sclc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-strahlentherapie-intention",
@@ -69,7 +65,8 @@ Profile: [MII PR Onkologie Strahlentherapie](StructureDefinition-mii-pr-onko-str
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",
       "version" : "2026",
-      "code" : "8-52"
+      "code" : "8-522",
+      "display" : "Hochvoltstrahlentherapie"
     }]
   },
   "subject" : {

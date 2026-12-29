@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-asa-klassifikation-intro.md (de) -->
 ### Content
 This profile describes the ASA classification (American Society of Anesthesiologists Physical Status Classification) in oncology. The ASA classification primarily serves preoperative risk assessment and is used to estimate the general physical condition of patients before surgical interventions. It can, however, also be used as a comorbidity index for systemic therapy decisions.
 
@@ -10,7 +9,7 @@ The profile is based on a FHIR Observation resource and uses LOINC for the stand
 
 ### Links to other resources
 The ASA classification is an important preoperative assessment:
-- references the primary diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
+- references the primary tumour diagnosis via `Observation.focus` (MII_PR_Onko_Diagnose_Primaertumor)
 - references the patient via `Observation.subject` (Patient resource)
 - can be linked to a specific encounter via `Observation.encounter`
 
@@ -33,3 +32,5 @@ The value set for the ASA classification is bound as **required**. This means th
 **Examples**
 
 [mii-exa-onko-asa-klassifikation](Observation-mii-exa-onko-asa-klassifikation.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-onko-asa-klassifikation-intro.md (de) -->

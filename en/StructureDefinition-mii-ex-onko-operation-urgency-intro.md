@@ -1,5 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-operation-urgency-intro.md (de) -->
-
 ### Content
 
 This extension captures the **modality of procedure performance** (type of procedure) and distinguishes between elective and emergency procedures.
@@ -31,10 +29,12 @@ This extension maps to the **KRK module** field:
 - **KR6**: Type of procedure (modality of procedure performance)
 
 <!-- DERIVED:bridge source=MIIIGModulOnkologie/TechnischeImplementierung/FHIR-Profile/Operation/Extension-Urgency.page.md gate=B -->
-> The oBDS mappings are recorded in the artefact view of this profile: [MII EX Onko Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.html).
+> The oBDS mappings are recorded in the artefact view of this profile: [MII EX Onkologie Operation Urgency](StructureDefinition-mii-ex-onko-operation-urgency.html).
 {: .ig-highlight .ig-highlight-grey}
 
 ### Related profiles
 
 - [Operation: Procedure](StructureDefinition-mii-pr-onko-operation.html)
 - [Extension Intention (Operation)](StructureDefinition-mii-ex-onko-operation-intention.html)
+
+<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-onko-operation-urgency-intro.md (de) -->
